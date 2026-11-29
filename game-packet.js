@@ -102,7 +102,7 @@
     setSelect('bullpen-team', team);
     if (typeof renderBullpen === 'function') renderBullpen();
 
-    setSelect('onepage-team', team);
+    setSelect('onepage-team', 'CAR');
     if (typeof renderPitcherOnePage === 'function') renderPitcherOnePage();
 
     setSelect('ofpos-team', team);
@@ -170,7 +170,8 @@
     };
   }
 
-  function buildOnePageBody(team) {
+  function buildOnePageBody(_team) {
+    const team = 'CAR';
     const root = document.getElementById('onepage-view');
     const packRoot = root?.querySelector('.onepage-print');
     if (!packRoot) return '';
@@ -198,14 +199,12 @@
     const official = typeof officialActivePitcherIndex === 'function'
       ? officialActivePitcherIndex(team)
       : { ids: [], byId: new Map(), byName: new Map() };
-    if (official.ids.length) {
-      rowEls = rowEls.filter((tr) => {
-        const id = Number(tr.getAttribute('data-op-id'));
-        if (Number.isFinite(id) && official.byId.has(id)) return true;
-        const key = tr.getAttribute('data-op-key') || '';
-        return !!(key && official.byName && official.byName.has(key));
-      });
-    }
+    rowEls = rowEls.filter((tr) => {
+      const id = Number(tr.getAttribute('data-op-id'));
+      if (Number.isFinite(id) && official.byId.has(id)) return true;
+      const key = tr.getAttribute('data-op-key') || '';
+      return !!(key && official.byName && official.byName.has(key));
+    });
     const n = rowEls.length;
     let density = '';
     let perPage = 20;

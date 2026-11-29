@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san334">
+<link rel="stylesheet" href="shared.css?v=san335">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -352,16 +352,11 @@
 
   <div id="panel-pitcher-one-page" class="panel">
     <div class="section-label" data-i18n="pitcherOnePageLabel">Pitcher One Page Sheet</div>
-    <div class="note" data-i18n-html="pitcherOnePageNote">One landscape page per team — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top (rest below). Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
+    <div class="note" data-i18n-html="pitcherOnePageNote">Carolina official active pitchers only — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top. Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
     <div class="filters">
       <div class="filter-field"><label data-i18n="lbprcTeam">LBPRC Team</label>
         <select id="onepage-team" onchange="renderPitcherOnePage()">
-          <option value="PON">Leones de Ponce</option>
-          <option value="SAN">Cangrejeros de Santurce</option>
-          <option value="CAG">Criollos de Caguas</option>
           <option value="CAR">Gigantes de Carolina</option>
-          <option value="MAY">Indios de Mayagüez</option>
-          <option value="SJU">Senadores de San Juan</option>
         </select>
       </div>
       <div class="filter-field" style="align-self:end">
@@ -562,16 +557,16 @@
     <div class="note" id="revert-status" style="margin-top:10px"></div>
   </div>
 </main>
-<script src="i18n.js?v=san334"></script>
-<script src="cards.js?v=san334"></script>
-<script src="positioning.js?v=san334"></script>
-<script src="advance-pdf-split.js?v=san334"></script>
-<script src="persist.js?v=san334"></script>
-<script src="game-packet.js?v=san334"></script>
+<script src="i18n.js?v=san335"></script>
+<script src="cards.js?v=san335"></script>
+<script src="positioning.js?v=san335"></script>
+<script src="advance-pdf-split.js?v=san335"></script>
+<script src="persist.js?v=san335"></script>
+<script src="game-packet.js?v=san335"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san334';
+const ASSET_V = 'san335';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -7411,7 +7406,7 @@ function exportPitcherOnePagePdf(){
   const root = document.getElementById('onepage-view');
   const packRoot = root?.querySelector('.onepage-print');
   if(!packRoot){ alert('No pitcher one-page sheet to export.'); return; }
-  const team = document.getElementById('onepage-team')?.value || 'PON';
+  const team = 'CAR';
   const label = CACHE.pitcherOnePage?.teams?.[team]?.team_name || team;
   // Freeze textarea notes + jersey inputs into static cells for print
   const clone = packRoot.cloneNode(true);
@@ -7436,14 +7431,12 @@ function exportPitcherOnePagePdf(){
   let rowEls = Array.from(table?.querySelectorAll('tbody tr') || []);
   // Print/PDF: official Active-this-week roster only (not card-only / released arms).
   const official = officialActivePitcherIndex(team);
-  if(official.ids.length){
-    rowEls = rowEls.filter(tr => {
-      const id = Number(tr.getAttribute('data-op-id'));
-      if(Number.isFinite(id) && official.byId.has(id)) return true;
-      const key = tr.getAttribute('data-op-key') || '';
-      return !!(key && official.byName && official.byName.has(key));
-    });
-  }
+  rowEls = rowEls.filter(tr => {
+    const id = Number(tr.getAttribute('data-op-id'));
+    if(Number.isFinite(id) && official.byId.has(id)) return true;
+    const key = tr.getAttribute('data-op-key') || '';
+    return !!(key && official.byName && official.byName.has(key));
+  });
   const n = rowEls.length;
   // Density + hard page split so large rosters never lose rows to overflow:hidden
   let density = '';
@@ -7481,7 +7474,7 @@ function renderPitcherOnePage(){
   const meta = document.getElementById('onepage-meta');
   if(!root) return;
   const data = CACHE.pitcherOnePage;
-  const team = document.getElementById('onepage-team')?.value || 'PON';
+  const team = 'CAR';
   if(!data || !data.teams){
     root.innerHTML = '<div class="note">Pitcher one-page cache not built yet.</div>';
     if(meta) meta.textContent = '';
@@ -7497,7 +7490,9 @@ function renderPitcherOnePage(){
   const head = cols.map(c => `<th class="op-velo">${c}</th>`).join('');
   const cardIndex = onePageCardPitcherIndex(team);
   const appearedKeys = onePageAppearedNameKeys(team);
-  const ordered = orderPitchersForOnePage(pack.pitchers || [], team);
+  const official = officialActivePitcherIndex(team);
+  const activePitchers = (pack.pitchers || []).filter(p => officialActivePitcherRank(p, official) != null);
+  const ordered = orderPitchersForOnePage(activePitchers, team);
   const rows = ordered.map((p, idx) => {
     const key = String(p.name||'').toLowerCase().replace(/[^a-z0-9]/g,'');
     const stableId = p.mlb_id != null ? p.mlb_id : p.player_id;
@@ -7536,7 +7531,7 @@ function renderPitcherOnePage(){
   const metaExtra = [
     appearedN ? ` · ${appearedN} with 2026-27 LBPRC apps first` : '',
     cardN ? ` · card order ${cardN}` : '',
-    ` · print = official actives`,
+    ` · official actives only`,
   ].join('');
   if(meta){
     meta.textContent = [
@@ -7558,8 +7553,7 @@ function renderPitcherOnePage(){
 }
 function selectOnePageMatchupTeam(){
   const sel = document.getElementById('onepage-team');
-  const opponent = String(CACHE.gameDayState?.strategy?.opponent || '').toUpperCase();
-  if(sel && opponent && [...sel.options].some(o => o.value === opponent)) sel.value = opponent;
+  if(sel) sel.value = 'CAR';
 }
 function bootFromHash(){
   const raw=(location.hash||'').replace(/^#/,'').trim();
