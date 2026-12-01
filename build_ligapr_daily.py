@@ -1041,7 +1041,7 @@ def build_pitcher_one_page() -> dict[str, Any]:
         "note": (
             "Velo bands from pregame arsenals (p25–p75 when tracked). "
             "Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). "
-            "RISP RHH/LHH lines from count_hand_mix when present. "
+            "Freq order: RHH, RISP RHH, LHH, RISP LHH (RISP lines green) from count_hand_mix when present. "
             "Order: pitchers with 2026-27 LBPRC appearances first, then the rest. "
             "Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name)."
         ),
@@ -1057,14 +1057,14 @@ def _last_first(name: str) -> str:
 
 
 def _freq_html(vs_r: str, vs_l: str, risp_r: str = "", risp_l: str = "") -> str:
+    # Order: R all → R RISP → L all → L RISP (RISP stays green).
     bits = []
     if vs_r:
         bits.append(f'<span class="freq-r">RHH: {vs_r}</span>')
-    if vs_l:
-        bits.append(f'<span class="freq-l">LHH: {vs_l}</span>')
-    # Two green RISP lines (same RHH/LHH layout as overall).
     if risp_r:
         bits.append(f'<span class="freq-risp">RISP RHH: {risp_r}</span>')
+    if vs_l:
+        bits.append(f'<span class="freq-l">LHH: {vs_l}</span>')
     if risp_l:
         bits.append(f'<span class="freq-risp">RISP LHH: {risp_l}</span>')
     return "<br>".join(bits)
@@ -1075,6 +1075,7 @@ def _freq_html_overall(overall: str, risp_r: str = "", risp_l: str = "") -> str:
     bits = []
     if overall:
         bits.append(f'<span class="freq-r">ALL: {overall}</span>')
+    # Keep RISP under the corresponding hand when only overall all-usage exists.
     if risp_r:
         bits.append(f'<span class="freq-risp">RISP RHH: {risp_r}</span>')
     if risp_l:
