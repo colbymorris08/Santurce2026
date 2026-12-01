@@ -1,53 +1,74 @@
 {
-  "updated": "2026-12-01T18:52:43Z",
-  "label": "2026-11-29 SAN vs CAR",
-  "date_key": "2026-11-29",
-  "published_from": "Cangrejeros de Santurce 2026-11-29 Daily Schedule + Gigantes de Carolina lineup card",
-  "note": "Official Nov. 29 SAN lineup and SP Dereck Rodriguez from the daily schedule; CAR lineup and SP Kaito Uchino from the Gigantes lineup card. The Santurce schedule lists no bullpen availability section, so no Santurce arms were assigned as today’s listed pen. Bullpen appearance history remains date-sorted with Nov. 28 latest. No scouting stats invented. Roster Nov30 weekly sync applied to strategy cards (inactive ids dropped from pen/bench). | Trade MAY⇄SAN natives Cruz/Salgado ↔ Arocho/Morales",
+  "updated": "2026-12-01T19:37:02Z",
+  "label": "2026-12-01 SAN vs CAG",
+  "date_key": "2026-12-01",
+  "published_from": "Cangrejeros de Santurce 2026-12-01 Daily Schedule + Criollos de Caguas lineup card. Trade confirmed: MAY→SAN Luis Leroy Cruz & Bryant Salgado; SAN→MAY Jeremy Arocho & Roy Morales (both SAN pitchers active today).",
+  "note": "Official Dec. 1 SAN lineup and SP Daryl Thompson from daily schedule (home vs Caguas, FP 7:21). CAG lineup/SP Adalberto Flores and game-day roster from Criollos batting-order card. J. Luis Cruz mapped to Juan Cruz (-108026908). Yanquiel Fernandez (692585) added/activated for CAG DH. SAN pen lists newly acquired natives Cruz & Salgado as available today.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 605446,
-        "pen": [],
+        "sp": 444354,
+        "pen": [
+          543071,
+          687560,
+          572363,
+          687900,
+          800514,
+          689713,
+          673933,
+          688965,
+          531565,
+          803596,
+          815048,
+          -286366361,
+          700842,
+          605446,
+          681154,
+          684841,
+          572383
+        ],
         "lineup": [
           {
-            "id": 681023,
-            "pos": "7"
+            "id": -365874407,
+            "pos": "6"
           },
           {
             "id": 643418,
             "pos": "4"
           },
           {
-            "id": 677690,
-            "pos": "5"
+            "id": 640459,
+            "pos": "DH"
           },
           {
             "id": 592656,
-            "pos": "DH"
+            "pos": "9"
           },
           {
             "id": -108026908,
             "pos": "3"
           },
           {
+            "id": 677690,
+            "pos": "5"
+          },
+          {
+            "id": 543877,
+            "pos": "2"
+          },
+          {
             "id": 605346,
-            "pos": "9"
+            "pos": "7"
           },
           {
             "id": 623205,
-            "pos": "6"
-          },
-          {
-            "id": 641561,
             "pos": "8"
-          },
-          640459
+          }
         ],
         "bench": []
       },
       "CAG": {
-        "sp": 592254,
+        "sp": 488880,
         "pen": [
           670369,
           676221,
@@ -56,63 +77,67 @@
           806337,
           686924,
           -831444931,
-          488880,
+          687825,
           664744,
           -840626507,
           669111,
           656479,
-          663499
+          -3308755480,
+          828116
         ],
         "lineup": [
           {
             "id": 701831,
-            "pos": "5"
-          },
-          {
-            "id": 695634,
-            "pos": "9"
-          },
-          {
-            "id": 811368,
-            "pos": "DH"
-          },
-          {
-            "id": 828116,
             "pos": "4"
           },
           {
-            "id": 681974,
-            "pos": "2"
+            "id": 663708,
+            "pos": "7"
           },
           {
-            "id": 800231,
-            "pos": "8"
-          },
-          {
-            "id": 676679,
-            "pos": "6"
-          },
-          {
-            "id": 664966,
-            "pos": "3"
-          },
-          543611
-        ],
-        "bench": [
-          {
-            "id": 663494,
-            "pos": "9"
+            "id": 811368,
+            "pos": "5"
           },
           {
             "id": 605353,
             "pos": "3"
           },
           {
-            "id": 641685,
+            "id": 695634,
             "pos": "9"
           },
           {
+            "id": 681974,
+            "pos": "2"
+          },
+          {
+            "id": 692585,
+            "pos": "DH"
+          },
+          {
+            "id": 676679,
+            "pos": "6"
+          },
+          {
+            "id": 641685,
+            "pos": "8"
+          }
+        ],
+        "bench": [
+          {
+            "id": 663494,
+            "pos": "7"
+          },
+          {
             "id": 811314,
+            "pos": "4"
+          },
+          {
+            "id": 543611,
+            "pos": "9"
+          },
+          {
+            "id": 664966,
             "pos": "2"
           },
           {
@@ -121,11 +146,7 @@
           },
           {
             "id": 605456,
-            "pos": "9"
-          },
-          {
-            "id": 663708,
-            "pos": "6"
+            "pos": "8"
           }
         ]
       },
@@ -623,7 +644,12 @@
     "670908": "48",
     "814477": "64",
     "672795": "75",
-    "-522170762": "67"
+    "-522170762": "67",
+    "-365874407": "18",
+    "543877": "20",
+    "692585": "51",
+    "543071": "41",
+    "687560": "40"
   },
   "one_page_notes": {
     "agnelmiranda": "All FB hitter ahead. Lower slot RHP. FB SL to both sides, only 12% CH to LHH.",
