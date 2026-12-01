@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san353">
+<link rel="stylesheet" href="shared.css?v=san354">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -356,7 +356,12 @@
     <div class="filters">
       <div class="filter-field"><label data-i18n="lbprcTeam">LBPRC Team</label>
         <select id="onepage-team" onchange="renderPitcherOnePage()">
+          <option value="SAN">Cangrejeros de Santurce</option>
+          <option value="CAG" selected>Criollos de Caguas</option>
           <option value="CAR">Gigantes de Carolina</option>
+          <option value="MAY">Indios de Mayagüez</option>
+          <option value="PON">Leones de Ponce</option>
+          <option value="SJU">Senadores de San Juan</option>
         </select>
       </div>
       <div class="filter-field" style="align-self:end">
@@ -559,14 +564,14 @@
 </main>
 <script src="i18n.js?v=san336"></script>
 <script src="cards.js?v=san336"></script>
-<script src="positioning.js?v=san353"></script>
+<script src="positioning.js?v=san354"></script>
 <script src="advance-pdf-split.js?v=san336"></script>
 <script src="persist.js?v=san336"></script>
 <script src="game-packet.js?v=san336"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san353';
+const ASSET_V = 'san354';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -7476,7 +7481,8 @@ function renderPitcherOnePage(){
   const meta = document.getElementById('onepage-meta');
   if(!root) return;
   const data = CACHE.pitcherOnePage;
-  const team = 'CAR';
+  const sel = document.getElementById('onepage-team');
+  const team = (sel && sel.value) || 'SAN';
   if(!data || !data.teams){
     root.innerHTML = '<div class="note">Pitcher one-page cache not built yet.</div>';
     if(meta) meta.textContent = '';
@@ -7555,7 +7561,28 @@ function renderPitcherOnePage(){
 }
 function selectOnePageMatchupTeam(){
   const sel = document.getElementById('onepage-team');
-  if(sel) sel.value = 'CAR';
+  if(!sel) return;
+  const known = ['SAN','CAG','CAR','MAY','PON','SJU'];
+  const gds = CACHE.gameDayState || {};
+  const today = new Date();
+  const todayKey = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+  const gdsToday = String(gds.date_key || '') === todayKey;
+  // Only auto-pick opponent from game-day when that packet is for today.
+  if(gdsToday){
+    const opp = String(gds.opponent_team || gds.opp_team || gds.opponent || '').toUpperCase();
+    if(known.includes(opp) && opp !== 'SAN'){
+      sel.value = opp;
+      return;
+    }
+    const label = String(gds.label || '');
+    const m = label.match(/\bSAN\s+vs\s+([A-Z]{3})\b/i) || label.match(/\b([A-Z]{3})\s+vs\s+SAN\b/i);
+    if(m && known.includes(m[1].toUpperCase()) && m[1].toUpperCase() !== 'SAN'){
+      sel.value = m[1].toUpperCase();
+      return;
+    }
+  }
+  // Keep the HTML default (CAG for Dec 1) / whatever is already selected.
+  if(!sel.value) sel.value = 'CAG';
 }
 function bootFromHash(){
   const raw=(location.hash||'').replace(/^#/,'').trim();
