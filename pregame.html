@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san352">
+<link rel="stylesheet" href="shared.css?v=san353">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -352,7 +352,7 @@
 
   <div id="panel-pitcher-one-page" class="panel">
     <div class="section-label" data-i18n="pitcherOnePageLabel">Pitcher One Page Sheet</div>
-    <div class="note" data-i18n-html="pitcherOnePageNote">Official active pitchers — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy plus a green <strong>RISP</strong> usage line, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top. Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
+    <div class="note" data-i18n-html="pitcherOnePageNote">Official active pitchers — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy plus green <strong>RISP RHH</strong> / <strong>RISP LHH</strong> usage lines, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top. Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
     <div class="filters">
       <div class="filter-field"><label data-i18n="lbprcTeam">LBPRC Team</label>
         <select id="onepage-team" onchange="renderPitcherOnePage()">
@@ -559,14 +559,14 @@
 </main>
 <script src="i18n.js?v=san336"></script>
 <script src="cards.js?v=san336"></script>
-<script src="positioning.js?v=san352"></script>
+<script src="positioning.js?v=san353"></script>
 <script src="advance-pdf-split.js?v=san336"></script>
 <script src="persist.js?v=san336"></script>
 <script src="game-packet.js?v=san336"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san352';
+const ASSET_V = 'san353';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;

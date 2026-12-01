@@ -976,6 +976,25 @@ def build_pitcher_one_page() -> dict[str, Any]:
                 platoon = ar.get("platoon") or {}
             vs_r = freq_line(platoon.get("vs_RHB"))
             vs_l = freq_line(platoon.get("vs_LHB"))
+            overall_freq = ""
+            if not vs_r and not vs_l and arsenal:
+                # No hand split — use overall arsenal usage (real tracked mix, not invented).
+                overall = [
+                    {"type": p.get("type"), "usage": p.get("usage")}
+                    for p in arsenal
+                    if p.get("usage") is not None
+                ]
+                overall.sort(key=lambda p: -float(p.get("usage") or 0))
+                overall_freq = freq_line(overall)
+            # RISP pitch mix from count_hand_mix (arsenal preferred; advance fallback).
+            chm = ar.get("count_hand_mix") or adv.get("count_hand_mix") or {}
+            risp = chm.get("risp") or {}
+            risp_r = freq_line(risp.get("vs_RHB"))
+            risp_l = freq_line(risp.get("vs_LHB"))
+            if overall_freq and not vs_r and not vs_l:
+                freq_html = _freq_html_overall(overall_freq, risp_r, risp_l)
+            else:
+                freq_html = _freq_html(vs_r, vs_l, risp_r, risp_l)
             note = notes_map.get(key) or notes_map.get(name) or ""
             l_mark = " (l)" if str(throws).upper().startswith("L") else ""
             rows.append(
@@ -986,9 +1005,11 @@ def build_pitcher_one_page() -> dict[str, Any]:
                     "throws": throws,
                     "mlb_id": player.get("id"),
                     "velo": velo,
-                    "freq_r": vs_r,
+                    "freq_r": vs_r or overall_freq,
                     "freq_l": vs_l,
-                    "freq_html": _freq_html(vs_r, vs_l),
+                    "freq_risp_r": risp_r,
+                    "freq_risp_l": risp_l,
+                    "freq_html": freq_html,
                     "notes": note,
                     "needs_data": not bool(arsenal),
                     "appeared_lbprc": has_app,
@@ -1019,7 +1040,8 @@ def build_pitcher_one_page() -> dict[str, Any]:
         "columns": ["FB", "CB", "SL", "CH", "CT", "SPL"],
         "note": (
             "Velo bands from pregame arsenals (p25–p75 when tracked). "
-            "Pitch frequency from Synergy platoon splits on advance packets. "
+            "Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). "
+            "RISP RHH/LHH lines from count_hand_mix when present. "
             "Order: pitchers with 2026-27 LBPRC appearances first, then the rest. "
             "Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name)."
         ),
@@ -1034,12 +1056,29 @@ def _last_first(name: str) -> str:
     return f"{parts[-1]}, {' '.join(parts[:-1])}"
 
 
-def _freq_html(vs_r: str, vs_l: str) -> str:
+def _freq_html(vs_r: str, vs_l: str, risp_r: str = "", risp_l: str = "") -> str:
     bits = []
     if vs_r:
         bits.append(f'<span class="freq-r">RHH: {vs_r}</span>')
     if vs_l:
         bits.append(f'<span class="freq-l">LHH: {vs_l}</span>')
+    # Two green RISP lines (same RHH/LHH layout as overall).
+    if risp_r:
+        bits.append(f'<span class="freq-risp">RISP RHH: {risp_r}</span>')
+    if risp_l:
+        bits.append(f'<span class="freq-risp">RISP LHH: {risp_l}</span>')
+    return "<br>".join(bits)
+
+
+def _freq_html_overall(overall: str, risp_r: str = "", risp_l: str = "") -> str:
+    """Overall arsenal mix when L/R hand splits are unavailable (do not invent platoon %)."""
+    bits = []
+    if overall:
+        bits.append(f'<span class="freq-r">ALL: {overall}</span>')
+    if risp_r:
+        bits.append(f'<span class="freq-risp">RISP RHH: {risp_r}</span>')
+    if risp_l:
+        bits.append(f'<span class="freq-risp">RISP LHH: {risp_l}</span>')
     return "<br>".join(bits)
 
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:03:29Z",
+  "updated": "2026-12-01T05:53:31Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -9,7 +9,7 @@
     "CT",
     "SPL"
   ],
-  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). RISP line from count_hand_mix when present. Order: pitchers with 2026-27 LBPRC appearances first, then the rest. Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name).",
+  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). RISP RHH/LHH lines from count_hand_mix when present. Order: pitchers with 2026-27 LBPRC appearances first, then the rest. Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name).",
   "teams": {
     "SAN": {
       "team": "SAN",
@@ -33,7 +33,7 @@
           "freq_l": "FB 49%, CUT 42%, SL 9%, CH 0%",
           "freq_risp_r": "CUT 52%, FB 32%, SL 16%",
           "freq_risp_l": "FB 51%, CUT 40%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: CUT 57%, FB 29%, SL 14%</span><br><span class=\"freq-l\">LHH: FB 49%, CUT 42%, SL 9%, CH 0%</span><br><span class=\"freq-risp\">RISP: R CUT 52%, FB 32%, SL 16% · L FB 51%, CUT 40%, SL 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: CUT 57%, FB 29%, SL 14%</span><br><span class=\"freq-l\">LHH: FB 49%, CUT 42%, SL 9%, CH 0%</span><br><span class=\"freq-risp\">RISP RHH: CUT 52%, FB 32%, SL 16%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CUT 40%, SL 9%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -102,7 +102,7 @@
           "freq_l": "FB 67%, CH 19%, CB 12%, SL 2%",
           "freq_risp_r": "FB 68%, CB 28%, SL 3%",
           "freq_risp_l": "FB 52%, CH 27%, CB 22%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 67%, CB 27%, SL 4%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 67%, CH 19%, CB 12%, SL 2%</span><br><span class=\"freq-risp\">RISP: R FB 68%, CB 28%, SL 3% · L FB 52%, CH 27%, CB 22%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 67%, CB 27%, SL 4%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 67%, CH 19%, CB 12%, SL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 68%, CB 28%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 52%, CH 27%, CB 22%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -125,7 +125,7 @@
           "freq_l": "FB 54%, SL 26%, SPL 20%, CUT 0%",
           "freq_risp_r": "SL 47%, FB 35%, SPL 12%, CUT 6%",
           "freq_risp_l": "FB 47%, SL 31%, SPL 22%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 36%, SPL 9%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 26%, SPL 20%, CUT 0%</span><br><span class=\"freq-risp\">RISP: R SL 47%, FB 35%, SPL 12%, CUT 6% · L FB 47%, SL 31%, SPL 22%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 36%, SPL 9%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 26%, SPL 20%, CUT 0%</span><br><span class=\"freq-risp\">RISP RHH: SL 47%, FB 35%, SPL 12%, CUT 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, SL 31%, SPL 22%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -148,7 +148,7 @@
           "freq_l": "SL 50%, FB 43%, CUT 5%, CB 1%",
           "freq_risp_r": "SL 54%, FB 41%, CUT 3%, CB 2%",
           "freq_risp_l": "SL 53%, FB 38%, CUT 6%, CB 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 49%, FB 46%, CUT 4%, CB 1%</span><br><span class=\"freq-l\">LHH: SL 50%, FB 43%, CUT 5%, CB 1%</span><br><span class=\"freq-risp\">RISP: R SL 54%, FB 41%, CUT 3%, CB 2% · L SL 53%, FB 38%, CUT 6%, CB 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 49%, FB 46%, CUT 4%, CB 1%</span><br><span class=\"freq-l\">LHH: SL 50%, FB 43%, CUT 5%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 54%, FB 41%, CUT 3%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 53%, FB 38%, CUT 6%, CB 3%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -194,7 +194,7 @@
           "freq_l": "FB 54%, CH 36%, SL 6%, CB 3%",
           "freq_risp_r": "FB 47%, SL 38%, CH 13%, CB 2%",
           "freq_risp_l": "FB 45%, CH 40%, SL 12%, CB 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 28%, CH 14%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 36%, SL 6%, CB 3%</span><br><span class=\"freq-risp\">RISP: R FB 47%, SL 38%, CH 13%, CB 2% · L FB 45%, CH 40%, SL 12%, CB 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 28%, CH 14%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 36%, SL 6%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 47%, SL 38%, CH 13%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, CH 40%, SL 12%, CB 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -240,7 +240,7 @@
           "freq_l": "FB 73%, SL 19%, CH 4%, PO 4%",
           "freq_risp_r": "FB 50%, SL 33%, CB 17%",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 68%, SL 22%, CB 10%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 19%, CH 4%, PO 4%</span><br><span class=\"freq-risp\">RISP: FB 50%, SL 33%, CB 17%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 68%, SL 22%, CB 10%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 19%, CH 4%, PO 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, SL 33%, CB 17%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -263,7 +263,7 @@
           "freq_l": "FB 46%, CH 27%, CUT 14%, SL 14%",
           "freq_risp_r": "FB 46%, SL 31%, CUT 23%",
           "freq_risp_l": "FB 43%, SL 21%, CH 20%, CUT 16%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 33%, CUT 24%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 46%, CH 27%, CUT 14%, SL 14%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 31%, CUT 23% · L FB 43%, SL 21%, CH 20%, CUT 16%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 33%, CUT 24%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 46%, CH 27%, CUT 14%, SL 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 31%, CUT 23%</span><br><span class=\"freq-risp\">RISP LHH: FB 43%, SL 21%, CH 20%, CUT 16%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -309,7 +309,7 @@
           "freq_l": "SL 56%, FB 33%, CB 8%, CH 3%",
           "freq_risp_r": "FB 30%, SL 30%, CH 28%, CB 13%",
           "freq_risp_l": "SL 57%, FB 29%, CB 9%, CH 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 29%, CH 24%, CB 9%</span><br><span class=\"freq-l\">LHH: SL 56%, FB 33%, CB 8%, CH 3%</span><br><span class=\"freq-risp\">RISP: R FB 30%, SL 30%, CH 28%, CB 13% · L SL 57%, FB 29%, CB 9%, CH 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 29%, CH 24%, CB 9%</span><br><span class=\"freq-l\">LHH: SL 56%, FB 33%, CB 8%, CH 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 30%, SL 30%, CH 28%, CB 13%</span><br><span class=\"freq-risp\">RISP LHH: SL 57%, FB 29%, CB 9%, CH 5%</span>",
           "notes": "High slot LHP. FB SL only, SL has depth and is scurvy. Damage middle in to RHH and same to LHH. Gets ahead and throws mostly SL unless behind in count.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -332,7 +332,7 @@
           "freq_l": "FB 56%, SL 35%, CH 6%, SNK 3%",
           "freq_risp_r": "FB 36%, SL 34%, CH 27%, SNK 2%",
           "freq_risp_l": "FB 46%, SL 43%, CH 8%, SNK 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 29%, CH 23%, SNK 6%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 35%, CH 6%, SNK 3%</span><br><span class=\"freq-risp\">RISP: R FB 36%, SL 34%, CH 27%, SNK 2% · L FB 46%, SL 43%, CH 8%, SNK 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 29%, CH 23%, SNK 6%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 35%, CH 6%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 36%, SL 34%, CH 27%, SNK 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, SL 43%, CH 8%, SNK 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -355,7 +355,7 @@
           "freq_l": "FB 43%, CUT 21%, CB 17%, SPL 14%",
           "freq_risp_r": "FB 38%, CUT 23%, CB 23%, SL 9%",
           "freq_risp_l": "FB 38%, CUT 26%, SPL 20%, CB 13%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, CUT 26%, CB 17%, SL 10%</span><br><span class=\"freq-l\">LHH: FB 43%, CUT 21%, CB 17%, SPL 14%</span><br><span class=\"freq-risp\">RISP: R FB 38%, CUT 23%, CB 23%, SL 9% · L FB 38%, CUT 26%, SPL 20%, CB 13%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, CUT 26%, CB 17%, SL 10%</span><br><span class=\"freq-l\">LHH: FB 43%, CUT 21%, CB 17%, SPL 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CUT 23%, CB 23%, SL 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CUT 26%, SPL 20%, CB 13%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -378,7 +378,7 @@
           "freq_l": "CH 40%, FB 29%, SNK 17%, SL 14%",
           "freq_risp_r": "SL 32%, SNK 26%, CH 22%, FB 19%",
           "freq_risp_l": "CH 36%, FB 32%, SNK 16%, SL 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 29%, SL 27%, CH 22%, FB 21%</span><br><span class=\"freq-l\">LHH: CH 40%, FB 29%, SNK 17%, SL 14%</span><br><span class=\"freq-risp\">RISP: R SL 32%, SNK 26%, CH 22%, FB 19% · L CH 36%, FB 32%, SNK 16%, SL 15%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 29%, SL 27%, CH 22%, FB 21%</span><br><span class=\"freq-l\">LHH: CH 40%, FB 29%, SNK 17%, SL 14%</span><br><span class=\"freq-risp\">RISP RHH: SL 32%, SNK 26%, CH 22%, FB 19%</span><br><span class=\"freq-risp\">RISP LHH: CH 36%, FB 32%, SNK 16%, SL 15%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -401,7 +401,7 @@
           "freq_l": "FB 47%, SPL 35%, SL 14%, CUT 2%",
           "freq_risp_r": "FB 44%, SL 29%, SPL 18%, CUT 6%",
           "freq_risp_l": "FB 45%, SPL 35%, SL 12%, SNK 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 29%, SPL 19%, CUT 6%</span><br><span class=\"freq-l\">LHH: FB 47%, SPL 35%, SL 14%, CUT 2%</span><br><span class=\"freq-risp\">RISP: R FB 44%, SL 29%, SPL 18%, CUT 6% · L FB 45%, SPL 35%, SL 12%, SNK 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 29%, SPL 19%, CUT 6%</span><br><span class=\"freq-l\">LHH: FB 47%, SPL 35%, SL 14%, CUT 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, SL 29%, SPL 18%, CUT 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, SPL 35%, SL 12%, SNK 4%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -424,7 +424,7 @@
           "freq_l": "FB 42%, CH 25%, CB 23%, SL 6%",
           "freq_risp_r": "FB 43%, CB 26%, CUT 17%, SL 14%",
           "freq_risp_l": "CH 44%, FB 28%, CB 18%, SL 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 20%, CB 19%, CUT 11%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 25%, CB 23%, SL 6%</span><br><span class=\"freq-risp\">RISP: R FB 43%, CB 26%, CUT 17%, SL 14% · L CH 44%, FB 28%, CB 18%, SL 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 20%, CB 19%, CUT 11%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 25%, CB 23%, SL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 43%, CB 26%, CUT 17%, SL 14%</span><br><span class=\"freq-risp\">RISP LHH: CH 44%, FB 28%, CB 18%, SL 8%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -447,7 +447,7 @@
           "freq_l": "FB 69%, SL 31%, CUT 0%, CH 0%",
           "freq_risp_r": "FB 79%, SL 18%, CH 3%",
           "freq_risp_l": "FB 72%, SL 27%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, SL 20%, CH 2%, PO 0%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 31%, CUT 0%, CH 0%</span><br><span class=\"freq-risp\">RISP: R FB 79%, SL 18%, CH 3% · L FB 72%, SL 27%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, SL 20%, CH 2%, PO 0%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 31%, CUT 0%, CH 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 79%, SL 18%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 72%, SL 27%, CH 1%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -539,7 +539,7 @@
           "freq_l": "SPL 52%, FB 36%, SL 11%, SNK 2%",
           "freq_risp_r": "SPL 58%, FB 29%, SL 13%, SNK 1%",
           "freq_risp_l": "SPL 55%, FB 34%, SL 9%, SNK 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SPL 48%, FB 28%, SL 18%, SNK 5%</span><br><span class=\"freq-l\">LHH: SPL 52%, FB 36%, SL 11%, SNK 2%</span><br><span class=\"freq-risp\">RISP: R SPL 58%, FB 29%, SL 13%, SNK 1% · L SPL 55%, FB 34%, SL 9%, SNK 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SPL 48%, FB 28%, SL 18%, SNK 5%</span><br><span class=\"freq-l\">LHH: SPL 52%, FB 36%, SL 11%, SNK 2%</span><br><span class=\"freq-risp\">RISP RHH: SPL 58%, FB 29%, SL 13%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: SPL 55%, FB 34%, SL 9%, SNK 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -562,7 +562,7 @@
           "freq_l": "FB 58%, SL 42%, CB 0%",
           "freq_risp_r": "SL 51%, FB 49%",
           "freq_risp_l": "FB 53%, SL 47%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 42%, CB 0%</span><br><span class=\"freq-risp\">RISP: R SL 51%, FB 49% · L FB 53%, SL 47%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 42%, CB 0%</span><br><span class=\"freq-risp\">RISP RHH: SL 51%, FB 49%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, SL 47%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -585,7 +585,7 @@
           "freq_l": "FB 50%, SL 27%, CH 16%, CB 3%",
           "freq_risp_r": "SL 63%, FB 32%, CUT 2%, CB 1%",
           "freq_risp_l": "FB 40%, SL 37%, CH 17%, SNK 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 55%, FB 40%, CUT 2%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 27%, CH 16%, CB 3%</span><br><span class=\"freq-risp\">RISP: R SL 63%, FB 32%, CUT 2%, CB 1% · L FB 40%, SL 37%, CH 17%, SNK 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 55%, FB 40%, CUT 2%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 27%, CH 16%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: SL 63%, FB 32%, CUT 2%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 40%, SL 37%, CH 17%, SNK 3%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -608,7 +608,7 @@
           "freq_l": "FB 39%, CB 18%, SL 15%, CH 14%",
           "freq_risp_r": "FB 41%, SL 36%, SNK 13%, SW 8%",
           "freq_risp_l": "FB 35%, SL 20%, CB 16%, CH 14%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 40%, SL 30%, SNK 10%, SW 8%</span><br><span class=\"freq-l\">LHH: FB 39%, CB 18%, SL 15%, CH 14%</span><br><span class=\"freq-risp\">RISP: R FB 41%, SL 36%, SNK 13%, SW 8% · L FB 35%, SL 20%, CB 16%, CH 14%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 40%, SL 30%, SNK 10%, SW 8%</span><br><span class=\"freq-l\">LHH: FB 39%, CB 18%, SL 15%, CH 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 41%, SL 36%, SNK 13%, SW 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 35%, SL 20%, CB 16%, CH 14%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -631,7 +631,7 @@
           "freq_l": "FB 69%, SL 22%, CUT 5%, SNK 3%",
           "freq_risp_r": "FB 57%, SL 26%, CB 8%, CUT 4%",
           "freq_risp_l": "FB 70%, SL 21%, CUT 4%, SNK 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 26%, CB 4%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 22%, CUT 5%, SNK 3%</span><br><span class=\"freq-risp\">RISP: R FB 57%, SL 26%, CB 8%, CUT 4% · L FB 70%, SL 21%, CUT 4%, SNK 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 26%, CB 4%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 22%, CUT 5%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 57%, SL 26%, CB 8%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 70%, SL 21%, CUT 4%, SNK 3%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -654,7 +654,7 @@
           "freq_l": "FB 52%, CH 29%, SL 16%, CUT 2%",
           "freq_risp_r": "FB 50%, SL 34%, CH 12%, CUT 3%",
           "freq_risp_l": "FB 44%, CH 35%, SL 21%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 36%, CH 8%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 29%, SL 16%, CUT 2%</span><br><span class=\"freq-risp\">RISP: R FB 50%, SL 34%, CH 12%, CUT 3% · L FB 44%, CH 35%, SL 21%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 36%, CH 8%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 29%, SL 16%, CUT 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, SL 34%, CH 12%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, CH 35%, SL 21%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -677,7 +677,7 @@
           "freq_l": "SL 48%, FB 48%, CH 3%, SNK 1%",
           "freq_risp_r": "FB 46%, SL 36%, CH 18%",
           "freq_risp_l": "FB 51%, SL 45%, SNK 3%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 32%, CH 18%, CUT 0%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 48%, CH 3%, SNK 1%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 36%, CH 18% · L FB 51%, SL 45%, SNK 3%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 32%, CH 18%, CUT 0%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 48%, CH 3%, SNK 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 36%, CH 18%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, SL 45%, SNK 3%, CH 1%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -700,7 +700,7 @@
           "freq_l": "FB 55%, CB 29%, SL 14%, CUT 1%",
           "freq_risp_r": "FB 52%, SL 23%, CB 20%, CUT 3%",
           "freq_risp_l": "FB 47%, CB 36%, SL 16%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CB 25%, SL 19%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 55%, CB 29%, SL 14%, CUT 1%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SL 23%, CB 20%, CUT 3% · L FB 47%, CB 36%, SL 16%, CUT 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CB 25%, SL 19%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 55%, CB 29%, SL 14%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 23%, CB 20%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, CB 36%, SL 16%, CUT 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -746,7 +746,7 @@
           "freq_l": "FB 75%, CH 10%, CUT 10%, PO 5%",
           "freq_risp_r": "SL 58%, FB 33%, CUT 8%",
           "freq_risp_l": "FB 50%, CUT 50%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 42%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 75%, CH 10%, CUT 10%, PO 5%</span><br><span class=\"freq-risp\">RISP: R SL 58%, FB 33%, CUT 8% · L FB 50%, CUT 50%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 42%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 75%, CH 10%, CUT 10%, PO 5%</span><br><span class=\"freq-risp\">RISP RHH: SL 58%, FB 33%, CUT 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CUT 50%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -769,7 +769,7 @@
           "freq_l": "FB 62%, CB 25%, CUT 7%, SL 5%",
           "freq_risp_r": "FB 59%, CB 17%, CUT 11%, CH 8%",
           "freq_risp_l": "FB 57%, CB 31%, CUT 7%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, CB 19%, CUT 13%, CH 8%</span><br><span class=\"freq-l\">LHH: FB 62%, CB 25%, CUT 7%, SL 5%</span><br><span class=\"freq-risp\">RISP: R FB 59%, CB 17%, CUT 11%, CH 8% · L FB 57%, CB 31%, CUT 7%, CH 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, CB 19%, CUT 13%, CH 8%</span><br><span class=\"freq-l\">LHH: FB 62%, CB 25%, CUT 7%, SL 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, CB 17%, CUT 11%, CH 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, CB 31%, CUT 7%, CH 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -799,7 +799,7 @@
           "freq_l": "FB 52%, SL 36%, CH 9%, SNK 3%",
           "freq_risp_r": "FB 46%, CH 34%, SL 17%, SNK 3%",
           "freq_risp_l": "FB 47%, SL 42%, SNK 5%, CH 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, CH 30%, SL 16%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 36%, CH 9%, SNK 3%</span><br><span class=\"freq-risp\">RISP: R FB 46%, CH 34%, SL 17%, SNK 3% · L FB 47%, SL 42%, SNK 5%, CH 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, CH 30%, SL 16%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 36%, CH 9%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, CH 34%, SL 17%, SNK 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, SL 42%, SNK 5%, CH 4%</span>",
           "notes": "Low slot LHP, sinker, depth and run. Low 90s. High whiff on SL with big sweep at 80. CH has run - same as 2S. Damage away to RHH in to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -822,7 +822,7 @@
           "freq_l": "FB 52%, SL 26%, SPL 13%, CB 7%",
           "freq_risp_r": "FB 51%, SL 35%, SPL 10%, CB 4%",
           "freq_risp_l": "FB 44%, SL 29%, SPL 15%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 38%, CB 7%, SPL 6%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 26%, SPL 13%, CB 7%</span><br><span class=\"freq-risp\">RISP: R FB 51%, SL 35%, SPL 10%, CB 4% · L FB 44%, SL 29%, SPL 15%, CB 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 38%, CB 7%, SPL 6%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 26%, SPL 13%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 35%, SPL 10%, CB 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 29%, SPL 15%, CB 8%</span>",
           "notes": "High 3/4. Ride and cut on 4S. Low to mid 90s. SL with some sweep mid 80s. SP has drop but not much run (gyros a bit). Damage up in zone.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -845,7 +845,7 @@
           "freq_l": "FB 55%, CH 39%, SL 5%, CB 2%",
           "freq_risp_r": "SL 46%, FB 41%, CH 11%, SNK 1%",
           "freq_risp_l": "FB 53%, CH 42%, SL 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 38%, CH 16%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 39%, SL 5%, CB 2%</span><br><span class=\"freq-risp\">RISP: R SL 46%, FB 41%, CH 11%, SNK 1% · L FB 53%, CH 42%, SL 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 38%, CH 16%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 39%, SL 5%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 41%, CH 11%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 42%, SL 5%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -891,7 +891,7 @@
           "freq_l": "CUT 38%, CB 27%, FB 24%, CH 5%",
           "freq_risp_r": "CUT 34%, FB 24%, CB 19%, SW 15%",
           "freq_risp_l": "CUT 45%, CB 29%, FB 21%, CH 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: CUT 32%, FB 31%, CB 25%, SL 7%</span><br><span class=\"freq-l\">LHH: CUT 38%, CB 27%, FB 24%, CH 5%</span><br><span class=\"freq-risp\">RISP: R CUT 34%, FB 24%, CB 19%, SW 15% · L CUT 45%, CB 29%, FB 21%, CH 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: CUT 32%, FB 31%, CB 25%, SL 7%</span><br><span class=\"freq-l\">LHH: CUT 38%, CB 27%, FB 24%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: CUT 34%, FB 24%, CB 19%, SW 15%</span><br><span class=\"freq-risp\">RISP LHH: CUT 45%, CB 29%, FB 21%, CH 4%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -914,7 +914,7 @@
           "freq_l": "FB 44%, SL 31%, SPL 21%, CB 2%",
           "freq_risp_r": "SL 53%, FB 38%, SPL 8%, CB 1%",
           "freq_risp_l": "FB 39%, SL 38%, SPL 21%, CB 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 46%, FB 39%, SPL 12%, CB 3%</span><br><span class=\"freq-l\">LHH: FB 44%, SL 31%, SPL 21%, CB 2%</span><br><span class=\"freq-risp\">RISP: R SL 53%, FB 38%, SPL 8%, CB 1% · L FB 39%, SL 38%, SPL 21%, CB 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 46%, FB 39%, SPL 12%, CB 3%</span><br><span class=\"freq-l\">LHH: FB 44%, SL 31%, SPL 21%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 53%, FB 38%, SPL 8%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 39%, SL 38%, SPL 21%, CB 3%</span>",
           "notes": "Ride to 4S mid 90s no run. Gyro SL mid 80s, Split has depth not much run. Damage up and in to RHH and in/away to LHH. doesnt leave it middle. High 3/4.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -937,7 +937,7 @@
           "freq_l": "CH 42%, FB 41%, SL 13%, CB 4%",
           "freq_risp_r": "SL 47%, FB 27%, CH 22%, SPL 2%",
           "freq_risp_l": "FB 45%, CH 39%, SPL 10%, SL 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 41%, FB 32%, CH 22%, CB 4%</span><br><span class=\"freq-l\">LHH: CH 42%, FB 41%, SL 13%, CB 4%</span><br><span class=\"freq-risp\">RISP: R SL 47%, FB 27%, CH 22%, SPL 2% · L FB 45%, CH 39%, SPL 10%, SL 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 41%, FB 32%, CH 22%, CB 4%</span><br><span class=\"freq-l\">LHH: CH 42%, FB 41%, SL 13%, CB 4%</span><br><span class=\"freq-risp\">RISP RHH: SL 47%, FB 27%, CH 22%, SPL 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, CH 39%, SPL 10%, SL 5%</span>",
           "notes": "Low velo, no mvmt data. CH is best to LHH and SL to RHH. Damage down to RHH and up and away to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -960,7 +960,7 @@
           "freq_l": "FB 54%, SL 22%, CH 22%, CB 1%",
           "freq_risp_r": "FB 54%, SL 35%, CH 10%",
           "freq_risp_l": "FB 57%, CH 31%, SL 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 37%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 22%, CH 22%, CB 1%</span><br><span class=\"freq-risp\">RISP: R FB 54%, SL 35%, CH 10% · L FB 57%, CH 31%, SL 12%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 37%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 22%, CH 22%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 35%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, CH 31%, SL 12%</span>",
           "notes": "Upper 80s, likes his SL. Damage in to RHH away to LHH. 3/4 slot.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -983,7 +983,7 @@
           "freq_l": "FB 46%, CH 24%, SL 16%, CUT 13%",
           "freq_risp_r": "FB 49%, SL 32%, CUT 10%, CH 8%",
           "freq_risp_l": "FB 54%, CH 21%, SL 14%, CUT 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 24%, CUT 18%, CH 9%</span><br><span class=\"freq-l\">LHH: FB 46%, CH 24%, SL 16%, CUT 13%</span><br><span class=\"freq-risp\">RISP: R FB 49%, SL 32%, CUT 10%, CH 8% · L FB 54%, CH 21%, SL 14%, CUT 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 24%, CUT 18%, CH 9%</span><br><span class=\"freq-l\">LHH: FB 46%, CH 24%, SL 16%, CUT 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 32%, CUT 10%, CH 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 21%, SL 14%, CUT 11%</span>",
           "notes": "Some ride, not much run on 4S. Cuttery SL. CH has good depth and run. Likes SL more though. Low 3/4 slot, good extension.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1006,7 +1006,7 @@
           "freq_l": "SL 53%, FB 47%",
           "freq_risp_r": "SL 59%, FB 36%, CUT 4%",
           "freq_risp_l": "FB 57%, SL 41%, CUT 1%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 66%, FB 33%, CUT 1%</span><br><span class=\"freq-l\">LHH: SL 53%, FB 47%</span><br><span class=\"freq-risp\">RISP: R SL 59%, FB 36%, CUT 4% · L FB 57%, SL 41%, CUT 1%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 66%, FB 33%, CUT 1%</span><br><span class=\"freq-l\">LHH: SL 53%, FB 47%</span><br><span class=\"freq-risp\">RISP RHH: SL 59%, FB 36%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, SL 41%, CUT 1%, CH 1%</span>",
           "notes": "High velo, high ride, high slot. Lives off FB, SL is gyro mid to upper 80s.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1029,7 +1029,7 @@
           "freq_l": "FB 69%, SL 23%, CH 8%",
           "freq_risp_r": "FB 67%, SL 32%, CH 1%",
           "freq_risp_l": "FB 77%, CH 14%, SL 8%, SNK 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 51%, SL 47%, CH 2%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 23%, CH 8%</span><br><span class=\"freq-risp\">RISP: R FB 67%, SL 32%, CH 1% · L FB 77%, CH 14%, SL 8%, SNK 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 51%, SL 47%, CH 2%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 23%, CH 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 67%, SL 32%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 77%, CH 14%, SL 8%, SNK 1%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1052,7 +1052,7 @@
           "freq_l": "FB 78%, CH 11%, SL 11%",
           "freq_risp_r": "FB 48%, SL 31%, CUT 12%, SNK 4%",
           "freq_risp_l": "FB 60%, CUT 19%, SL 13%, SNK 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 100%</span><br><span class=\"freq-l\">LHH: FB 78%, CH 11%, SL 11%</span><br><span class=\"freq-risp\">RISP: R FB 48%, SL 31%, CUT 12%, SNK 4% · L FB 60%, CUT 19%, SL 13%, SNK 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 100%</span><br><span class=\"freq-l\">LHH: FB 78%, CH 11%, SL 11%</span><br><span class=\"freq-risp\">RISP RHH: FB 48%, SL 31%, CUT 12%, SNK 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, CUT 19%, SL 13%, SNK 5%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1075,7 +1075,7 @@
           "freq_l": "SL 48%, FB 47%, CH 2%, CUT 2%",
           "freq_risp_r": "FB 41%, SL 33%, CH 24%, CUT 2%",
           "freq_risp_l": "SL 54%, FB 42%, CUT 3%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 34%, CH 25%, CUT 1%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 47%, CH 2%, CUT 2%</span><br><span class=\"freq-risp\">RISP: R FB 41%, SL 33%, CH 24%, CUT 2% · L SL 54%, FB 42%, CUT 3%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 34%, CH 25%, CUT 1%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 47%, CH 2%, CUT 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 41%, SL 33%, CH 24%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 42%, CUT 3%, CH 1%</span>",
           "notes": "High velo, high ride with some cut. SL is a cutter - primary offspeed. CH has some depth and some run. Damage up and in to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1098,7 +1098,7 @@
           "freq_l": "FB 54%, SL 23%, SPL 13%, SNK 9%",
           "freq_risp_r": "FB 46%, SL 35%, SNK 11%, SPL 8%",
           "freq_risp_l": "FB 56%, SL 27%, SPL 10%, SNK 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, SL 25%, SNK 13%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 23%, SPL 13%, SNK 9%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 35%, SNK 11%, SPL 8% · L FB 56%, SL 27%, SPL 10%, SNK 7%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, SL 25%, SNK 13%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 23%, SPL 13%, SNK 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 35%, SNK 11%, SPL 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SL 27%, SPL 10%, SNK 7%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1121,7 +1121,7 @@
           "freq_l": "FB 42%, SL 18%, CUT 13%, CH 11%",
           "freq_risp_r": "SL 51%, FB 44%, CH 5%",
           "freq_risp_l": "FB 50%, CH 27%, SL 17%, SPL 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 45%, SL 36%, CUT 14%, SPL 4%</span><br><span class=\"freq-l\">LHH: FB 42%, SL 18%, CUT 13%, CH 11%</span><br><span class=\"freq-risp\">RISP: R SL 51%, FB 44%, CH 5% · L FB 50%, CH 27%, SL 17%, SPL 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 45%, SL 36%, CUT 14%, SPL 4%</span><br><span class=\"freq-l\">LHH: FB 42%, SL 18%, CUT 13%, CH 11%</span><br><span class=\"freq-risp\">RISP RHH: SL 51%, FB 44%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CH 27%, SL 17%, SPL 4%</span>",
           "notes": "No movement - low 90s. Damage up in zone and middle in to LHH. Short SL primary offspeed.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1167,7 +1167,7 @@
           "freq_l": "FB 42%, CH 24%, CB 13%, CUT 11%",
           "freq_risp_r": "FB 34%, SL 20%, CH 17%, CB 16%",
           "freq_risp_l": "FB 38%, CH 29%, CB 16%, CUT 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 40%, SL 24%, CUT 14%, CH 12%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 24%, CB 13%, CUT 11%</span><br><span class=\"freq-risp\">RISP: R FB 34%, SL 20%, CH 17%, CB 16% · L FB 38%, CH 29%, CB 16%, CUT 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 40%, SL 24%, CUT 14%, CH 12%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 24%, CB 13%, CUT 11%</span><br><span class=\"freq-risp\">RISP RHH: FB 34%, SL 20%, CH 17%, CB 16%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CH 29%, CB 16%, CUT 9%</span>",
           "notes": "No ride, no run to FB - bad shape. CH has depth not much run. SL has some sweep also has short cutter.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1213,7 +1213,7 @@
           "freq_l": "FB 47%, SL 29%, CH 18%, CB 3%",
           "freq_risp_r": "FB 42%, CH 39%, SL 13%, SNK 4%",
           "freq_risp_l": "FB 41%, SL 40%, CH 13%, CUT 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CH 41%, SL 10%, SNK 4%</span><br><span class=\"freq-l\">LHH: FB 47%, SL 29%, CH 18%, CB 3%</span><br><span class=\"freq-risp\">RISP: R FB 42%, CH 39%, SL 13%, SNK 4% · L FB 41%, SL 40%, CH 13%, CUT 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CH 41%, SL 10%, SNK 4%</span><br><span class=\"freq-l\">LHH: FB 47%, SL 29%, CH 18%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 42%, CH 39%, SL 13%, SNK 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 41%, SL 40%, CH 13%, CUT 6%</span>",
           "notes": "Damage in to RHH. Upper 80s, most whiff on CH to RHH, has run.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1236,7 +1236,7 @@
           "freq_l": "FB 61%, SL 37%, CH 1%, SW 0%",
           "freq_risp_r": "FB 74%, SL 24%, CB 1%, SNK 1%",
           "freq_risp_l": "FB 65%, SL 35%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 20%, CH 6%, SW 1%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 37%, CH 1%, SW 0%</span><br><span class=\"freq-risp\">RISP: R FB 74%, SL 24%, CB 1%, SNK 1% · L FB 65%, SL 35%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 20%, CH 6%, SW 1%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 37%, CH 1%, SW 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 74%, SL 24%, CB 1%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 65%, SL 35%</span>",
           "notes": "More run than depth on 2S. Some sweep to SL. Also has cutter at 81.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1282,7 +1282,7 @@
           "freq_l": "FB 41%, CH 38%, CUT 11%, SL 5%",
           "freq_risp_r": "FB 38%, CH 26%, SL 24%, CUT 12%",
           "freq_risp_l": "CH 43%, FB 39%, CUT 14%, SL 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 38%, CH 24%, SL 22%, CUT 13%</span><br><span class=\"freq-l\">LHH: FB 41%, CH 38%, CUT 11%, SL 5%</span><br><span class=\"freq-risp\">RISP: R FB 38%, CH 26%, SL 24%, CUT 12% · L CH 43%, FB 39%, CUT 14%, SL 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 38%, CH 24%, SL 22%, CUT 13%</span><br><span class=\"freq-l\">LHH: FB 41%, CH 38%, CUT 11%, SL 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CH 26%, SL 24%, CUT 12%</span><br><span class=\"freq-risp\">RISP LHH: CH 43%, FB 39%, CUT 14%, SL 3%</span>",
           "notes": "Some run no depth to 2S. Mid 80s. CT is close to a gyro at 88. CH has depth and run. Also mixes SW with gloveside.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1305,7 +1305,7 @@
           "freq_l": "FB 34%, SNK 32%, SL 32%, CH 1%",
           "freq_risp_r": "CH 35%, FB 29%, SNK 24%, SL 12%",
           "freq_risp_l": "FB 40%, SL 30%, SNK 30%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CH 30%, FB 25%, SL 12%</span><br><span class=\"freq-l\">LHH: FB 34%, SNK 32%, SL 32%, CH 1%</span><br><span class=\"freq-risp\">RISP: R CH 35%, FB 29%, SNK 24%, SL 12% · L FB 40%, SL 30%, SNK 30%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CH 30%, FB 25%, SL 12%</span><br><span class=\"freq-l\">LHH: FB 34%, SNK 32%, SL 32%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: CH 35%, FB 29%, SNK 24%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 40%, SL 30%, SNK 30%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1328,7 +1328,7 @@
           "freq_l": "FB 57%, CH 21%, CB 10%, SL 9%",
           "freq_risp_r": "FB 52%, SL 36%, CB 7%, SPL 3%",
           "freq_risp_l": "FB 53%, CH 29%, SL 8%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 28%, CB 8%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 21%, CB 10%, SL 9%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SL 36%, CB 7%, SPL 3% · L FB 53%, CH 29%, SL 8%, CB 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 28%, CB 8%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 21%, CB 10%, SL 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 36%, CB 7%, SPL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 29%, SL 8%, CB 8%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1351,7 +1351,7 @@
           "freq_l": "FB 43%, CUT 22%, CH 16%, CB 11%",
           "freq_risp_r": "SNK 36%, CUT 28%, CB 17%, FB 15%",
           "freq_risp_l": "CUT 36%, FB 23%, CH 18%, SNK 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, CUT 26%, CB 17%, SNK 11%</span><br><span class=\"freq-l\">LHH: FB 43%, CUT 22%, CH 16%, CB 11%</span><br><span class=\"freq-risp\">RISP: R SNK 36%, CUT 28%, CB 17%, FB 15% · L CUT 36%, FB 23%, CH 18%, SNK 15%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, CUT 26%, CB 17%, SNK 11%</span><br><span class=\"freq-l\">LHH: FB 43%, CUT 22%, CH 16%, CB 11%</span><br><span class=\"freq-risp\">RISP RHH: SNK 36%, CUT 28%, CB 17%, FB 15%</span><br><span class=\"freq-risp\">RISP LHH: CUT 36%, FB 23%, CH 18%, SNK 15%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1374,7 +1374,7 @@
           "freq_l": "SL 40%, FB 26%, CH 24%, SNK 10%",
           "freq_risp_r": "SL 66%, FB 18%, SNK 12%, CH 2%",
           "freq_risp_l": "SL 43%, FB 31%, CH 21%, SNK 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 23%, SNK 17%, CH 1%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 26%, CH 24%, SNK 10%</span><br><span class=\"freq-risp\">RISP: R SL 66%, FB 18%, SNK 12%, CH 2% · L SL 43%, FB 31%, CH 21%, SNK 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 23%, SNK 17%, CH 1%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 26%, CH 24%, SNK 10%</span><br><span class=\"freq-risp\">RISP RHH: SL 66%, FB 18%, SNK 12%, CH 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 43%, FB 31%, CH 21%, SNK 5%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1397,7 +1397,7 @@
           "freq_l": "CUT 47%, CB 23%, SW 17%, SNK 10%",
           "freq_risp_r": "SW 49%, SNK 26%, CUT 19%, CB 6%",
           "freq_risp_l": "CUT 43%, CB 30%, SW 17%, SNK 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: SW 40%, SNK 28%, CUT 25%, CB 5%</span><br><span class=\"freq-l\">LHH: CUT 47%, CB 23%, SW 17%, SNK 10%</span><br><span class=\"freq-risp\">RISP: R SW 49%, SNK 26%, CUT 19%, CB 6% · L CUT 43%, CB 30%, SW 17%, SNK 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SW 40%, SNK 28%, CUT 25%, CB 5%</span><br><span class=\"freq-l\">LHH: CUT 47%, CB 23%, SW 17%, SNK 10%</span><br><span class=\"freq-risp\">RISP RHH: SW 49%, SNK 26%, CUT 19%, CB 6%</span><br><span class=\"freq-risp\">RISP LHH: CUT 43%, CB 30%, SW 17%, SNK 9%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1420,7 +1420,7 @@
           "freq_l": "FB 45%, SL 26%, CB 22%, SPL 2%",
           "freq_risp_r": "SL 67%, FB 21%, CB 6%, SNK 3%",
           "freq_risp_l": "FB 42%, SL 39%, CB 14%, SPL 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 58%, FB 27%, CB 5%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 45%, SL 26%, CB 22%, SPL 2%</span><br><span class=\"freq-risp\">RISP: R SL 67%, FB 21%, CB 6%, SNK 3% · L FB 42%, SL 39%, CB 14%, SPL 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 58%, FB 27%, CB 5%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 45%, SL 26%, CB 22%, SPL 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 67%, FB 21%, CB 6%, SNK 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 42%, SL 39%, CB 14%, SPL 5%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -1450,7 +1450,7 @@
           "freq_l": "FB 77%, SL 18%, CH 5%",
           "freq_risp_r": "FB 54%, CH 34%, SL 12%",
           "freq_risp_l": "FB 60%, SL 29%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CH 22%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 18%, CH 5%</span><br><span class=\"freq-risp\">RISP: R FB 54%, CH 34%, SL 12% · L FB 60%, SL 29%, CH 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CH 22%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 18%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, CH 34%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 29%, CH 11%</span>",
           "notes": "3/4 slot LHP, low velo, high FB usage. CH 30% to RHH, SL 30% to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1473,7 +1473,7 @@
           "freq_l": "FB 34%, SPL 21%, SL 20%, CB 19%",
           "freq_risp_r": "SL 46%, FB 28%, SPL 21%, SNK 4%",
           "freq_risp_l": "SPL 36%, FB 29%, SL 19%, CB 17%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 40%, FB 35%, SPL 12%, CB 9%</span><br><span class=\"freq-l\">LHH: FB 34%, SPL 21%, SL 20%, CB 19%</span><br><span class=\"freq-risp\">RISP: R SL 46%, FB 28%, SPL 21%, SNK 4% · L SPL 36%, FB 29%, SL 19%, CB 17%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 40%, FB 35%, SPL 12%, CB 9%</span><br><span class=\"freq-l\">LHH: FB 34%, SPL 21%, SL 20%, CB 19%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 28%, SPL 21%, SNK 4%</span><br><span class=\"freq-risp\">RISP LHH: SPL 36%, FB 29%, SL 19%, CB 17%</span>",
           "notes": "High split usage to LHH, high SL usage to RHH. FB ~40%, avg ride no run. T94. SL is short and cuttery. SP has depth, not much run. Good extension. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1496,7 +1496,7 @@
           "freq_l": "FB 51%, SL 36%, CH 13%",
           "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
           "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP: R FB 62%, SL 34%, CB 2%, CUT 2% · L FB 51%, CH 25%, SL 21%, CUT 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, SL 34%, CB 2%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CH 25%, SL 21%, CUT 2%</span>",
           "notes": "High fb usage, wild. Leans on SL to RHH (mid 80s). Low 90s with FB. Damage down to RHH and middle in to LHH. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1519,7 +1519,7 @@
           "freq_l": "FB 88%, SL 12%",
           "freq_risp_r": "FB 50%, CH 20%, CUT 19%, SL 11%",
           "freq_risp_l": "FB 62%, SL 22%, CUT 14%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, CH 16%, SL 3%</span><br><span class=\"freq-l\">LHH: FB 88%, SL 12%</span><br><span class=\"freq-risp\">RISP: R FB 50%, CH 20%, CUT 19%, SL 11% · L FB 62%, SL 22%, CUT 14%, CH 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, CH 16%, SL 3%</span><br><span class=\"freq-l\">LHH: FB 88%, SL 12%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, CH 20%, CUT 19%, SL 11%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, SL 22%, CUT 14%, CH 2%</span>",
           "notes": "90% FB usage in hitter ahead counts. 55% otherwise. Mixes SL/CT to LHH and SL CT CH to RHH. Fb is SNK, has run. SL has some sweep (mid 80's), CT is same velo (might be same pitch) and shorter. CH same shape as FB. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1542,7 +1542,7 @@
           "freq_l": "FB 34%, CH 22%, SL 22%, CUT 19%",
           "freq_risp_r": "SL 56%, FB 22%, CUT 15%, CB 7%",
           "freq_risp_l": "FB 39%, CH 28%, SL 21%, CUT 10%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 43%, FB 27%, CUT 23%, CB 7%</span><br><span class=\"freq-l\">LHH: FB 34%, CH 22%, SL 22%, CUT 19%</span><br><span class=\"freq-risp\">RISP: R SL 56%, FB 22%, CUT 15%, CB 7% · L FB 39%, CH 28%, SL 21%, CUT 10%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 43%, FB 27%, CUT 23%, CB 7%</span><br><span class=\"freq-l\">LHH: FB 34%, CH 22%, SL 22%, CUT 19%</span><br><span class=\"freq-risp\">RISP RHH: SL 56%, FB 22%, CUT 15%, CB 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 39%, CH 28%, SL 21%, CUT 10%</span>",
           "notes": "Funky, high slot. FB has cut. Sweeper is best pitch (throws to both sides). CH only to LHH not much run. Upper 80s.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1565,7 +1565,7 @@
           "freq_l": "FB 47%, SL 32%, CB 14%, CH 4%",
           "freq_risp_r": "FB 46%, SL 43%, CUT 9%, CB 2%",
           "freq_risp_l": "FB 45%, SL 38%, CB 15%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 38%, CUT 4%, CB 3%</span><br><span class=\"freq-l\">LHH: FB 47%, SL 32%, CB 14%, CH 4%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 43%, CUT 9%, CB 2% · L FB 45%, SL 38%, CB 15%, CH 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 38%, CUT 4%, CB 3%</span><br><span class=\"freq-l\">LHH: FB 47%, SL 32%, CB 14%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 43%, CUT 9%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, SL 38%, CB 15%, CH 2%</span>",
           "notes": "3/4 slot, 4S primary, high usage in full count, not much ride or run. Short slider upper 80's, damage up in the zone.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1588,7 +1588,7 @@
           "freq_l": "FB 55%, CH 37%, SL 7%, CUT 0%",
           "freq_risp_r": "FB 53%, SL 45%, CH 2%",
           "freq_risp_l": "FB 53%, CH 41%, SL 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 34%, CH 4%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 37%, SL 7%, CUT 0%</span><br><span class=\"freq-risp\">RISP: R FB 53%, SL 45%, CH 2% · L FB 53%, CH 41%, SL 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 34%, CH 4%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 37%, SL 7%, CUT 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, SL 45%, CH 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 41%, SL 6%</span>",
           "notes": "More in zone to RHH, high FB usage. Uses SL to RHH CH to LHH. Ride and high velo. SL is short CH has run. High slot. Damage up (and whiff) in zone. See it in zone.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1634,7 +1634,7 @@
           "freq_l": "FB 71%, CH 21%, SL 8%",
           "freq_risp_r": "FB 53%, SL 46%, CH 0%",
           "freq_risp_l": "FB 57%, SL 34%, CH 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%</span><br><span class=\"freq-l\">LHH: FB 71%, CH 21%, SL 8%</span><br><span class=\"freq-risp\">RISP: R FB 53%, SL 46%, CH 0% · L FB 57%, SL 34%, CH 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%</span><br><span class=\"freq-l\">LHH: FB 71%, CH 21%, SL 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, SL 46%, CH 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, SL 34%, CH 8%</span>",
           "notes": "High FB usage especially hitter ahead. 50% SL to RHH. High slot, good ride, some sweep on SL. CH has run.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1657,7 +1657,7 @@
           "freq_l": "FB 42%, CH 20%, CB 19%, CUT 15%",
           "freq_risp_r": "SL 35%, FB 32%, CUT 17%, CB 14%",
           "freq_risp_l": "FB 42%, CB 22%, CH 19%, CUT 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 37%, SL 30%, CUT 16%, CB 13%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 20%, CB 19%, CUT 15%</span><br><span class=\"freq-risp\">RISP: R SL 35%, FB 32%, CUT 17%, CB 14% · L FB 42%, CB 22%, CH 19%, CUT 12%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 37%, SL 30%, CUT 16%, CB 13%</span><br><span class=\"freq-l\">LHH: FB 42%, CH 20%, CB 19%, CUT 15%</span><br><span class=\"freq-risp\">RISP RHH: SL 35%, FB 32%, CUT 17%, CB 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 42%, CB 22%, CH 19%, CUT 12%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1749,7 +1749,7 @@
           "freq_l": "FB 65%, CB 16%, CH 14%, SL 3%",
           "freq_risp_r": "FB 63%, SL 23%, CB 10%, SPL 3%",
           "freq_risp_l": "FB 73%, CB 18%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, CB 20%, SL 18%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 65%, CB 16%, CH 14%, SL 3%</span><br><span class=\"freq-risp\">RISP: R FB 63%, SL 23%, CB 10%, SPL 3% · L FB 73%, CB 18%, SL 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, CB 20%, SL 18%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 65%, CB 16%, CH 14%, SL 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 63%, SL 23%, CB 10%, SPL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 73%, CB 18%, SL 9%</span>",
           "notes": "only FB hitter ahead. ~10% usage on SL and CB. High 3/4 slot damage up and in to RHH. Low 90s, highest whiff on CB. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1772,7 +1772,7 @@
           "freq_l": "FB 53%, CH 33%, SL 13%, SPL 2%",
           "freq_risp_r": "FB 46%, SL 46%, CH 6%, SPL 1%",
           "freq_risp_l": "FB 64%, SL 18%, CH 15%, SPL 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 41%, CH 11%, SPL 2%</span><br><span class=\"freq-l\">LHH: FB 53%, CH 33%, SL 13%, SPL 2%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 46%, CH 6%, SPL 1% · L FB 64%, SL 18%, CH 15%, SPL 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 41%, CH 11%, SPL 2%</span><br><span class=\"freq-l\">LHH: FB 53%, CH 33%, SL 13%, SPL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 46%, CH 6%, SPL 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 64%, SL 18%, CH 15%, SPL 4%</span>",
           "notes": "40% SL to RHH. 3/4 slot, Damage away to both sides and middle. Low 90s, highest whiff on SL.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1795,7 +1795,7 @@
           "freq_l": "FB 50%, CH 38%, SNK 10%, SL 2%",
           "freq_risp_r": "FB 62%, CH 22%, SL 6%, CUT 4%",
           "freq_risp_l": "FB 71%, CH 29%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, CH 24%, SNK 9%, SL 7%</span><br><span class=\"freq-l\">LHH: FB 50%, CH 38%, SNK 10%, SL 2%</span><br><span class=\"freq-risp\">RISP: R FB 62%, CH 22%, SL 6%, CUT 4% · L FB 71%, CH 29%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, CH 24%, SNK 9%, SL 7%</span><br><span class=\"freq-l\">LHH: FB 50%, CH 38%, SNK 10%, SL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, CH 22%, SL 6%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, CH 29%</span>",
           "notes": "Loves his FB, high in zone. Some ride and run, low 90s. CH has run uses to both sides. SL is more like CT mid 80s, high whiff. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1864,7 +1864,7 @@
           "freq_l": "FB 71%, SL 22%, CH 3%, CB 3%",
           "freq_risp_r": "FB 43%, CH 37%, SL 15%, CB 5%",
           "freq_risp_l": "FB 71%, SL 21%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, CH 26%, SL 17%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 71%, SL 22%, CH 3%, CB 3%</span><br><span class=\"freq-risp\">RISP: R FB 43%, CH 37%, SL 15%, CB 5% · L FB 71%, SL 21%, CB 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, CH 26%, SL 17%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 71%, SL 22%, CH 3%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 43%, CH 37%, SL 15%, CB 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, SL 21%, CB 8%</span>",
           "notes": "Pitches to contact, FB and CH to RHH, SL to LHH. Slightly lower slot , damage in to LHH and across zone to RHH. Upper 80s.  ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1933,7 +1933,7 @@
           "freq_l": "FB 36%, CH 32%, SL 24%, CUT 8%",
           "freq_risp_r": "SL 52%, FB 19%, CUT 16%, CH 12%",
           "freq_risp_l": "FB 35%, CH 33%, SL 21%, CUT 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 27%, CH 11%, CUT 10%</span><br><span class=\"freq-l\">LHH: FB 36%, CH 32%, SL 24%, CUT 8%</span><br><span class=\"freq-risp\">RISP: R SL 52%, FB 19%, CUT 16%, CH 12% · L FB 35%, CH 33%, SL 21%, CUT 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 27%, CH 11%, CUT 10%</span><br><span class=\"freq-l\">LHH: FB 36%, CH 32%, SL 24%, CUT 8%</span><br><span class=\"freq-risp\">RISP RHH: SL 52%, FB 19%, CUT 16%, CH 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 35%, CH 33%, SL 21%, CUT 9%</span>",
           "notes": "Higher in zone to LHH, 4S/CH/SL to LHH and just FB SL to RHH. Short SL with some gloveside movement mid 80s. CH has depth and run. RB up to 94 with no ride and some run. High 3/4. ",
           "needs_data": false,
           "appeared_lbprc": true
@@ -1979,7 +1979,7 @@
           "freq_l": "FB 36%, CUT 22%, CB 20%, CH 14%",
           "freq_risp_r": "FB 30%, SW 26%, SNK 25%, CUT 16%",
           "freq_risp_l": "FB 31%, CB 22%, CUT 22%, CH 18%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 32%, FB 26%, SW 19%, CUT 15%</span><br><span class=\"freq-l\">LHH: FB 36%, CUT 22%, CB 20%, CH 14%</span><br><span class=\"freq-risp\">RISP: R FB 30%, SW 26%, SNK 25%, CUT 16% · L FB 31%, CB 22%, CUT 22%, CH 18%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 32%, FB 26%, SW 19%, CUT 15%</span><br><span class=\"freq-l\">LHH: FB 36%, CUT 22%, CB 20%, CH 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 30%, SW 26%, SNK 25%, CUT 16%</span><br><span class=\"freq-risp\">RISP LHH: FB 31%, CB 22%, CUT 22%, CH 18%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2002,7 +2002,7 @@
           "freq_l": "FB 55%, SL 24%, CUT 13%, CH 6%",
           "freq_risp_r": "FB 54%, SL 34%, CUT 7%, SNK 4%",
           "freq_risp_l": "FB 61%, SL 25%, CUT 10%, CH 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 32%, CUT 9%, SNK 3%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 24%, CUT 13%, CH 6%</span><br><span class=\"freq-risp\">RISP: R FB 54%, SL 34%, CUT 7%, SNK 4% · L FB 61%, SL 25%, CUT 10%, CH 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 32%, CUT 9%, SNK 3%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 24%, CUT 13%, CH 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 34%, CUT 7%, SNK 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 61%, SL 25%, CUT 10%, CH 3%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2025,7 +2025,7 @@
           "freq_l": "SNK 43%, SW 32%, CUT 15%, FB 6%",
           "freq_risp_r": "SNK 31%, CUT 26%, SW 17%, CH 13%",
           "freq_risp_l": "SNK 41%, SW 35%, CUT 16%, FB 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CUT 24%, SW 19%, CH 14%</span><br><span class=\"freq-l\">LHH: SNK 43%, SW 32%, CUT 15%, FB 6%</span><br><span class=\"freq-risp\">RISP: R SNK 31%, CUT 26%, SW 17%, CH 13% · L SNK 41%, SW 35%, CUT 16%, FB 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CUT 24%, SW 19%, CH 14%</span><br><span class=\"freq-l\">LHH: SNK 43%, SW 32%, CUT 15%, FB 6%</span><br><span class=\"freq-risp\">RISP RHH: SNK 31%, CUT 26%, SW 17%, CH 13%</span><br><span class=\"freq-risp\">RISP LHH: SNK 41%, SW 35%, CUT 16%, FB 6%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2048,7 +2048,7 @@
           "freq_l": "",
           "freq_risp_r": "FB 70%, CB 30%",
           "freq_risp_l": "FB 60%, CB 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, CB 19%, CH 4%</span><br><span class=\"freq-risp\">RISP: R FB 70%, CB 30% · L FB 60%, CB 40%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, CB 19%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 70%, CB 30%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, CB 40%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2094,7 +2094,7 @@
           "freq_l": "SL 57%, FB 39%, CB 3%, CH 0%",
           "freq_risp_r": "FB 38%, SL 33%, CH 26%, CB 3%",
           "freq_risp_l": "SL 66%, FB 30%, CH 2%, CB 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 27%, CH 21%, CB 4%</span><br><span class=\"freq-l\">LHH: SL 57%, FB 39%, CB 3%, CH 0%</span><br><span class=\"freq-risp\">RISP: R FB 38%, SL 33%, CH 26%, CB 3% · L SL 66%, FB 30%, CH 2%, CB 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 27%, CH 21%, CB 4%</span><br><span class=\"freq-l\">LHH: SL 57%, FB 39%, CB 3%, CH 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, SL 33%, CH 26%, CB 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 66%, FB 30%, CH 2%, CB 1%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2117,7 +2117,7 @@
           "freq_l": "SL 40%, FB 30%, CUT 28%, CB 1%",
           "freq_risp_r": "SL 60%, CUT 29%, FB 11%",
           "freq_risp_l": "SL 43%, CUT 33%, FB 22%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 56%, CUT 26%, FB 18%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 30%, CUT 28%, CB 1%</span><br><span class=\"freq-risp\">RISP: R SL 60%, CUT 29%, FB 11% · L SL 43%, CUT 33%, FB 22%, CH 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 56%, CUT 26%, FB 18%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 30%, CUT 28%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 60%, CUT 29%, FB 11%</span><br><span class=\"freq-risp\">RISP LHH: SL 43%, CUT 33%, FB 22%, CH 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2140,7 +2140,7 @@
           "freq_l": "FB 61%, SL 21%, CH 17%, CB 0%",
           "freq_risp_r": "SL 45%, FB 43%, CH 9%, CUT 2%",
           "freq_risp_l": "FB 72%, CH 16%, SL 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, CH 13%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 21%, CH 17%, CB 0%</span><br><span class=\"freq-risp\">RISP: R SL 45%, FB 43%, CH 9%, CUT 2% · L FB 72%, CH 16%, SL 12%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, CH 13%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 21%, CH 17%, CB 0%</span><br><span class=\"freq-risp\">RISP RHH: SL 45%, FB 43%, CH 9%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 72%, CH 16%, SL 12%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2163,7 +2163,7 @@
           "freq_l": "CB 24%, SNK 22%, CH 22%, FB 21%",
           "freq_risp_r": "SNK 47%, SW 30%, CB 14%, FB 7%",
           "freq_risp_l": "CB 28%, CH 26%, SNK 20%, FB 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 48%, SW 18%, CB 14%, FB 9%</span><br><span class=\"freq-l\">LHH: CB 24%, SNK 22%, CH 22%, FB 21%</span><br><span class=\"freq-risp\">RISP: R SNK 47%, SW 30%, CB 14%, FB 7% · L CB 28%, CH 26%, SNK 20%, FB 15%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 48%, SW 18%, CB 14%, FB 9%</span><br><span class=\"freq-l\">LHH: CB 24%, SNK 22%, CH 22%, FB 21%</span><br><span class=\"freq-risp\">RISP RHH: SNK 47%, SW 30%, CB 14%, FB 7%</span><br><span class=\"freq-risp\">RISP LHH: CB 28%, CH 26%, SNK 20%, FB 15%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2239,7 +2239,7 @@
           "freq_l": "FB 73%, SL 13%, CUT 12%, CB 1%",
           "freq_risp_r": "FB 56%, SL 27%, CUT 15%, CB 1%",
           "freq_risp_l": "FB 71%, SL 16%, CUT 12%, CB 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 21%, CUT 15%, CB 2%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 13%, CUT 12%, CB 1%</span><br><span class=\"freq-risp\">RISP: R FB 56%, SL 27%, CUT 15%, CB 1% · L FB 71%, SL 16%, CUT 12%, CB 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 21%, CUT 15%, CB 2%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 13%, CUT 12%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 27%, CUT 15%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, SL 16%, CUT 12%, CB 2%</span>",
           "notes": "High velocity very FB dominant. Short SL, no CH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2308,7 +2308,7 @@
           "freq_l": "FB 43%, SL 43%, CB 9%, SNK 3%",
           "freq_risp_r": "CH 43%, FB 28%, SL 17%, CB 12%",
           "freq_risp_l": "SL 48%, FB 41%, CB 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: CH 38%, FB 38%, CB 14%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 43%, SL 43%, CB 9%, SNK 3%</span><br><span class=\"freq-risp\">RISP: R CH 43%, FB 28%, SL 17%, CB 12% · L SL 48%, FB 41%, CB 12%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: CH 38%, FB 38%, CB 14%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 43%, SL 43%, CB 9%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: CH 43%, FB 28%, SL 17%, CB 12%</span><br><span class=\"freq-risp\">RISP LHH: SL 48%, FB 41%, CB 12%</span>",
           "notes": "Low 3/4 slot LHP, high IZ rates. T88, SL to LHH, CH to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2354,7 +2354,7 @@
           "freq_l": "FB 72%, SPL 24%, SL 2%, SNK 1%",
           "freq_risp_r": "FB 55%, SL 25%, SPL 9%, SNK 8%",
           "freq_risp_l": "FB 56%, SPL 36%, SNK 5%, SL 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 19%, SPL 17%, SNK 3%</span><br><span class=\"freq-l\">LHH: FB 72%, SPL 24%, SL 2%, SNK 1%</span><br><span class=\"freq-risp\">RISP: R FB 55%, SL 25%, SPL 9%, SNK 8% · L FB 56%, SPL 36%, SNK 5%, SL 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 19%, SPL 17%, SNK 3%</span><br><span class=\"freq-l\">LHH: FB 72%, SPL 24%, SL 2%, SNK 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 55%, SL 25%, SPL 9%, SNK 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SPL 36%, SNK 5%, SL 3%</span>",
           "notes": "Almost all FB, some run. mid 90s. Low 3/4. Short SL - uses to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2377,7 +2377,7 @@
           "freq_l": "FB 66%, SL 30%, SPL 2%, CH 1%",
           "freq_risp_r": "FB 52%, SPL 34%, SL 12%, CH 3%",
           "freq_risp_l": "SL 55%, FB 43%, SPL 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SPL 31%, SL 12%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 30%, SPL 2%, CH 1%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SPL 34%, SL 12%, CH 3% · L SL 55%, FB 43%, SPL 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SPL 31%, SL 12%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 30%, SPL 2%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SPL 34%, SL 12%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 55%, FB 43%, SPL 2%</span>",
           "notes": "High FB usage, below 90. Damage up in zone. High slot.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2400,7 +2400,7 @@
           "freq_l": "FB 64%, CB 17%, CH 11%, SL 6%",
           "freq_risp_r": "FB 50%, CB 28%, SL 19%, CUT 3%",
           "freq_risp_l": "FB 50%, CB 38%, CH 10%, SPL 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 59%, SL 20%, CB 18%, UN 2%</span><br><span class=\"freq-l\">LHH: FB 64%, CB 17%, CH 11%, SL 6%</span><br><span class=\"freq-risp\">RISP: R FB 50%, CB 28%, SL 19%, CUT 3% · L FB 50%, CB 38%, CH 10%, SPL 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 59%, SL 20%, CB 18%, UN 2%</span><br><span class=\"freq-l\">LHH: FB 64%, CB 17%, CH 11%, SL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, CB 28%, SL 19%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CB 38%, CH 10%, SPL 2%</span>",
           "notes": "Some ride to 4S, high slot. Slow CB primary offspeed, slurvy. SL is more of a CT, uses to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2423,7 +2423,7 @@
           "freq_l": "FB 55%, SL 19%, CB 13%, SPL 6%",
           "freq_risp_r": "FB 52%, SL 34%, CB 11%, CH 2%",
           "freq_risp_l": "FB 50%, SL 20%, SPL 13%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 38%, CB 11%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 19%, CB 13%, SPL 6%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SL 34%, CB 11%, CH 2% · L FB 50%, SL 20%, SPL 13%, CB 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 38%, CB 11%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 19%, CB 13%, SPL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 34%, CB 11%, CH 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, SL 20%, SPL 13%, CB 8%</span>",
           "notes": "High FB usage, some ride, no run on 4S. Low 90s, High slot with torso tilt to 1B. Sweep on SL, good velo on it, uses to both sides.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2446,7 +2446,7 @@
           "freq_l": "FB 43%, SL 32%, CUT 16%, CB 8%",
           "freq_risp_r": "FB 32%, CB 25%, SL 15%, CUT 10%",
           "freq_risp_l": "FB 45%, SL 44%, CB 7%, CUT 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CB 21%, CH 10%, SPL 10%</span><br><span class=\"freq-l\">LHH: FB 43%, SL 32%, CUT 16%, CB 8%</span><br><span class=\"freq-risp\">RISP: R FB 32%, CB 25%, SL 15%, CUT 10% · L FB 45%, SL 44%, CB 7%, CUT 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CB 21%, CH 10%, SPL 10%</span><br><span class=\"freq-l\">LHH: FB 43%, SL 32%, CUT 16%, CB 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 32%, CB 25%, SL 15%, CUT 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, SL 44%, CB 7%, CUT 4%</span>",
           "notes": "Low velocity LHP, mixes all pitches. Likes SL to LHH and CB to RHH. Avg slot.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2492,7 +2492,7 @@
           "freq_l": "FB 47%, CB 21%, SNK 12%, CH 9%",
           "freq_risp_r": "SL 37%, SNK 35%, FB 19%, CB 4%",
           "freq_risp_l": "FB 54%, CH 14%, CB 13%, SNK 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 28%, SNK 11%, CB 11%</span><br><span class=\"freq-l\">LHH: FB 47%, CB 21%, SNK 12%, CH 9%</span><br><span class=\"freq-risp\">RISP: R SL 37%, SNK 35%, FB 19%, CB 4% · L FB 54%, CH 14%, CB 13%, SNK 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 28%, SNK 11%, CB 11%</span><br><span class=\"freq-l\">LHH: FB 47%, CB 21%, SNK 12%, CH 9%</span><br><span class=\"freq-risp\">RISP RHH: SL 37%, SNK 35%, FB 19%, CB 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 14%, CB 13%, SNK 8%</span>",
           "notes": "No ride, a little run. Short SL, Flashes 2S. Lives in zone, damage in to RHH and in to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2515,7 +2515,7 @@
           "freq_l": "FB 53%, SL 32%, CB 10%, CH 5%",
           "freq_risp_r": "FB 44%, CH 19%, CB 16%, SL 13%",
           "freq_risp_l": "FB 44%, SL 22%, CB 17%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, CH 18%, CB 14%, SL 10%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 32%, CB 10%, CH 5%</span><br><span class=\"freq-risp\">RISP: R FB 44%, CH 19%, CB 16%, SL 13% · L FB 44%, SL 22%, CB 17%, CH 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, CH 18%, CB 14%, SL 10%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 32%, CB 10%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, CH 19%, CB 16%, SL 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 22%, CB 17%, CH 11%</span>",
           "notes": "High IZ rates, very low velocity high slot LHP. Damage in to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2538,7 +2538,7 @@
           "freq_l": "FB 53%, SPL 27%, SL 9%, CUT 8%",
           "freq_risp_r": "SPL 34%, FB 33%, CUT 25%, SL 8%",
           "freq_risp_l": "FB 46%, SPL 40%, SL 7%, CUT 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, SPL 24%, CUT 18%, SL 15%</span><br><span class=\"freq-l\">LHH: FB 53%, SPL 27%, SL 9%, CUT 8%</span><br><span class=\"freq-risp\">RISP: R SPL 34%, FB 33%, CUT 25%, SL 8% · L FB 46%, SPL 40%, SL 7%, CUT 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, SPL 24%, CUT 18%, SL 15%</span><br><span class=\"freq-l\">LHH: FB 53%, SPL 27%, SL 9%, CUT 8%</span><br><span class=\"freq-risp\">RISP RHH: SPL 34%, FB 33%, CUT 25%, SL 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, SPL 40%, SL 7%, CUT 6%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2584,7 +2584,7 @@
           "freq_l": "FB 58%, SL 24%, SNK 17%, CUT 1%",
           "freq_risp_r": "SL 46%, FB 40%, SNK 12%, CH 1%",
           "freq_risp_l": "FB 64%, SL 20%, SNK 16%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 47%, FB 39%, SNK 14%, CH 0%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 24%, SNK 17%, CUT 1%</span><br><span class=\"freq-risp\">RISP: R SL 46%, FB 40%, SNK 12%, CH 1% · L FB 64%, SL 20%, SNK 16%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 47%, FB 39%, SNK 14%, CH 0%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 24%, SNK 17%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 40%, SNK 12%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 64%, SL 20%, SNK 16%</span>",
           "notes": "High velocity, high FB usage, no ride, little run. Low slot. Damage to his arm slide, flashes 2S with run and depth, high SL usage (gyro) mid 80s.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2630,7 +2630,7 @@
           "freq_l": "SPL 38%, SL 31%, FB 25%, SNK 6%",
           "freq_risp_r": "SL 62%, FB 19%, SNK 12%, SPL 8%",
           "freq_risp_l": "SPL 39%, SL 31%, FB 20%, SNK 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 21%, SPL 14%, SNK 14%</span><br><span class=\"freq-l\">LHH: SPL 38%, SL 31%, FB 25%, SNK 6%</span><br><span class=\"freq-risp\">RISP: R SL 62%, FB 19%, SNK 12%, SPL 8% · L SPL 39%, SL 31%, FB 20%, SNK 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 21%, SPL 14%, SNK 14%</span><br><span class=\"freq-l\">LHH: SPL 38%, SL 31%, FB 25%, SNK 6%</span><br><span class=\"freq-risp\">RISP RHH: SL 62%, FB 19%, SNK 12%, SPL 8%</span><br><span class=\"freq-risp\">RISP LHH: SPL 39%, SL 31%, FB 20%, SNK 11%</span>",
           "notes": "High velo 4S, avg ride, no run, lives off SL (short, @ 87).",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2653,7 +2653,7 @@
           "freq_l": "FB 65%, SL 16%, CB 8%, CH 7%",
           "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
           "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 28%, CUT 8%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 65%, SL 16%, CB 8%, CH 7%</span><br><span class=\"freq-risp\">RISP: R FB 56%, SL 32%, CUT 6%, CB 5% · L FB 67%, SL 17%, CH 6%, CUT 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 28%, CUT 8%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 65%, SL 16%, CB 8%, CH 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 32%, CUT 6%, CB 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 17%, CH 6%, CUT 4%</span>",
           "notes": "Low 90s high slot, avg shape, short SL primary offspeed.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2699,7 +2699,7 @@
           "freq_l": "FB 56%, SL 36%, CUT 4%, CB 3%",
           "freq_risp_r": "SL 53%, FB 34%, CUT 8%, CH 4%",
           "freq_risp_l": "FB 53%, SL 47%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 33%, CH 11%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 36%, CUT 4%, CB 3%</span><br><span class=\"freq-risp\">RISP: R SL 53%, FB 34%, CUT 8%, CH 4% · L FB 53%, SL 47%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 33%, CH 11%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 36%, CUT 4%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: SL 53%, FB 34%, CUT 8%, CH 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, SL 47%</span>",
           "notes": "Avg slot, upper 80s, leans both FB and SL, SL is best pitch.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2722,7 +2722,7 @@
           "freq_l": "FB 69%, SL 29%, CH 2%",
           "freq_risp_r": "FB 57%, SL 43%",
           "freq_risp_l": "FB 67%, SL 33%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 45%, SNK 3%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 29%, CH 2%</span><br><span class=\"freq-risp\">RISP: R FB 57%, SL 43% · L FB 67%, SL 33%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 45%, SNK 3%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 29%, CH 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 57%, SL 43%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 33%</span>",
           "notes": "High FB usage, low slow. Only uses SL as non-FB - some sweep.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -2745,7 +2745,7 @@
           "freq_l": "FB 77%, SL 18%, CH 5%",
           "freq_risp_r": "FB 54%, CH 34%, SL 12%",
           "freq_risp_l": "FB 60%, SL 29%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CH 22%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 18%, CH 5%</span><br><span class=\"freq-risp\">RISP: R FB 54%, CH 34%, SL 12% · L FB 60%, SL 29%, CH 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CH 22%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 18%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, CH 34%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 29%, CH 11%</span>",
           "notes": "3/4 slot LHP, low velo, high FB usage. CH 30% to RHH, SL 30% to LHH.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2768,7 +2768,7 @@
           "freq_l": "FB 51%, SL 36%, CH 13%",
           "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
           "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP: R FB 62%, SL 34%, CB 2%, CUT 2% · L FB 51%, CH 25%, SL 21%, CUT 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, SL 34%, CB 2%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CH 25%, SL 21%, CUT 2%</span>",
           "notes": "High fb usage, wild. Leans on SL to RHH (mid 80s). Low 90s with FB. Damage down to RHH and middle in to LHH. ",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2791,7 +2791,7 @@
           "freq_l": "FB 43%, CH 35%, CB 18%, SL 4%",
           "freq_risp_r": "FB 51%, SL 34%, CB 7%, CUT 4%",
           "freq_risp_l": "CH 42%, FB 27%, CUT 19%, SL 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 22%, CB 20%, CH 6%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 35%, CB 18%, SL 4%</span><br><span class=\"freq-risp\">RISP: R FB 51%, SL 34%, CB 7%, CUT 4% · L CH 42%, FB 27%, CUT 19%, SL 12%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 22%, CB 20%, CH 6%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 35%, CB 18%, SL 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 34%, CB 7%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: CH 42%, FB 27%, CUT 19%, SL 12%</span>",
           "notes": "FB dominant, low 90's, no ride. High slot, cuts it a bit. Big CB, leans CH to LHH, has depth and run.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2814,7 +2814,7 @@
           "freq_l": "FB 52%, SL 34%, SPL 11%, CUT 3%",
           "freq_risp_r": "SL 54%, FB 37%, CUT 6%, SPL 3%",
           "freq_risp_l": "FB 56%, SL 27%, SPL 14%, CUT 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 32%, CUT 7%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 34%, SPL 11%, CUT 3%</span><br><span class=\"freq-risp\">RISP: R SL 54%, FB 37%, CUT 6%, SPL 3% · L FB 56%, SL 27%, SPL 14%, CUT 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 32%, CUT 7%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 34%, SPL 11%, CUT 3%</span><br><span class=\"freq-risp\">RISP RHH: SL 54%, FB 37%, CUT 6%, SPL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SL 27%, SPL 14%, CUT 3%</span>",
           "notes": "Wild, uses SL to LHH and RHH as primary offspeed. High 80s with SL. up to 95, has good ride. High slot",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2837,7 +2837,7 @@
           "freq_l": "FB 59%, SPL 18%, SL 12%, CB 6%",
           "freq_risp_r": "FB 56%, SL 22%, CB 9%, SPL 9%",
           "freq_risp_l": "FB 60%, SPL 16%, SL 13%, CB 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 23%, CB 9%, SPL 9%</span><br><span class=\"freq-l\">LHH: FB 59%, SPL 18%, SL 12%, CB 6%</span><br><span class=\"freq-risp\">RISP: R FB 56%, SL 22%, CB 9%, SPL 9% · L FB 60%, SPL 16%, SL 13%, CB 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 23%, CB 9%, SPL 9%</span><br><span class=\"freq-l\">LHH: FB 59%, SPL 18%, SL 12%, CB 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 22%, CB 9%, SPL 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SPL 16%, SL 13%, CB 6%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2883,7 +2883,7 @@
           "freq_l": "FB 54%, CB 14%, SL 13%, CH 12%",
           "freq_risp_r": "FB 36%, SL 31%, CUT 15%, CH 12%",
           "freq_risp_l": "FB 50%, CB 12%, CH 12%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 36%, CB 12%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 54%, CB 14%, SL 13%, CH 12%</span><br><span class=\"freq-risp\">RISP: R FB 36%, SL 31%, CUT 15%, CH 12% · L FB 50%, CB 12%, CH 12%, SL 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 36%, CB 12%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 54%, CB 14%, SL 13%, CH 12%</span><br><span class=\"freq-risp\">RISP RHH: FB 36%, SL 31%, CUT 15%, CH 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CB 12%, CH 12%, SL 9%</span>",
           "notes": "High IZ rates, 90 velo, Avg slot, damage middle of zone and in to RHH, high SL usage to RHH (short, low 80s).",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2906,7 +2906,7 @@
           "freq_l": "FB 48%, SL 38%, CB 9%, CUT 3%",
           "freq_risp_r": "FB 39%, CH 35%, SL 19%, CUT 4%",
           "freq_risp_l": "SL 49%, FB 32%, CB 11%, CH 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 19%, CH 18%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 48%, SL 38%, CB 9%, CUT 3%</span><br><span class=\"freq-risp\">RISP: R FB 39%, CH 35%, SL 19%, CUT 4% · L SL 49%, FB 32%, CB 11%, CH 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 19%, CH 18%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 48%, SL 38%, CB 9%, CUT 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 39%, CH 35%, SL 19%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: SL 49%, FB 32%, CB 11%, CH 8%</span>",
           "notes": "High slot LHP, short stride, CH to RHH and SL to LHH.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2929,7 +2929,7 @@
           "freq_l": "FB 64%, CB 16%, SL 9%, CUT 6%",
           "freq_risp_r": "FB 59%, SL 22%, CB 10%, CUT 8%",
           "freq_risp_l": "FB 59%, SL 15%, CB 15%, IB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 26%, CB 8%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 64%, CB 16%, SL 9%, CUT 6%</span><br><span class=\"freq-risp\">RISP: R FB 59%, SL 22%, CB 10%, CUT 8% · L FB 59%, SL 15%, CB 15%, IB 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 26%, CB 8%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 64%, CB 16%, SL 9%, CUT 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 22%, CB 10%, CUT 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 59%, SL 15%, CB 15%, IB 8%</span>",
           "notes": "High velo, avg 4S shape, some sweep to SL mid 80s uses more to RHH. Leans heavy FB and gets it in zone top rail. Damage middle up. ",
           "needs_data": false,
           "appeared_lbprc": false
@@ -2982,7 +2982,7 @@
           "freq_l": "FB 46%, SL 33%, CB 8%, CH 7%",
           "freq_risp_r": "FB 44%, CH 37%, SL 11%, CUT 4%",
           "freq_risp_l": "SL 39%, FB 37%, CH 10%, CB 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, CH 32%, SL 13%, CUT 6%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 33%, CB 8%, CH 7%</span><br><span class=\"freq-risp\">RISP: R FB 44%, CH 37%, SL 11%, CUT 4% · L SL 39%, FB 37%, CH 10%, CB 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, CH 32%, SL 13%, CUT 6%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 33%, CB 8%, CH 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, CH 37%, SL 11%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: SL 39%, FB 37%, CH 10%, CB 9%</span>",
           "notes": "FB average shape, primary offspeed big sweeper, average CH, flashes SL/CT shape vs LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3005,7 +3005,7 @@
           "freq_l": "SL 48%, FB 42%, CH 5%, SNK 4%",
           "freq_risp_r": "CH 46%, FB 25%, SL 14%, IB 11%",
           "freq_risp_l": "SL 54%, FB 36%, CH 6%, SNK 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: CH 43%, FB 35%, SL 14%, IB 4%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 42%, CH 5%, SNK 4%</span><br><span class=\"freq-risp\">RISP: R CH 46%, FB 25%, SL 14%, IB 11% · L SL 54%, FB 36%, CH 6%, SNK 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: CH 43%, FB 35%, SL 14%, IB 4%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 42%, CH 5%, SNK 4%</span><br><span class=\"freq-risp\">RISP RHH: CH 46%, FB 25%, SL 14%, IB 11%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 36%, CH 6%, SNK 4%</span>",
           "notes": "Heavy low slot sinker, CH mimics SNK movement, SL is cuttery. CH to RHH, SL to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3028,7 +3028,7 @@
           "freq_l": "FB 54%, CH 30%, SL 15%, CB 2%",
           "freq_risp_r": "FB 54%, SL 35%, CB 5%, CH 5%",
           "freq_risp_l": "FB 47%, CH 41%, SL 10%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 44%, CB 6%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 30%, SL 15%, CB 2%</span><br><span class=\"freq-risp\">RISP: R FB 54%, SL 35%, CB 5%, CH 5% · L FB 47%, CH 41%, SL 10%, CUT 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 44%, CB 6%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 30%, SL 15%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 35%, CB 5%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, CH 41%, SL 10%, CUT 2%</span>",
           "notes": "FB does not have ride, SL is gyro shape, CH has good depth and throws only to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3051,7 +3051,7 @@
           "freq_l": "FB 74%, SL 10%, CB 6%, SPL 6%",
           "freq_risp_r": "FB 82%, SL 18%",
           "freq_risp_l": "FB 67%, SL 17%, SPL 17%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, SL 24%, SPL 2%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 74%, SL 10%, CB 6%, SPL 6%</span><br><span class=\"freq-risp\">RISP: R FB 82%, SL 18% · L FB 67%, SL 17%, SPL 17%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, SL 24%, SPL 2%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 74%, SL 10%, CB 6%, SPL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 82%, SL 18%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 17%, SPL 17%</span>",
           "notes": "4S and SL only - 4S no ride. SL is a short slurve. 75% FB",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3097,7 +3097,7 @@
           "freq_l": "FB 51%, CH 29%, SL 20%",
           "freq_risp_r": "FB 44%, SL 43%, CB 10%, CH 3%",
           "freq_risp_l": "FB 62%, SL 17%, CH 16%, CB 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 43%, CH 1%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 29%, SL 20%</span><br><span class=\"freq-risp\">RISP: R FB 44%, SL 43%, CB 10%, CH 3% · L FB 62%, SL 17%, CH 16%, CB 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 43%, CH 1%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 29%, SL 20%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, SL 43%, CB 10%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, SL 17%, CH 16%, CB 5%</span>",
           "notes": ">50% FB, leans on SL to RHH, some CH to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3120,7 +3120,7 @@
           "freq_l": "FB 62%, SL 31%, CH 3%, SPL 2%",
           "freq_risp_r": "FB 52%, SL 46%, CH 1%, SPL 1%",
           "freq_risp_l": "FB 58%, SL 34%, CH 3%, SNK 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 52%, FB 44%, CH 2%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 62%, SL 31%, CH 3%, SPL 2%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SL 46%, CH 1%, SPL 1% · L FB 58%, SL 34%, CH 3%, SNK 2%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 52%, FB 44%, CH 2%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 62%, SL 31%, CH 3%, SPL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 46%, CH 1%, SPL 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 58%, SL 34%, CH 3%, SNK 2%</span>",
           "notes": "Avg. ride on 4S, high release. SL has some sweep, 50/50 FB SL to RHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3166,7 +3166,7 @@
           "freq_l": "FB 61%, CB 19%, CH 11%, SL 8%",
           "freq_risp_r": "FB 62%, CH 29%, SL 6%, CB 3%",
           "freq_risp_l": "FB 54%, CH 17%, CB 17%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, CH 24%, CB 10%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 61%, CB 19%, CH 11%, SL 8%</span><br><span class=\"freq-risp\">RISP: R FB 62%, CH 29%, SL 6%, CB 3% · L FB 54%, CH 17%, CB 17%, SL 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, CH 24%, CB 10%, SL 6%</span><br><span class=\"freq-l\">LHH: FB 61%, CB 19%, CH 11%, SL 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, CH 29%, SL 6%, CB 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 17%, CB 17%, SL 9%</span>",
           "notes": "High release, leans on FB, CH to RHH, spin to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3189,7 +3189,7 @@
           "freq_l": "SNK 36%, CB 25%, FB 14%, CUT 13%",
           "freq_risp_r": "SNK 48%, CB 28%, CUT 14%, FB 7%",
           "freq_risp_l": "SNK 39%, CB 27%, CUT 17%, SL 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 43%, CB 27%, CUT 13%, FB 12%</span><br><span class=\"freq-l\">LHH: SNK 36%, CB 25%, FB 14%, CUT 13%</span><br><span class=\"freq-risp\">RISP: R SNK 48%, CB 28%, CUT 14%, FB 7% · L SNK 39%, CB 27%, CUT 17%, SL 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 43%, CB 27%, CUT 13%, FB 12%</span><br><span class=\"freq-l\">LHH: SNK 36%, CB 25%, FB 14%, CUT 13%</span><br><span class=\"freq-risp\">RISP RHH: SNK 48%, CB 28%, CUT 14%, FB 7%</span><br><span class=\"freq-risp\">RISP LHH: SNK 39%, CB 27%, CUT 17%, SL 6%</span>",
           "notes": "Hitch in delivery, SL for chase to RHH, SNK primary",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3212,7 +3212,7 @@
           "freq_l": "FB 57%, SPL 26%, CH 10%, SL 6%",
           "freq_risp_r": "FB 49%, SL 27%, SPL 20%, CH 4%",
           "freq_risp_l": "FB 46%, CH 23%, SPL 23%, SL 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, SPL 14%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 57%, SPL 26%, CH 10%, SL 6%</span><br><span class=\"freq-risp\">RISP: R FB 49%, SL 27%, SPL 20%, CH 4% · L FB 46%, CH 23%, SPL 23%, SL 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, SPL 14%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 57%, SPL 26%, CH 10%, SL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 27%, SPL 20%, CH 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, CH 23%, SPL 23%, SL 8%</span>",
           "notes": "Damage down, average release height, SL to RHH, SP to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3235,7 +3235,7 @@
           "freq_l": "FB 61%, SL 36%, SPL 1%, CUT 1%",
           "freq_risp_r": "FB 64%, SL 20%, SPL 12%, CH 5%",
           "freq_risp_l": "FB 60%, SL 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 23%, SPL 7%, CH 6%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 36%, SPL 1%, CUT 1%</span><br><span class=\"freq-risp\">RISP: R FB 64%, SL 20%, SPL 12%, CH 5% · L FB 60%, SL 40%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 23%, SPL 7%, CH 6%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 36%, SPL 1%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 64%, SL 20%, SPL 12%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 40%</span>",
           "notes": "Ride on FB, low spin on splitter, wobbles - throws to RHH. high release. Short slider to LHH",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3258,7 +3258,7 @@
           "freq_l": "FB 57%, SL 25%, CUT 16%, CH 3%",
           "freq_risp_r": "FB 43%, CH 42%, CUT 13%, SL 3%",
           "freq_risp_l": "FB 43%, CUT 31%, SL 23%, CH 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, CH 42%, CUT 4%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 57%, SL 25%, CUT 16%, CH 3%</span><br><span class=\"freq-risp\">RISP: R FB 43%, CH 42%, CUT 13%, SL 3% · L FB 43%, CUT 31%, SL 23%, CH 3%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, CH 42%, CUT 4%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 57%, SL 25%, CUT 16%, CH 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 43%, CH 42%, CUT 13%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 43%, CUT 31%, SL 23%, CH 3%</span>",
           "notes": "High FB usage, damage middle and in to RHH. Low velocity.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3281,7 +3281,7 @@
           "freq_l": "FB 70%, SL 15%, SNK 9%, CH 2%",
           "freq_risp_r": "FB 57%, SL 28%, SNK 15%",
           "freq_risp_l": "FB 55%, SNK 24%, SL 12%, CH 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 59%, SL 26%, SNK 12%, UN 4%</span><br><span class=\"freq-l\">LHH: FB 70%, SL 15%, SNK 9%, CH 2%</span><br><span class=\"freq-risp\">RISP: R FB 57%, SL 28%, SNK 15% · L FB 55%, SNK 24%, SL 12%, CH 8%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 59%, SL 26%, SNK 12%, UN 4%</span><br><span class=\"freq-l\">LHH: FB 70%, SL 15%, SNK 9%, CH 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 57%, SL 28%, SNK 15%</span><br><span class=\"freq-risp\">RISP LHH: FB 55%, SNK 24%, SL 12%, CH 8%</span>",
           "notes": "Some ride and run, high velocity. short slider to RHH. Some SNK with some run no sink. CH has some depth.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3350,7 +3350,7 @@
           "freq_l": "FB 40%, CH 25%, CUT 16%, CB 13%",
           "freq_risp_r": "FB 46%, CUT 19%, SL 14%, SW 12%",
           "freq_risp_l": "FB 34%, CH 28%, CUT 21%, CB 14%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CUT 21%, CH 14%, SL 14%</span><br><span class=\"freq-l\">LHH: FB 40%, CH 25%, CUT 16%, CB 13%</span><br><span class=\"freq-risp\">RISP: R FB 46%, CUT 19%, SL 14%, SW 12% · L FB 34%, CH 28%, CUT 21%, CB 14%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CUT 21%, CH 14%, SL 14%</span><br><span class=\"freq-l\">LHH: FB 40%, CH 25%, CUT 16%, CB 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, CUT 19%, SL 14%, SW 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 34%, CH 28%, CUT 21%, CB 14%</span>",
           "notes": "Ride on FB, high release. CH has some depth, CT is primary BB. More SL to RHH, CH to LHH",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3373,7 +3373,7 @@
           "freq_l": "FB 58%, SL 31%, CH 10%",
           "freq_risp_r": "FB 56%, CH 34%, SL 9%",
           "freq_risp_l": "FB 67%, CH 11%, SL 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP: R FB 56%, CH 34%, SL 9% · L FB 67%, CH 11%, SL 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, CH 34%, SL 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, CH 11%, SL 11%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3396,7 +3396,7 @@
           "freq_l": "FB 73%, SL 27%",
           "freq_risp_r": "FB 59%, SL 41%",
           "freq_risp_l": "FB 60%, SL 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 27%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP: R FB 59%, SL 41% · L FB 60%, SL 40%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 27%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 41%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 40%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3419,7 +3419,7 @@
           "freq_l": "FB 43%, CH 31%, CB 20%, SL 5%",
           "freq_risp_r": "FB 32%, SL 22%, CH 18%, CB 16%",
           "freq_risp_l": "CH 44%, CB 26%, FB 25%, SL 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 20%, CB 18%, CH 13%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 31%, CB 20%, SL 5%</span><br><span class=\"freq-risp\">RISP: R FB 32%, SL 22%, CH 18%, CB 16% · L CH 44%, CB 26%, FB 25%, SL 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 20%, CB 18%, CH 13%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 31%, CB 20%, SL 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 32%, SL 22%, CH 18%, CB 16%</span><br><span class=\"freq-risp\">RISP LHH: CH 44%, CB 26%, FB 25%, SL 4%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3442,7 +3442,7 @@
           "freq_l": "FB 50%, SL 38%, CH 12%",
           "freq_risp_r": "FB 51%, SL 37%, CH 4%, CUT 4%",
           "freq_risp_l": "FB 44%, SL 30%, CH 20%, CB 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 69%, FB 31%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 38%, CH 12%</span><br><span class=\"freq-risp\">RISP: R FB 51%, SL 37%, CH 4%, CUT 4% · L FB 44%, SL 30%, CH 20%, CB 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 69%, FB 31%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 38%, CH 12%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 37%, CH 4%, CUT 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 30%, CH 20%, CB 4%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3465,7 +3465,7 @@
           "freq_l": "FB 31%, CUT 20%, CH 19%, CB 18%",
           "freq_risp_r": "FB 38%, CUT 29%, SL 23%, CB 10%",
           "freq_risp_l": "FB 26%, CH 23%, CB 18%, SL 17%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 30%, SL 26%, CUT 26%, CB 14%</span><br><span class=\"freq-l\">LHH: FB 31%, CUT 20%, CH 19%, CB 18%</span><br><span class=\"freq-risp\">RISP: R FB 38%, CUT 29%, SL 23%, CB 10% · L FB 26%, CH 23%, CB 18%, SL 17%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 30%, SL 26%, CUT 26%, CB 14%</span><br><span class=\"freq-l\">LHH: FB 31%, CUT 20%, CH 19%, CB 18%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CUT 29%, SL 23%, CB 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 26%, CH 23%, CB 18%, SL 17%</span>",
           "notes": "Avg. ride, some cut to 4S. Good extension. Sweeper to RHH, CB/CT to LHH. CB has depth and sweep",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3488,7 +3488,7 @@
           "freq_l": "FB 30%, SL 30%, CH 19%, CUT 17%",
           "freq_risp_r": "SL 52%, FB 26%, CUT 15%, CH 5%",
           "freq_risp_l": "CH 30%, SL 29%, FB 23%, CUT 19%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 36%, CUT 17%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 30%, SL 30%, CH 19%, CUT 17%</span><br><span class=\"freq-risp\">RISP: R SL 52%, FB 26%, CUT 15%, CH 5% · L CH 30%, SL 29%, FB 23%, CUT 19%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 36%, CUT 17%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 30%, SL 30%, CH 19%, CUT 17%</span><br><span class=\"freq-risp\">RISP RHH: SL 52%, FB 26%, CUT 15%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: CH 30%, SL 29%, FB 23%, CUT 19%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3511,7 +3511,7 @@
           "freq_l": "FB 60%, SL 33%, CH 4%, CUT 2%",
           "freq_risp_r": "FB 46%, CH 34%, SL 19%, CUT 1%",
           "freq_risp_l": "FB 68%, SL 21%, CH 10%, CUT 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, CH 25%, SL 13%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 33%, CH 4%, CUT 2%</span><br><span class=\"freq-risp\">RISP: R FB 46%, CH 34%, SL 19%, CUT 1% · L FB 68%, SL 21%, CH 10%, CUT 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, CH 25%, SL 13%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 33%, CH 4%, CUT 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, CH 34%, SL 19%, CUT 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 68%, SL 21%, CH 10%, CUT 1%</span>",
           "notes": "Tons of FB, CH to RHH. Damage down in zone",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3534,7 +3534,7 @@
           "freq_l": "FB 66%, SL 27%, CUT 2%, CB 2%",
           "freq_risp_r": "FB 68%, SL 20%, CH 7%, CUT 3%",
           "freq_risp_l": "FB 75%, SL 25%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 65%, SL 23%, CH 6%, CB 2%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 27%, CUT 2%, CB 2%</span><br><span class=\"freq-risp\">RISP: R FB 68%, SL 20%, CH 7%, CUT 3% · L FB 75%, SL 25%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 65%, SL 23%, CH 6%, CB 2%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 27%, CUT 2%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 68%, SL 20%, CH 7%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 75%, SL 25%</span>",
           "notes": "Some ride on FB, short slider, high extension. Damage in to RHH.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3557,7 +3557,7 @@
           "freq_l": "FB 50%, SL 20%, CUT 17%, CB 6%",
           "freq_risp_r": "FB 46%, SL 31%, SW 11%, CUT 10%",
           "freq_risp_l": "FB 44%, CUT 23%, SL 21%, SW 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 47%, SL 30%, CUT 11%, SW 10%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 20%, CUT 17%, CB 6%</span><br><span class=\"freq-risp\">RISP: R FB 46%, SL 31%, SW 11%, CUT 10% · L FB 44%, CUT 23%, SL 21%, SW 7%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 47%, SL 30%, CUT 11%, SW 10%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 20%, CUT 17%, CB 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 31%, SW 11%, CUT 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, CUT 23%, SL 21%, SW 7%</span>",
           "notes": "Avg FB movement, good sweeper with lift and sweep. Cutter to LHH SW to RHH. Wide release",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3580,7 +3580,7 @@
           "freq_l": "FB 57%, CH 19%, CUT 10%, SL 10%",
           "freq_risp_r": "FB 37%, SL 26%, SNK 18%, CH 14%",
           "freq_risp_l": "FB 38%, CH 29%, SNK 19%, SL 10%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 27%, CUT 21%, SNK 6%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 19%, CUT 10%, SL 10%</span><br><span class=\"freq-risp\">RISP: R FB 37%, SL 26%, SNK 18%, CH 14% · L FB 38%, CH 29%, SNK 19%, SL 10%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 27%, CUT 21%, SNK 6%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 19%, CUT 10%, SL 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 37%, SL 26%, SNK 18%, CH 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CH 29%, SNK 19%, SL 10%</span>",
           "notes": "Ride and run, short slider, most pitches move arm side. Damage up and in to LHH, middle to RHH.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3603,7 +3603,7 @@
           "freq_l": "FB 77%, SL 22%, CH 1%, CUT 0%",
           "freq_risp_r": "FB 82%, SL 15%, CH 3%",
           "freq_risp_l": "FB 74%, SL 24%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, SL 15%, CH 7%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 22%, CH 1%, CUT 0%</span><br><span class=\"freq-risp\">RISP: R FB 82%, SL 15%, CH 3% · L FB 74%, SL 24%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, SL 15%, CH 7%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 22%, CH 1%, CUT 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 82%, SL 15%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 74%, SL 24%, CH 1%</span>",
           "notes": "Run on FB, Sweeper to LHH, low/wide release",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3649,7 +3649,7 @@
           "freq_l": "FB 73%, SL 27%",
           "freq_risp_r": "FB 72%, SL 26%, CH 1%",
           "freq_risp_l": "FB 70%, SL 30%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 71%, SL 29%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP: R FB 72%, SL 26%, CH 1% · L FB 70%, SL 30%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 71%, SL 29%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP RHH: FB 72%, SL 26%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 70%, SL 30%</span>",
           "notes": "Good extension, some ride and short slider. High FB usage. See it up.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -3702,7 +3702,7 @@
           "freq_l": "FB 31%, CH 24%, SNK 21%, SL 20%",
           "freq_risp_r": "FB 40%, SL 33%, CH 20%",
           "freq_risp_l": "CH 33%, SNK 33%, SL 33%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 35%, SNK 18%, CH 5%</span><br><span class=\"freq-l\">LHH: FB 31%, CH 24%, SNK 21%, SL 20%</span><br><span class=\"freq-risp\">RISP: R FB 40%, SL 33%, CH 20% · L CH 33%, SNK 33%, SL 33%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 35%, SNK 18%, CH 5%</span><br><span class=\"freq-l\">LHH: FB 31%, CH 24%, SNK 21%, SL 20%</span><br><span class=\"freq-risp\">RISP RHH: FB 40%, SL 33%, CH 20%</span><br><span class=\"freq-risp\">RISP LHH: CH 33%, SNK 33%, SL 33%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3725,7 +3725,7 @@
           "freq_l": "FB 50%, CH 25%, SNK 18%, SL 3%",
           "freq_risp_r": "FB 47%, SL 45%, SNK 5%, CH 3%",
           "freq_risp_l": "FB 54%, SL 21%, CH 19%, SNK 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 25%, SNK 15%, CB 6%</span><br><span class=\"freq-l\">LHH: FB 50%, CH 25%, SNK 18%, SL 3%</span><br><span class=\"freq-risp\">RISP: R FB 47%, SL 45%, SNK 5%, CH 3% · L FB 54%, SL 21%, CH 19%, SNK 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 25%, SNK 15%, CB 6%</span><br><span class=\"freq-l\">LHH: FB 50%, CH 25%, SNK 18%, SL 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 47%, SL 45%, SNK 5%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, SL 21%, CH 19%, SNK 6%</span>",
           "notes": "Lives in zone to LHH, very high FB usage to LHH. to RHH more even between SL and FB, heavy SL usage with 2K.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3748,7 +3748,7 @@
           "freq_l": "FB 52%, CH 31%, SL 17%",
           "freq_risp_r": "FB 54%, SL 42%, CH 4%",
           "freq_risp_l": "FB 62%, CH 21%, SL 16%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 42%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 31%, SL 17%</span><br><span class=\"freq-risp\">RISP: R FB 54%, SL 42%, CH 4% · L FB 62%, CH 21%, SL 16%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 42%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 31%, SL 17%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 42%, CH 4%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, CH 21%, SL 16%</span>",
           "notes": "FB SL to RHH and FB CH to LHH, up to low 90s, avg slot. RHH get extended, damage up and away, LHH damage middle in.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3794,7 +3794,7 @@
           "freq_l": "FB 56%, SL 28%, CB 7%, CH 5%",
           "freq_risp_r": "SL 39%, FB 38%, CB 14%, CH 7%",
           "freq_risp_l": "FB 55%, SL 20%, CH 12%, CB 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 46%, FB 42%, CB 7%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 28%, CB 7%, CH 5%</span><br><span class=\"freq-risp\">RISP: R SL 39%, FB 38%, CB 14%, CH 7% · L FB 55%, SL 20%, CH 12%, CB 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 46%, FB 42%, CB 7%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 28%, CB 7%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: SL 39%, FB 38%, CB 14%, CH 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 55%, SL 20%, CH 12%, CB 6%</span>",
           "notes": "Heavy FB usage, low velocity, damage away to both sides.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3863,7 +3863,7 @@
           "freq_l": "FB 56%, SL 30%, CH 13%, CB 1%",
           "freq_risp_r": "FB 52%, SL 42%, CH 5%",
           "freq_risp_l": "FB 63%, SL 27%, CH 10%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 37%, CH 2%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 30%, CH 13%, CB 1%</span><br><span class=\"freq-risp\">RISP: R FB 52%, SL 42%, CH 5% · L FB 63%, SL 27%, CH 10%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 37%, CH 2%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 56%, SL 30%, CH 13%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 42%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 63%, SL 27%, CH 10%</span>",
           "notes": "All FB hitter ahead. Lower slot RHP. FB SL to both sides, only 12% CH to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3932,7 +3932,7 @@
           "freq_l": "FB 59%, CH 23%, SL 18%",
           "freq_risp_r": "FB 49%, SL 43%, CH 8%",
           "freq_risp_l": "FB 53%, CH 38%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 40%, CH 4%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 59%, CH 23%, SL 18%</span><br><span class=\"freq-risp\">RISP: R FB 49%, SL 43%, CH 8% · L FB 53%, CH 38%, SL 9%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 40%, CH 4%, CB 0%</span><br><span class=\"freq-l\">LHH: FB 59%, CH 23%, SL 18%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 43%, CH 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 38%, SL 9%</span>",
           "notes": "Gets ahead and relies on FB. Damage middle away to both sides.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -3955,7 +3955,7 @@
           "freq_l": "FB 79%, SL 20%, CH 1%",
           "freq_risp_r": "FB 59%, SL 40%, CH 1%",
           "freq_risp_l": "FB 71%, SL 25%, CB 2%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 69%, SL 22%, CH 8%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 79%, SL 20%, CH 1%</span><br><span class=\"freq-risp\">RISP: R FB 59%, SL 40%, CH 1% · L FB 71%, SL 25%, CB 2%, CH 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 69%, SL 22%, CH 8%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 79%, SL 20%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 40%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, SL 25%, CB 2%, CH 1%</span>",
           "notes": "High fb usage, low slot LHP. Cuts the heater, no ride, not much run. Good shape on sweeper, throws at 30% for both sides. Nothing arm side.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4001,7 +4001,7 @@
           "freq_l": "FB 51%, CH 22%, CB 14%, SL 8%",
           "freq_risp_r": "FB 47%, SL 27%, CB 20%, CUT 3%",
           "freq_risp_l": "FB 48%, CB 18%, CH 16%, SL 13%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 38%, SL 29%, CB 28%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 22%, CB 14%, SL 8%</span><br><span class=\"freq-risp\">RISP: R FB 47%, SL 27%, CB 20%, CUT 3% · L FB 48%, CB 18%, CH 16%, SL 13%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 38%, SL 29%, CB 28%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 22%, CB 14%, SL 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 47%, SL 27%, CB 20%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 48%, CB 18%, CH 16%, SL 13%</span>",
           "notes": "FB CH CB to LHH and FB CB SL to RHH. Upper 80s, not going to overpower. Damage middle up to RHH and middle down to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4047,7 +4047,7 @@
           "freq_l": "FB 30%, SL 28%, CH 23%, SNK 17%",
           "freq_risp_r": "SL 42%, SNK 32%, FB 12%, CH 11%",
           "freq_risp_l": "SL 34%, CH 24%, FB 22%, SNK 18%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 36%, SNK 34%, FB 15%, CH 9%</span><br><span class=\"freq-l\">LHH: FB 30%, SL 28%, CH 23%, SNK 17%</span><br><span class=\"freq-risp\">RISP: R SL 42%, SNK 32%, FB 12%, CH 11% · L SL 34%, CH 24%, FB 22%, SNK 18%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 36%, SNK 34%, FB 15%, CH 9%</span><br><span class=\"freq-l\">LHH: FB 30%, SL 28%, CH 23%, SNK 17%</span><br><span class=\"freq-risp\">RISP RHH: SL 42%, SNK 32%, FB 12%, CH 11%</span><br><span class=\"freq-risp\">RISP LHH: SL 34%, CH 24%, FB 22%, SNK 18%</span>",
           "notes": "Low FB usage. Uses SNK more. High SL usage to RHH and will throw both SL and CH to LHH. SL has some sweep in low 80s, SNK is heavy and has run up to 94. 4S shape not much ride, some run. CH has depth, similar shape to SNK and only 4 mph off. Funky release, opens front side early, low slow. Damage in to RHH and in to LHH.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4093,7 +4093,7 @@
           "freq_l": "FB 53%, SL 37%, CB 6%, CH 3%",
           "freq_risp_r": "FB 53%, CH 29%, SL 13%, CB 4%",
           "freq_risp_l": "SL 54%, FB 41%, CB 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CH 28%, SL 12%, CB 7%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 37%, CB 6%, CH 3%</span><br><span class=\"freq-risp\">RISP: R FB 53%, CH 29%, SL 13%, CB 4% · L SL 54%, FB 41%, CB 4%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CH 28%, SL 12%, CB 7%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 37%, CB 6%, CH 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, CH 29%, SL 13%, CB 4%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 41%, CB 4%</span>",
           "notes": "Low slot LHP, high FB usage. Upper 80s, gets whiff on SL and CH. SL to LHH and CH to RHH. HIGH in zone rates in hitter ahead counts and almost always a heater.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4116,7 +4116,7 @@
           "freq_l": "FB 53%, SL 34%, CB 6%, SNK 4%",
           "freq_risp_r": "FB 42%, CH 39%, SL 10%, CB 7%",
           "freq_risp_l": "FB 41%, SL 36%, CB 13%, CH 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, CH 30%, SL 11%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 34%, CB 6%, SNK 4%</span><br><span class=\"freq-risp\">RISP: R FB 42%, CH 39%, SL 10%, CB 7% · L FB 41%, SL 36%, CB 13%, CH 7%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, CH 30%, SL 11%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 34%, CB 6%, SNK 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 42%, CH 39%, SL 10%, CB 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 41%, SL 36%, CB 13%, CH 7%</span>",
           "notes": "Wide release LHP. High FB usage, some ride some run. High CH usage to RHH, CB to LHH. Some ride some run, slurve shape to CH, and CH not much depth with run, in upper 70s.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4162,7 +4162,7 @@
           "freq_l": "FB 62%, CB 26%, SL 8%, CH 4%",
           "freq_risp_r": "FB 78%, CB 17%, CH 3%, SL 3%",
           "freq_risp_l": "FB 65%, CB 19%, SL 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CB 16%, CH 8%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 62%, CB 26%, SL 8%, CH 4%</span><br><span class=\"freq-risp\">RISP: R FB 78%, CB 17%, CH 3%, SL 3% · L FB 65%, CB 19%, SL 15%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CB 16%, CH 8%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 62%, CB 26%, SL 8%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 78%, CB 17%, CH 3%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 65%, CB 19%, SL 15%</span>",
           "notes": "High FB usage, mixes some CB in. Not much rice, no run. Some sweep to CB and CH has some depth. 75%+ FB.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4185,7 +4185,7 @@
           "freq_l": "FB 64%, CH 15%, SL 12%, SPL 8%",
           "freq_risp_r": "FB 61%, SL 32%, SPL 4%, CH 2%",
           "freq_risp_l": "FB 70%, CH 16%, SPL 8%, SL 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 39%, SPL 6%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 64%, CH 15%, SL 12%, SPL 8%</span><br><span class=\"freq-risp\">RISP: R FB 61%, SL 32%, SPL 4%, CH 2% · L FB 70%, CH 16%, SPL 8%, SL 6%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 39%, SPL 6%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 64%, CH 15%, SL 12%, SPL 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 61%, SL 32%, SPL 4%, CH 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 70%, CH 16%, SPL 8%, SL 6%</span>",
           "notes": "High FB usage to LHH, mixes 30% SL to RHH. 50/50 SL FB in 1K counts, otherwise 30%. Ride and not much run. SL has gyro shape in mid 80s.",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4231,7 +4231,7 @@
           "freq_l": "FB 73%, SL 25%, CUT 1%, CH 0%",
           "freq_risp_r": "FB 58%, SL 30%, CUT 10%, CH 1%",
           "freq_risp_l": "FB 72%, SL 20%, CUT 6%, SNK 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 68%, SL 30%, CH 1%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 25%, CUT 1%, CH 0%</span><br><span class=\"freq-risp\">RISP: R FB 58%, SL 30%, CUT 10%, CH 1% · L FB 72%, SL 20%, CUT 6%, SNK 1%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 68%, SL 30%, CH 1%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 25%, CUT 1%, CH 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 58%, SL 30%, CUT 10%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 72%, SL 20%, CUT 6%, SNK 1%</span>",
           "notes": "FB SL only but 75% FB. High velocity, has ride but can get hit if in zone even on top rail. SL is short like a cutter/gyro. Generally not in zone at all.",
           "needs_data": false,
           "appeared_lbprc": false
@@ -4254,7 +4254,7 @@
           "freq_l": "FB 46%, SL 31%, CH 9%",
           "freq_risp_r": "FB 69%, SL 25%",
           "freq_risp_l": "FB 37%, SL 33%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 64%, SL 32%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 31%, CH 9%</span><br><span class=\"freq-risp\">RISP: R FB 69%, SL 25% · L FB 37%, SL 33%, CH 11%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 64%, SL 32%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 31%, CH 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 69%, SL 25%</span><br><span class=\"freq-risp\">RISP LHH: FB 37%, SL 33%, CH 11%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
@@ -4277,7 +4277,7 @@
           "freq_l": "FB 61%, CB 18%, SL 14%, CUT 5%",
           "freq_risp_r": "FB 50%, SL 28%, CUT 12%, CB 8%",
           "freq_risp_l": "FB 62%, CB 17%, SL 15%, CUT 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 26%, CUT 9%, CB 9%</span><br><span class=\"freq-l\">LHH: FB 61%, CB 18%, SL 14%, CUT 5%</span><br><span class=\"freq-risp\">RISP: R FB 50%, SL 28%, CUT 12%, CB 8% · L FB 62%, CB 17%, SL 15%, CUT 5%</span>",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 26%, CUT 9%, CB 9%</span><br><span class=\"freq-l\">LHH: FB 61%, CB 18%, SL 14%, CUT 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, SL 28%, CUT 12%, CB 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, CB 17%, SL 15%, CUT 5%</span>",
           "notes": "High slot RHP, Heavy fb usage. CB to LHH and SL to RHH. Cut ride to the FB and some life and sweep on SL. CB is slurve. SL is best pitch (up to 89). Damage away to RHH, middle to LHH.",
           "needs_data": false,
           "appeared_lbprc": false
