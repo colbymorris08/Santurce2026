@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san354">
+<link rel="stylesheet" href="shared.css?v=san355">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -564,14 +564,14 @@
 </main>
 <script src="i18n.js?v=san336"></script>
 <script src="cards.js?v=san336"></script>
-<script src="positioning.js?v=san354"></script>
+<script src="positioning.js?v=san355"></script>
 <script src="advance-pdf-split.js?v=san336"></script>
 <script src="persist.js?v=san336"></script>
 <script src="game-packet.js?v=san336"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san354';
+const ASSET_V = 'san355';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -7413,7 +7413,7 @@ function exportPitcherOnePagePdf(){
   const root = document.getElementById('onepage-view');
   const packRoot = root?.querySelector('.onepage-print');
   if(!packRoot){ alert('No pitcher one-page sheet to export.'); return; }
-  const team = 'CAR';
+  const team = (document.getElementById('onepage-team')?.value || 'SAN').toUpperCase();
   const label = CACHE.pitcherOnePage?.teams?.[team]?.team_name || team;
   // Freeze textarea notes + jersey inputs into static cells for print
   const clone = packRoot.cloneNode(true);
@@ -7437,14 +7437,21 @@ function exportPitcherOnePagePdf(){
   const theadHtml = table?.querySelector('thead')?.outerHTML || '';
   let rowEls = Array.from(table?.querySelectorAll('tbody tr') || []);
   // Print/PDF: official Active-this-week roster only (not card-only / released arms).
+  // Must use the *selected* team — hardcoding CAR emptied every other club's PDF.
   const official = officialActivePitcherIndex(team);
-  rowEls = rowEls.filter(tr => {
-    const id = Number(tr.getAttribute('data-op-id'));
-    if(Number.isFinite(id) && official.byId.has(id)) return true;
-    const key = tr.getAttribute('data-op-key') || '';
-    return !!(key && official.byName && official.byName.has(key));
-  });
+  if(official.ids.length){
+    rowEls = rowEls.filter(tr => {
+      const id = Number(tr.getAttribute('data-op-id'));
+      if(Number.isFinite(id) && official.byId.has(id)) return true;
+      const key = tr.getAttribute('data-op-key') || '';
+      return !!(key && official.byName && official.byName.has(key));
+    });
+  }
   const n = rowEls.length;
+  if(!n){
+    alert(`No official active-roster pitchers to print for ${label}.`);
+    return;
+  }
   // Density + hard page split so large rosters never lose rows to overflow:hidden
   let density = '';
   let perPage = 20;
