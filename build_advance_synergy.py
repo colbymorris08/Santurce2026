@@ -411,7 +411,8 @@ async def _login_chrome(headed: bool = False) -> str:
     )
     async with async_playwright() as p:
         browser = await p.chromium.launch(channel="chrome", headless=False)
-        page = await browser.new_page()
+        context = await browser.new_context()
+        page = await context.new_page()
         await page.goto("https://baseball-web.synergysports.com/", wait_until="domcontentloaded", timeout=60000)
         if auto_fill:
             await page.locator('input[type="password"]').first.wait_for(timeout=25000)
@@ -423,18 +424,35 @@ async def _login_chrome(headed: bool = False) -> str:
             print("Waiting up to 4 minutes for Santurce OIDC token in the Chrome window…", flush=True)
             loops, pause_ms = 120, 2000
         user = None
+
+        def _alive_page():
+            pages = [pg for pg in context.pages if not pg.is_closed()]
+            return pages[-1] if pages else None
+
         for _ in range(loops):
-            await page.wait_for_timeout(pause_ms)
-            user = await page.evaluate(
-                """() => {
-                  const k = Object.keys(localStorage).find(x => x.startsWith('oidc.user:'));
-                  if (!k) return null;
-                  return JSON.parse(localStorage.getItem(k));
-                }"""
-            )
+            await asyncio.sleep(pause_ms / 1000)
+            page = _alive_page()
+            if page is None:
+                if not browser.is_connected():
+                    break
+                continue
+            try:
+                await page.wait_for_load_state("domcontentloaded", timeout=5000)
+                user = await page.evaluate(
+                    """() => {
+                      const k = Object.keys(localStorage).find(x => x.startsWith('oidc.user:'));
+                      if (!k) return null;
+                      return JSON.parse(localStorage.getItem(k));
+                    }"""
+                )
+            except Exception:
+                # Navigations during OIDC redirects destroy the execution context /
+                # briefly close the page; keep polling until token or timeout.
+                user = None
             if user and user.get("access_token"):
                 break
-        await browser.close()
+        if browser.is_connected():
+            await browser.close()
     if not user or not user.get("access_token"):
         raise RuntimeError(
             "Synergy OIDC login failed. Headed Chrome did not yield a token. "
