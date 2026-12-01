@@ -362,6 +362,16 @@
 
   function applyGameDayState(doc, { quiet, replace } = {}) {
     if (!doc || typeof doc !== 'object') return false;
+    // Strategy card opponent must match the published matchup label ("SAN vs CAG").
+    // A stale strategy.opponent (e.g. CAR from yesterday) otherwise drops today's side.
+    try {
+      const m = String(doc.label || '').match(/\bSAN\s+vs\s+([A-Z]{3})\b/i);
+      const labelOpp = m ? m[1].toUpperCase() : '';
+      if (labelOpp && labelOpp !== 'SAN' && doc.strategy && typeof doc.strategy === 'object'
+          && String(doc.strategy.opponent || '').toUpperCase() !== labelOpp) {
+        doc = Object.assign({}, doc, { strategy: Object.assign({}, doc.strategy, { opponent: labelOpp, santurceHome: true }) });
+      }
+    } catch (e) {}
     LIVE_STATE = doc;
     if (replace) {
       if (doc.strategy && typeof doc.strategy === 'object') lsSet(STRATEGY_KEY, doc.strategy);
