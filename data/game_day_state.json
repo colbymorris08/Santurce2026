@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T10:15:00Z",
+  "updated": "2026-12-01T18:52:43Z",
   "label": "2026-11-29 SAN vs CAR",
   "date_key": "2026-11-29",
   "published_from": "Cangrejeros de Santurce 2026-11-29 Daily Schedule + Gigantes de Carolina lineup card",
-  "note": "Official Nov. 29 SAN lineup and SP Dereck Rodriguez from the daily schedule; CAR lineup and SP Kaito Uchino from the Gigantes lineup card. The Santurce schedule lists no bullpen availability section, so no Santurce arms were assigned as today’s listed pen. Bullpen appearance history remains date-sorted with Nov. 28 latest. No scouting stats invented.",
+  "note": "Official Nov. 29 SAN lineup and SP Dereck Rodriguez from the daily schedule; CAR lineup and SP Kaito Uchino from the Gigantes lineup card. The Santurce schedule lists no bullpen availability section, so no Santurce arms were assigned as today’s listed pen. Bullpen appearance history remains date-sorted with Nov. 28 latest. No scouting stats invented. Roster Nov30 weekly sync applied to strategy cards (inactive ids dropped from pen/bench). | Trade MAY⇄SAN natives Cruz/Salgado ↔ Arocho/Morales",
   "strategy": {
     "teams": {
       "SAN": {
@@ -21,10 +21,6 @@
           {
             "id": 677690,
             "pos": "5"
-          },
-          {
-            "id": 640459,
-            "pos": "2"
           },
           {
             "id": 592656,
@@ -45,7 +41,8 @@
           {
             "id": 641561,
             "pos": "8"
-          }
+          },
+          640459
         ],
         "bench": []
       },
@@ -96,13 +93,10 @@
             "pos": "6"
           },
           {
-            "id": 543611,
-            "pos": "7"
-          },
-          {
             "id": 664966,
             "pos": "3"
-          }
+          },
+          543611
         ],
         "bench": [
           {
@@ -141,8 +135,6 @@
           -579003596,
           458960,
           543803,
-          621343,
-          656389,
           676219,
           -670692245,
           -426239217,
@@ -150,7 +142,6 @@
           572077,
           671045,
           692808,
-          690616,
           681344
         ],
         "lineup": [
@@ -169,10 +160,6 @@
           {
             "id": 624577,
             "pos": "DH"
-          },
-          {
-            "id": 690702,
-            "pos": "7"
           },
           {
             "id": 695538,
@@ -222,18 +209,16 @@
         "sp": 623485,
         "pen": [
           624401,
-          694547,
           446651,
-          682118,
           684320,
           687956,
-          826141,
           681938,
           837223,
           670908,
           814477,
           672795,
-          605347
+          605347,
+          682118
         ],
         "lineup": [
           {
@@ -243,10 +228,6 @@
           {
             "id": 683090,
             "pos": "8"
-          },
-          {
-            "id": 656896,
-            "pos": "5"
           },
           {
             "id": 656371,
@@ -261,17 +242,10 @@
             "pos": "DH"
           },
           {
-            "id": 691449,
-            "pos": "7"
-          },
-          {
-            "id": 700845,
-            "pos": "2"
-          },
-          {
             "id": -1082299000,
             "pos": "4"
-          }
+          },
+          656896
         ],
         "bench": [
           {
@@ -308,13 +282,10 @@
         "sp": -522170762,
         "pen": [
           -574529855,
-          682118,
-          676047,
           -3872462934,
           681813,
           676769,
           689214,
-          641729,
           806309,
           805678,
           693543,
@@ -336,14 +307,6 @@
             "pos": "3"
           },
           {
-            "id": 641521,
-            "pos": "6"
-          },
-          {
-            "id": 805834,
-            "pos": "7"
-          },
-          {
             "id": 694754,
             "pos": "5"
           },
@@ -358,7 +321,9 @@
           {
             "id": 682196,
             "pos": "2"
-          }
+          },
+          641521,
+          805834
         ],
         "bench": []
       },
@@ -384,10 +349,6 @@
           {
             "id": 689456,
             "pos": "7"
-          },
-          {
-            "id": 702544,
-            "pos": "DH"
           },
           {
             "id": 681868,
@@ -417,14 +378,6 @@
         "bench": [
           {
             "id": 676560,
-            "pos": "2"
-          },
-          {
-            "id": -173185958,
-            "pos": "2"
-          },
-          {
-            "id": 806176,
             "pos": "2"
           },
           {
@@ -1656,19 +1609,36 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-11-23",
-    "released": [
-      "Emmanuel Chapman",
-      "Jackson Ross"
+    "date": "2026-11-30",
+    "teams": [
+      "CAR",
+      "MAY",
+      "PON",
+      "SAN",
+      "SJU"
     ],
-    "added": [
-      "Diosbel Arias"
-    ],
-    "pending_active": [
-      {
-        "name": "Brian Moran",
-        "date": "2026-11-24"
+    "source": "official weekly roster docs Nov 30 2026",
+    "adds_drops": {
+      "CAR": {
+        "adds": 1,
+        "drops": 27
+      },
+      "MAY": {
+        "adds": 5,
+        "drops": 8
+      },
+      "PON": {
+        "adds": 3,
+        "drops": 3
+      },
+      "SAN": {
+        "adds": 3,
+        "drops": 3
+      },
+      "SJU": {
+        "adds": 6,
+        "drops": 6
       }
-    ]
+    }
   }
 }
