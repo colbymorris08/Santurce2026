@@ -452,6 +452,11 @@ tbody tr:hover { background: rgba(110, 168, 255, 0.08); }
   background: #fff !important;
 }
 .usage-matrix .usage-rowlab { text-align: left; font-weight: 800; white-space: nowrap; }
+.usage-matrix .usage-rowlab-risp {
+  background: #2f9e44 !important;
+  color: #fff !important;
+  font-weight: 800;
+}
 .usage-pitch { text-align: left !important; font-weight: 700; white-space: nowrap; }
 .velo-band { white-space: nowrap; font-weight: 700; }
 .usage-section td {
@@ -459,6 +464,7 @@ tbody tr:hover { background: rgba(110, 168, 255, 0.08); }
   border-top: 2px solid #111; padding: 7px 4px;
 }
 .usage-hi { background: #3d9b4a !important; color: #fff !important; font-weight: 800; }
+.usage-mid { background: #f0e6a8 !important; color: #222 !important; font-weight: 700; }
 .usage-lo { background: #e15b5b !important; color: #fff !important; font-weight: 800; }
 .usage-zone-note { margin-top: 6px; }
 .hitter-pitch-half .section-label {
@@ -1952,6 +1958,7 @@ input.tth-input:focus {
 .onepage-grid .op-freq { width: 20%; font-size: 11px; line-height: 1.25; }
 .onepage-grid .op-freq .freq-r { color: #111; display: block; }
 .onepage-grid .op-freq .freq-l { color: #b00020; display: block; }
+.onepage-grid .op-freq .freq-risp { color: #2f9e44; display: block; font-weight: 600; }
 .onepage-grid .op-notes { width: 36%; }
 .onepage-grid .op-notes textarea {
   width: 100%; min-height: 2.6em; border: 1px solid #ccc; border-radius: 2px;

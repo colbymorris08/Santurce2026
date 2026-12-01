@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san336">
+<link rel="stylesheet" href="shared.css?v=san352">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -352,7 +352,7 @@
 
   <div id="panel-pitcher-one-page" class="panel">
     <div class="section-label" data-i18n="pitcherOnePageLabel">Pitcher One Page Sheet</div>
-    <div class="note" data-i18n-html="pitcherOnePageNote">Carolina official active pitchers only — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top. Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
+    <div class="note" data-i18n-html="pitcherOnePageNote">Official active pitchers — jersey, velo bands (FB/CB/SL/CH/CT/SPL), RHH/LHH pitch frequency from Synergy plus a green <strong>RISP</strong> usage line, and scout notes. Pitchers with <strong>2026-27 LBPRC appearances</strong> sort to the top. Notes auto-save in this browser and <strong>auto-publish to</strong> <code>data/pitcher_one_page_notes.json</code> when a GitHub PAT is set (same PAT as OF / TTH).</div>
     <div class="filters">
       <div class="filter-field"><label data-i18n="lbprcTeam">LBPRC Team</label>
         <select id="onepage-team" onchange="renderPitcherOnePage()">
@@ -559,14 +559,14 @@
 </main>
 <script src="i18n.js?v=san336"></script>
 <script src="cards.js?v=san336"></script>
-<script src="positioning.js?v=san336"></script>
+<script src="positioning.js?v=san352"></script>
 <script src="advance-pdf-split.js?v=san336"></script>
 <script src="persist.js?v=san336"></script>
 <script src="game-packet.js?v=san336"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san336';
+const ASSET_V = 'san352';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -2578,7 +2578,7 @@ function usageTone(pct){
   if(pct==null || !isFinite(Number(pct))) return '';
   if(Number(pct) >= 45) return 'usage-hi';
   if(Number(pct) <= 15) return 'usage-lo';
-  return '';
+  return 'usage-mid';
 }
 function usagePitchLabel(code, menu){
   const row = menu.find(a=>normalizePitchCode(a.code)===code);
@@ -2666,7 +2666,8 @@ function pitcherHandUsageTable(p, handKey, title){
       return usagePctCell(vals.reduce((s,v)=>s+v, 0));
     }).join('');
     const iz = izSide[key];
-    return `<tr><th class="usage-rowlab">${label}</th>${usagePctCell(iz)}${cells}</tr>`;
+    const rowLabClass = key === 'risp' ? 'usage-rowlab usage-rowlab-risp' : 'usage-rowlab';
+    return `<tr><th class="${rowLabClass}">${label}</th>${usagePctCell(iz)}${cells}</tr>`;
   }).join('');
   return `<table class="usage-matrix">
     <thead><tr>${head}</tr></thead>
@@ -3998,7 +3999,7 @@ function portraitExportCss(kind){
       .advance-sheet-pitcher .usage-matrix th,.advance-sheet-pitcher .usage-matrix td{padding:0 2px;line-height:1.05}
       .advance-sheet-pitcher .usage-pitch{text-align:left;white-space:nowrap}
       .advance-sheet-pitcher .usage-section td{font-size:8px;font-weight:800;letter-spacing:.06em;text-align:center;padding:0;border-top:1.5px solid #111}
-      .advance-sheet-pitcher .usage-hi,.advance-sheet-pitcher .usage-lo{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .advance-sheet-pitcher .usage-hi,.advance-sheet-pitcher .usage-mid,.advance-sheet-pitcher .usage-lo,.advance-sheet-pitcher .usage-rowlab-risp{-webkit-print-color-adjust:exact;print-color-adjust:exact}
       .advance-sheet-pitcher .usage-zone-note{display:none}
       .advance-sheet-pitcher .advance-arsenal-table{font-size:9px}
       .advance-sheet-pitcher .advance-arsenal-table th,.advance-sheet-pitcher .advance-arsenal-table td{padding:1px 3px}
@@ -4143,7 +4144,7 @@ function landscapePitcherPrintCss(){
       .advance-sheet-pitcher .usage-matrix{font-size:7px}
       .advance-sheet-pitcher .usage-matrix th,.advance-sheet-pitcher .usage-matrix td{padding:0 2px}
       .advance-sheet-pitcher .usage-section td{font-size:9px;letter-spacing:.08em;padding:2px 0;border-top:1.5px solid #111}
-      .advance-sheet-pitcher .usage-hi,.advance-sheet-pitcher .usage-lo{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .advance-sheet-pitcher .usage-hi,.advance-sheet-pitcher .usage-mid,.advance-sheet-pitcher .usage-lo,.advance-sheet-pitcher .usage-rowlab-risp{-webkit-print-color-adjust:exact;print-color-adjust:exact}
       .advance-sheet-pitcher .usage-zone-note{display:none}
       .advance-sheet-pitcher .advance-count-usage-grid{display:flex;flex-direction:column;gap:2px;min-height:0}
       .advance-sheet-pitcher .advance-count-usage-block-compact .advance-count-usage-title{font-size:7px;font-weight:700;color:#0a1633;margin:0 0 1px;letter-spacing:.04em;text-transform:uppercase}
@@ -7150,6 +7151,7 @@ function sheetPrintCss(kind){
     .onepage-grid .op-freq{width:19%;font-size:8.5px;line-height:1.15}
     .onepage-grid .op-freq .freq-r{color:#000;display:block}
     .onepage-grid .op-freq .freq-l{color:#b00020;display:block}
+    .onepage-grid .op-freq .freq-risp{color:#2f9e44;display:block;font-weight:600;-webkit-print-color-adjust:exact;print-color-adjust:exact}
     .onepage-grid .op-notes{width:34%;font-size:8.5px;line-height:1.15;white-space:pre-wrap;overflow:hidden}
     .onepage-grid tr.op-alt td{background:#f2f2f2!important}
     .onepage-grid textarea{display:none!important}
