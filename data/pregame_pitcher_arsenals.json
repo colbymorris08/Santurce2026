@@ -1959,39 +1959,29 @@
       "count_mix": {
         "overall": [
           {
+            "type": "SL",
+            "pitches": 32,
+            "usage": 34.8
+          },
+          {
             "type": "FC",
-            "pitches": 208,
-            "usage": 35.4
+            "pitches": 24,
+            "usage": 26.1
           },
           {
             "type": "FF",
-            "pitches": 161,
-            "usage": 27.4
+            "pitches": 17,
+            "usage": 18.5
+          },
+          {
+            "type": "SI",
+            "pitches": 12,
+            "usage": 13.0
           },
           {
             "type": "CU",
-            "pitches": 153,
-            "usage": 26.0
-          },
-          {
-            "type": "SL",
-            "pitches": 24,
-            "usage": 4.1
-          },
-          {
-            "type": "ST",
-            "pitches": 24,
-            "usage": 4.1
-          },
-          {
-            "type": "CH",
-            "pitches": 17,
-            "usage": 2.9
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 0.2
+            "pitches": 7,
+            "usage": 7.6
           }
         ],
         "0-0": [
@@ -2673,7 +2663,77 @@
           "fip": null
         }
       },
-      "arm_slot_image": "assets/advance/enlow_blayne_delivery.jpg"
+      "arm_slot_image": "assets/advance/enlow_blayne_delivery.jpg",
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 92,
+        "ip_lbprc_2026_27": "12.1",
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 32,
+            "usage": 34.8
+          },
+          {
+            "type": "FC",
+            "pitches": 24,
+            "usage": 26.1
+          },
+          {
+            "type": "FF",
+            "pitches": 17,
+            "usage": 18.5
+          },
+          {
+            "type": "SI",
+            "pitches": 12,
+            "usage": 13.0
+          },
+          {
+            "type": "CU",
+            "pitches": 7,
+            "usage": 7.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FC",
+            "pitches": 208,
+            "usage": 35.4
+          },
+          {
+            "type": "FF",
+            "pitches": 161,
+            "usage": 27.4
+          },
+          {
+            "type": "CU",
+            "pitches": 153,
+            "usage": 26.0
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 4.1
+          },
+          {
+            "type": "ST",
+            "pitches": 24,
+            "usage": 4.1
+          },
+          {
+            "type": "CH",
+            "pitches": 17,
+            "usage": 2.9
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
+      }
     },
     {
       "name": "Carlos Torres",
@@ -7868,28 +7928,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 401,
-            "usage": 44.8
+            "pitches": 106,
+            "usage": 45.3
           },
           {
             "type": "SL",
-            "pitches": 183,
-            "usage": 20.4
+            "pitches": 58,
+            "usage": 24.8
           },
           {
             "type": "CH",
-            "pitches": 147,
-            "usage": 16.4
+            "pitches": 45,
+            "usage": 19.2
+          },
+          {
+            "type": "CU",
+            "pitches": 17,
+            "usage": 7.3
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 2.6
           },
           {
             "type": "FC",
-            "pitches": 140,
-            "usage": 15.6
-          },
-          {
-            "type": "SV",
-            "pitches": 25,
-            "usage": 2.8
+            "pitches": 2,
+            "usage": 0.9
           }
         ],
         "0-0": [
@@ -8556,6 +8621,71 @@
         "sport_id": 11,
         "assignments": 2,
         "source": "MLB Stats API 2025 regular-season pitching team split"
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 234,
+        "ip_lbprc_2026_27": "23.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 106,
+            "usage": 45.3
+          },
+          {
+            "type": "SL",
+            "pitches": 58,
+            "usage": 24.8
+          },
+          {
+            "type": "CH",
+            "pitches": 45,
+            "usage": 19.2
+          },
+          {
+            "type": "CU",
+            "pitches": 17,
+            "usage": 7.3
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 2.6
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 0.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 401,
+            "usage": 44.8
+          },
+          {
+            "type": "SL",
+            "pitches": 183,
+            "usage": 20.4
+          },
+          {
+            "type": "CH",
+            "pitches": 147,
+            "usage": 16.4
+          },
+          {
+            "type": "FC",
+            "pitches": 140,
+            "usage": 15.6
+          },
+          {
+            "type": "SV",
+            "pitches": 25,
+            "usage": 2.8
+          }
+        ]
       }
     },
     {
@@ -13569,28 +13699,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 291,
-            "usage": 50.6
+            "pitches": 54,
+            "usage": 63.5
           },
           {
             "type": "SL",
-            "pitches": 187,
-            "usage": 32.5
-          },
-          {
-            "type": "FS",
-            "pitches": 52,
-            "usage": 9.0
+            "pitches": 18,
+            "usage": 21.2
           },
           {
             "type": "CU",
-            "pitches": 40,
-            "usage": 7.0
+            "pitches": 7,
+            "usage": 8.2
           },
           {
-            "type": "CH",
-            "pitches": 5,
-            "usage": 0.9
+            "type": "FS",
+            "pitches": 6,
+            "usage": 7.1
           }
         ],
         "0-0": [
@@ -14127,7 +14252,62 @@
           "fip": null
         }
       },
-      "arm_slot_image": "assets/advance/burns_tanner_delivery.jpg"
+      "arm_slot_image": "assets/advance/burns_tanner_delivery.jpg",
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 85,
+        "ip_lbprc_2026_27": "16.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 54,
+            "usage": 63.5
+          },
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 21.2
+          },
+          {
+            "type": "CU",
+            "pitches": 7,
+            "usage": 8.2
+          },
+          {
+            "type": "FS",
+            "pitches": 6,
+            "usage": 7.1
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 291,
+            "usage": 50.6
+          },
+          {
+            "type": "SL",
+            "pitches": 187,
+            "usage": 32.5
+          },
+          {
+            "type": "FS",
+            "pitches": 52,
+            "usage": 9.0
+          },
+          {
+            "type": "CU",
+            "pitches": 40,
+            "usage": 7.0
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 0.9
+          }
+        ]
+      }
     },
     {
       "name": "Tyler Myrick",
@@ -15112,33 +15292,38 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 787,
-            "usage": 40.9
-          },
-          {
-            "type": "CH",
-            "pitches": 352,
-            "usage": 18.3
+            "pitches": 36,
+            "usage": 34.0
           },
           {
             "type": "SL",
-            "pitches": 304,
-            "usage": 15.8
-          },
-          {
-            "type": "FC",
-            "pitches": 246,
-            "usage": 12.8
-          },
-          {
-            "type": "CU",
-            "pitches": 205,
-            "usage": 10.6
+            "pitches": 27,
+            "usage": 25.5
           },
           {
             "type": "SI",
-            "pitches": 31,
-            "usage": 1.6
+            "pitches": 15,
+            "usage": 14.2
+          },
+          {
+            "type": "CU",
+            "pitches": 13,
+            "usage": 12.3
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 8.5
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 3.8
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 1.9
           }
         ],
         "0-0": [
@@ -15743,7 +15928,82 @@
         }
       },
       "velo_band_source": "Synergy pitchSpeedMph 2026",
-      "velo_band_season": 2026
+      "velo_band_season": 2026,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 106,
+        "ip_lbprc_2026_27": "15.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 36,
+            "usage": 34.0
+          },
+          {
+            "type": "SL",
+            "pitches": 27,
+            "usage": 25.5
+          },
+          {
+            "type": "SI",
+            "pitches": 15,
+            "usage": 14.2
+          },
+          {
+            "type": "CU",
+            "pitches": 13,
+            "usage": 12.3
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 8.5
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 3.8
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 1.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 787,
+            "usage": 40.9
+          },
+          {
+            "type": "CH",
+            "pitches": 352,
+            "usage": 18.3
+          },
+          {
+            "type": "SL",
+            "pitches": 304,
+            "usage": 15.8
+          },
+          {
+            "type": "FC",
+            "pitches": 246,
+            "usage": 12.8
+          },
+          {
+            "type": "CU",
+            "pitches": 205,
+            "usage": 10.6
+          },
+          {
+            "type": "SI",
+            "pitches": 31,
+            "usage": 1.6
+          }
+        ]
+      }
     },
     {
       "name": "Yacksel Rios",
@@ -19500,33 +19760,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 218,
-            "usage": 40.1
-          },
-          {
-            "type": "CU",
-            "pitches": 89,
-            "usage": 16.4
-          },
-          {
-            "type": "FC",
-            "pitches": 85,
-            "usage": 15.7
+            "pitches": 56,
+            "usage": 36.8
           },
           {
             "type": "SL",
-            "pitches": 79,
-            "usage": 14.5
+            "pitches": 47,
+            "usage": 30.9
+          },
+          {
+            "type": "CU",
+            "pitches": 31,
+            "usage": 20.4
           },
           {
             "type": "CH",
-            "pitches": 71,
-            "usage": 13.1
-          },
-          {
-            "type": "SI",
-            "pitches": 1,
-            "usage": 0.2
+            "pitches": 18,
+            "usage": 11.8
           }
         ],
         "0-0": [
@@ -20094,6 +20344,66 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MiLB.com HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 152,
+        "ip_lbprc_2026_27": "20.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 56,
+            "usage": 36.8
+          },
+          {
+            "type": "SL",
+            "pitches": 47,
+            "usage": 30.9
+          },
+          {
+            "type": "CU",
+            "pitches": 31,
+            "usage": 20.4
+          },
+          {
+            "type": "CH",
+            "pitches": 18,
+            "usage": 11.8
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 218,
+            "usage": 40.1
+          },
+          {
+            "type": "CU",
+            "pitches": 89,
+            "usage": 16.4
+          },
+          {
+            "type": "FC",
+            "pitches": 85,
+            "usage": 15.7
+          },
+          {
+            "type": "SL",
+            "pitches": 79,
+            "usage": 14.5
+          },
+          {
+            "type": "CH",
+            "pitches": 71,
+            "usage": 13.1
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
       }
     },
     {
@@ -23454,28 +23764,18 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 459,
-            "usage": 58.0
+            "pitches": 43,
+            "usage": 46.7
           },
           {
             "type": "SL",
-            "pitches": 173,
-            "usage": 21.8
+            "pitches": 28,
+            "usage": 30.4
           },
           {
             "type": "CH",
-            "pitches": 151,
-            "usage": 19.1
-          },
-          {
-            "type": "FC",
-            "pitches": 7,
-            "usage": 0.9
-          },
-          {
-            "type": "CU",
-            "pitches": 2,
-            "usage": 0.3
+            "pitches": 21,
+            "usage": 22.8
           }
         ],
         "0-0": [
@@ -23905,7 +24205,57 @@
       "arm_slot_image": "assets/advance/gozzo_jake_delivery.jpg",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 92,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 43,
+            "usage": 46.7
+          },
+          {
+            "type": "SL",
+            "pitches": 28,
+            "usage": 30.4
+          },
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 22.8
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 459,
+            "usage": 58.0
+          },
+          {
+            "type": "SL",
+            "pitches": 173,
+            "usage": 21.8
+          },
+          {
+            "type": "CH",
+            "pitches": 151,
+            "usage": 19.1
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 0.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.3
+          }
+        ]
+      }
     },
     {
       "name": "Joe Jimenez",
@@ -27276,37 +27626,32 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 409,
-            "usage": 34.6
+            "pitches": 61,
+            "usage": 39.9
           },
           {
             "type": "SL",
-            "pitches": 378,
-            "usage": 32.0
-          },
-          {
-            "type": "FS",
-            "pitches": 186,
-            "usage": 15.7
-          },
-          {
-            "type": "CU",
-            "pitches": 153,
-            "usage": 13.0
+            "pitches": 48,
+            "usage": 31.4
           },
           {
             "type": "CH",
-            "pitches": 37,
-            "usage": 3.1
+            "pitches": 28,
+            "usage": 18.3
           },
           {
-            "type": "FC",
+            "type": "CU",
             "pitches": 10,
-            "usage": 0.8
+            "usage": 6.5
+          },
+          {
+            "type": "FS",
+            "pitches": 5,
+            "usage": 3.3
           },
           {
             "type": "SI",
-            "pitches": 8,
+            "pitches": 1,
             "usage": 0.7
           }
         ],
@@ -27862,6 +28207,81 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MiLB.com HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 153,
+        "ip_lbprc_2026_27": "11.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 61,
+            "usage": 39.9
+          },
+          {
+            "type": "SL",
+            "pitches": 48,
+            "usage": 31.4
+          },
+          {
+            "type": "CH",
+            "pitches": 28,
+            "usage": 18.3
+          },
+          {
+            "type": "CU",
+            "pitches": 10,
+            "usage": 6.5
+          },
+          {
+            "type": "FS",
+            "pitches": 5,
+            "usage": 3.3
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.7
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 409,
+            "usage": 34.6
+          },
+          {
+            "type": "SL",
+            "pitches": 378,
+            "usage": 32.0
+          },
+          {
+            "type": "FS",
+            "pitches": 186,
+            "usage": 15.7
+          },
+          {
+            "type": "CU",
+            "pitches": 153,
+            "usage": 13.0
+          },
+          {
+            "type": "CH",
+            "pitches": 37,
+            "usage": 3.1
+          },
+          {
+            "type": "FC",
+            "pitches": 10,
+            "usage": 0.8
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 0.7
+          }
+        ]
       }
     },
     {
@@ -30365,33 +30785,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 379,
-            "usage": 50.9
+            "pitches": 100,
+            "usage": 43.5
           },
           {
             "type": "SL",
-            "pitches": 257,
-            "usage": 34.5
-          },
-          {
-            "type": "CU",
-            "pitches": 65,
-            "usage": 8.7
-          },
-          {
-            "type": "FC",
-            "pitches": 22,
-            "usage": 3.0
+            "pitches": 94,
+            "usage": 40.9
           },
           {
             "type": "CH",
-            "pitches": 18,
-            "usage": 2.4
+            "pitches": 14,
+            "usage": 6.1
+          },
+          {
+            "type": "CU",
+            "pitches": 12,
+            "usage": 5.2
           },
           {
             "type": "SI",
-            "pitches": 4,
-            "usage": 0.5
+            "pitches": 8,
+            "usage": 3.5
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 0.9
           }
         ],
         "0-0": [
@@ -30925,6 +31345,76 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MiLB.com HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 230,
+        "ip_lbprc_2026_27": "23.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 100,
+            "usage": 43.5
+          },
+          {
+            "type": "SL",
+            "pitches": 94,
+            "usage": 40.9
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 6.1
+          },
+          {
+            "type": "CU",
+            "pitches": 12,
+            "usage": 5.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 3.5
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 0.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 379,
+            "usage": 50.9
+          },
+          {
+            "type": "SL",
+            "pitches": 257,
+            "usage": 34.5
+          },
+          {
+            "type": "CU",
+            "pitches": 65,
+            "usage": 8.7
+          },
+          {
+            "type": "FC",
+            "pitches": 22,
+            "usage": 3.0
+          },
+          {
+            "type": "CH",
+            "pitches": 18,
+            "usage": 2.4
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 0.5
+          }
+        ]
       }
     },
     {
@@ -31123,29 +31613,19 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 139,
-            "usage": 46.2
-          },
-          {
             "type": "SL",
-            "pitches": 114,
-            "usage": 37.9
+            "pitches": 35,
+            "usage": 50.7
           },
           {
             "type": "SI",
-            "pitches": 46,
-            "usage": 15.3
+            "pitches": 28,
+            "usage": 40.6
           },
           {
-            "type": "CH",
-            "pitches": 1,
-            "usage": 0.3
-          },
-          {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 0.3
+            "type": "FF",
+            "pitches": 6,
+            "usage": 8.7
           }
         ],
         "0-0": [
@@ -31643,6 +32123,56 @@
           "cs_allowed": null,
           "fip": "Computed from Baseball Reference HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 69,
+        "ip_lbprc_2026_27": "12.0",
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 35,
+            "usage": 50.7
+          },
+          {
+            "type": "SI",
+            "pitches": 28,
+            "usage": 40.6
+          },
+          {
+            "type": "FF",
+            "pitches": 6,
+            "usage": 8.7
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 139,
+            "usage": 46.2
+          },
+          {
+            "type": "SL",
+            "pitches": 114,
+            "usage": 37.9
+          },
+          {
+            "type": "SI",
+            "pitches": 46,
+            "usage": 15.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 0.3
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.3
+          }
+        ]
       }
     },
     {
@@ -31841,28 +32371,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 173,
-            "usage": 62.2
-          },
-          {
-            "type": "CU",
-            "pitches": 50,
-            "usage": 18.0
+            "pitches": 47,
+            "usage": 40.2
           },
           {
             "type": "SL",
-            "pitches": 41,
-            "usage": 14.7
+            "pitches": 29,
+            "usage": 24.8
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 15.4
           },
           {
             "type": "CH",
-            "pitches": 11,
-            "usage": 4.0
+            "pitches": 13,
+            "usage": 11.1
           },
           {
-            "type": "FC",
-            "pitches": 3,
-            "usage": 1.1
+            "type": "FS",
+            "pitches": 10,
+            "usage": 8.5
           }
         ],
         "0-0": [
@@ -32370,7 +32900,67 @@
         "source": "Local LBPRC 2025 season pitching file"
       },
       "velo_band_source": "Synergy pitchSpeedMph 2025",
-      "velo_band_season": 2025
+      "velo_band_season": 2025,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 117,
+        "ip_lbprc_2026_27": "19.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 47,
+            "usage": 40.2
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 24.8
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 15.4
+          },
+          {
+            "type": "CH",
+            "pitches": 13,
+            "usage": 11.1
+          },
+          {
+            "type": "FS",
+            "pitches": 10,
+            "usage": 8.5
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 173,
+            "usage": 62.2
+          },
+          {
+            "type": "CU",
+            "pitches": 50,
+            "usage": 18.0
+          },
+          {
+            "type": "SL",
+            "pitches": 41,
+            "usage": 14.7
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 4.0
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.1
+          }
+        ]
+      }
     },
     {
       "name": "Bryant Salgado",
@@ -32646,38 +33236,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 654,
-            "usage": 61.3
+            "pitches": 35,
+            "usage": 58.3
           },
           {
             "type": "SL",
-            "pitches": 239,
-            "usage": 22.4
-          },
-          {
-            "type": "FC",
-            "pitches": 71,
-            "usage": 6.7
+            "pitches": 16,
+            "usage": 26.7
           },
           {
             "type": "CU",
-            "pitches": 61,
-            "usage": 5.7
+            "pitches": 6,
+            "usage": 10.0
           },
           {
             "type": "CH",
-            "pitches": 36,
-            "usage": 3.4
-          },
-          {
-            "type": "SI",
             "pitches": 3,
-            "usage": 0.3
-          },
-          {
-            "type": "FS",
-            "pitches": 3,
-            "usage": 0.3
+            "usage": 5.0
           }
         ],
         "0-0": [
@@ -33297,6 +33872,71 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MLB Stats API LMB HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 60,
+        "ip_lbprc_2026_27": "17.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 35,
+            "usage": 58.3
+          },
+          {
+            "type": "SL",
+            "pitches": 16,
+            "usage": 26.7
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 10.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 5.0
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 654,
+            "usage": 61.3
+          },
+          {
+            "type": "SL",
+            "pitches": 239,
+            "usage": 22.4
+          },
+          {
+            "type": "FC",
+            "pitches": 71,
+            "usage": 6.7
+          },
+          {
+            "type": "CU",
+            "pitches": 61,
+            "usage": 5.7
+          },
+          {
+            "type": "CH",
+            "pitches": 36,
+            "usage": 3.4
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 0.3
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ]
       }
     },
     {
@@ -37249,34 +37889,29 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 229,
-            "usage": 48.1
+            "type": "SI",
+            "pitches": 22,
+            "usage": 31.9
           },
           {
             "type": "SL",
-            "pitches": 88,
-            "usage": 18.5
+            "pitches": 22,
+            "usage": 31.9
+          },
+          {
+            "type": "FF",
+            "pitches": 13,
+            "usage": 18.8
           },
           {
             "type": "CU",
-            "pitches": 77,
-            "usage": 16.2
-          },
-          {
-            "type": "SI",
-            "pitches": 54,
-            "usage": 11.3
+            "pitches": 11,
+            "usage": 15.9
           },
           {
             "type": "CH",
-            "pitches": 25,
-            "usage": 5.3
-          },
-          {
-            "type": "IB",
-            "pitches": 3,
-            "usage": 0.6
+            "pitches": 1,
+            "usage": 1.4
           }
         ],
         "0-0": [
@@ -37993,6 +38628,71 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MLB Stats API LMB HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 69,
+        "ip_lbprc_2026_27": "12.1",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 22,
+            "usage": 31.9
+          },
+          {
+            "type": "SL",
+            "pitches": 22,
+            "usage": 31.9
+          },
+          {
+            "type": "FF",
+            "pitches": 13,
+            "usage": 18.8
+          },
+          {
+            "type": "CU",
+            "pitches": 11,
+            "usage": 15.9
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 229,
+            "usage": 48.1
+          },
+          {
+            "type": "SL",
+            "pitches": 88,
+            "usage": 18.5
+          },
+          {
+            "type": "CU",
+            "pitches": 77,
+            "usage": 16.2
+          },
+          {
+            "type": "SI",
+            "pitches": 54,
+            "usage": 11.3
+          },
+          {
+            "type": "CH",
+            "pitches": 25,
+            "usage": 5.3
+          },
+          {
+            "type": "IB",
+            "pitches": 3,
+            "usage": 0.6
+          }
+        ]
       }
     },
     {
@@ -38219,29 +38919,34 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 164,
-            "usage": 49.5
-          },
-          {
-            "type": "SL",
-            "pitches": 112,
-            "usage": 33.8
+            "type": "SI",
+            "pitches": 51,
+            "usage": 31.7
           },
           {
             "type": "CH",
-            "pitches": 25,
-            "usage": 7.6
-          },
-          {
-            "type": "FC",
-            "pitches": 20,
-            "usage": 6.0
+            "pitches": 32,
+            "usage": 19.9
           },
           {
             "type": "CU",
-            "pitches": 10,
-            "usage": 3.0
+            "pitches": 30,
+            "usage": 18.6
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 18.0
+          },
+          {
+            "type": "FF",
+            "pitches": 18,
+            "usage": 11.2
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.6
           }
         ],
         "0-0": [
@@ -38724,6 +39429,71 @@
           "cs_allowed": null,
           "fip": "Computed from Baseball Reference HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 161,
+        "ip_lbprc_2026_27": "22.1",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 51,
+            "usage": 31.7
+          },
+          {
+            "type": "CH",
+            "pitches": 32,
+            "usage": 19.9
+          },
+          {
+            "type": "CU",
+            "pitches": 30,
+            "usage": 18.6
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 18.0
+          },
+          {
+            "type": "FF",
+            "pitches": 18,
+            "usage": 11.2
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 164,
+            "usage": 49.5
+          },
+          {
+            "type": "SL",
+            "pitches": 112,
+            "usage": 33.8
+          },
+          {
+            "type": "CH",
+            "pitches": 25,
+            "usage": 7.6
+          },
+          {
+            "type": "FC",
+            "pitches": 20,
+            "usage": 6.0
+          },
+          {
+            "type": "CU",
+            "pitches": 10,
+            "usage": 3.0
+          }
+        ]
       }
     },
     {
@@ -39576,33 +40346,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 227,
-            "usage": 39.7
+            "pitches": 49,
+            "usage": 30.1
           },
           {
             "type": "CH",
-            "pitches": 149,
-            "usage": 26.0
-          },
-          {
-            "type": "SL",
-            "pitches": 116,
-            "usage": 20.3
-          },
-          {
-            "type": "CU",
-            "pitches": 70,
-            "usage": 12.2
+            "pitches": 40,
+            "usage": 24.5
           },
           {
             "type": "SI",
-            "pitches": 8,
-            "usage": 1.4
+            "pitches": 37,
+            "usage": 22.7
           },
           {
-            "type": "FC",
-            "pitches": 2,
-            "usage": 0.3
+            "type": "CU",
+            "pitches": 20,
+            "usage": 12.3
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 10.4
           }
         ]
       },
@@ -40057,7 +40822,72 @@
           }
         }
       },
-      "mlb_id": 543071
+      "mlb_id": 543071,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 163,
+        "ip_lbprc_2026_27": "10.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 49,
+            "usage": 30.1
+          },
+          {
+            "type": "CH",
+            "pitches": 40,
+            "usage": 24.5
+          },
+          {
+            "type": "SI",
+            "pitches": 37,
+            "usage": 22.7
+          },
+          {
+            "type": "CU",
+            "pitches": 20,
+            "usage": 12.3
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 10.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 227,
+            "usage": 39.7
+          },
+          {
+            "type": "CH",
+            "pitches": 149,
+            "usage": 26.0
+          },
+          {
+            "type": "SL",
+            "pitches": 116,
+            "usage": 20.3
+          },
+          {
+            "type": "CU",
+            "pitches": 70,
+            "usage": 12.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 1.4
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 0.3
+          }
+        ]
+      }
     },
     {
       "name": "Luis Quiñones",
@@ -43979,39 +44809,19 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 335,
-            "usage": 38.7
+            "type": "CH",
+            "pitches": 21,
+            "usage": 43.8
           },
           {
             "type": "SL",
-            "pitches": 265,
-            "usage": 30.6
-          },
-          {
-            "type": "CH",
-            "pitches": 210,
-            "usage": 24.3
+            "pitches": 18,
+            "usage": 37.5
           },
           {
             "type": "SI",
-            "pitches": 33,
-            "usage": 3.8
-          },
-          {
-            "type": "IB",
-            "pitches": 16,
-            "usage": 1.8
-          },
-          {
-            "type": "FC",
-            "pitches": 5,
-            "usage": 0.6
-          },
-          {
-            "type": "CU",
-            "pitches": 1,
-            "usage": 0.1
+            "pitches": 9,
+            "usage": 18.8
           }
         ],
         "0-0": [
@@ -44575,6 +45385,66 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MLB Stats API LMB HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 48,
+        "ip_lbprc_2026_27": "12.1",
+        "overall": [
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 43.8
+          },
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 37.5
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 18.8
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 335,
+            "usage": 38.7
+          },
+          {
+            "type": "SL",
+            "pitches": 265,
+            "usage": 30.6
+          },
+          {
+            "type": "CH",
+            "pitches": 210,
+            "usage": 24.3
+          },
+          {
+            "type": "SI",
+            "pitches": 33,
+            "usage": 3.8
+          },
+          {
+            "type": "IB",
+            "pitches": 16,
+            "usage": 1.8
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 0.6
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
       }
     },
     {
@@ -45753,38 +46623,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 415,
-            "usage": 51.6
+            "pitches": 98,
+            "usage": 59.0
           },
           {
             "type": "SL",
-            "pitches": 347,
-            "usage": 43.2
-          },
-          {
-            "type": "CH",
-            "pitches": 19,
-            "usage": 2.4
-          },
-          {
-            "type": "FS",
-            "pitches": 8,
-            "usage": 1.0
-          },
-          {
-            "type": "CU",
-            "pitches": 8,
-            "usage": 1.0
+            "pitches": 54,
+            "usage": 32.5
           },
           {
             "type": "SI",
-            "pitches": 6,
-            "usage": 0.7
+            "pitches": 12,
+            "usage": 7.2
           },
           {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 0.1
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.2
           }
         ],
         "0-0": [
@@ -46467,7 +47322,72 @@
       "movement_source": "Trackman LBPRC 2026 sessionReviewReport aggregated (166 located pitches)",
       "trackman_lbprc_source": "Trackman LBPRC 2026 sessionReviewReport aggregated (166 located pitches)",
       "trackman_lbprc_stem": "leones_de_ponce_marrero_andrew",
-      "needs_data": false
+      "needs_data": false,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 166,
+        "ip_lbprc_2026_27": "11.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 98,
+            "usage": 59.0
+          },
+          {
+            "type": "SL",
+            "pitches": 54,
+            "usage": 32.5
+          },
+          {
+            "type": "SI",
+            "pitches": 12,
+            "usage": 7.2
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.2
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 415,
+            "usage": 51.6
+          },
+          {
+            "type": "SL",
+            "pitches": 347,
+            "usage": 43.2
+          },
+          {
+            "type": "CH",
+            "pitches": 19,
+            "usage": 2.4
+          },
+          {
+            "type": "FS",
+            "pitches": 8,
+            "usage": 1.0
+          },
+          {
+            "type": "CU",
+            "pitches": 8,
+            "usage": 1.0
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 0.7
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "name": "Eric Garcia",
@@ -49450,23 +50370,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 140,
-            "usage": 49.5
-          },
-          {
-            "type": "SL",
-            "pitches": 86,
-            "usage": 30.4
-          },
-          {
-            "type": "CH",
-            "pitches": 45,
-            "usage": 15.9
+            "pitches": 12,
+            "usage": 38.7
           },
           {
             "type": "CU",
-            "pitches": 12,
-            "usage": 4.2
+            "pitches": 6,
+            "usage": 19.4
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 19.4
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 16.1
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 6.5
           }
         ],
         "0-0": [
@@ -49981,6 +50906,61 @@
           "cs_allowed": null,
           "fip": "Computed from Baseball Reference HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 31,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 38.7
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 19.4
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 19.4
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 16.1
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 6.5
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 140,
+            "usage": 49.5
+          },
+          {
+            "type": "SL",
+            "pitches": 86,
+            "usage": 30.4
+          },
+          {
+            "type": "CH",
+            "pitches": 45,
+            "usage": 15.9
+          },
+          {
+            "type": "CU",
+            "pitches": 12,
+            "usage": 4.2
+          }
+        ]
       }
     },
     {
@@ -50228,34 +51208,29 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 447,
-            "usage": 45.8
-          },
-          {
-            "type": "CH",
-            "pitches": 259,
-            "usage": 26.6
+            "type": "SI",
+            "pitches": 74,
+            "usage": 28.8
           },
           {
             "type": "SL",
-            "pitches": 166,
-            "usage": 17.0
+            "pitches": 59,
+            "usage": 23.0
           },
           {
-            "type": "FC",
-            "pitches": 61,
-            "usage": 6.3
+            "type": "CH",
+            "pitches": 53,
+            "usage": 20.6
+          },
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 17.9
           },
           {
             "type": "CU",
-            "pitches": 39,
-            "usage": 4.0
-          },
-          {
-            "type": "SI",
-            "pitches": 3,
-            "usage": 0.3
+            "pitches": 25,
+            "usage": 9.7
           }
         ],
         "0-0": [
@@ -50873,6 +51848,71 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MLB Stats API LMB HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 257,
+        "ip_lbprc_2026_27": "17.2",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 74,
+            "usage": 28.8
+          },
+          {
+            "type": "SL",
+            "pitches": 59,
+            "usage": 23.0
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 20.6
+          },
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 17.9
+          },
+          {
+            "type": "CU",
+            "pitches": 25,
+            "usage": 9.7
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 447,
+            "usage": 45.8
+          },
+          {
+            "type": "CH",
+            "pitches": 259,
+            "usage": 26.6
+          },
+          {
+            "type": "SL",
+            "pitches": 166,
+            "usage": 17.0
+          },
+          {
+            "type": "FC",
+            "pitches": 61,
+            "usage": 6.3
+          },
+          {
+            "type": "CU",
+            "pitches": 39,
+            "usage": 4.0
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ]
       }
     },
     {
@@ -52345,24 +53385,29 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 103,
-            "usage": 52.3
-          },
-          {
             "type": "CH",
-            "pitches": 53,
-            "usage": 26.9
+            "pitches": 26,
+            "usage": 49.1
           },
           {
             "type": "SL",
-            "pitches": 24,
-            "usage": 12.2
+            "pitches": 11,
+            "usage": 20.8
           },
           {
             "type": "FC",
-            "pitches": 17,
-            "usage": 8.6
+            "pitches": 8,
+            "usage": 15.1
+          },
+          {
+            "type": "FF",
+            "pitches": 7,
+            "usage": 13.2
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.9
           }
         ],
         "0-0": [
@@ -52828,6 +53873,61 @@
         "cs_allowed": 1,
         "assignments": 1,
         "source": "Local LBPRC 2025 season pitching file"
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 53,
+        "ip_lbprc_2026_27": "12.1",
+        "overall": [
+          {
+            "type": "CH",
+            "pitches": 26,
+            "usage": 49.1
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 20.8
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 15.1
+          },
+          {
+            "type": "FF",
+            "pitches": 7,
+            "usage": 13.2
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 103,
+            "usage": 52.3
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 26.9
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 12.2
+          },
+          {
+            "type": "FC",
+            "pitches": 17,
+            "usage": 8.6
+          }
+        ]
       }
     },
     {
@@ -53022,39 +54122,19 @@
       "count_mix": {
         "overall": [
           {
+            "type": "SI",
+            "pitches": 16,
+            "usage": 47.1
+          },
+          {
             "type": "FF",
-            "pitches": 367,
-            "usage": 65.7
+            "pitches": 12,
+            "usage": 35.3
           },
           {
             "type": "SL",
-            "pitches": 121,
-            "usage": 21.6
-          },
-          {
-            "type": "SI",
-            "pitches": 62,
-            "usage": 11.1
-          },
-          {
-            "type": "CH",
-            "pitches": 5,
-            "usage": 0.9
-          },
-          {
-            "type": "CU",
-            "pitches": 2,
-            "usage": 0.4
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 0.2
-          },
-          {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 0.2
+            "pitches": 6,
+            "usage": 17.6
           }
         ],
         "0-0": [
@@ -53564,6 +54644,66 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MiLB.com HR/BB/HBP/K/IP with constant 3.10"
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 34,
+        "ip_lbprc_2026_27": "10.2",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 16,
+            "usage": 47.1
+          },
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 35.3
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 17.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 367,
+            "usage": 65.7
+          },
+          {
+            "type": "SL",
+            "pitches": 121,
+            "usage": 21.6
+          },
+          {
+            "type": "SI",
+            "pitches": 62,
+            "usage": 11.1
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 0.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.4
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.2
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
       }
     },
     {
@@ -61997,33 +63137,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 337,
-            "usage": 43.4
+            "pitches": 43,
+            "usage": 51.8
           },
           {
             "type": "SL",
-            "pitches": 314,
-            "usage": 40.5
-          },
-          {
-            "type": "FS",
-            "pitches": 106,
-            "usage": 13.7
+            "pitches": 19,
+            "usage": 22.9
           },
           {
             "type": "FC",
-            "pitches": 16,
-            "usage": 2.1
-          },
-          {
-            "type": "CU",
-            "pitches": 2,
-            "usage": 0.3
+            "pitches": 8,
+            "usage": 9.6
           },
           {
             "type": "CH",
-            "pitches": 1,
-            "usage": 0.1
+            "pitches": 6,
+            "usage": 7.2
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 4.8
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 3.6
           }
         ],
         "0-0": [
@@ -62575,6 +63715,76 @@
             "risp": 40.2
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 83,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 43,
+            "usage": 51.8
+          },
+          {
+            "type": "SL",
+            "pitches": 19,
+            "usage": 22.9
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 9.6
+          },
+          {
+            "type": "CH",
+            "pitches": 6,
+            "usage": 7.2
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 4.8
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 3.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 337,
+            "usage": 43.4
+          },
+          {
+            "type": "SL",
+            "pitches": 314,
+            "usage": 40.5
+          },
+          {
+            "type": "FS",
+            "pitches": 106,
+            "usage": 13.7
+          },
+          {
+            "type": "FC",
+            "pitches": 16,
+            "usage": 2.1
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
       }
     },
     {
@@ -62678,28 +63888,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 346,
-            "usage": 46.5
-          },
-          {
-            "type": "CU",
-            "pitches": 154,
-            "usage": 20.7
+            "pitches": 54,
+            "usage": 45.0
           },
           {
             "type": "SL",
-            "pitches": 99,
-            "usage": 13.3
+            "pitches": 36,
+            "usage": 30.0
           },
           {
             "type": "CH",
-            "pitches": 88,
-            "usage": 11.8
+            "pitches": 18,
+            "usage": 15.0
           },
           {
-            "type": "FC",
-            "pitches": 57,
-            "usage": 7.7
+            "type": "CU",
+            "pitches": 12,
+            "usage": 10.0
           }
         ],
         "0-0": [
@@ -63333,7 +64538,62 @@
       "view": "hitter",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 120,
+        "ip_lbprc_2026_27": "22.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 54,
+            "usage": 45.0
+          },
+          {
+            "type": "SL",
+            "pitches": 36,
+            "usage": 30.0
+          },
+          {
+            "type": "CH",
+            "pitches": 18,
+            "usage": 15.0
+          },
+          {
+            "type": "CU",
+            "pitches": 12,
+            "usage": 10.0
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 346,
+            "usage": 46.5
+          },
+          {
+            "type": "CU",
+            "pitches": 154,
+            "usage": 20.7
+          },
+          {
+            "type": "SL",
+            "pitches": 99,
+            "usage": 13.3
+          },
+          {
+            "type": "CH",
+            "pitches": 88,
+            "usage": 11.8
+          },
+          {
+            "type": "FC",
+            "pitches": 57,
+            "usage": 7.7
+          }
+        ]
+      }
     },
     {
       "player_id": 673933,
@@ -63434,28 +64694,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 290,
-            "usage": 56.3
+            "pitches": 120,
+            "usage": 47.6
           },
           {
             "type": "CH",
-            "pitches": 123,
-            "usage": 23.9
+            "pitches": 68,
+            "usage": 27.0
           },
           {
             "type": "SL",
-            "pitches": 91,
-            "usage": 17.7
+            "pitches": 47,
+            "usage": 18.7
           },
           {
             "type": "CU",
-            "pitches": 10,
-            "usage": 1.9
-          },
-          {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 0.2
+            "pitches": 17,
+            "usage": 6.7
           }
         ],
         "0-0": [
@@ -63974,7 +65229,62 @@
       "view": "hitter",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 252,
+        "ip_lbprc_2026_27": "18.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 120,
+            "usage": 47.6
+          },
+          {
+            "type": "CH",
+            "pitches": 68,
+            "usage": 27.0
+          },
+          {
+            "type": "SL",
+            "pitches": 47,
+            "usage": 18.7
+          },
+          {
+            "type": "CU",
+            "pitches": 17,
+            "usage": 6.7
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 290,
+            "usage": 56.3
+          },
+          {
+            "type": "CH",
+            "pitches": 123,
+            "usage": 23.9
+          },
+          {
+            "type": "SL",
+            "pitches": 91,
+            "usage": 17.7
+          },
+          {
+            "type": "CU",
+            "pitches": 10,
+            "usage": 1.9
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
+      }
     },
     {
       "player_id": 605446,
@@ -64067,43 +65377,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 325,
-            "usage": 41.8
-          },
-          {
-            "type": "FC",
-            "pitches": 186,
-            "usage": 23.9
-          },
-          {
-            "type": "CU",
-            "pitches": 133,
-            "usage": 17.1
-          },
-          {
-            "type": "FS",
-            "pitches": 62,
-            "usage": 8.0
+            "pitches": 30,
+            "usage": 31.6
           },
           {
             "type": "SL",
-            "pitches": 58,
-            "usage": 7.5
+            "pitches": 22,
+            "usage": 23.2
+          },
+          {
+            "type": "CU",
+            "pitches": 19,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 11.6
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 8.4
           },
           {
             "type": "SI",
             "pitches": 5,
-            "usage": 0.6
-          },
-          {
-            "type": "PO",
-            "pitches": 5,
-            "usage": 0.6
-          },
-          {
-            "type": "CH",
-            "pitches": 3,
-            "usage": 0.4
+            "usage": 5.3
           }
         ],
         "0-0": [
@@ -64889,6 +66189,86 @@
             "risp": 44.5
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 95,
+        "ip_lbprc_2026_27": "20.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 30,
+            "usage": 31.6
+          },
+          {
+            "type": "SL",
+            "pitches": 22,
+            "usage": 23.2
+          },
+          {
+            "type": "CU",
+            "pitches": 19,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 11.6
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 8.4
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 5.3
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 325,
+            "usage": 41.8
+          },
+          {
+            "type": "FC",
+            "pitches": 186,
+            "usage": 23.9
+          },
+          {
+            "type": "CU",
+            "pitches": 133,
+            "usage": 17.1
+          },
+          {
+            "type": "FS",
+            "pitches": 62,
+            "usage": 8.0
+          },
+          {
+            "type": "SL",
+            "pitches": 58,
+            "usage": 7.5
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 0.6
+          },
+          {
+            "type": "PO",
+            "pitches": 5,
+            "usage": 0.6
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 0.4
+          }
+        ]
       }
     },
     {
@@ -64974,23 +66354,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 370,
-            "usage": 46.5
+            "pitches": 134,
+            "usage": 63.2
           },
           {
             "type": "SL",
-            "pitches": 247,
-            "usage": 31.0
+            "pitches": 45,
+            "usage": 21.2
           },
           {
             "type": "CH",
-            "pitches": 141,
-            "usage": 17.7
+            "pitches": 22,
+            "usage": 10.4
           },
           {
             "type": "SI",
-            "pitches": 38,
-            "usage": 4.8
+            "pitches": 6,
+            "usage": 2.8
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 2.4
           }
         ],
         "0-0": [
@@ -65515,6 +66900,61 @@
             "risp": 31.4
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 212,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 134,
+            "usage": 63.2
+          },
+          {
+            "type": "SL",
+            "pitches": 45,
+            "usage": 21.2
+          },
+          {
+            "type": "CH",
+            "pitches": 22,
+            "usage": 10.4
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 2.8
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 2.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 370,
+            "usage": 46.5
+          },
+          {
+            "type": "SL",
+            "pitches": 247,
+            "usage": 31.0
+          },
+          {
+            "type": "CH",
+            "pitches": 141,
+            "usage": 17.7
+          },
+          {
+            "type": "SI",
+            "pitches": 38,
+            "usage": 4.8
+          }
+        ]
       }
     },
     {
@@ -66272,28 +67712,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 46,
-            "usage": 69.7
+            "pitches": 41,
+            "usage": 33.6
           },
           {
             "type": "SL",
-            "pitches": 14,
-            "usage": 21.2
-          },
-          {
-            "type": "CU",
-            "pitches": 4,
-            "usage": 6.1
+            "pitches": 36,
+            "usage": 29.5
           },
           {
             "type": "CH",
-            "pitches": 1,
-            "usage": 1.5
+            "pitches": 26,
+            "usage": 21.3
           },
           {
-            "type": "PO",
-            "pitches": 1,
-            "usage": 1.5
+            "type": "SI",
+            "pitches": 13,
+            "usage": 10.7
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 4.9
           }
         ],
         "0-0": [
@@ -66691,7 +68131,67 @@
       "view": "hitter",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 122,
+        "ip_lbprc_2026_27": "14.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 41,
+            "usage": 33.6
+          },
+          {
+            "type": "SL",
+            "pitches": 36,
+            "usage": 29.5
+          },
+          {
+            "type": "CH",
+            "pitches": 26,
+            "usage": 21.3
+          },
+          {
+            "type": "SI",
+            "pitches": 13,
+            "usage": 10.7
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 4.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 69.7
+          },
+          {
+            "type": "SL",
+            "pitches": 14,
+            "usage": 21.2
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 6.1
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.5
+          },
+          {
+            "type": "PO",
+            "pitches": 1,
+            "usage": 1.5
+          }
+        ]
+      }
     },
     {
       "player_id": 689713,
@@ -70268,28 +71768,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 570,
-            "usage": 73.5
+            "pitches": 49,
+            "usage": 59.0
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 18.1
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 9.6
           },
           {
             "type": "SL",
-            "pitches": 192,
-            "usage": 24.8
+            "pitches": 8,
+            "usage": 9.6
           },
           {
             "type": "CH",
-            "pitches": 11,
-            "usage": 1.4
-          },
-          {
-            "type": "PO",
-            "pitches": 1,
-            "usage": 0.1
-          },
-          {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 0.1
+            "pitches": 3,
+            "usage": 3.6
           }
         ],
         "0-0": [
@@ -70716,7 +72216,67 @@
       "view": "hitter",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 83,
+        "ip_lbprc_2026_27": "13.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 49,
+            "usage": 59.0
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 18.1
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 9.6
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 9.6
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 3.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 570,
+            "usage": 73.5
+          },
+          {
+            "type": "SL",
+            "pitches": 192,
+            "usage": 24.8
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 1.4
+          },
+          {
+            "type": "PO",
+            "pitches": 1,
+            "usage": 0.1
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "name": "Keylan Killgore",
@@ -70864,24 +72424,29 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 430,
-            "usage": 59.3
+            "type": "SI",
+            "pitches": 42,
+            "usage": 43.8
           },
           {
             "type": "SL",
-            "pitches": 164,
-            "usage": 22.6
+            "pitches": 35,
+            "usage": 36.5
           },
           {
-            "type": "CU",
-            "pitches": 87,
-            "usage": 12.0
+            "type": "FF",
+            "pitches": 12,
+            "usage": 12.5
           },
           {
             "type": "CH",
-            "pitches": 44,
-            "usage": 6.1
+            "pitches": 6,
+            "usage": 6.2
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.0
           }
         ],
         "0-0": [
@@ -71102,6 +72667,61 @@
             "type": "CH",
             "pitches": 42,
             "usage": 9.3
+          }
+        ]
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 96,
+        "ip_lbprc_2026_27": "10.1",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 42,
+            "usage": 43.8
+          },
+          {
+            "type": "SL",
+            "pitches": 35,
+            "usage": 36.5
+          },
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 12.5
+          },
+          {
+            "type": "CH",
+            "pitches": 6,
+            "usage": 6.2
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.0
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 430,
+            "usage": 59.3
+          },
+          {
+            "type": "SL",
+            "pitches": 164,
+            "usage": 22.6
+          },
+          {
+            "type": "CU",
+            "pitches": 87,
+            "usage": 12.0
+          },
+          {
+            "type": "CH",
+            "pitches": 44,
+            "usage": 6.1
           }
         ]
       }
@@ -71862,33 +73482,38 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 317,
-            "usage": 44.6
-          },
-          {
-            "type": "FS",
-            "pitches": 180,
-            "usage": 25.4
-          },
-          {
-            "type": "SL",
-            "pitches": 162,
-            "usage": 22.8
-          },
-          {
-            "type": "FC",
-            "pitches": 29,
-            "usage": 4.1
-          },
-          {
-            "type": "SI",
-            "pitches": 18,
-            "usage": 2.5
+            "pitches": 74,
+            "usage": 40.0
           },
           {
             "type": "CH",
-            "pitches": 4,
-            "usage": 0.6
+            "pitches": 54,
+            "usage": 29.2
+          },
+          {
+            "type": "CU",
+            "pitches": 35,
+            "usage": 18.9
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 4.3
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 4.3
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.6
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 1.6
           }
         ],
         "0-0": [
@@ -72548,6 +74173,81 @@
             "risp": 45.1
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 185,
+        "ip_lbprc_2026_27": "16.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 74,
+            "usage": 40.0
+          },
+          {
+            "type": "CH",
+            "pitches": 54,
+            "usage": 29.2
+          },
+          {
+            "type": "CU",
+            "pitches": 35,
+            "usage": 18.9
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 4.3
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 4.3
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.6
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 1.6
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 317,
+            "usage": 44.6
+          },
+          {
+            "type": "FS",
+            "pitches": 180,
+            "usage": 25.4
+          },
+          {
+            "type": "SL",
+            "pitches": 162,
+            "usage": 22.8
+          },
+          {
+            "type": "FC",
+            "pitches": 29,
+            "usage": 4.1
+          },
+          {
+            "type": "SI",
+            "pitches": 18,
+            "usage": 2.5
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 0.6
+          }
+        ]
       }
     },
     {
@@ -73397,34 +75097,34 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 624,
-            "usage": 52.2
-          },
-          {
             "type": "CH",
-            "pitches": 263,
-            "usage": 22.0
-          },
-          {
-            "type": "SL",
-            "pitches": 214,
-            "usage": 17.9
+            "pitches": 135,
+            "usage": 45.9
           },
           {
             "type": "CU",
-            "pitches": 50,
-            "usage": 4.2
+            "pitches": 57,
+            "usage": 19.4
+          },
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 15.6
           },
           {
             "type": "SI",
-            "pitches": 40,
-            "usage": 3.3
+            "pitches": 41,
+            "usage": 13.9
           },
           {
-            "type": "FC",
+            "type": "FS",
+            "pitches": 11,
+            "usage": 3.7
+          },
+          {
+            "type": "SL",
             "pitches": 4,
-            "usage": 0.3
+            "usage": 1.4
           }
         ],
         "0-0": [
@@ -74047,6 +75747,76 @@
             "risp": 41.7
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 294,
+        "ip_lbprc_2026_27": "20.0",
+        "overall": [
+          {
+            "type": "CH",
+            "pitches": 135,
+            "usage": 45.9
+          },
+          {
+            "type": "CU",
+            "pitches": 57,
+            "usage": 19.4
+          },
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 15.6
+          },
+          {
+            "type": "SI",
+            "pitches": 41,
+            "usage": 13.9
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 3.7
+          },
+          {
+            "type": "SL",
+            "pitches": 4,
+            "usage": 1.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 624,
+            "usage": 52.2
+          },
+          {
+            "type": "CH",
+            "pitches": 263,
+            "usage": 22.0
+          },
+          {
+            "type": "SL",
+            "pitches": 214,
+            "usage": 17.9
+          },
+          {
+            "type": "CU",
+            "pitches": 50,
+            "usage": 4.2
+          },
+          {
+            "type": "SI",
+            "pitches": 40,
+            "usage": 3.3
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 0.3
+          }
+        ]
       }
     },
     {
@@ -74872,34 +76642,24 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 152,
-            "usage": 48.3
+            "type": "CH",
+            "pitches": 13,
+            "usage": 40.6
           },
           {
             "type": "SL",
-            "pitches": 121,
-            "usage": 38.4
+            "pitches": 13,
+            "usage": 40.6
           },
           {
-            "type": "CU",
-            "pitches": 23,
-            "usage": 7.3
-          },
-          {
-            "type": "CH",
-            "pitches": 11,
-            "usage": 3.5
+            "type": "FF",
+            "pitches": 4,
+            "usage": 12.5
           },
           {
             "type": "FC",
-            "pitches": 7,
-            "usage": 2.2
-          },
-          {
-            "type": "PO",
-            "pitches": 1,
-            "usage": 0.3
+            "pitches": 2,
+            "usage": 6.2
           }
         ],
         "0-0": [
@@ -75439,7 +77199,67 @@
       "velo_band_season": 2025,
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 32,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "CH",
+            "pitches": 13,
+            "usage": 40.6
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 40.6
+          },
+          {
+            "type": "FF",
+            "pitches": 4,
+            "usage": 12.5
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 6.2
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 152,
+            "usage": 48.3
+          },
+          {
+            "type": "SL",
+            "pitches": 121,
+            "usage": 38.4
+          },
+          {
+            "type": "CU",
+            "pitches": 23,
+            "usage": 7.3
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 3.5
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 2.2
+          },
+          {
+            "type": "PO",
+            "pitches": 1,
+            "usage": 0.3
+          }
+        ]
+      }
     },
     {
       "name": "Jean Ortega",
@@ -78281,29 +80101,34 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 92,
-            "usage": 45.8
+            "type": "CH",
+            "pitches": 27,
+            "usage": 33.8
           },
           {
             "type": "CU",
-            "pitches": 39,
-            "usage": 19.4
+            "pitches": 22,
+            "usage": 27.5
           },
           {
-            "type": "SL",
-            "pitches": 33,
-            "usage": 16.4
-          },
-          {
-            "type": "CH",
-            "pitches": 28,
-            "usage": 13.9
+            "type": "FF",
+            "pitches": 16,
+            "usage": 20.0
           },
           {
             "type": "FC",
-            "pitches": 9,
-            "usage": 4.5
+            "pitches": 6,
+            "usage": 7.5
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 7.5
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 3.8
           }
         ],
         "0-0": [
@@ -78892,6 +80717,71 @@
             "risp": 39.8
           }
         }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 80,
+        "ip_lbprc_2026_27": "18.2",
+        "overall": [
+          {
+            "type": "CH",
+            "pitches": 27,
+            "usage": 33.8
+          },
+          {
+            "type": "CU",
+            "pitches": 22,
+            "usage": 27.5
+          },
+          {
+            "type": "FF",
+            "pitches": 16,
+            "usage": 20.0
+          },
+          {
+            "type": "FC",
+            "pitches": 6,
+            "usage": 7.5
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 7.5
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 3.8
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 92,
+            "usage": 45.8
+          },
+          {
+            "type": "CU",
+            "pitches": 39,
+            "usage": 19.4
+          },
+          {
+            "type": "SL",
+            "pitches": 33,
+            "usage": 16.4
+          },
+          {
+            "type": "CH",
+            "pitches": 28,
+            "usage": 13.9
+          },
+          {
+            "type": "FC",
+            "pitches": 9,
+            "usage": 4.5
+          }
+        ]
       }
     },
     {
@@ -79065,23 +80955,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 339,
-            "usage": 56.6
-          },
-          {
-            "type": "SL",
-            "pitches": 177,
-            "usage": 29.5
+            "pitches": 39,
+            "usage": 48.8
           },
           {
             "type": "CH",
-            "pitches": 82,
-            "usage": 13.7
+            "pitches": 13,
+            "usage": 16.2
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 13.8
           },
           {
             "type": "CU",
-            "pitches": 1,
-            "usage": 0.2
+            "pitches": 9,
+            "usage": 11.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 10.0
           }
         ],
         "0-0": [
@@ -79461,7 +81356,62 @@
       "velo_band_season": 2026,
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 80,
+        "ip_lbprc_2026_27": "10.2",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 39,
+            "usage": 48.8
+          },
+          {
+            "type": "CH",
+            "pitches": 13,
+            "usage": 16.2
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 13.8
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 11.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 10.0
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 339,
+            "usage": 56.6
+          },
+          {
+            "type": "SL",
+            "pitches": 177,
+            "usage": 29.5
+          },
+          {
+            "type": "CH",
+            "pitches": 82,
+            "usage": 13.7
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
+      }
     },
     {
       "name": "Ryan Munoz",
@@ -80913,29 +82863,24 @@
       "count_mix": {
         "overall": [
           {
-            "type": "SL",
-            "pitches": 440,
-            "usage": 32.4
-          },
-          {
             "type": "SI",
-            "pitches": 363,
-            "usage": 26.8
+            "pitches": 57,
+            "usage": 71.2
           },
           {
-            "type": "FF",
-            "pitches": 290,
-            "usage": 21.4
+            "type": "SL",
+            "pitches": 15,
+            "usage": 18.8
           },
           {
             "type": "CH",
-            "pitches": 208,
-            "usage": 15.3
+            "pitches": 7,
+            "usage": 8.8
           },
           {
-            "type": "ST",
-            "pitches": 56,
-            "usage": 4.1
+            "type": "FF",
+            "pitches": 1,
+            "usage": 1.2
           }
         ],
         "0-0": [
@@ -81499,7 +83444,62 @@
           "fip": null
         }
       },
-      "arm_slot_image": "assets/advance/ryan_ryder_delivery.jpg"
+      "arm_slot_image": "assets/advance/ryan_ryder_delivery.jpg",
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 80,
+        "ip_lbprc_2026_27": "20.1",
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 57,
+            "usage": 71.2
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 18.8
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 8.8
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 1.2
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "SL",
+            "pitches": 440,
+            "usage": 32.4
+          },
+          {
+            "type": "SI",
+            "pitches": 363,
+            "usage": 26.8
+          },
+          {
+            "type": "FF",
+            "pitches": 290,
+            "usage": 21.4
+          },
+          {
+            "type": "CH",
+            "pitches": 208,
+            "usage": 15.3
+          },
+          {
+            "type": "ST",
+            "pitches": 56,
+            "usage": 4.1
+          }
+        ]
+      }
     },
     {
       "name": "Sidney Duprey",
@@ -82707,6 +84707,43 @@
             "pitches": 18,
             "usage": 1.8
           }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 89,
+            "usage": 32.7
+          },
+          {
+            "type": "SI",
+            "pitches": 78,
+            "usage": 28.7
+          },
+          {
+            "type": "CH",
+            "pitches": 60,
+            "usage": 22.1
+          },
+          {
+            "type": "CU",
+            "pitches": 28,
+            "usage": 10.3
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 5.5
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.4
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.4
+          }
         ]
       },
       "platoon": {
@@ -82859,7 +84896,51 @@
       "view": "hitter",
       "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked.",
       "movement_source": "MLB Statcast",
-      "movement_season": "2021"
+      "movement_season": "2021",
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 272,
+        "ip_lbprc_2026_27": "14.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 89,
+            "usage": 32.7
+          },
+          {
+            "type": "SI",
+            "pitches": 78,
+            "usage": 28.7
+          },
+          {
+            "type": "CH",
+            "pitches": 60,
+            "usage": 22.1
+          },
+          {
+            "type": "CU",
+            "pitches": 28,
+            "usage": 10.3
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 5.5
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.4
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ],
+        "prior_count_mix_overall": null
+      }
     },
     {
       "name": "Emmanuel Chapman",
@@ -86727,23 +88808,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 795,
-            "usage": 58.6
+            "pitches": 48,
+            "usage": 44.0
+          },
+          {
+            "type": "SI",
+            "pitches": 34,
+            "usage": 31.2
           },
           {
             "type": "SL",
-            "pitches": 507,
-            "usage": 37.4
+            "pitches": 22,
+            "usage": 20.2
           },
           {
             "type": "CH",
-            "pitches": 53,
-            "usage": 3.9
+            "pitches": 4,
+            "usage": 3.7
           },
           {
             "type": "CU",
-            "pitches": 2,
-            "usage": 0.1
+            "pitches": 1,
+            "usage": 0.9
           }
         ],
         "0-0": [
@@ -87130,7 +89216,62 @@
       },
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 109,
+        "ip_lbprc_2026_27": "11.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 48,
+            "usage": 44.0
+          },
+          {
+            "type": "SI",
+            "pitches": 34,
+            "usage": 31.2
+          },
+          {
+            "type": "SL",
+            "pitches": 22,
+            "usage": 20.2
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 3.7
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 795,
+            "usage": 58.6
+          },
+          {
+            "type": "SL",
+            "pitches": 507,
+            "usage": 37.4
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 3.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "name": "Edwin Sanchez",
@@ -87564,49 +89705,34 @@
       "count_mix": {
         "overall": [
           {
-            "type": "FF",
-            "pitches": 185,
-            "usage": 43.9
-          },
-          {
             "type": "SL",
-            "pitches": 132,
-            "usage": 31.4
-          },
-          {
-            "type": "FC",
-            "pitches": 57,
-            "usage": 13.5
-          },
-          {
-            "type": "FS",
-            "pitches": 15,
-            "usage": 3.6
-          },
-          {
-            "type": "CH",
-            "pitches": 14,
-            "usage": 3.3
+            "pitches": 39,
+            "usage": 47.0
           },
           {
             "type": "SI",
-            "pitches": 7,
-            "usage": 1.7
+            "pitches": 20,
+            "usage": 24.1
           },
           {
-            "type": "PO",
-            "pitches": 4,
-            "usage": 1.0
+            "type": "FF",
+            "pitches": 13,
+            "usage": 15.7
           },
           {
-            "type": "IB",
-            "pitches": 4,
-            "usage": 1.0
+            "type": "CH",
+            "pitches": 6,
+            "usage": 7.2
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 3.6
           },
           {
             "type": "CU",
-            "pitches": 3,
-            "usage": 0.7
+            "pitches": 2,
+            "usage": 2.4
           }
         ],
         "0-0": [
@@ -88165,7 +90291,92 @@
         "source_url": "https://www.baseball-reference.com/register/player.fcgi?id=rodrig001seb"
       },
       "velo_band_source": "Synergy pitchSpeedMph 2025",
-      "velo_band_season": 2025
+      "velo_band_season": 2025,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 83,
+        "ip_lbprc_2026_27": "10.1",
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 39,
+            "usage": 47.0
+          },
+          {
+            "type": "SI",
+            "pitches": 20,
+            "usage": 24.1
+          },
+          {
+            "type": "FF",
+            "pitches": 13,
+            "usage": 15.7
+          },
+          {
+            "type": "CH",
+            "pitches": 6,
+            "usage": 7.2
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 3.6
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 2.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 185,
+            "usage": 43.9
+          },
+          {
+            "type": "SL",
+            "pitches": 132,
+            "usage": 31.4
+          },
+          {
+            "type": "FC",
+            "pitches": 57,
+            "usage": 13.5
+          },
+          {
+            "type": "FS",
+            "pitches": 15,
+            "usage": 3.6
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 3.3
+          },
+          {
+            "type": "SI",
+            "pitches": 7,
+            "usage": 1.7
+          },
+          {
+            "type": "PO",
+            "pitches": 4,
+            "usage": 1.0
+          },
+          {
+            "type": "IB",
+            "pitches": 4,
+            "usage": 1.0
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 0.7
+          }
+        ]
+      }
     },
     {
       "name": "Adiel Melendez",
@@ -91465,33 +93676,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 146,
-            "usage": 50.9
-          },
-          {
-            "type": "CU",
-            "pitches": 65,
-            "usage": 22.6
-          },
-          {
-            "type": "FS",
-            "pitches": 45,
-            "usage": 15.7
-          },
-          {
-            "type": "FC",
-            "pitches": 13,
-            "usage": 4.5
+            "pitches": 89,
+            "usage": 41.2
           },
           {
             "type": "SL",
-            "pitches": 13,
-            "usage": 4.5
+            "pitches": 49,
+            "usage": 22.7
+          },
+          {
+            "type": "CU",
+            "pitches": 44,
+            "usage": 20.4
           },
           {
             "type": "CH",
-            "pitches": 5,
-            "usage": 1.7
+            "pitches": 22,
+            "usage": 10.2
+          },
+          {
+            "type": "FS",
+            "pitches": 8,
+            "usage": 3.7
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 1.9
           }
         ],
         "0-0": [
@@ -91695,7 +93906,77 @@
       "arm_slot_image": "assets/advance/uchino_kaito_delivery.jpg",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 216,
+        "ip_lbprc_2026_27": "23.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 89,
+            "usage": 41.2
+          },
+          {
+            "type": "SL",
+            "pitches": 49,
+            "usage": 22.7
+          },
+          {
+            "type": "CU",
+            "pitches": 44,
+            "usage": 20.4
+          },
+          {
+            "type": "CH",
+            "pitches": 22,
+            "usage": 10.2
+          },
+          {
+            "type": "FS",
+            "pitches": 8,
+            "usage": 3.7
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 1.9
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 146,
+            "usage": 50.9
+          },
+          {
+            "type": "CU",
+            "pitches": 65,
+            "usage": 22.6
+          },
+          {
+            "type": "FS",
+            "pitches": 45,
+            "usage": 15.7
+          },
+          {
+            "type": "FC",
+            "pitches": 13,
+            "usage": 4.5
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 4.5
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 1.7
+          }
+        ]
+      }
     },
     {
       "name": "Keishin Nagamizu",
@@ -91875,23 +94156,28 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 34,
-            "usage": 41.5
-          },
-          {
-            "type": "CH",
-            "pitches": 20,
-            "usage": 24.4
-          },
-          {
-            "type": "SL",
-            "pitches": 19,
-            "usage": 23.2
+            "pitches": 87,
+            "usage": 41.2
           },
           {
             "type": "CU",
-            "pitches": 9,
-            "usage": 11.0
+            "pitches": 43,
+            "usage": 20.4
+          },
+          {
+            "type": "SI",
+            "pitches": 31,
+            "usage": 14.7
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 13.7
+          },
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 10.0
           }
         ],
         "0-0": [
@@ -92054,7 +94340,62 @@
       "arm_slot_image": "assets/advance/nagamizu_keishin_delivery.jpg",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 211,
+        "ip_lbprc_2026_27": "17.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 87,
+            "usage": 41.2
+          },
+          {
+            "type": "CU",
+            "pitches": 43,
+            "usage": 20.4
+          },
+          {
+            "type": "SI",
+            "pitches": 31,
+            "usage": 14.7
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 13.7
+          },
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 10.0
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 34,
+            "usage": 41.5
+          },
+          {
+            "type": "CH",
+            "pitches": 20,
+            "usage": 24.4
+          },
+          {
+            "type": "SL",
+            "pitches": 19,
+            "usage": 23.2
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 11.0
+          }
+        ]
+      }
     },
     {
       "name": "Saul Gonzalez",
@@ -98186,23 +100527,33 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 77,
-            "usage": 75.5
-          },
-          {
-            "type": "FC",
-            "pitches": 12,
-            "usage": 11.8
-          },
-          {
-            "type": "FS",
-            "pitches": 8,
-            "usage": 7.8
+            "pitches": 46,
+            "usage": 56.1
           },
           {
             "type": "SL",
-            "pitches": 5,
-            "usage": 4.9
+            "pitches": 13,
+            "usage": 15.9
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 13.4
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 11.0
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 2.4
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.2
           }
         ],
         "0-0": [
@@ -98351,7 +100702,67 @@
       "velo_band_season": 2026,
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 82,
+        "ip_lbprc_2026_27": "18.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 56.1
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 15.9
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 13.4
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 11.0
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 2.4
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.2
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 77,
+            "usage": 75.5
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 11.8
+          },
+          {
+            "type": "FS",
+            "pitches": 8,
+            "usage": 7.8
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 4.9
+          }
+        ]
+      }
     },
     {
       "name": "Kyohei Yamashiro",
@@ -101638,14 +104049,66 @@
           "whiff": 36.4
         }
       ],
-      "count_mix": {},
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 39,
+            "usage": 50.6
+          },
+          {
+            "type": "SI",
+            "pitches": 24,
+            "usage": 31.2
+          },
+          {
+            "type": "FF",
+            "pitches": 13,
+            "usage": 16.9
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.3
+          }
+        ]
+      },
       "platoon": {},
       "usage_by_count": {},
       "note": "roster scaffold — no movement plot yet",
       "view": "hitter",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 77,
+        "ip_lbprc_2026_27": "12.2",
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 39,
+            "usage": 50.6
+          },
+          {
+            "type": "SI",
+            "pitches": 24,
+            "usage": 31.2
+          },
+          {
+            "type": "FF",
+            "pitches": 13,
+            "usage": 16.9
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.3
+          }
+        ],
+        "prior_count_mix_overall": null
+      }
     },
     {
       "player_id": -477757957,
@@ -104894,23 +107357,23 @@
         "overall": [
           {
             "type": "FF",
-            "pitches": 454,
-            "usage": 71.4
+            "pitches": 48,
+            "usage": 64.9
           },
           {
             "type": "SL",
-            "pitches": 162,
-            "usage": 25.5
+            "pitches": 21,
+            "usage": 28.4
           },
           {
-            "type": "CH",
-            "pitches": 14,
-            "usage": 2.2
+            "type": "SI",
+            "pitches": 4,
+            "usage": 5.4
           },
           {
-            "type": "CU",
-            "pitches": 6,
-            "usage": 0.9
+            "type": "FC",
+            "pitches": 1,
+            "usage": 1.4
           }
         ],
         "0-0": [
@@ -105093,7 +107556,57 @@
         }
       },
       "velo_band_source": "Synergy pitchSpeedMph 2026+2025",
-      "velo_band_season": 2026
+      "velo_band_season": 2026,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 74,
+        "ip_lbprc_2026_27": "11.1",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 48,
+            "usage": 64.9
+          },
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 28.4
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 5.4
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 1.4
+          }
+        ],
+        "prior_count_mix_overall": [
+          {
+            "type": "FF",
+            "pitches": 454,
+            "usage": 71.4
+          },
+          {
+            "type": "SL",
+            "pitches": 162,
+            "usage": 25.5
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 2.2
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 0.9
+          }
+        ]
+      }
     },
     {
       "name": "Matthew Rivera",
@@ -106969,13 +109482,75 @@
         }
       ],
       "usage_by_count": {},
-      "count_mix": {},
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 62,
+            "usage": 46.3
+          },
+          {
+            "type": "CH",
+            "pitches": 34,
+            "usage": 25.4
+          },
+          {
+            "type": "CU",
+            "pitches": 22,
+            "usage": 16.4
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 9.0
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 3.0
+          }
+        ]
+      },
       "platoon": {},
       "view": "hitter",
       "note": "Roster stub — run Synergy / Prospect Savant fills",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026 pitcherAggregated (data/trackman/pitchers)",
+        "updated": "2026-12-02T20:03:31Z",
+        "n": 134,
+        "ip_lbprc_2026_27": "14.0",
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 62,
+            "usage": 46.3
+          },
+          {
+            "type": "CH",
+            "pitches": 34,
+            "usage": 25.4
+          },
+          {
+            "type": "CU",
+            "pitches": 22,
+            "usage": 16.4
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 9.0
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 3.0
+          }
+        ],
+        "prior_count_mix_overall": null
+      }
     },
     {
       "name": "Devereaux Harrison",

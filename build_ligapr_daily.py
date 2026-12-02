@@ -977,7 +977,12 @@ def build_pitcher_one_page() -> dict[str, Any]:
             vs_r = freq_line(platoon.get("vs_RHB"))
             vs_l = freq_line(platoon.get("vs_LHB"))
             overall_freq = ""
-            if not vs_r and not vs_l and arsenal:
+            # Trackman LBPRC 2026 overall mix (runs/dec2_trackman_pitcher_usage.py, >10 IP arms)
+            tm_overall = ((ar.get("trackman_usage") or adv.get("trackman_usage") or {}).get("overall")) or []
+            if tm_overall:
+                vs_r = vs_l = ""
+                overall_freq = freq_line(tm_overall)
+            elif not vs_r and not vs_l and arsenal:
                 # No hand split — use overall arsenal usage (real tracked mix, not invented).
                 overall = [
                     {"type": p.get("type"), "usage": p.get("usage")}
