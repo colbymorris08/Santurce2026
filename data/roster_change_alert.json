@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-01T19:37:02Z",
+  "updated": "2026-12-02T09:04:15Z",
+  "season": "2026-27 LBPRC",
+  "source": "https://ligapr.com/estadisticas/equipos",
   "changed": true,
-  "message": "Dec 1 vs Caguas lineups published. Trade active: Mayagüez → Santurce Luis Leroy Cruz (LHP) & Bryant Salgado (RHP); Santurce → Mayagüez Jeremy Arocho (OF) & Roy Morales (INF). Cruz & Salgado available in SAN pen today.",
+  "ligapr_stats_ready": true,
   "added": [
     {
       "team": "SAN",
-      "name": "Luis Leroy Cruz",
-      "id": 543071,
-      "role": "P"
+      "name": "Roy Morales",
+      "role": "H"
     },
     {
       "team": "SAN",
-      "name": "Bryant Salgado",
-      "id": 687560,
+      "name": "Brian Navarreto",
+      "role": "H"
+    },
+    {
+      "team": "SAN",
+      "name": "Jeremy Arocho",
+      "role": "H"
+    },
+    {
+      "team": "SJU",
+      "name": "Sidney Duprey",
       "role": "P"
     },
     {
       "team": "MAY",
-      "name": "Jeremy Arocho",
-      "id": 671080,
-      "role": "OF"
+      "name": "Bryant Salgado",
+      "role": "P"
     },
     {
       "team": "MAY",
-      "name": "Roy Morales",
-      "id": 641896,
-      "role": "INF"
+      "name": "Luis Leroy Cruz",
+      "role": "P"
+    },
+    {
+      "team": "MAY",
+      "name": "Arturo Disla",
+      "role": "H"
+    },
+    {
+      "team": "PON",
+      "name": "Sidney Duprey",
+      "role": "P"
     }
   ],
-  "removed": [
-    {
-      "team": "MAY",
-      "name": "Luis Leroy Cruz",
-      "id": 543071,
-      "role": "P"
-    },
-    {
-      "team": "MAY",
-      "name": "Bryant Salgado",
-      "id": 687560,
-      "role": "P"
-    },
-    {
-      "team": "SAN",
-      "name": "Jeremy Arocho",
-      "id": 671080,
-      "role": "OF"
-    },
-    {
-      "team": "SAN",
-      "name": "Roy Morales",
-      "id": 641896,
-      "role": "INF"
-    }
+  "removed": [],
+  "message": "Roster sync applied from ligapr equipos: +8 / -0.",
+  "action_needed": [
+    "Populate Synergy / advance packets for new arms and bats",
+    "Add pitcher release (delivery) pictures",
+    "Confirm movement charts / arsenal XY uploads",
+    "Fill pitcher one-page scout notes where blank"
   ]
 }
