@@ -41,10 +41,39 @@
       CAR: 'Gigantes de Carolina', MAY: 'Indios de Mayagüez', SJU: 'Senadores de San Juan',
     })[abbr] || abbr;
   }
+  /**
+   * Display-only batter label for positioning one-pagers + Excel: "Raul Rivera" -> "R. Rivera".
+   * Uses first token of the first name + the last name (particles/suffix kept: "J. de la Cruz",
+   * "K. Griffey Jr."). Already-initialed ("R. Rivera", "J.D. Martinez") and single-token names
+   * are left as-is. Accents preserved. Never used as a roster/store key.
+   */
+  function formatInitialLast(name) {
+    const raw = String(name || '').trim().replace(/\s+/g, ' ');
+    if (!raw) return '';
+    const SUF = new Set(['jr', 'sr', 'ii', 'iii', 'iv', 'v']);
+    const PART = new Set(['de', 'del', 'la', 'los', 'las', 'da', 'dos', 'van', 'von']);
+    const parts = raw.split(' ');
+    if (parts.length < 2) return raw;
+    // Already initialed: first token is "R", "R.", "J.D." etc.
+    if (/^(?:\p{L}\.?|(?:\p{L}\.){2,})$/u.test(parts[0])) return raw;
+    const suffix = [];
+    while (parts.length > 1 && SUF.has(parts[parts.length - 1].toLowerCase().replace(/\./g, ''))) {
+      suffix.unshift(parts.pop());
+    }
+    if (parts.length < 2) return raw;
+    let n = 1;
+    const lc = (i) => parts[i].toLowerCase();
+    if (parts.length >= 4 && PART.has(lc(parts.length - 3)) && PART.has(lc(parts.length - 2))) n = 3;
+    else if (parts.length >= 3 && PART.has(lc(parts.length - 2))) n = 2;
+    const first = parts[0];
+    const last = parts.slice(-n).join(' ');
+    const init = Array.from(first)[0].toLocaleUpperCase();
+    return `${init}. ${[last].concat(suffix).join(' ')}`.trim();
+  }
+  if (typeof window !== 'undefined') window.formatInitialLast = formatInitialLast;
+  // Kept under the legacy name so existing call sites/Excel builders pick up the new label.
   function lastUpper(name) {
-    if (typeof ofPosLastNameUpper === 'function') return ofPosLastNameUpper(name);
-    const parts = String(name || '').trim().split(/\s+/);
-    return (parts[parts.length - 1] || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+    return formatInitialLast(name);
   }
   function norm(name) {
     return (typeof normPersonName === 'function')

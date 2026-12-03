@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san370">
+<link rel="stylesheet" href="shared.css?v=san371">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -562,16 +562,16 @@
     <div class="note" id="revert-status" style="margin-top:10px"></div>
   </div>
 </main>
-<script src="i18n.js?v=san370"></script>
-<script src="cards.js?v=san370"></script>
-<script src="positioning.js?v=san370"></script>
-<script src="advance-pdf-split.js?v=san370"></script>
-<script src="persist.js?v=san370"></script>
-<script src="game-packet.js?v=san370"></script>
+<script src="i18n.js?v=san371"></script>
+<script src="cards.js?v=san371"></script>
+<script src="positioning.js?v=san371"></script>
+<script src="advance-pdf-split.js?v=san371"></script>
+<script src="persist.js?v=san371"></script>
+<script src="game-packet.js?v=san371"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san370';
+const ASSET_V = 'san371';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -5639,6 +5639,13 @@ function ofPosLastNameUpper(name){
   const last = namePieces(name).last || String(name||'').trim();
   return last.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
 }
+/** Positioning one-pager / Excel label: "Raul Rivera" -> "R. Rivera" (impl in positioning.js). */
+function ofPosDisplayName(name){
+  if(typeof window.formatInitialLast === 'function') return window.formatInitialLast(name);
+  const { last, first, suffix } = namePieces(name);
+  if(!first) return String(name||'').trim();
+  return first[0].toLocaleUpperCase() + '. ' + (suffix ? last + ' ' + suffix : last);
+}
 function ofPosTeamHitters(team){
   const rows = advanceHitterList().filter(h => !team || h.team === team);
   // Strategy card order when set; otherwise A–Z.
@@ -6697,15 +6704,15 @@ function exportOfPosExcel(){
   const lineupAoa = [['#','Hitters','Hand']];
   for(let i=0;i<15;i++){
     const h = byName.get(lineupNames[i]);
-    const last = h ? ofPosLastNameUpper(h.name)
-      : (lineupNames[i] ? ofPosLastNameUpper(lineupNames[i]) : '');
+    const last = h ? ofPosDisplayName(h.name)
+      : (lineupNames[i] ? ofPosDisplayName(lineupNames[i]) : '');
     lineupAoa.push([i+1, last, h ? (ofPosHitterHand(h, team) || '') : '']);
   }
 
   const manualAoa = [['Hand','','Hitter','Position','HELPER COL','','LHP','','RHP']];
   manualHitters.forEach(h=>{
     const hand = ofPosHitterHand(h, team) || '';
-    const last = ofPosLastNameUpper(h.name);
+    const last = ofPosDisplayName(h.name);
     manualSlots.forEach(({ ofPos, count, label })=>{
       const L = ofPosResolved(h, team, ofPos, count, 'L');
       const R = ofPosResolved(h, team, ofPos, count, 'R');
