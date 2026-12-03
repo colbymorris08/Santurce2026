@@ -105,12 +105,21 @@ def build_pas(logs: list[dict]) -> tuple[list[dict], list[dict]]:
         f = json.loads((RAW / f"feed_{g['gamePk']}.json").read_text())
         gd = f["gameData"]
         away, home = gd["teams"]["away"]["name"], gd["teams"]["home"]["name"]
+        prev_play = None
         for n, p in enumerate(f["liveData"]["plays"]["allPlays"], 1):
+            prior, prev_play = prev_play, p
             if p["matchup"]["batter"]["id"] != PID:
                 continue
             ev = p["result"].get("event") or ""
             pe = [e for e in p["playEvents"] if e.get("isPitch")]
-            base_before = {r["movement"]["originBase"] for r in p.get("runners", []) if r["movement"].get("originBase")}
+            # Base state at start of PA = post-play state of the previous play in the same half-inning.
+            # (p["runners"] only lists runners who MOVED, so stationary runners were being dropped.)
+            base_before = set()
+            if prior and prior["about"]["inning"] == p["about"]["inning"] and prior["about"]["halfInning"] == p["about"]["halfInning"]:
+                pm = prior["matchup"]
+                for key, base in (("postOnFirst", "1B"), ("postOnSecond", "2B"), ("postOnThird", "3B")):
+                    if pm.get(key):
+                        base_before.add(base)
             risp = bool(base_before & {"2B", "3B"})
             hit = next((e["hitData"] for e in p["playEvents"] if e.get("hitData")), None)
             last_cnt = pe[-1]["count"] if pe else p.get("count", {})
