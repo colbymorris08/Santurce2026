@@ -365,11 +365,15 @@
     // Strategy card opponent must match the published matchup label ("SAN vs CAG").
     // A stale strategy.opponent (e.g. CAR from yesterday) otherwise drops today's side.
     try {
-      const m = String(doc.label || '').match(/\bSAN\s+vs\s+([A-Z]{3})\b/i);
-      const labelOpp = m ? m[1].toUpperCase() : '';
+      // "SAN vs CAG" = Santurce home; "SAN @ MAY" = Santurce away.
+      const lab = String(doc.label || '');
+      const m = lab.match(/\bSAN\s+(vs|@)\s+([A-Z]{3})\b/i);
+      const labelOpp = m ? m[2].toUpperCase() : '';
+      const labelHome = m ? m[1].toLowerCase() === 'vs' : true;
       if (labelOpp && labelOpp !== 'SAN' && doc.strategy && typeof doc.strategy === 'object'
-          && String(doc.strategy.opponent || '').toUpperCase() !== labelOpp) {
-        doc = Object.assign({}, doc, { strategy: Object.assign({}, doc.strategy, { opponent: labelOpp, santurceHome: true }) });
+          && (String(doc.strategy.opponent || '').toUpperCase() !== labelOpp
+              || doc.strategy.santurceHome !== labelHome)) {
+        doc = Object.assign({}, doc, { strategy: Object.assign({}, doc.strategy, { opponent: labelOpp, santurceHome: labelHome }) });
       }
     } catch (e) {}
     LIVE_STATE = doc;
