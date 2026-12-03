@@ -1,0 +1,83 @@
+{
+  "name": "Nagamizu, Keishin",
+  "trackman_id": "5463d0fd-357d-48e8-1cac-08dc3395719a",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 2,
+    "Curveball": 14,
+    "FourSeam": 54,
+    "Sinker": 18,
+    "Slider": 34
+  },
+  "vs_RHH": {
+    "Changeup": 36,
+    "Curveball": 41,
+    "FourSeam": 61,
+    "Sinker": 29,
+    "Slider": 4
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 14
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 54
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 18
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 34
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 36
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 41
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 61
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 29
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    }
+  }
+}

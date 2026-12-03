@@ -1,0 +1,103 @@
+{
+  "name": "Santana, Tyler",
+  "trackman_id": "1925a5d9-a713-49cc-864f-3548bab505fa",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 10,
+    "Curveball": 11,
+    "Cutter": 4,
+    "FourSeam": 40,
+    "Sinker": 17,
+    "Slider": 14,
+    "Splitter": 3
+  },
+  "vs_RHH": {
+    "Changeup": 10,
+    "Curveball": 14,
+    "Cutter": 4,
+    "FourSeam": 34,
+    "Sinker": 19,
+    "Slider": 27,
+    "Splitter": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 40
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 17
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 3
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 34
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 19
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 27
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

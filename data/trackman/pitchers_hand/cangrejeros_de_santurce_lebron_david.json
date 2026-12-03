@@ -1,0 +1,78 @@
+{
+  "name": "Lebron, David",
+  "trackman_id": "f55e3b0d-df73-4490-bb8f-6eb0290c9105",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 50,
+    "Curveball": 19,
+    "FourSeam": 80,
+    "Slider": 5
+  },
+  "vs_RHH": {
+    "Changeup": 30,
+    "Curveball": 1,
+    "Cutter": 1,
+    "FourSeam": 74,
+    "Slider": 51
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 50
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 19
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 80
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 30
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 74
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 51
+        }
+      ]
+    }
+  }
+}

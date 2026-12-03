@@ -1,0 +1,103 @@
+{
+  "name": "Sanchez, Rafael",
+  "trackman_id": "ec73d278-5d89-4b6f-fb4e-08da38e0ab5d",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 48,
+    "Curveball": 23,
+    "FourSeam": 48,
+    "Sinker": 2,
+    "Slider": 2,
+    "Splitter": 4,
+    "Undefined": 1
+  },
+  "vs_RHH": {
+    "Changeup": 32,
+    "Curveball": 18,
+    "Cutter": 10,
+    "FourSeam": 67,
+    "Sinker": 7,
+    "Slider": 16,
+    "Splitter": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 48
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 23
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 48
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 32
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 18
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 10
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 67
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 16
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

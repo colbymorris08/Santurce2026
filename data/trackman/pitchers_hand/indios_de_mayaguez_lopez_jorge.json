@@ -1,0 +1,78 @@
+{
+  "name": "Lopez, Jorge",
+  "trackman_id": "f2ae5ab2-88bd-460e-a282-e2802b187f4c",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 1,
+    "Curveball": 12,
+    "FourSeam": 17,
+    "Sinker": 3,
+    "Slider": 12
+  },
+  "vs_RHH": {
+    "Curveball": 4,
+    "FourSeam": 1,
+    "Sinker": 26,
+    "Slider": 17
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 17
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 12
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 17
+        }
+      ]
+    }
+  }
+}

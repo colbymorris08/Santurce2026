@@ -977,12 +977,16 @@ def build_pitcher_one_page() -> dict[str, Any]:
             vs_r = freq_line(platoon.get("vs_RHB"))
             vs_l = freq_line(platoon.get("vs_LHB"))
             overall_freq = ""
-            # Trackman LBPRC 2026 overall mix (runs/dec2_trackman_pitcher_usage.py, >10 IP arms)
-            tm_overall = ((ar.get("trackman_usage") or adv.get("trackman_usage") or {}).get("overall")) or []
-            if tm_overall and norm_name(name) not in KEEP_HAND_SPLIT_ONE_PAGE:
-                vs_r = vs_l = ""
-                overall_freq = freq_line(tm_overall)
-            elif not vs_r and not vs_l and arsenal:
+            # Trackman LBPRC 2026 usage split by batter hand (runs/dec2_trackman_pitcher_usage.py,
+            # >10 IP arms). Dec 2 rule: Trackman vs RHH / vs LHH only — NEVER a Trackman ALL line.
+            # Hand sides with too small a Trackman sample keep their Synergy platoon line.
+            tu = ar.get("trackman_usage") or adv.get("trackman_usage") or {}
+            used = tu.get("hand_used") or {}
+            if used.get("vs_RHB") and tu.get("vs_RHB"):
+                vs_r = freq_line(tu["vs_RHB"])
+            if used.get("vs_LHB") and tu.get("vs_LHB"):
+                vs_l = freq_line(tu["vs_LHB"])
+            if not vs_r and not vs_l and arsenal:
                 # No hand split — use overall arsenal usage (real tracked mix, not invented).
                 overall = [
                     {"type": p.get("type"), "usage": p.get("usage")}
@@ -1073,11 +1077,6 @@ def _freq_html(vs_r: str, vs_l: str, risp_r: str = "", risp_l: str = "") -> str:
     if risp_l:
         bits.append(f'<span class="freq-risp">RISP LHH: {risp_l}</span>')
     return "<br>".join(bits)
-
-
-# Arms whose one-page keeps separate vs RHH / vs LHH overall usage (Synergy platoon)
-# even when Trackman ALL exists (Trackman has no batter-hand split). Dec 2: Goudeau.
-KEEP_HAND_SPLIT_ONE_PAGE = {"ashton goudeau"}
 
 
 def _freq_html_overall(overall: str, risp_r: str = "", risp_l: str = "") -> str:

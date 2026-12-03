@@ -1,0 +1,78 @@
+{
+  "name": "Reyes, Angel",
+  "trackman_id": "11ea1404-4f90-4c25-b109-12ba57cdf98b",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 1,
+    "Cutter": 1,
+    "FourSeam": 10,
+    "Sinker": 27,
+    "Slider": 22
+  },
+  "vs_RHH": {
+    "Changeup": 1,
+    "FourSeam": 4,
+    "Sinker": 23,
+    "Slider": 27
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 27
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 22
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 23
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 27
+        }
+      ]
+    }
+  }
+}

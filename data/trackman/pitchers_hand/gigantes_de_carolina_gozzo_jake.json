@@ -1,0 +1,68 @@
+{
+  "name": "Gozzo, Jake",
+  "trackman_id": "1f27ac0b-b2c5-411d-8761-513096f1f4ec",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 19,
+    "FourSeam": 27,
+    "Slider": 4
+  },
+  "vs_RHH": {
+    "Changeup": 7,
+    "Cutter": 3,
+    "FourSeam": 30,
+    "Slider": 30
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 19
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 27
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 3
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 30
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 30
+        }
+      ]
+    }
+  }
+}

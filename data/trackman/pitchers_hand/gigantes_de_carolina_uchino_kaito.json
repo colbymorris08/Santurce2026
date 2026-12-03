@@ -1,0 +1,93 @@
+{
+  "name": "Uchino, Kaito",
+  "trackman_id": "eec668a9-6c2d-493f-4f7c-08db13aebbd1",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 20,
+    "Curveball": 29,
+    "FourSeam": 61,
+    "Sinker": 4,
+    "Slider": 12,
+    "Splitter": 8
+  },
+  "vs_RHH": {
+    "Changeup": 5,
+    "Curveball": 21,
+    "FourSeam": 71,
+    "Sinker": 1,
+    "Slider": 62,
+    "Splitter": 2
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 20
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 29
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 61
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 12
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 8
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 21
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 71
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 62
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 2
+        }
+      ]
+    }
+  }
+}

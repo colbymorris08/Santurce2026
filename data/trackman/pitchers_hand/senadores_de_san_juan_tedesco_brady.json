@@ -1,0 +1,93 @@
+{
+  "name": "Tedesco, Brady",
+  "trackman_id": "99df96e4-60e7-4c41-4276-08db809051e0",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 55,
+    "Curveball": 27,
+    "FourSeam": 9,
+    "Sinker": 5,
+    "Slider": 3,
+    "Splitter": 14
+  },
+  "vs_RHH": {
+    "Changeup": 88,
+    "Curveball": 48,
+    "FourSeam": 9,
+    "Sinker": 18,
+    "Slider": 2,
+    "Splitter": 18
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 55
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 27
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 9
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 14
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 88
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 48
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 9
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 18
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 18
+        }
+      ]
+    }
+  }
+}

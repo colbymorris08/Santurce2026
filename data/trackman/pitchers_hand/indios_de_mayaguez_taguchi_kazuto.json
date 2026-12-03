@@ -1,0 +1,88 @@
+{
+  "name": "Taguchi, Kazuto",
+  "trackman_id": "d341ca9c-eaad-4336-8bd7-44e4318d9b17",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 5,
+    "Curveball": 6,
+    "FourSeam": 4,
+    "Sinker": 25,
+    "Slider": 33
+  },
+  "vs_RHH": {
+    "Changeup": 45,
+    "Curveball": 40,
+    "FourSeam": 21,
+    "Sinker": 63,
+    "Slider": 21,
+    "Splitter": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 6
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 33
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 45
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 40
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 21
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 63
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 21
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Ramirez, Ruben",
+  "trackman_id": "aee9f2f3-6a69-4fd3-935e-b3526b4ae70a",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 18,
+    "Curveball": 3,
+    "FourSeam": 25,
+    "Sinker": 3,
+    "Slider": 5
+  },
+  "vs_RHH": {
+    "Changeup": 4,
+    "Curveball": 14,
+    "FourSeam": 53,
+    "Sinker": 18,
+    "Slider": 17
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 18
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 3
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 14
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 53
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 18
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 17
+        }
+      ]
+    }
+  }
+}

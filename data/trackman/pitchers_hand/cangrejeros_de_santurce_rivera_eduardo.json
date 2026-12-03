@@ -1,0 +1,73 @@
+{
+  "name": "Rivera, Eduardo",
+  "trackman_id": "80c967cf-6ba2-4172-9af8-2f964cd7e47a",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Cutter": 5,
+    "FourSeam": 47,
+    "Slider": 21
+  },
+  "vs_RHH": {
+    "Changeup": 30,
+    "Cutter": 5,
+    "FourSeam": 116,
+    "Sinker": 7,
+    "Slider": 37
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Cutter",
+          "pitches": 5
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 47
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 21
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 30
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 5
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 116
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 37
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Cortijo, Harold",
+  "trackman_id": "08e42415-f113-4494-b025-7cf13a26665d",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 3,
+    "Curveball": 2,
+    "FourSeam": 7,
+    "Sinker": 2,
+    "Slider": 4
+  },
+  "vs_RHH": {
+    "Changeup": 1,
+    "Curveball": 10,
+    "FourSeam": 10,
+    "Sinker": 5,
+    "Slider": 10
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 2
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 10
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 10
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Rodriguez, Dereck",
+  "trackman_id": "108cec4b-7cfd-4e5e-9f98-9499f917feb6",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 20,
+    "Curveball": 19,
+    "Cutter": 7,
+    "FourSeam": 28,
+    "Sinker": 1,
+    "Slider": 6
+  },
+  "vs_RHH": {
+    "Changeup": 3,
+    "Curveball": 11,
+    "Cutter": 5,
+    "FourSeam": 51,
+    "Sinker": 6,
+    "Slider": 36
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 20
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 19
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 7
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 28
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 6
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 5
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 51
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 36
+        }
+      ]
+    }
+  }
+}

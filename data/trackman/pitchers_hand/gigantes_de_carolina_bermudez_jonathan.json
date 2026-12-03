@@ -1,0 +1,78 @@
+{
+  "name": "Bermudez, Jonathan",
+  "trackman_id": "3ce3c2da-3013-49fa-8c6b-80a641ffbe37",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Curveball": 2,
+    "FourSeam": 5,
+    "Sinker": 1,
+    "Slider": 5
+  },
+  "vs_RHH": {
+    "Changeup": 22,
+    "Curveball": 7,
+    "FourSeam": 26,
+    "Sinker": 19,
+    "Slider": 27
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 2
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 22
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 7
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 19
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 27
+        }
+      ]
+    }
+  }
+}

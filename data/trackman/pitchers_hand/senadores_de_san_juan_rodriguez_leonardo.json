@@ -1,0 +1,68 @@
+{
+  "name": "Rodriguez, Leonardo",
+  "trackman_id": "f94f2e93-cd53-407a-9e8a-1e0bbf2387b4",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "FourSeam": 34,
+    "Sinker": 3,
+    "Slider": 13
+  },
+  "vs_RHH": {
+    "Cutter": 2,
+    "FourSeam": 38,
+    "Sinker": 1,
+    "Slider": 24
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 34
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 13
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Cutter",
+          "pitches": 2
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 38
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 24
+        }
+      ]
+    }
+  }
+}

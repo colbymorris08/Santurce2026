@@ -1,0 +1,98 @@
+{
+  "name": "Rivera, Raul",
+  "trackman_id": "6b41bf2c-d3b7-4995-bad4-55a3f44e8774",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 40,
+    "Curveball": 25,
+    "Cutter": 11,
+    "FourSeam": 11,
+    "Sinker": 7,
+    "Slider": 5,
+    "Undefined": 1
+  },
+  "vs_RHH": {
+    "Changeup": 21,
+    "Curveball": 42,
+    "Cutter": 7,
+    "FourSeam": 15,
+    "Sinker": 6,
+    "Slider": 7
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 40
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 11
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 21
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 42
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 7
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 15
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 7
+        }
+      ]
+    }
+  }
+}

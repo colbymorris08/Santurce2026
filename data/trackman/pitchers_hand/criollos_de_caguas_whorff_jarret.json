@@ -1,0 +1,93 @@
+{
+  "name": "Whorff, Jarret",
+  "trackman_id": "b1ecd025-002e-4cc7-9f02-c922051c55a3",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 28,
+    "Curveball": 1,
+    "Cutter": 12,
+    "FourSeam": 3,
+    "Sinker": 26,
+    "Slider": 4
+  },
+  "vs_RHH": {
+    "Changeup": 26,
+    "Curveball": 10,
+    "Cutter": 12,
+    "FourSeam": 7,
+    "Sinker": 34,
+    "Slider": 30
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 28
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 34
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 30
+        }
+      ]
+    }
+  }
+}

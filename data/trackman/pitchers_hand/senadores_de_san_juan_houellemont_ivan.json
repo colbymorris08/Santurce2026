@@ -1,0 +1,78 @@
+{
+  "name": "Houellemont, Ivan",
+  "trackman_id": "61f81d7c-60af-4635-b4d1-ff379ef82db9",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 11,
+    "Cutter": 5,
+    "FourSeam": 9,
+    "Sinker": 1,
+    "Slider": 4
+  },
+  "vs_RHH": {
+    "Changeup": 7,
+    "Cutter": 9,
+    "FourSeam": 7,
+    "Slider": 22
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 5
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 9
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 9
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 22
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Mishoulam, Aaron",
+  "trackman_id": "209aef60-c754-40b8-b0ac-f8df780dc731",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 4,
+    "FourSeam": 38,
+    "Sinker": 21,
+    "Slider": 5,
+    "Undefined": 3
+  },
+  "vs_RHH": {
+    "Curveball": 1,
+    "FourSeam": 39,
+    "Sinker": 31,
+    "Slider": 28
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 38
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 21
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 3
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 39
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 31
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 28
+        }
+      ]
+    }
+  }
+}

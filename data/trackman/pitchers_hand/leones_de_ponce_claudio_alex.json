@@ -1,0 +1,63 @@
+{
+  "name": "Claudio, Alex",
+  "trackman_id": "b6657d25-e5f9-4861-a84a-319a66d1984b",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 8,
+    "Sinker": 8,
+    "Slider": 9
+  },
+  "vs_RHH": {
+    "Changeup": 32,
+    "Sinker": 7,
+    "Slider": 22
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 9
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 32
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 22
+        }
+      ]
+    }
+  }
+}

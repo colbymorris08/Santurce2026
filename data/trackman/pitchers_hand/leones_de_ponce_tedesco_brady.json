@@ -1,0 +1,83 @@
+{
+  "name": "Tedesco, Brady",
+  "trackman_id": "99df96e4-60e7-4c41-4276-08db809051e0",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 5,
+    "Curveball": 5,
+    "FourSeam": 4,
+    "Sinker": 3,
+    "Slider": 1
+  },
+  "vs_RHH": {
+    "Changeup": 64,
+    "Curveball": 17,
+    "FourSeam": 35,
+    "Sinker": 29,
+    "Slider": 3
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 5
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 64
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 17
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 35
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 29
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Goudeau, Ashton",
+  "trackman_id": "8f6e5765-91c4-4176-a0f4-fb2a850e9da4",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 14,
+    "Curveball": 18,
+    "FourSeam": 41,
+    "Slider": 11,
+    "Splitter": 5
+  },
+  "vs_RHH": {
+    "Changeup": 5,
+    "Curveball": 17,
+    "FourSeam": 64,
+    "Slider": 28,
+    "Splitter": 5
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 18
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 41
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 5
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 17
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 64
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 28
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 5
+        }
+      ]
+    }
+  }
+}

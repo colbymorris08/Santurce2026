@@ -1,0 +1,93 @@
+{
+  "name": "Rodriguez, Sebastian",
+  "trackman_id": "d775e10c-8c46-4a0c-b289-08db68eee8cb",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 8,
+    "Curveball": 2,
+    "FourSeam": 10,
+    "Sinker": 12,
+    "Slider": 14,
+    "Splitter": 7
+  },
+  "vs_RHH": {
+    "Changeup": 1,
+    "Curveball": 6,
+    "FourSeam": 14,
+    "Sinker": 22,
+    "Slider": 40,
+    "Splitter": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 2
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 12
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 7
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 6
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 22
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 40
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

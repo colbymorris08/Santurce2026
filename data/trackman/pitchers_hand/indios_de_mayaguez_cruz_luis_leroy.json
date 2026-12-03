@@ -1,0 +1,83 @@
+{
+  "name": "Cruz, Luis Leroy",
+  "trackman_id": "384c49a3-ac72-4ae4-b235-bbb57cbf4e81",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 3,
+    "Curveball": 14,
+    "FourSeam": 17,
+    "Sinker": 16,
+    "Slider": 16
+  },
+  "vs_RHH": {
+    "Changeup": 52,
+    "Curveball": 9,
+    "FourSeam": 45,
+    "Sinker": 24,
+    "Slider": 7
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 14
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 17
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 16
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 16
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 52
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 9
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 45
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 24
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 7
+        }
+      ]
+    }
+  }
+}

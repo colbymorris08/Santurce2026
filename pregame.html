@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san366';
+const ASSET_V = 'san367';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -1046,7 +1046,18 @@ function renderUsage(){
   }
   const label={overall:'Overall','0-0':'0–0','2_strikes':'2 strikes','0-2':'0-2','1-2':'1-2','2-2':'2-2','3-2':'3-2'};
   const hasCounts=Object.keys(by).length>0 || Object.keys(cm).length>0;
+  const tmU=p.trackman_usage||{};
+  const tmHandPies=(ck)=>{
+    // Overall usage from Trackman is ALWAYS split by batter hand (never an ALL pie).
+    if(ck!=='overall') return null;
+    const used=tmU.hand_used||{};
+    const parts=[['v. LHH','vs_LHB'],['v. RHH','vs_RHB']].filter(([,k])=>used[k] && (tmU[k]||[]).length);
+    if(!parts.length) return null;
+    return parts.map(([lab,k])=>`<div class="usage-pie-cell">${usagePieSvg(tmU[k])}<strong>Overall ${lab}</strong><div style="font-size:10px;color:#6b7280">Trackman n=${tmU[k==='vs_LHB'?'n_vs_LHH':'n_vs_RHH']||''}</div></div>`).join('');
+  };
   const pieHtml = buckets.map(ck=>{
+    const handPies=tmHandPies(ck);
+    if(handPies) return handPies;
     const slices=by[ck]||cm[ck];
     const lab=label[ck]||ck;
     if(slices&&slices.length) return `<div class="usage-pie-cell">${usagePieSvg(slices)}<strong>${lab}</strong></div>`;
@@ -2626,7 +2637,14 @@ function pitcherHandUsageTable(p, handKey, title){
     if(!Array.isArray(rows)) return 0;
     return rows.reduce((s,r)=>s+(Number(r.pitches)||0), 0);
   };
-  let overall = handN('overall') >= 80 ? handRows('overall') : null;
+  const tmRows = (p.trackman_usage && p.trackman_usage.hand_used && p.trackman_usage.hand_used[sideKey])
+    ? (p.trackman_usage[sideKey] || []) : [];
+  let overall = null;
+  if(tmRows.length){
+    // Trackman vs-hand overall usage (>10 IP arms): always shown per hand, any sample size.
+    overall = alignRowsToArsenal(tmRows, menu);
+  }
+  if(!overall || !overall.length) overall = handN('overall') >= 80 ? handRows('overall') : null;
   if(!overall || !overall.length){
     const overallRaw = trusted ? ((mix.overall||{})[sideKey] || []) : [];
     overall = alignRowsToArsenal(overallRaw, menu);
@@ -3350,6 +3368,7 @@ function scaffoldPitcherPacket(row){
     winter_line,
     arsenal,
     count_hand_mix: buildCountHandMixFromRow(row),
+    trackman_usage: row.trackman_usage || null,
     short_vs_rhh: {
       overall: overallPairs,
       '0-0': countMixPairs(zero),

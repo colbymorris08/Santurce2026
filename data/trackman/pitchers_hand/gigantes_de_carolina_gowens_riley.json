@@ -1,0 +1,93 @@
+{
+  "name": "Gowens, Riley",
+  "trackman_id": "8c4c61a8-540d-499d-8496-6af9ba0c9b27",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 14,
+    "Curveball": 15,
+    "FourSeam": 52,
+    "Sinker": 6,
+    "Slider": 57,
+    "Splitter": 2
+  },
+  "vs_RHH": {
+    "Changeup": 7,
+    "Cutter": 1,
+    "FourSeam": 83,
+    "Sinker": 6,
+    "Slider": 66,
+    "Splitter": 2
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 15
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 52
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 57
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 2
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 83
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 66
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Santiago, Hector",
+  "trackman_id": "74db1825-fe65-4572-95a5-aaf1bd694731",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 12,
+    "Curveball": 10,
+    "FourSeam": 26,
+    "Sinker": 32,
+    "Slider": 14,
+    "Splitter": 1
+  },
+  "vs_RHH": {
+    "Changeup": 78,
+    "Curveball": 22,
+    "Cutter": 1,
+    "FourSeam": 72,
+    "Sinker": 69,
+    "Slider": 8
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 12
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 10
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 32
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 14
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 78
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 22
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 72
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 69
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 8
+        }
+      ]
+    }
+  }
+}

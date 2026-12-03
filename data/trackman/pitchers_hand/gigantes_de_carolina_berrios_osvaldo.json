@@ -1,0 +1,93 @@
+{
+  "name": "Berrios, Osvaldo",
+  "trackman_id": "397f70ef-f09f-4e89-b966-159d8a16b298",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 30,
+    "Curveball": 11,
+    "FourSeam": 38,
+    "Slider": 3,
+    "Splitter": 3
+  },
+  "vs_RHH": {
+    "Changeup": 15,
+    "Curveball": 4,
+    "FourSeam": 42,
+    "Sinker": 1,
+    "Slider": 54,
+    "Splitter": 4,
+    "Undefined": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 30
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 11
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 38
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 3
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 15
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 42
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 54
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

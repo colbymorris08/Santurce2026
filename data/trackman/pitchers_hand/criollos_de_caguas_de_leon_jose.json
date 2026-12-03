@@ -1,0 +1,93 @@
+{
+  "name": "De Leon, Jose",
+  "trackman_id": "4130f3c9-e88b-4c63-9827-170057bd470d",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 39,
+    "Curveball": 7,
+    "Cutter": 2,
+    "FourSeam": 64,
+    "Sinker": 6,
+    "Slider": 32
+  },
+  "vs_RHH": {
+    "Changeup": 23,
+    "Curveball": 24,
+    "Cutter": 1,
+    "FourSeam": 108,
+    "Sinker": 3,
+    "Slider": 64
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 39
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 2
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 64
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 32
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 23
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 24
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 108
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 64
+        }
+      ]
+    }
+  }
+}

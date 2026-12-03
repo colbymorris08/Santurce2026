@@ -1,0 +1,83 @@
+{
+  "name": "Torres, Julio",
+  "trackman_id": "6b9fc4ac-959f-4ad7-0e76-08d9a136ec6c",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 4,
+    "Cutter": 8,
+    "FourSeam": 2,
+    "Sinker": 3,
+    "Slider": 15
+  },
+  "vs_RHH": {
+    "Changeup": 36,
+    "Cutter": 12,
+    "FourSeam": 8,
+    "Sinker": 5,
+    "Slider": 5
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 8
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 15
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 36
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        }
+      ]
+    }
+  }
+}

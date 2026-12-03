@@ -1,0 +1,78 @@
+{
+  "name": "Kachmar, Chris",
+  "trackman_id": "c088c911-7fd9-4ec6-8cfd-94eee20f883b",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 27,
+    "Curveball": 31,
+    "Cutter": 1,
+    "FourSeam": 53,
+    "Slider": 19
+  },
+  "vs_RHH": {
+    "Changeup": 6,
+    "Curveball": 19,
+    "FourSeam": 36,
+    "Slider": 43
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 27
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 31
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 53
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 19
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 19
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 36
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 43
+        }
+      ]
+    }
+  }
+}

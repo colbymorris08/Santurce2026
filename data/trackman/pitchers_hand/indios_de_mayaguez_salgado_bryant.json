@@ -1,0 +1,78 @@
+{
+  "name": "Salgado, Bryant",
+  "trackman_id": "0b28c33a-50fa-4471-a602-7d51c9deb5ad",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 8,
+    "Curveball": 7,
+    "Cutter": 1,
+    "FourSeam": 48,
+    "Slider": 16
+  },
+  "vs_RHH": {
+    "Curveball": 2,
+    "Cutter": 1,
+    "FourSeam": 49,
+    "Slider": 36
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 48
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 16
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 49
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 36
+        }
+      ]
+    }
+  }
+}

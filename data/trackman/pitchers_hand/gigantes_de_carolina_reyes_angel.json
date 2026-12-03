@@ -1,0 +1,63 @@
+{
+  "name": "Reyes, Angel",
+  "trackman_id": "11ea1404-4f90-4c25-b109-12ba57cdf98b",
+  "team": "Gigantes de Carolina",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "FourSeam": 2,
+    "Sinker": 4,
+    "Slider": 4
+  },
+  "vs_RHH": {
+    "FourSeam": 1,
+    "Sinker": 2,
+    "Slider": 14
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 4
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 14
+        }
+      ]
+    }
+  }
+}

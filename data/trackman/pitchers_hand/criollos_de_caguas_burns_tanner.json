@@ -1,0 +1,78 @@
+{
+  "name": "Burns, Tanner",
+  "trackman_id": "b1e88278-9edb-40ff-a79e-59ccb6c7dc1f",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Curveball": 14,
+    "FourSeam": 81,
+    "Slider": 7,
+    "Splitter": 8
+  },
+  "vs_RHH": {
+    "Curveball": 12,
+    "FourSeam": 69,
+    "Sinker": 1,
+    "Slider": 25,
+    "Splitter": 2
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 14
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 81
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 8
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 69
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 2
+        }
+      ]
+    }
+  }
+}

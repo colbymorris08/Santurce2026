@@ -1,0 +1,73 @@
+{
+  "name": "Ryan, Ryder",
+  "trackman_id": "1820d1ed-b085-11e4-a0dc-00155d51e380",
+  "team": "Senadores de San Juan",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 7,
+    "FourSeam": 1,
+    "Sinker": 36,
+    "Slider": 6
+  },
+  "vs_RHH": {
+    "FourSeam": 1,
+    "Sinker": 81,
+    "Slider": 25,
+    "Undefined": 1
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 7
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 36
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 6
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 81
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 1
+        }
+      ]
+    }
+  }
+}

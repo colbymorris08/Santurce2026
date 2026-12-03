@@ -1,0 +1,83 @@
+{
+  "name": "Demurias, Eddy",
+  "trackman_id": "c65d05e9-96bd-4f16-a58b-cdb73bbdeff6",
+  "team": "Indios de Mayaguez",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 33,
+    "Curveball": 10,
+    "FourSeam": 43,
+    "Sinker": 3,
+    "Slider": 1
+  },
+  "vs_RHH": {
+    "Changeup": 9,
+    "Curveball": 15,
+    "FourSeam": 35,
+    "Sinker": 2,
+    "Slider": 17
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 33
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 10
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 43
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 9
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 15
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 35
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 17
+        }
+      ]
+    }
+  }
+}

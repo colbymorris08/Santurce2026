@@ -1,0 +1,83 @@
+{
+  "name": "Trentadue, Josh",
+  "trackman_id": "8f271828-b3a4-4eca-8aaf-21dca04c487a",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Curveball": 10,
+    "FourSeam": 26,
+    "Sinker": 11,
+    "Slider": 11,
+    "Undefined": 1
+  },
+  "vs_RHH": {
+    "Changeup": 10,
+    "Curveball": 12,
+    "FourSeam": 64,
+    "Sinker": 10,
+    "Slider": 12
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 10
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Undefined",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 12
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 64
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 12
+        }
+      ]
+    }
+  }
+}

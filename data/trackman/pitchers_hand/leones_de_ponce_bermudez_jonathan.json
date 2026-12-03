@@ -1,0 +1,83 @@
+{
+  "name": "Bermudez, Jonathan",
+  "trackman_id": "3ce3c2da-3013-49fa-8c6b-80a641ffbe37",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 3,
+    "Curveball": 17,
+    "FourSeam": 12,
+    "Sinker": 31,
+    "Slider": 20
+  },
+  "vs_RHH": {
+    "Changeup": 53,
+    "Curveball": 19,
+    "FourSeam": 25,
+    "Sinker": 68,
+    "Slider": 52
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 17
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 12
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 31
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 20
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 53
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 19
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 68
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 52
+        }
+      ]
+    }
+  }
+}

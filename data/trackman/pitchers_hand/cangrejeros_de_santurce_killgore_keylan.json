@@ -1,0 +1,73 @@
+{
+  "name": "Killgore, Keylan",
+  "trackman_id": "5875a4b7-af5c-4864-99e5-66adadb46e61",
+  "team": "Cangrejeros de Santurce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "FourSeam": 10,
+    "Sinker": 30,
+    "Slider": 35
+  },
+  "vs_RHH": {
+    "Changeup": 7,
+    "Curveball": 1,
+    "FourSeam": 2,
+    "Sinker": 26,
+    "Slider": 14
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 10
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 30
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 35
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 14
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Matsuura, Keito",
+  "trackman_id": "9392579c-032e-422e-3369-08d9f34ceda7",
+  "team": "Leones de Ponce",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 3,
+    "Curveball": 1,
+    "Cutter": 4,
+    "FourSeam": 31,
+    "Sinker": 2,
+    "Slider": 8
+  },
+  "vs_RHH": {
+    "Changeup": 26,
+    "Curveball": 2,
+    "Cutter": 8,
+    "FourSeam": 49,
+    "Sinker": 8,
+    "Slider": 19
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 31
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 8
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 8
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 49
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 19
+        }
+      ]
+    }
+  }
+}

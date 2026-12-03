@@ -1,0 +1,93 @@
+{
+  "name": "Enlow, Blayne",
+  "trackman_id": "4bd9886d-8f7b-4b20-960b-6f75d8cb83a8",
+  "team": "Criollos de Caguas",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-01-01T00:00:00",
+      "utcDateTo": "2026-12-31T00:00:00"
+    }
+  ],
+  "http_status": {
+    "vs_LHH": 200,
+    "vs_RHH": 200
+  },
+  "vs_LHH": {
+    "Changeup": 1,
+    "Curveball": 5,
+    "Cutter": 15,
+    "FourSeam": 12,
+    "Sinker": 7,
+    "Slider": 12
+  },
+  "vs_RHH": {
+    "Changeup": 1,
+    "Curveball": 5,
+    "Cutter": 18,
+    "FourSeam": 19,
+    "Sinker": 17,
+    "Slider": 35
+  },
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 15
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 12
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 7
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 12
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Cutter",
+          "pitches": 18
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 19
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 17
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 35
+        }
+      ]
+    }
+  }
+}
