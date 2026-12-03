@@ -1275,15 +1275,43 @@
   }
 
   /** Fit strategy/small-ball print pages in the popup (also used by measure scripts). */
-  function fitPrintPages(doc, tallIn, notesIn) {
+  function fitPrintPages(doc, tallIn, notesIn, widthPx) {
     const pages = [...doc.querySelectorAll('.sc-print-page')];
     const avail = tallIn * 96;
     if (!pages.length) {
       const el = doc.getElementById('fit');
       if (!el) return;
+      // Single-sheet export (small ball): scale to fill the whole printable page.
+      // Never use `zoom` on #fit alone: it shrinks the 10.7in width too, so the sheet
+      // only covers the left part of the page. Widen the box by 1/z, then scale back up.
+      const W = widthPx || 10.64 * 96;
       el.style.zoom = '';
-      const h = el.scrollHeight || el.getBoundingClientRect().height;
-      if (h > avail) el.style.zoom = String(Math.max(0.35, avail / h));
+      el.style.transform = '';
+      el.style.marginBottom = '';
+      const heightAt = (z) => { el.style.width = `${W / z}px`; return el.offsetHeight * z; };
+      let lo = 0.35, hi = 1.6;
+      if (heightAt(hi) <= avail) lo = hi;
+      else {
+        for (let i = 0; i < 16; i++) {
+          const mid = (lo + hi) / 2;
+          if (heightAt(mid) <= avail) lo = mid; else hi = mid;
+        }
+      }
+      const z = lo;
+      el.style.width = `${W / z}px`;
+      const natural = el.offsetHeight;
+      el.style.transformOrigin = 'top left';
+      el.style.transform = `scale(${z})`;
+      // Print fragmentation uses layout boxes, not transforms: clip to the scaled box
+      // so the unscaled height cannot spill onto a 2nd page.
+      let box = doc.getElementById('fitbox');
+      if (!box) {
+        box = doc.createElement('div');
+        box.id = 'fitbox';
+        el.parentNode.insertBefore(box, el);
+        box.appendChild(el);
+      }
+      box.style.cssText = `width:${W}px;height:${Math.floor(natural * z)}px;overflow:hidden;position:relative`;
       return;
     }
     pages.forEach((p) => {
@@ -1327,6 +1355,8 @@
     // Letter usable height after ~0.18in margins.
     const tallIn = portrait ? 10.5 : 7.55;
     const notesIn = 1.5;
+    // Printable width = page width minus 2 x 0.18in margins.
+    const printWidthPx = (portrait ? 8.5 - 0.36 : 11 - 0.36) * 96;
     w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(title)}</title>
       <style>
         @page { size: ${page}; margin: 0.18in; }
@@ -1361,6 +1391,7 @@
         (function(){
           var tallIn = ${tallIn};
           var notesIn = ${notesIn};
+          var widthPx = ${printWidthPx};
           function sideH(front){
             var max = 0;
             Array.prototype.forEach.call(front.querySelectorAll('.sc-side'), function(side){
@@ -1494,9 +1525,36 @@
             if(!pages.length){
               var el = document.getElementById('fit');
               if(!el) return;
+              // Single-sheet export (small ball): fill the whole printable page.
+              // zoom on #fit alone shrinks its fixed width too (left-half bug), so
+              // widen by 1/z and scale back up with transform.
+              var W = widthPx;
               el.style.zoom = '';
-              var h0 = el.scrollHeight || el.getBoundingClientRect().height;
-              if(h0 > avail) el.style.zoom = String(Math.max(0.35, avail / h0));
+              el.style.transform = '';
+              el.style.marginBottom = '';
+              function heightAt(z){ el.style.width = (W / z) + 'px'; return el.offsetHeight * z; }
+              var lo = 0.35, hi = 1.6;
+              if(heightAt(hi) <= avail) lo = hi;
+              else {
+                for(var i0 = 0; i0 < 16; i0++){
+                  var mid = (lo + hi) / 2;
+                  if(heightAt(mid) <= avail) lo = mid; else hi = mid;
+                }
+              }
+              var zz = lo;
+              el.style.width = (W / zz) + 'px';
+              var nat = el.offsetHeight;
+              el.style.transformOrigin = 'top left';
+              el.style.transform = 'scale(' + zz + ')';
+              // Print fragmentation uses layout boxes, not transforms: clip to the scaled box.
+              var box = document.getElementById('fitbox');
+              if(!box){
+                box = document.createElement('div');
+                box.id = 'fitbox';
+                el.parentNode.insertBefore(box, el);
+                box.appendChild(el);
+              }
+              box.style.cssText = 'width:' + W + 'px;height:' + Math.floor(nat * zz) + 'px;overflow:hidden;position:relative';
               return;
             }
             pages.forEach(function(p){
@@ -1532,7 +1590,7 @@
     const fit = () => {
       try {
         if (typeof w.__scFitPrintPages === 'function') w.__scFitPrintPages();
-        else fitPrintPages(w.document, tallIn, notesIn);
+        else fitPrintPages(w.document, tallIn, notesIn, printWidthPx);
       } catch (e) {}
       setTimeout(() => { try { w.focus(); w.print(); } catch (e) {} }, 250);
     };
