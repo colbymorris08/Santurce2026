@@ -979,7 +979,7 @@ def build_pitcher_one_page() -> dict[str, Any]:
             overall_freq = ""
             # Trackman LBPRC 2026 overall mix (runs/dec2_trackman_pitcher_usage.py, >10 IP arms)
             tm_overall = ((ar.get("trackman_usage") or adv.get("trackman_usage") or {}).get("overall")) or []
-            if tm_overall:
+            if tm_overall and norm_name(name) not in KEEP_HAND_SPLIT_ONE_PAGE:
                 vs_r = vs_l = ""
                 overall_freq = freq_line(tm_overall)
             elif not vs_r and not vs_l and arsenal:
@@ -1073,6 +1073,11 @@ def _freq_html(vs_r: str, vs_l: str, risp_r: str = "", risp_l: str = "") -> str:
     if risp_l:
         bits.append(f'<span class="freq-risp">RISP LHH: {risp_l}</span>')
     return "<br>".join(bits)
+
+
+# Arms whose one-page keeps separate vs RHH / vs LHH overall usage (Synergy platoon)
+# even when Trackman ALL exists (Trackman has no batter-hand split). Dec 2: Goudeau.
+KEEP_HAND_SPLIT_ONE_PAGE = {"ashton goudeau"}
 
 
 def _freq_html_overall(overall: str, risp_r: str = "", risp_l: str = "") -> str:

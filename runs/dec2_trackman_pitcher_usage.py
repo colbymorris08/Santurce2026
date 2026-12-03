@@ -151,6 +151,8 @@ def main() -> None:
             for row in pack.get("pitchers") or []:
                 if ligapr.norm_name(row.get("name") or "") != key:
                     continue
+                if key in ligapr.KEEP_HAND_SPLIT_ONE_PAGE:
+                    continue  # keep separate RHH / LHH overall lines (Synergy platoon)
                 all_line = ligapr.freq_line(mix)
                 row["freq_r"] = all_line
                 row["freq_l"] = ""
