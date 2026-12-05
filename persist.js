@@ -197,11 +197,17 @@
     const outTeams = {};
     const keys = new Set([...Object.keys(aTeams), ...Object.keys(bTeams)]);
     const jsonOpp = String((hydrate ? b.opponent : '') || '').toUpperCase();
+    const exhibHome = String((hydrate ? b.home_team : '') || '').toUpperCase();
+    const exhibAway = String((hydrate ? b.away_team : '') || '').toUpperCase();
+    const exhibition = !!(hydrate && b.exhibition && exhibHome && exhibAway);
     keys.forEach((abbr) => {
       if (hydrate) {
         // incoming = published JSON. JSON wins for SAN + today's opponent so
         // an empty/stale localStorage cannot hide the daily card.
-        const daily = abbr === 'SAN' || (jsonOpp && abbr === jsonOpp);
+        // Exhibition (DOM vs PRI): both home_team and away_team are the daily sides.
+        const daily = exhibition
+          ? (abbr === exhibHome || abbr === exhibAway)
+          : (abbr === 'SAN' || (jsonOpp && abbr === jsonOpp));
         if (!daily) {
           // Keep a filled local side (old Ponce card, etc.) but never seed
           // yesterday's opponent from committed JSON into an empty browser —
@@ -220,7 +226,9 @@
         incomingExists: Object.prototype.hasOwnProperty.call(bTeams, abbr),
       });
     });
-    const incomingHasGame = hasFullLineup(bTeams.SAN) && !!b.opponent;
+    const incomingHasGame = exhibition
+      ? !!(b.exhibition && b.home_team && b.away_team)
+      : (hasFullLineup(bTeams.SAN) && !!b.opponent);
     const localSanEmpty = !filledRows((aTeams.SAN && aTeams.SAN.lineup) || []).length;
     const takeIncomingMeta = hydrate
       ? incomingHasGame
@@ -233,6 +241,9 @@
       santurceHome: typeof newer.santurceHome === 'boolean'
         ? newer.santurceHome
         : (typeof older.santurceHome === 'boolean' ? older.santurceHome : true),
+      exhibition: !!(newer.exhibition || older.exhibition),
+      home_team: newer.home_team || older.home_team || null,
+      away_team: newer.away_team || older.away_team || null,
       updated: (bT >= aT ? b.updated : a.updated) || b.updated || a.updated || null,
     };
   }
@@ -370,7 +381,8 @@
       const m = lab.match(/\bSAN\s+(vs|@)\s+([A-Z]{3})\b/i);
       const labelOpp = m ? m[2].toUpperCase() : '';
       const labelHome = m ? m[1].toLowerCase() === 'vs' : true;
-      if (labelOpp && labelOpp !== 'SAN' && doc.strategy && typeof doc.strategy === 'object'
+      if (!doc.strategy?.exhibition
+          && labelOpp && labelOpp !== 'SAN' && doc.strategy && typeof doc.strategy === 'object'
           && (String(doc.strategy.opponent || '').toUpperCase() !== labelOpp
               || doc.strategy.santurceHome !== labelHome)) {
         doc = Object.assign({}, doc, { strategy: Object.assign({}, doc.strategy, { opponent: labelOpp, santurceHome: labelHome }) });

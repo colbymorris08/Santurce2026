@@ -36,7 +36,20 @@
     if (!raw.teams || typeof raw.teams !== 'object' || Array.isArray(raw.teams)) raw.teams = {};
     if (!raw.opponent) raw.opponent = 'CAG';
     if (typeof raw.santurceHome !== 'boolean') raw.santurceHome = true;
+    if (typeof raw.exhibition !== 'boolean') raw.exhibition = false;
     return raw;
+  }
+  /** Left/right abbrevs for the two strategy columns (SAN vs opp, or exhibition home/away). */
+  function strategySides(state) {
+    if (state && state.exhibition && state.home_team && state.away_team) {
+      const home = String(state.home_team).toUpperCase();
+      const away = String(state.away_team).toUpperCase();
+      // santurceHome true → home team on the left (same as SAN-home games).
+      return state.santurceHome ? [home, away] : [away, home];
+    }
+    const left = state.santurceHome ? 'SAN' : state.opponent;
+    const right = state.santurceHome ? state.opponent : 'SAN';
+    return [left, right];
   }
   function saveStrategy(state) {
     try {
@@ -729,31 +742,35 @@
     const state = loadStrategy();
     const opponents = ((DATA && DATA.teams) || []).filter((t) => t.abbrev !== 'SAN');
     if (!opponents.some((t) => t.abbrev === state.opponent)) state.opponent = opponents[0] ? opponents[0].abbrev : 'CAG';
-    const left = state.santurceHome ? 'SAN' : state.opponent;
-    const right = state.santurceHome ? state.opponent : 'SAN';
+    const [left, right] = strategySides(state);
     const oppOpts = opponents.map((t) => `<option value="${esc(t.abbrev)}"${t.abbrev === state.opponent ? ' selected' : ''}>${esc(t.name)}</option>`).join('');
     const gaps = (DATA && DATA.gaps) || {};
+    const exhib = !!(state.exhibition && state.home_team && state.away_team);
+    const homeAbbr = exhib ? String(state.home_team).toUpperCase() : 'SAN';
+    const awayAbbr = exhib ? String(state.away_team).toUpperCase() : state.opponent;
     root.innerHTML = `
       <div class="sc-toolbar">
-        <div class="sc-home-toggle" role="group" aria-label="Santurce home or away">
-          <span>${tr('Santurce', 'Santurce')}</span>
+        <div class="sc-home-toggle" role="group" aria-label="Home or away">
+          <span>${esc(exhib ? teamMeta(homeAbbr).name : tr('Santurce', 'Santurce'))}</span>
           <button type="button" class="${state.santurceHome ? 'on' : ''}" onclick="CardApp.setHome(true)">${tr('Home', 'Home')}</button>
           <button type="button" class="${state.santurceHome ? '' : 'on'}" onclick="CardApp.setHome(false)">${tr('Away', 'Visita')}</button>
         </div>
-        <p class="sc-legend">${tr(
+        <p class="sc-legend">${exhib
+          ? tr('Exhibition matchup: Dominican hitters vs Puerto Rico pitchers for this game only.', 'Juego de exhibición: bateadores dominicanos vs lanzadores de Puerto Rico solo para este partido.')
+          : tr(
           'Green = a strength, red = a soft spot. Colors need 15+ PA (or 15+ swings for WH). High GB is red (roll-over); low GB is green. K/GB are the season line on both hands. WH is Synergy whiff vs that hand, or overall when that side has no swings. AVG/OPS use a platoon split at 15+ PA. TTP is time-to-home from the pop-times tab.',
           'Verde = fortaleza, rojo = punto débil. Los colores piden 15+ PA (o 15+ swings para WH). GB alto es rojo (rodado); GB bajo es verde. K/GB son la línea de temporada en ambas manos. WH es el whiff Synergy contra esa mano, o el general si ese lado no tiene swings. AVG/OPS usan el split con 15+ PA. TTP es el tiempo al home de la pestaña de pop times.'
         )}</p>
         <div class="sc-toolbar-right">
           <label>${tr('Home team', 'Equipo de home')}
             <select onchange="CardApp.setHomeTeam(this.value)">
-              <option value="SAN"${state.santurceHome ? ' selected' : ''}>${esc(teamMeta('SAN').name)}</option>
-              <option value="${esc(state.opponent)}"${state.santurceHome ? '' : ' selected'}>${esc(teamMeta(state.opponent).name)}</option>
+              <option value="${esc(homeAbbr)}"${state.santurceHome ? ' selected' : ''}>${esc(teamMeta(homeAbbr).name)}</option>
+              <option value="${esc(awayAbbr)}"${state.santurceHome ? '' : ' selected'}>${esc(teamMeta(awayAbbr).name)}</option>
             </select>
           </label>
-          <label>${tr('Opponent', 'Rival')}
+          ${exhib ? '' : `<label>${tr('Opponent', 'Rival')}
             <select onchange="CardApp.setOpponent(this.value)">${oppOpts}</select>
-          </label>
+          </label>`}
           <button type="button" class="sc-export" onclick="CardApp.exportStrategy()">${tr('Export PDF', 'Exportar PDF')}</button>
           <button type="button" class="sc-export" onclick="publishGameDayNow()" title="${tr('Push lineup / notes / jersey / overrides to the live site JSON', 'Publicar alineación / notas / dorsales al JSON del sitio')}">${tr('Publish lineup', 'Publicar alineación')}</button>
         </div>
@@ -1702,9 +1719,17 @@
       if (!booted && !((DATA && DATA.players) || []).length) return;
       return refresh();
     },
-    setOpponent(v) { withStrategy((s) => { s.opponent = v; }); },
+    setOpponent(v) { withStrategy((s) => { s.opponent = v; s.exhibition = false; }); },
     setHome(flag) { withStrategy((s) => { s.santurceHome = !!flag; }); },
-    setHomeTeam(abbrev) { withStrategy((s) => { s.santurceHome = abbrev === 'SAN'; }); },
+    setHomeTeam(abbrev) {
+      withStrategy((s) => {
+        if (s.exhibition && s.home_team) {
+          s.santurceHome = String(abbrev).toUpperCase() === String(s.home_team).toUpperCase();
+        } else {
+          s.santurceHome = abbrev === 'SAN';
+        }
+      });
+    },
     toggleLineup(team, id, on) {
       withStrategy((s) => {
         const st = ensureTeam(s, team);
@@ -1870,9 +1895,8 @@
     exportStrategy() {
       if (!document.getElementById('strategy-sheet')) return;
       const state = loadStrategy();
-      const opponent = state.opponent;
-      const left = state.santurceHome ? 'SAN' : state.opponent;
-      const right = state.santurceHome ? state.opponent : 'SAN';
+      const opponent = state.exhibition && state.away_team ? state.away_team : state.opponent;
+      const [left, right] = strategySides(state);
       const lineupPair = jerseyPrintHtml(strategyPairHtml(left, right, state, 'lineup'));
       const auxPair = jerseyPrintHtml(strategyPairHtml(left, right, state, 'aux'));
       // Page 1: lineups (1–9 + SP) side-by-side + 1.5" notes. Rows grow to fill.
