@@ -44,12 +44,21 @@
     if (state && state.exhibition && state.home_team && state.away_team) {
       const home = String(state.home_team).toUpperCase();
       const away = String(state.away_team).toUpperCase();
-      // santurceHome true → home team on the left (same as SAN-home games).
+      // Exhibition today: hitters (DOM) always left, pitchers (PRI) always right.
+      if (home === 'DOM' && away === 'PRI') return ['DOM', 'PRI'];
+      if (home === 'PRI' && away === 'DOM') return ['DOM', 'PRI'];
+      // Other exhibitions: home team on the left when santurceHome.
       return state.santurceHome ? [home, away] : [away, home];
     }
     const left = state.santurceHome ? 'SAN' : state.opponent;
     const right = state.santurceHome ? state.opponent : 'SAN';
     return [left, right];
+  }
+  function isDomPriExhibition(state) {
+    if (!state || !state.exhibition) return false;
+    const home = String(state.home_team || '').toUpperCase();
+    const away = String(state.away_team || '').toUpperCase();
+    return (home === 'DOM' && away === 'PRI') || (home === 'PRI' && away === 'DOM');
   }
   function saveStrategy(state) {
     try {
@@ -518,7 +527,103 @@
    * One team column for the strategy sheet / PDF.
    * mode: 'all' (screen), 'lineup' (PDF p1: 1–9 + SP), 'aux' (PDF p2: bench + pen).
    */
+  /** Exhibition (DOM vs PRI): packed hitters-only or pitchers-only columns — no blank pads. */
+  function sheetSideExhibition(abbrev, state, mode) {
+    const section = mode || 'all';
+    const showLineup = section === 'all' || section === 'lineup';
+    const showAux = section === 'all' || section === 'aux';
+    const meta = teamMeta(abbrev);
+    const people = roster(abbrev);
+    const st = ensureTeam(state, abbrev);
+    const hitters = people.filter((p) => p.role === 'H');
+    const pitchers = people.filter((p) => p.role === 'P');
+    const logo = meta.logo
+      ? `<img class="sc-logo" src="${esc(meta.logo)}" alt="">`
+      : `<span class="sc-mono">${esc(meta.abbrev)}</span>`;
+    const dateStr = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    const head = `<header class="sc-head" style="background:${esc(meta.color)}">
+        <div class="sc-head-name">${esc(meta.name)}</div>
+        ${logo}
+      </header>
+      <div class="sc-date">${esc(dateStr)}</div>`;
+
+    // Pitchers-only side (PRI): all arms, no empty lineup/bench.
+    if (!hitters.length && pitchers.length) {
+      const ordered = [];
+      const sp = st.sp ? byId.get(Number(st.sp)) : null;
+      if (sp) ordered.push({ role: 'SP', p: sp });
+      const penIds = (st.pen || []).filter((id) => Number(id) !== Number(st.sp));
+      const pen = penIds.map((id) => byId.get(Number(id))).filter(Boolean);
+      // Keep pen order from card (do not alpha-sort — pack as listed).
+      pen.forEach((p) => ordered.push({ role: 'RP', p }));
+      // Any roster pitcher missing from SP/pen still belongs on the card.
+      const seen = new Set(ordered.map((x) => Number(x.p.id)));
+      pitchers.forEach((p) => {
+        if (!seen.has(Number(p.id))) ordered.push({ role: 'RP', p });
+      });
+      const mid = Math.ceil(ordered.length / 2) || ordered.length;
+      const page1 = ordered.slice(0, mid);
+      const page2 = ordered.slice(mid);
+      const renderPit = (list) => list.map(({ role, p }) => {
+        const who = whoCell(role, '', cardLast(p, pitchers), batsClass(p), 2, p);
+        return pitcherStatRows(p, who);
+      }).join('');
+      let body = '';
+      if (showLineup && page1.length) {
+        body += `<div class="sc-bar">PITCHERS</div>${pitcherTable(renderPit(page1), 'sc-grid-pen')}`;
+      }
+      if (showAux && page2.length) {
+        body += `<div class="sc-bar">PITCHERS</div>${pitcherTable(renderPit(page2), 'sc-grid-pen')}`;
+      }
+      if (section === 'all') {
+        body = `<div class="sc-bar">PITCHERS</div>${pitcherTable(renderPit(ordered), 'sc-grid-pen')}`;
+      }
+      return `<section class="sc-side">${head}${body}</section>`;
+    }
+
+    // Hitters-only side (DOM): every hitter filled, no SP row, no blank PH.
+    const lineupSlots = (st.lineup || []).filter((s) => s && s.id);
+    const benchSlots = (st.bench || []).filter((s) => s && s.id);
+    const used = new Set([...lineupSlots, ...benchSlots].map((s) => Number(s.id)));
+    hitters.forEach((p) => {
+      if (!used.has(Number(p.id))) benchSlots.push({ id: p.id, pos: '' });
+    });
+    let ord = 0;
+    const allHit = [
+      ...lineupSlots.map((slot) => {
+        ord += 1;
+        return { slot, label: String(ord) };
+      }),
+      ...benchSlots.map((slot) => {
+        ord += 1;
+        return { slot, label: String(ord) };
+      }),
+    ];
+    const mid = Math.min(9, allHit.length);
+    const page1 = allHit.slice(0, mid);
+    const page2 = allHit.slice(mid);
+    const renderHit = (list) => list.map(({ slot, label }) => {
+      const player = byId.get(Number(slot.id));
+      if (!player) return '';
+      const who = whoCell(label, posName(slot.pos), cardLast(player, hitters), batsClass(player), 2, player);
+      return hitterStatRows(player, who, esc(sbText(player.hitter)));
+    }).join('');
+    let body = '';
+    if (section === 'all') {
+      body = `<div class="sc-bar">HITTERS</div>${hitterTable(hitters, renderHit(allHit), 'sc-grid-lineup')}`;
+    } else {
+      if (showLineup && page1.length) {
+        body += `<div class="sc-bar">HITTERS</div>${hitterTable(hitters, renderHit(page1), 'sc-grid-lineup')}`;
+      }
+      if (showAux && page2.length) {
+        body += `<div class="sc-bar">HITTERS</div>${hitterTable(hitters, renderHit(page2), 'sc-grid-bench')}`;
+      }
+    }
+    return `<section class="sc-side">${head}${body}</section>`;
+  }
+
   function sheetSide(abbrev, state, mode) {
+    if (isDomPriExhibition(state)) return sheetSideExhibition(abbrev, state, mode);
     const section = mode || 'all';
     const showLineup = section === 'all' || section === 'lineup';
     const showAux = section === 'all' || section === 'aux';
@@ -1897,22 +2002,27 @@
       const state = loadStrategy();
       const opponent = state.exhibition && state.away_team ? state.away_team : state.opponent;
       const [left, right] = strategySides(state);
+      const exhib = isDomPriExhibition(state);
       const lineupPair = jerseyPrintHtml(strategyPairHtml(left, right, state, 'lineup'));
       const auxPair = jerseyPrintHtml(strategyPairHtml(left, right, state, 'aux'));
-      // Page 1: lineups (1–9 + SP) side-by-side + 1.5" notes. Rows grow to fill.
-      const front = `<div class="sc-print-page sc-print-front sc-front-page">
-        <div class="sc-front-body"><div class="sc-front-scale">${lineupPair}</div></div>
-        <section class="sc-front-notes">
+      const notesBlock = exhib ? '' : `<section class="sc-front-notes">
           <div class="sc-bar">${tr('NOTES / RUNNING GAME', 'NOTAS / JUEGO EN BASES')}</div>
           <div class="sc-back-lines" aria-hidden="true"></div>
-        </section>
+        </section>`;
+      const frontPageClass = exhib ? 'sc-print-front sc-front-page sc-print-exhib' : 'sc-print-front sc-front-page';
+      // Page 1: lineups (1–9 + SP) side-by-side + 1.5" notes. Rows grow to fill.
+      const front = `<div class="sc-print-page ${frontPageClass}">
+        <div class="sc-front-body"><div class="sc-front-scale">${lineupPair}</div></div>
+        ${notesBlock}
       </div>`;
       // Page 2: bench + bullpen (what used to share page 1 with the lineup).
-      const aux = `<div class="sc-print-page sc-print-aux">
+      const aux = `<div class="sc-print-page sc-print-aux${exhib ? ' sc-print-exhib' : ''}">
         <div class="sc-front-body"><div class="sc-front-scale">${auxPair}</div></div>
       </div>`;
-      // Page 3: opponent TTP + catcher pop (unchanged former page 2).
-      const back = `<div class="sc-print-page sc-print-back">${buildStrategyBack(opponent, state)}</div>`;
+      // DOM vs PRI exhibition: 2 pages only (packed hitters | pitchers). Skip TTP back.
+      const back = exhib
+        ? ''
+        : `<div class="sc-print-page sc-print-back">${buildStrategyBack(opponent, state)}</div>`;
       openPrint('Strategy card', front + aux + back, 'portrait', `
         /* Shared column layout: teams side by side (11-4 Ponce style). */
         .sc-print-front .sc-pair,.sc-print-aux .sc-pair{gap:12px;align-items:start;min-width:0}
@@ -1924,6 +2034,7 @@
         .sc-print-front .sc-front-scale,.sc-print-aux .sc-front-scale{display:block;width:100%;transform-origin:top left}
         /* Page 1: lineup only + fixed 1.5in notes. Bigger base type — room to grow. */
         .sc-print-front .sc-front-body{flex:1 1 auto;min-height:0;max-height:calc(10.5in - 1.5in);overflow:hidden}
+        .sc-print-front.sc-print-exhib .sc-front-body{max-height:10.5in}
         .sc-print-front .sc-front-notes{flex:0 0 1.5in;height:1.5in;min-height:1.5in;max-height:1.5in;margin-top:auto;position:relative;z-index:2;background:#fff}
         .sc-print-front .sc-grid{font-size:14px;line-height:1.35;table-layout:fixed;width:100%}
         .sc-print-front .sc-grid th{font-size:11px;padding:5px 2px}
