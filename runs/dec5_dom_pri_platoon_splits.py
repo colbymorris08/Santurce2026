@@ -345,6 +345,10 @@ def pick_pitcher_splits(pid: int, src: str) -> tuple[dict, str]:
             got = api_splits(pid, group="pitching", season=season, sport_id=sport_id)
             if got.get("vs_l") and got.get("vs_r"):
                 return got, f"Stats API statSplits pitching {season} sportId={sport_id} (winter fallback)"
+        for season in range(2025, 2014, -1):
+            got = api_splits(pid, group="pitching", season=season, sport_id=SPORT_ID["MLB"])
+            if got.get("vs_l") and got.get("vs_r"):
+                return got, f"Stats API MLB {season} platoon (winter career fallback)"
     return {}, ""
 
 
