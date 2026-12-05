@@ -347,21 +347,24 @@
 
   function sideLine(h, side, playerId) {
     const split = side === 'L' ? h.vs_l : h.vs_r;
+    const splitPa = split ? (split.pa != null ? split.pa : split.sample) : 0;
+    const useSplit = !!(split && splitPa >= 15);
     const whInfo = sideWh(h, playerId, side);
     // Prefer swings for whiff color gates (rate is whiffs/swings).
     const whSample = whInfo.swings != null && whInfo.swings > 0
       ? whInfo.swings
       : (whInfo.src === 'hand' ? whInfo.pa : h.pa);
     return {
-      k: h.k, gb: h.gb,
+      k: useSplit && split.k != null ? split.k : h.k,
+      gb: useSplit && split.gb != null ? split.gb : h.gb,
       wh: whInfo.wh,
       whSample,
       whSrc: whInfo.src,
       whPa: whInfo.pa,
-      avg: split && split.avg != null ? split.avg : h.avg,
-      ops: split && split.ops != null ? split.ops : h.ops,
-      sample: split ? split.pa : h.pa,
-      split: !!split,
+      avg: useSplit && split.avg != null ? split.avg : h.avg,
+      ops: useSplit && split.ops != null ? split.ops : h.ops,
+      sample: useSplit ? splitPa : h.pa,
+      split: useSplit,
     };
   }
 
@@ -381,15 +384,19 @@
       const sample = line.sample || 0;
       const seasonLabel = h.src || 'LBPRC 2025';
       const seasonTitle = tr(`${seasonLabel} season line (no platoon split)`, `Línea ${seasonLabel} (sin split de platoon)`);
-      const splitTitle = tr(`Synergy vs ${side}HP · ${line.sample} PA`, `Synergy vs ${side}HP · ${line.sample} PA`);
+      const splitTitle = line.split
+        ? tr(`Platoon vs ${side}HP · ${line.sample} PA`, `Platoon vs ${side}HP · ${line.sample} PA`)
+        : '';
       const whTitle = line.whSrc === 'hand'
         ? tr(`Synergy whiff vs ${side}HP · ${line.whPa} PA`, `Whiff Synergy vs ${side}HP · ${line.whPa} PA`)
         : (line.whSrc === 'overall'
           ? tr('Synergy overall whiff % (hitter advance)', 'Whiff general Synergy (advance de bateadores)')
           : tr('No whiff in the hitter advance file', 'Sin whiff en el archivo de advance'));
+      const rateTitle = line.split ? splitTitle : seasonTitle;
+      const rateSample = line.split ? sample : h.pa;
       const cells = [
-        statCell(fmtPct(line.k), toneHitter('k', line.k, h.pa), seasonTitle),
-        statCell(fmtPct(line.gb), toneHitter('gb', line.gb, h.pa), seasonTitle),
+        statCell(fmtPct(line.k), toneHitter('k', line.k, rateSample), rateTitle),
+        statCell(fmtPct(line.gb), toneHitter('gb', line.gb, rateSample), rateTitle),
         statCell(fmtPct(line.wh), toneHitter('wh', line.wh, line.whSample), whTitle),
         statCell(fmtAvg(line.avg), toneHitter('avg', line.avg, line.split ? sample : h.pa), line.split ? splitTitle : seasonTitle),
         statCell(fmtAvg(line.ops), toneHitter('ops', line.ops, line.split ? sample : h.pa), line.split ? splitTitle : seasonTitle),
@@ -863,8 +870,8 @@
         <p class="sc-legend">${exhib
           ? tr('Exhibition matchup: Dominican hitters vs Puerto Rico pitchers for this game only.', 'Juego de exhibición: bateadores dominicanos vs lanzadores de Puerto Rico solo para este partido.')
           : tr(
-          'Green = a strength, red = a soft spot. Colors need 15+ PA (or 15+ swings for WH). High GB is red (roll-over); low GB is green. K/GB are the season line on both hands. WH is Synergy whiff vs that hand, or overall when that side has no swings. AVG/OPS use a platoon split at 15+ PA. TTP is time-to-home from the pop-times tab.',
-          'Verde = fortaleza, rojo = punto débil. Los colores piden 15+ PA (o 15+ swings para WH). GB alto es rojo (rodado); GB bajo es verde. K/GB son la línea de temporada en ambas manos. WH es el whiff Synergy contra esa mano, o el general si ese lado no tiene swings. AVG/OPS usan el split con 15+ PA. TTP es el tiempo al home de la pestaña de pop times.'
+          'Green = a strength, red = a soft spot. Colors need 15+ PA (or 15+ swings for WH). High GB is red (roll-over); low GB is green. K/GB/AVG/OPS use a platoon split at 15+ PA when that side has one; otherwise the season line repeats. WH is Synergy whiff vs that hand, or overall when that side has no swings. TTP is time-to-home from the pop-times tab.',
+          'Verde = fortaleza, rojo = punto débil. Los colores piden 15+ PA (o 15+ swings para WH). GB alto es rojo (rodado); GB bajo es verde. K/GB/AVG/OPS usan split de platoon con 15+ PA cuando existe; si no, se repite la línea de temporada. WH es el whiff Synergy contra esa mano, o el general si ese lado no tiene swings. TTP es el tiempo al home de la pestaña de pop times.'
         )}</p>
         <div class="sc-toolbar-right">
           <label>${tr('Home team', 'Equipo de home')}
