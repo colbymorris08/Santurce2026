@@ -241,9 +241,15 @@
       santurceHome: typeof newer.santurceHome === 'boolean'
         ? newer.santurceHome
         : (typeof older.santurceHome === 'boolean' ? older.santurceHome : true),
-      exhibition: !!(newer.exhibition || older.exhibition),
-      home_team: newer.home_team || older.home_team || null,
-      away_team: newer.away_team || older.away_team || null,
+      exhibition: takeIncomingMeta
+        ? !!(b.exhibition && b.home_team && b.away_team)
+        : !!(newer.exhibition && newer.home_team && newer.away_team),
+      home_team: takeIncomingMeta
+        ? (b.exhibition ? b.home_team || null : null)
+        : (newer.home_team || older.home_team || null),
+      away_team: takeIncomingMeta
+        ? (b.exhibition ? b.away_team || null : null)
+        : (newer.away_team || older.away_team || null),
       updated: (bT >= aT ? b.updated : a.updated) || b.updated || a.updated || null,
     };
   }
