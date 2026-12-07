@@ -44,7 +44,7 @@ SAN_BENCH = [
     (-108026908, ""),
 ]
 
-# MAY Dec 7 active arms (#45 → Yariel Rodriguez mlb 684320; Flynn not on pregame cards)
+# MAY Dec 7 active arms — #45 Michael Flynn (mlb 663901)
 MAY_SP = 680725
 MAY_PEN_IDS = [
     680725,
@@ -56,7 +56,7 @@ MAY_PEN_IDS = [
     692350,
     687956,
     837223,
-    684320,
+    663901,
 ]
 MAY_OFFICIAL_PITCHERS = [
     {"id": 680725, "name": "Jackson Goddard", "jersey": "63", "throws": "R"},
@@ -68,7 +68,7 @@ MAY_OFFICIAL_PITCHERS = [
     {"id": 692350, "name": "Mikell Manzano", "jersey": "72", "throws": "R"},
     {"id": 687956, "name": "Carlos Francisco", "jersey": "66", "throws": "R"},
     {"id": 837223, "name": "Lucas Vega", "jersey": "52", "throws": "R"},
-    {"id": 684320, "name": "Yariel Rodriguez", "jersey": "45", "throws": "R"},
+    {"id": 663901, "name": "Michael Flynn", "jersey": "45", "throws": "R"},
 ]
 
 # Castro / Diaz / Rios scratched; bench fill RF/SS/DH
@@ -118,7 +118,7 @@ MAY_JERSEYS = {
     692350: "72",
     687956: "66",
     837223: "52",
-    684320: "45",
+    663901: "45",
 }
 
 
@@ -149,7 +149,7 @@ def sync_official_active() -> None:
     off["note"] = (
         "Dec 7 2026 MAY game roster (Excel Roster tab): 10 active arms only — "
         "Goddard SP + Quinones, Stofel, A. Reyes, S. Reyes, Kelly, Manzano, "
-        "Francisco, Vega, Rodriguez (#45). Ausua, L. Ramos, Bentz scratched."
+        "Francisco, Vega, Flynn (#45). Ausua, L. Ramos, Bentz scratched."
     )
     off["teams"]["MAY"] = list(MAY_OFFICIAL_PITCHERS)
     dump("official_active_pitchers.json", off)

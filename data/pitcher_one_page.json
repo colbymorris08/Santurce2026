@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:56:41Z",
+  "updated": "2026-12-07T20:05:24Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -1464,29 +1464,27 @@
         },
         {
           "jersey": "45",
-          "name": "Yariel Rodriguez",
-          "name_display": "Rodriguez, Yariel",
+          "name": "Michael Flynn",
+          "name_display": "Michael Flynn",
           "throws": "R",
-          "mlb_id": 684320,
+          "mlb_id": 663901,
           "velo": {
-            "FB": "94-96",
+            "FB": "",
             "CB": "",
-            "SL": "84-86",
+            "SL": "",
             "CH": "",
             "CT": "",
-            "SPL": "87-88"
+            "SPL": ""
           },
-          "freq_r": "SL 51%, FB 21%, SPL 14%, SNK 14%",
-          "freq_l": "SPL 38%, SL 31%, FB 25%, SNK 6%",
-          "freq_risp_r": "SL 62%, FB 19%, SNK 12%, SPL 8%",
-          "freq_risp_l": "SPL 39%, SL 31%, FB 20%, SNK 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 21%, SPL 14%, SNK 14%</span><br><span class=\"freq-risp\">RISP RHH: SL 62%, FB 19%, SNK 12%, SPL 8%</span><br><span class=\"freq-l\">LHH: SPL 38%, SL 31%, FB 25%, SNK 6%</span><br><span class=\"freq-risp\">RISP LHH: SPL 39%, SL 31%, FB 20%, SNK 11%</span>",
-          "notes": "High velo 4S, avg ride, no run, lives off SL (short, @ 87).",
-          "needs_data": false,
-          "appeared_lbprc": true
+          "freq_r": "",
+          "freq_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": false
         }
       ],
-      "appeared_count": 10
+      "appeared_count": 9
     },
     "PON": {
       "team": "PON",
@@ -2378,11 +2376,11 @@
     }
   },
   "nov23_official_active_gate": {
-    "updated": "2026-12-07T19:56:41Z",
-    "source": "Dec 7 2026 MAY game roster (Excel Roster tab): 10 active arms only — Goddard SP + Quinones, Stofel, A. Reyes, S. Reyes, Kelly, Manzano, Francisco, Vega, Rodriguez (#45). Ausua, L. Ramos, Bentz scratched.",
-    "removed_n": 87,
+    "updated": "2026-12-07T20:05:24Z",
+    "source": "Dec 7 2026 MAY game roster (Excel Roster tab): 10 active arms only — Goddard SP + Quinones, Stofel, A. Reyes, S. Reyes, Kelly, Manzano, Francisco, Vega, Flynn (#45). Ausua, L. Ramos, Bentz scratched.",
+    "removed_n": 88,
     "kept_n": 101,
-    "added_stubs_n": 0,
+    "added_stubs_n": 1,
     "removed": [
       {
         "team": "SAN",
@@ -2731,8 +2729,17 @@
       {
         "team": "SJU",
         "name": "Randy Ramnarace"
+      },
+      {
+        "team": "MAY",
+        "name": "Yariel Rodriguez"
       }
     ],
-    "added_stubs": []
+    "added_stubs": [
+      {
+        "team": "MAY",
+        "name": "Michael Flynn"
+      }
+    ]
   }
 }
