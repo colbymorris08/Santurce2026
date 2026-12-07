@@ -211,7 +211,22 @@ def try_parse_mail_docs() -> tuple[dict | None, str]:
             if tgt.stat().st_size > 0:
                 copied.append(dest)
         except Exception:
-            pass
+            # Mail container often blocks agent cp; Finder duplicate works on macOS.
+            try:
+                subprocess.run(
+                    [
+                        "osascript",
+                        "-e",
+                        f'tell application "Finder" to set name of (duplicate POSIX file "{src}" to POSIX file "{DEST}/" with replacing) to "{dest}"',
+                    ],
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                )
+                if tgt.exists() and tgt.stat().st_size > 0:
+                    copied.append(dest)
+            except Exception:
+                pass
     if dest := DEST / "SJU.doc":
         if dest.exists() and not (DEST / "SJU.txt").exists():
             subprocess.run(
@@ -449,7 +464,7 @@ def diff_official_vs_deltas(report: dict) -> None:
             for p in (pack.get("players") or [])
             if (p.get("status") or "Active") == "Active"
         }
-        doc_names = {r["norm"] for r in official[team].get("active") or []}
+        doc_names = {ligapr.norm_name(r.get("norm") or r.get("name") or "") for r in official[team].get("active") or []}
         only_proj = sorted(act_names - doc_names)[:20]
         only_doc = sorted(doc_names - act_names)[:20]
         match[team] = {

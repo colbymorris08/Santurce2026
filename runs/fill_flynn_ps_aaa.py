@@ -101,19 +101,54 @@ def game_pks(pid: int, *, seasons: tuple[int, ...], sport_ids: tuple[int, ...]) 
     return sorted(out.items(), key=lambda x: x[1] or "", reverse=True)
 
 
+def _risp_start(bases: dict[str, bool]) -> dict:
+    return {
+        "runnerConfigurationStart": {
+            "runnerOn2b": bases.get("2B"),
+            "runnerOn3b": bases.get("3B"),
+        }
+    }
+
+
+def _apply_runner_moves(bases: dict[str, bool], ev: dict) -> None:
+    for r in ev.get("runners") or []:
+        mov = (r.get("movement") or {}) if isinstance(r, dict) else {}
+        start, end, out_base = mov.get("start"), mov.get("end"), mov.get("outBase")
+        if start in bases:
+            bases[start] = False
+        if end in bases:
+            bases[end] = True
+        if out_base in bases:
+            bases[out_base] = False
+
+
 def pitches_from_feed(pid: int, game_pk: int, game_date: str) -> list[dict]:
     feed = http_json(f"https://statsapi.mlb.com/api/v1.1/game/{game_pk}/feed/live")
     rows: list[dict] = []
+    inning_bases: dict[tuple, dict[str, bool]] = {}
+
+    def inning_state(about: dict) -> dict[str, bool]:
+        key = (about.get("inning"), about.get("halfInning"))
+        if key not in inning_bases:
+            inning_bases[key] = {"1B": False, "2B": False, "3B": False}
+        return inning_bases[key]
+
     for play in (feed.get("liveData") or {}).get("plays", {}).get("allPlays", []):
         matchup = play.get("matchup") or {}
-        if (matchup.get("pitcher") or {}).get("id") != pid:
-            continue
         about = play.get("about") or {}
-        pa_res = pa_result((play.get("result") or {}).get("eventType"))
+        in_key = (about.get("inning"), about.get("halfInning"))
+        bases = dict(inning_state(about))
+        is_flynn = (matchup.get("pitcher") or {}).get("id") == pid
+        pa_res = pa_result((play.get("result") or {}).get("eventType")) if is_flynn else None
         for event in play.get("playEvents") or []:
             if not event.get("isPitch"):
+                _apply_runner_moves(bases, event)
+                continue
+            if not is_flynn:
+                _apply_runner_moves(bases, event)
                 continue
             details = event.get("details") or {}
+            cnt = event.get("count") or {}
             pitch_data = event.get("pitchData") or {}
             coords = pitch_data.get("coordinates") or {}
             code = (details.get("type") or {}).get("code")
@@ -123,6 +158,8 @@ def pitches_from_feed(pid: int, game_pk: int, game_date: str) -> list[dict]:
             rows.append(
                 {
                     "eventType": "Pitch",
+                    "count": {"balls": cnt.get("balls"), "strikes": cnt.get("strikes")},
+                    "runners": _risp_start(bases),
                     "inning": about.get("inning"),
                     "inningTop": str(about.get("halfInning") or "").lower() == "top",
                     "inningPlateAppearanceNumber": play.get("atBatIndex"),
@@ -146,6 +183,10 @@ def pitches_from_feed(pid: int, game_pk: int, game_date: str) -> list[dict]:
                     },
                 }
             )
+            _apply_runner_moves(bases, event)
+        for r in play.get("runners") or []:
+            _apply_runner_moves(bases, {"runners": [r]})
+        inning_bases[in_key] = bases
     return rows
 
 
@@ -232,9 +273,13 @@ def patch_one_page_row(ars_row: dict) -> dict:
         freq_html = ligapr._freq_html_overall(overall_freq, risp_r, risp_l)
     else:
         freq_html = ligapr._freq_html(vs_r, vs_l, risp_r, risp_l)
+    risp_note = ""
+    if risp_r or risp_l:
+        risp_note = " RISP usage from AAA Stats API live feeds (runner state tracked per inning)."
     note = (
         f"Prospect Savant {PS_SEASON} AAA/MiLB ({PS_PITCHES} pitches): "
-        f"ST sweeper, FC cutter, FF/SI firm. Usage vs R/L from {ars_row.get('feed_window') or 'AAA feeds'}."
+        f"ST sweeper, FC cutter, FF/SI firm. Platoon from {ars_row.get('feed_window') or 'AAA feeds'}."
+        f"{risp_note}"
     )
     return {
         "jersey": JERSEY,
@@ -374,6 +419,19 @@ def main() -> None:
         ar["count_mix"] = mix["count_mix"]
     if mix.get("usage_by_count"):
         ar["usage_by_count"] = mix["usage_by_count"]
+    situation = bas.hand_situation_mix(
+        bas.filter_events_by_leagues_years(
+            events, league_ids=set(bas.SAMPLE_LEAGUES.values()), years={2024, 2025, 2026}
+        )
+        or events
+    )
+    if situation.get("risp"):
+        ar["count_hand_mix"] = situation
+        risp = situation["risp"]
+        report["risp_sample"] = {
+            "vs_RHB": sum(int(r.get("pitches") or 0) for r in risp.get("vs_RHB") or []),
+            "vs_LHB": sum(int(r.get("pitches") or 0) for r in risp.get("vs_LHB") or []),
+        }
     ar["feed_window"] = "Stats API AAA pitching feeds 2025–2026 (sportId=11)"
     ar.pop("note", None)
 
@@ -399,6 +457,8 @@ def main() -> None:
     ad["player_id"] = MLB_ID
     ad["throws"] = THROWS
     report["advance_sync"] = sync_arsenal_into_advance(ar, ad)
+    if ar.get("count_hand_mix"):
+        ad["count_hand_mix"] = deepcopy(ar["count_hand_mix"])
     if ar.get("summer_line"):
         ad["summer_line"] = ar["summer_line"]
     ad.pop("note", None)
