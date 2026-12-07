@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:15:57Z",
+  "updated": "2026-12-07T20:33:27Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -32288,7 +32288,90 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 56.1
+          },
+          {
+            "type": "SL",
+            "pitches": 23,
+            "usage": 28.0
+          },
+          {
+            "type": "SI",
+            "pitches": 13,
+            "usage": 15.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 49,
+            "usage": 57.0
+          },
+          {
+            "type": "FF",
+            "pitches": 27,
+            "usage": 31.4
+          },
+          {
+            "type": "SI",
+            "pitches": 10,
+            "usage": 11.6
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 354,
+            "usage": 51.5
+          },
+          {
+            "type": "SL",
+            "pitches": 227,
+            "usage": 33.0
+          },
+          {
+            "type": "SI",
+            "pitches": 95,
+            "usage": 13.8
+          },
+          {
+            "type": "FC",
+            "pitches": 6,
+            "usage": 0.9
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 0.6
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.1
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      },
+      "ps_season": 2024,
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 117,
+        "vs_RHH": 184
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 681938
     },
     {
       "synergy_id": "5abcb5312cb661f293635acb",
@@ -32987,6 +33070,21 @@
           "ps_stuff": 95.4,
           "whiff": 0.0,
           "xwoba": null
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "pitches": 10,
+          "usage": 8.5,
+          "velo": 80.0,
+          "spin": 1052,
+          "ivb": 6.5,
+          "hb_pitcher": 7.3,
+          "whiff": 28.6,
+          "raw_types": [
+            "Splitter"
+          ],
+          "hb_hitter": -7.3
         }
       ],
       "ps_source": "Prospect Savant",
@@ -33143,7 +33241,95 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 42,
+            "usage": 59.2
+          },
+          {
+            "type": "CU",
+            "pitches": 16,
+            "usage": 22.5
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 11.3
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 4.2
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 2.8
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 40,
+            "usage": 52.6
+          },
+          {
+            "type": "CU",
+            "pitches": 24,
+            "usage": 31.6
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 13.2
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 2.6
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 173,
+            "usage": 62.2
+          },
+          {
+            "type": "CU",
+            "pitches": 50,
+            "usage": 18.0
+          },
+          {
+            "type": "SL",
+            "pitches": 41,
+            "usage": 14.7
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 4.0
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.1
+          }
+        ]
+      },
+      "ps_season": 2023,
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 104,
+        "vs_RHH": 179
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 623485
     },
     {
       "synergy_id": "5e1d054446ce1b4784ea9779",
@@ -33311,7 +33497,7 @@
         2026
       ],
       "source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
-      "team": "SAN",
+      "team": "MAY",
       "mlb_id": 687560,
       "window_used": "2026+2025 pool",
       "summer_line": {
@@ -33797,7 +33983,7 @@
           "usage": 61.3,
           "pitches": 654,
           "velo": 90.9,
-          "spin": null,
+          "spin": 2276,
           "ivb": 14.5,
           "hb_pitcher": 6.2,
           "hb_hitter": -6.2,
@@ -33822,7 +34008,7 @@
           "usage": 22.4,
           "pitches": 239,
           "velo": 83.1,
-          "spin": null,
+          "spin": 2393,
           "ivb": 2.8,
           "hb_pitcher": -2.5,
           "hb_hitter": 2.5,
@@ -33872,7 +34058,7 @@
           "usage": 5.7,
           "pitches": 61,
           "velo": 79.8,
-          "spin": null,
+          "spin": 2451,
           "ivb": -7.4,
           "hb_pitcher": -8.9,
           "hb_hitter": 8.9,
@@ -33893,7 +34079,7 @@
           "usage": 3.4,
           "pitches": 36,
           "velo": 84.5,
-          "spin": null,
+          "spin": 2220,
           "ivb": 6.1,
           "hb_pitcher": 0.9,
           "hb_hitter": -0.9,
@@ -34126,7 +34312,114 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 164,
+            "usage": 60.1
+          },
+          {
+            "type": "SL",
+            "pitches": 59,
+            "usage": 21.6
+          },
+          {
+            "type": "CU",
+            "pitches": 23,
+            "usage": 8.4
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 5.5
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 4.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 166,
+            "usage": 58.5
+          },
+          {
+            "type": "SL",
+            "pitches": 78,
+            "usage": 27.5
+          },
+          {
+            "type": "CU",
+            "pitches": 22,
+            "usage": 7.7
+          },
+          {
+            "type": "FC",
+            "pitches": 11,
+            "usage": 3.9
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 2.5
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 654,
+            "usage": 61.3
+          },
+          {
+            "type": "SL",
+            "pitches": 239,
+            "usage": 22.4
+          },
+          {
+            "type": "FC",
+            "pitches": 71,
+            "usage": 6.7
+          },
+          {
+            "type": "CU",
+            "pitches": 61,
+            "usage": 5.7
+          },
+          {
+            "type": "CH",
+            "pitches": 36,
+            "usage": 3.4
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 0.3
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ]
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 485,
+        "vs_RHH": 582
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 687560
     },
     {
       "synergy_id": "60b888f42b2ec8ce41c5168e",
@@ -34821,8 +35114,115 @@
           "velo_p75": 86.0,
           "velo_p90": 86.0,
           "velo_n": 41
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 23,
+          "usage": 38.3,
+          "velo": 91.3,
+          "spin": 2222,
+          "ivb": 12.5,
+          "hb_pitcher": 15.2,
+          "whiff": 0,
+          "raw_types": [
+            "Sinker"
+          ],
+          "hb_hitter": -15.2
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "pitches": 1,
+          "usage": 1.7,
+          "velo": 84.2,
+          "spin": 1245,
+          "ivb": 2.0,
+          "hb_pitcher": 7.8,
+          "whiff": null,
+          "raw_types": [
+            "Splitter"
+          ],
+          "hb_hitter": -7.8
         }
-      ]
+      ],
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 44,
+            "usage": 60.3
+          },
+          {
+            "type": "FS",
+            "pitches": 17,
+            "usage": 23.3
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 15.1
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 55.4
+          },
+          {
+            "type": "FS",
+            "pitches": 26,
+            "usage": 31.3
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 12.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.2
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 207,
+            "usage": 67.0
+          },
+          {
+            "type": "FS",
+            "pitches": 64,
+            "usage": 20.7
+          },
+          {
+            "type": "SL",
+            "pitches": 32,
+            "usage": 10.4
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 1.9
+          }
+        ]
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 161,
+        "vs_RHH": 148
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 687956
     },
     {
       "synergy_id": "582b877935be47a9274df61a",
@@ -35046,7 +35446,7 @@
           "usage": 49.7,
           "pitches": 84,
           "velo": 92.6,
-          "spin": null,
+          "spin": 2184,
           "ivb": 11.3,
           "hb_pitcher": 6.0,
           "hb_hitter": -6.0,
@@ -35071,10 +35471,10 @@
           "usage": 18.9,
           "pitches": 32,
           "velo": 79.8,
-          "spin": null,
-          "ivb": null,
-          "hb_pitcher": null,
-          "hb_hitter": null,
+          "spin": 2604,
+          "ivb": -14.3,
+          "hb_pitcher": -11.5,
+          "hb_hitter": 11.5,
           "ps_stuff": null,
           "whiff": 47.1,
           "xwoba": null,
@@ -35095,7 +35495,7 @@
           "usage": 16.6,
           "pitches": 28,
           "velo": 86.7,
-          "spin": null,
+          "spin": 2308,
           "ivb": -14.3,
           "hb_pitcher": -8.4,
           "hb_hitter": 8.4,
@@ -35120,7 +35520,7 @@
           "usage": 14.8,
           "pitches": 25,
           "velo": 80.6,
-          "spin": null,
+          "spin": 2020,
           "ivb": 5.4,
           "hb_pitcher": 16.7,
           "hb_hitter": -16.7,
@@ -35154,6 +35554,21 @@
           "pitches_l": 39,
           "usage_r": 2.6,
           "pitches_r": 10
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 4,
+          "usage": 3.0,
+          "velo": 91.8,
+          "spin": 2197,
+          "ivb": 12.3,
+          "hb_pitcher": 13.9,
+          "whiff": 0,
+          "raw_types": [
+            "Sinker"
+          ],
+          "hb_hitter": -13.9
         }
       ],
       "count_hand_mix": {
@@ -35627,7 +36042,15 @@
             "usage": 14.8
           }
         ]
-      }
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 51,
+        "vs_RHH": 118
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked."
     },
     {
       "name": "Jackson Goddard",
@@ -36701,10 +37124,10 @@
           "usage": 16.2,
           "pitches": 77,
           "velo": 79.2,
-          "spin": null,
-          "ivb": null,
-          "hb_pitcher": null,
-          "hb_hitter": null,
+          "spin": 2593,
+          "ivb": -14.2,
+          "hb_pitcher": -12.5,
+          "hb_hitter": 12.5,
           "ps_stuff": null,
           "whiff": 30.4,
           "xwoba": null,
@@ -36939,7 +37362,213 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 57,
+            "usage": 48.7
+          },
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 17.9
+          },
+          {
+            "type": "CU",
+            "pitches": 21,
+            "usage": 17.9
+          },
+          {
+            "type": "SI",
+            "pitches": 15,
+            "usage": 12.8
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 2.6
+          }
+        ],
+        "0-2": [
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 38.7
+          },
+          {
+            "type": "FF",
+            "pitches": 8,
+            "usage": 25.8
+          },
+          {
+            "type": "KC",
+            "pitches": 5,
+            "usage": 16.1
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 16.1
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 3.2
+          }
+        ],
+        "1-2": [
+          {
+            "type": "KC",
+            "pitches": 12,
+            "usage": 26.1
+          },
+          {
+            "type": "CH",
+            "pitches": 10,
+            "usage": 21.7
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 19.6
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 19.6
+          },
+          {
+            "type": "FF",
+            "pitches": 6,
+            "usage": 13.0
+          }
+        ],
+        "2-2": [
+          {
+            "type": "FF",
+            "pitches": 6,
+            "usage": 24.0
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 24.0
+          },
+          {
+            "type": "KC",
+            "pitches": 5,
+            "usage": 20.0
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 12.0
+          }
+        ],
+        "3-2": [
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 26.7
+          },
+          {
+            "type": "KC",
+            "pitches": 4,
+            "usage": 26.7
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 26.7
+          },
+          {
+            "type": "FF",
+            "pitches": 2,
+            "usage": 13.3
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 6.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 67,
+            "usage": 49.3
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 22.8
+          },
+          {
+            "type": "CU",
+            "pitches": 25,
+            "usage": 18.4
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 5.9
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 3.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 229,
+            "usage": 48.1
+          },
+          {
+            "type": "SL",
+            "pitches": 88,
+            "usage": 18.5
+          },
+          {
+            "type": "CU",
+            "pitches": 77,
+            "usage": 16.2
+          },
+          {
+            "type": "SI",
+            "pitches": 54,
+            "usage": 11.3
+          },
+          {
+            "type": "CH",
+            "pitches": 25,
+            "usage": 5.3
+          },
+          {
+            "type": "IB",
+            "pitches": 3,
+            "usage": 0.6
+          }
+        ]
+      },
+      "ps_season": 2024,
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 238,
+        "vs_RHH": 238
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 605347
     },
     {
       "synergy_id": "58dbb4a735268c61b07755e4",
@@ -37792,7 +38421,93 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 41,
+            "usage": 50.0
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 35.4
+          },
+          {
+            "type": "CU",
+            "pitches": 5,
+            "usage": 6.1
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 6.1
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 2.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 51,
+            "usage": 49.0
+          },
+          {
+            "type": "SL",
+            "pitches": 36,
+            "usage": 34.6
+          },
+          {
+            "type": "FC",
+            "pitches": 10,
+            "usage": 9.6
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 6.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 164,
+            "usage": 49.5
+          },
+          {
+            "type": "SL",
+            "pitches": 112,
+            "usage": 33.8
+          },
+          {
+            "type": "CH",
+            "pitches": 25,
+            "usage": 7.6
+          },
+          {
+            "type": "FC",
+            "pitches": 20,
+            "usage": 6.0
+          },
+          {
+            "type": "CU",
+            "pitches": 10,
+            "usage": 3.0
+          }
+        ]
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 112,
+        "vs_RHH": 219
+      },
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 683803
     },
     {
       "synergy_id": "607e90c12a20973e219e92ad",
@@ -38225,12 +38940,179 @@
             "risp": 42.9
           }
         }
-      }
+      },
+      "arsenal": [
+        {
+          "type": "FF",
+          "name": "FF",
+          "usage": 58.0,
+          "pitches": 94,
+          "velo": 89.3,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 12.5,
+          "xwoba": null,
+          "usage_l": 69.2,
+          "pitches_l": 45,
+          "usage_r": 50.5,
+          "pitches_r": 49,
+          "miss_l": null,
+          "miss_r": null,
+          "velo_p25": 89.0,
+          "velo_p75": 90.0,
+          "velo_p90": 91.0,
+          "velo_n": 131
+        },
+        {
+          "type": "SL",
+          "name": "SL",
+          "usage": 38.9,
+          "pitches": 63,
+          "velo": 78.4,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 41.4,
+          "xwoba": null,
+          "usage_l": 29.2,
+          "pitches_l": 19,
+          "usage_r": 45.4,
+          "pitches_r": 44,
+          "miss_l": null,
+          "miss_r": null,
+          "velo_p25": 78.0,
+          "velo_p75": 80.0,
+          "velo_p90": 82.0,
+          "velo_n": 102
+        },
+        {
+          "type": "SI",
+          "name": "SI",
+          "usage": 1.9,
+          "pitches": 3,
+          "velo": 90.0,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 100.0,
+          "xwoba": null,
+          "usage_r": 3.1,
+          "pitches_r": 3,
+          "miss_r": null,
+          "velo_p25": 90.0,
+          "velo_p75": 91.0,
+          "velo_p90": 91.0,
+          "velo_n": 92
+        },
+        {
+          "type": "CH",
+          "name": "CH",
+          "usage": 1.2,
+          "pitches": 2,
+          "velo": 82.5,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 0.0,
+          "xwoba": null,
+          "usage_l": 1.5,
+          "pitches_l": 1,
+          "usage_r": 1.0,
+          "pitches_r": 1,
+          "miss_l": null,
+          "miss_r": null,
+          "velo_p25": 81.0,
+          "velo_p75": 82.0,
+          "velo_p90": 83.0,
+          "velo_n": 25
+        }
+      ],
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 26,
+            "usage": 59.1
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 38.6
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.3
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 24,
+            "usage": 53.3
+          },
+          {
+            "type": "SL",
+            "pitches": 19,
+            "usage": 42.2
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.2
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.2
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 94,
+            "usage": 58.0
+          },
+          {
+            "type": "SL",
+            "pitches": 63,
+            "usage": 38.9
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 1.9
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 1.2
+          }
+        ]
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 65,
+        "vs_RHH": 97
+      },
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "player_id": 837223
     },
     {
       "name": "Luis Leroy Cruz",
       "mlb_id": 543071,
-      "team": "SAN",
+      "team": "MAY",
       "throws": "L",
       "synergy_id": "5deb84764b8b4f28d0144310",
       "pitches": 0,
@@ -39078,7 +39960,103 @@
             }
           ]
         }
-      }
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 65,
+            "usage": 44.2
+          },
+          {
+            "type": "SL",
+            "pitches": 32,
+            "usage": 21.8
+          },
+          {
+            "type": "CH",
+            "pitches": 25,
+            "usage": 17.0
+          },
+          {
+            "type": "CU",
+            "pitches": 23,
+            "usage": 15.6
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 1.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 59,
+            "usage": 36.0
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 32.3
+          },
+          {
+            "type": "CU",
+            "pitches": 25,
+            "usage": 15.2
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 14.6
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 1.8
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 227,
+            "usage": 39.7
+          },
+          {
+            "type": "CH",
+            "pitches": 149,
+            "usage": 26.0
+          },
+          {
+            "type": "SL",
+            "pitches": 116,
+            "usage": 20.3
+          },
+          {
+            "type": "CU",
+            "pitches": 70,
+            "usage": 12.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 1.4
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 0.3
+          }
+        ]
+      },
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 194,
+        "vs_RHH": 378
+      },
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked.",
+      "player_id": 543071
     },
     {
       "name": "Luis Quiñones",
@@ -39680,6 +40658,21 @@
           "pitches_r": 9,
           "miss_l": null,
           "miss_r": null
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "pitches": 2,
+          "usage": 5.0,
+          "velo": 78.8,
+          "spin": 2366,
+          "ivb": 3.9,
+          "hb_pitcher": 2.8,
+          "whiff": 0,
+          "raw_types": [
+            "Changeup"
+          ],
+          "hb_hitter": -2.8
         }
       ],
       "lbprc_line": {
@@ -39727,7 +40720,238 @@
         "sb_allowed": null,
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+      },
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 415,
+            "usage": 46.9
+          },
+          {
+            "type": "FS",
+            "pitches": 225,
+            "usage": 25.4
+          },
+          {
+            "type": "FC",
+            "pitches": 117,
+            "usage": 13.2
+          },
+          {
+            "type": "SL",
+            "pitches": 108,
+            "usage": 12.2
+          },
+          {
+            "type": "CU",
+            "pitches": 17,
+            "usage": 1.9
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 118,
+            "usage": 54.6
+          },
+          {
+            "type": "FC",
+            "pitches": 33,
+            "usage": 15.3
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 14.4
+          },
+          {
+            "type": "FS",
+            "pitches": 26,
+            "usage": 12.0
+          },
+          {
+            "type": "CU",
+            "pitches": 8,
+            "usage": 3.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FS",
+            "pitches": 130,
+            "usage": 48.5
+          },
+          {
+            "type": "FF",
+            "pitches": 83,
+            "usage": 31.0
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 11.6
+          },
+          {
+            "type": "FC",
+            "pitches": 19,
+            "usage": 7.1
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 1.1
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 0.7
+          }
+        ]
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 118,
+            "usage": 54.6
+          },
+          {
+            "type": "FC",
+            "pitches": 33,
+            "usage": 15.3
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 14.4
+          },
+          {
+            "type": "FS",
+            "pitches": 26,
+            "usage": 12.0
+          },
+          {
+            "type": "CU",
+            "pitches": 8,
+            "usage": 3.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FS",
+            "pitches": 130,
+            "usage": 48.5
+          },
+          {
+            "type": "FF",
+            "pitches": 83,
+            "usage": 31.0
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 11.6
+          },
+          {
+            "type": "FC",
+            "pitches": 19,
+            "usage": 7.1
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 1.1
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 0.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 415,
+            "usage": 46.9
+          },
+          {
+            "type": "FS",
+            "pitches": 225,
+            "usage": 25.4
+          },
+          {
+            "type": "FC",
+            "pitches": 117,
+            "usage": 13.2
+          },
+          {
+            "type": "SL",
+            "pitches": 108,
+            "usage": 12.2
+          },
+          {
+            "type": "CU",
+            "pitches": 17,
+            "usage": 1.9
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ]
+      },
+      "pitches": 1345,
+      "ps_source": "Prospect Savant",
+      "ps_season": 2026,
+      "synergy_count_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
+      "synergy_hand_n": {
+        "vs_LHH": 430,
+        "vs_RHH": 456
+      },
+      "summer_line": {
+        "team": "WCH",
+        "team_name": "Wichita Wind Surge",
+        "season": "Summer 2026",
+        "league": "TEX",
+        "circuit": "MiLB",
+        "league_name": "Texas League",
+        "level": "AA",
+        "ip": "20.0",
+        "outs": 60,
+        "g": 17,
+        "gs": 0,
+        "k": 33,
+        "bb": 19,
+        "k9": "14.8",
+        "bb9": "8.6",
+        "era": "3.60",
+        "fip": null,
+        "whip": "1.50",
+        "h": 11,
+        "hr": 2,
+        "sb_allowed": 3,
+        "cs_allowed": 0,
+        "sport_id": 12,
+        "assignments": 2,
+        "source": "MLB Stats API 2026 regular-season pitching team split",
+        "field_sources": {
+          "team_through_hr": "MLB Stats API season pitching team split",
+          "sb_allowed": "MLB Stats API pitching stolenBases",
+          "cs_allowed": "MLB Stats API pitching caughtStealing",
+          "fip": null
+        }
+      },
+      "arm_slot_image": "assets/advance/quinonez_luis_delivery.jpg",
+      "view": "hitter",
+      "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked. Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked."
     },
     {
       "name": "Luis Ramos",
@@ -39825,7 +41049,7 @@
         2023
       ],
       "source": "unfiltered",
-      "player_id": -762265162,
+      "player_id": 624401,
       "window_used": "unfiltered",
       "lbprc_line": {
         "team": "MAY",
@@ -39923,7 +41147,129 @@
             "risp": null
           }
         }
-      }
+      },
+      "arsenal": [
+        {
+          "type": "FF",
+          "name": "FF",
+          "usage": 84.0,
+          "pitches": 126,
+          "velo": 86.8,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 23.1,
+          "xwoba": null,
+          "usage_l": 82.9,
+          "pitches_l": 29,
+          "usage_r": 84.3,
+          "pitches_r": 97,
+          "velo_p25": 85.0,
+          "velo_p75": 89.0,
+          "velo_p90": 89.0,
+          "velo_n": 55
+        },
+        {
+          "type": "SL",
+          "name": "SL",
+          "usage": 14.0,
+          "pitches": 21,
+          "velo": 80.9,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 28.6,
+          "xwoba": null,
+          "usage_l": 17.1,
+          "pitches_l": 6,
+          "usage_r": 13.0,
+          "pitches_r": 15,
+          "velo_p25": 80.5,
+          "velo_p75": 82.0,
+          "velo_p90": 82.6,
+          "velo_n": 15
+        },
+        {
+          "type": "CH",
+          "name": "CH",
+          "usage": 2.0,
+          "pitches": 3,
+          "velo": 81.8,
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "whiff": 50.0,
+          "xwoba": null,
+          "usage_r": 2.6,
+          "pitches_r": 3,
+          "velo_p25": 82.0,
+          "velo_p75": 83.0,
+          "velo_p90": 83.0,
+          "velo_n": 13
+        }
+      ],
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 126,
+            "usage": 84.0
+          },
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 14.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 2.0
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 32,
+            "usage": 86.5
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 13.5
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 86.8
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 11.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.9
+          }
+        ]
+      },
+      "synergy_count_source": "unfiltered",
+      "synergy_hand_source": "unfiltered",
+      "synergy_hand_n": {
+        "vs_LHH": 35,
+        "vs_RHH": 115
+      },
+      "view": "hitter",
+      "note": "Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked."
     },
     {
       "name": "Luke Stofel",
@@ -41361,7 +42707,67 @@
             "risp": 40.4
           }
         }
-      }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 97,
+            "usage": 74.6
+          },
+          {
+            "type": "CH",
+            "pitches": 18,
+            "usage": 13.8
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 11.5
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 31,
+            "usage": 81.6
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 13.2
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 5.3
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 15,
+            "usage": 75.0
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 15.0
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 10.0
+          }
+        ]
+      },
+      "synergy_count_source": "2026+2025 pool",
+      "synergy_hand_source": "2026+2025 pool",
+      "synergy_hand_n": {
+        "vs_LHH": 61,
+        "vs_RHH": 69
+      },
+      "note": "Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked."
     },
     {
       "synergy_id": "5fd0cfc2af4a6f44dfdcb350",
@@ -42316,7 +43722,32 @@
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
-      "player_id": 670908
+      "player_id": 670908,
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 216,
+            "usage": 38.0
+          },
+          {
+            "type": "FS",
+            "pitches": 185,
+            "usage": 33.0
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 2.0
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 1.0
+          }
+        ]
+      },
+      "view": "hitter"
     },
     {
       "name": "Samuel Reyes",
@@ -42431,7 +43862,10 @@
           "pitches": 32
         }
       ],
-      "ps_source": "Prospect Savant"
+      "ps_source": "Prospect Savant",
+      "ps_season": 2023,
+      "view": "hitter",
+      "player_id": 672795
     },
     {
       "name": "Yariel Rodriguez",
@@ -64825,9 +66259,232 @@
           }
         ]
       },
-      "count_mix": {},
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 147,
+            "usage": 71.7
+          },
+          {
+            "type": "CH",
+            "pitches": 23,
+            "usage": 11.2
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 8.8
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 5.9
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 2.4
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 32,
+            "usage": 74.4
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 9.3
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 9.3
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 4.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 2.3
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 30,
+            "usage": 57.7
+          },
+          {
+            "type": "CU",
+            "pitches": 7,
+            "usage": 13.5
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 13.5
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 9.6
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 5.8
+          }
+        ]
+      },
       "summer_line": null,
-      "note": "Dec 7 MAY roster sheet — scratched from game pen"
+      "note": "Dec 7 MAY roster sheet — scratched from game pen",
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "0-0": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "hitter_ahead": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "1k": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "2_strikes": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "3-2": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": null,
+            "0-0": null,
+            "hitter_ahead": null,
+            "1k": null,
+            "2_strikes": null,
+            "3-2": null,
+            "risp": null
+          },
+          "vs_RHB": {
+            "overall": null,
+            "0-0": null,
+            "hitter_ahead": null,
+            "1k": null,
+            "2_strikes": null,
+            "3-2": null,
+            "risp": null
+          }
+        }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 147,
+            "usage": 71.7
+          },
+          {
+            "type": "CH",
+            "pitches": 23,
+            "usage": 11.2
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 8.8
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 5.9
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 2.4
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 32,
+            "usage": 74.4
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 9.3
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 9.3
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 4.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 2.3
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 30,
+            "usage": 57.7
+          },
+          {
+            "type": "CU",
+            "pitches": 7,
+            "usage": 13.5
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 13.5
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 9.6
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 5.8
+          }
+        ]
+      },
+      "synergy_count_source": "2024 fallback",
+      "synergy_hand_source": "2024 fallback",
+      "synergy_hand_n": {
+        "vs_LHH": 85,
+        "vs_RHH": 120
+      },
+      "arm_slot_image": "assets/advance/bentz_sebastian_delivery.jpg",
+      "view": "hitter"
     },
     {
       "name": "Michael Flynn",

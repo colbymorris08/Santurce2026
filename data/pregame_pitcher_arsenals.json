@@ -27366,7 +27366,7 @@
     {
       "name": "Miguel Ausua",
       "player_id": 682118,
-      "team": "CAR",
+      "team": "MAY",
       "throws": "L",
       "mlb_debut": null,
       "level_hint": null,
@@ -33168,6 +33168,21 @@
           "ps_stuff": 95.4,
           "whiff": 0.0,
           "xwoba": null
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "pitches": 10,
+          "usage": 8.5,
+          "velo": 80.0,
+          "spin": 1052,
+          "ivb": 6.5,
+          "hb_pitcher": 7.3,
+          "whiff": 28.6,
+          "raw_types": [
+            "Splitter"
+          ],
+          "hb_hitter": -7.3
         }
       ],
       "usage_by_count": {
@@ -33925,12 +33940,15 @@
             }
           ]
         }
-      }
+      },
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_goudeau_ashton.json (117 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_goudeau_ashton.json (117 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_goudeau_ashton.json (117 pitches typed)"
     },
     {
       "name": "Bryant Salgado",
       "player_id": 687560,
-      "team": "SAN",
+      "team": "MAY",
       "throws": "R",
       "mlb_debut": null,
       "level_hint": "MiLB/AAA",
@@ -33943,7 +33961,7 @@
           "usage": 61.3,
           "pitches": 654,
           "velo": 90.9,
-          "spin": null,
+          "spin": 2276,
           "ivb": 14.5,
           "hb_pitcher": 6.2,
           "hb_hitter": -6.2,
@@ -33968,7 +33986,7 @@
           "usage": 22.4,
           "pitches": 239,
           "velo": 83.1,
-          "spin": null,
+          "spin": 2393,
           "ivb": 2.8,
           "hb_pitcher": -2.5,
           "hb_hitter": 2.5,
@@ -34018,7 +34036,7 @@
           "usage": 5.7,
           "pitches": 61,
           "velo": 79.8,
-          "spin": null,
+          "spin": 2451,
           "ivb": -7.4,
           "hb_pitcher": -8.9,
           "hb_hitter": 8.9,
@@ -34039,7 +34057,7 @@
           "usage": 3.4,
           "pitches": 36,
           "velo": 84.5,
-          "spin": null,
+          "spin": 2220,
           "ivb": 6.1,
           "hb_pitcher": 0.9,
           "hb_hitter": -0.9,
@@ -34375,7 +34393,7 @@
       "synergy_whiff_events": 374,
       "arsenal_image": "assets/advance/salgado_bryant_pitch_data.jpg",
       "arm_slot_image": "assets/advance/salgado_bryant_delivery.jpg",
-      "movement_source": "TruMedia pitcher-view plot grid, mirrored to hitter view",
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_salgado_bryant.json (60 pitches typed)",
       "count_hand_mix": {
         "overall": {
           "vs_LHB": [
@@ -34976,7 +34994,9 @@
             }
           ]
         }
-      }
+      },
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_salgado_bryant.json (60 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_salgado_bryant.json (60 pitches typed)"
     },
     {
       "name": "Carlos Francisco",
@@ -35049,6 +35069,36 @@
           "velo_p75": 86.0,
           "velo_p90": 86.0,
           "velo_n": 41
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 23,
+          "usage": 38.3,
+          "velo": 91.3,
+          "spin": 2222,
+          "ivb": 12.5,
+          "hb_pitcher": 15.2,
+          "whiff": 0,
+          "raw_types": [
+            "Sinker"
+          ],
+          "hb_hitter": -15.2
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "pitches": 1,
+          "usage": 1.7,
+          "velo": 84.2,
+          "spin": 1245,
+          "ivb": 2.0,
+          "hb_pitcher": 7.8,
+          "whiff": null,
+          "raw_types": [
+            "Splitter"
+          ],
+          "hb_hitter": -7.8
         }
       ],
       "usage_by_count": {
@@ -35780,7 +35830,10 @@
         "sport_id": 23,
         "assignments": 2,
         "source": "MLB Stats API 2025 regular-season pitching team split"
-      }
+      },
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_francisco_carlos_a.json (60 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_francisco_carlos_a.json (60 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_francisco_carlos_a.json (60 pitches typed)"
     },
     {
       "name": "Davian Garcia",
@@ -38645,10 +38698,10 @@
           "usage": 16.2,
           "pitches": 77,
           "velo": 79.2,
-          "spin": null,
-          "ivb": null,
-          "hb_pitcher": null,
-          "hb_hitter": null,
+          "spin": 2593,
+          "ivb": -14.2,
+          "hb_pitcher": -12.5,
+          "hb_hitter": 12.5,
           "ps_stuff": null,
           "whiff": 30.4,
           "xwoba": null,
@@ -39801,7 +39854,10 @@
             }
           ]
         }
-      }
+      },
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_lopez_jorge.json (69 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_lopez_jorge.json (69 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_lopez_jorge.json (69 pitches typed)"
     },
     {
       "name": "Kazuto Taguchi",
@@ -41258,7 +41314,7 @@
     {
       "name": "Luis Leroy Cruz",
       "player_id": 543071,
-      "team": "SAN",
+      "team": "MAY",
       "throws": "L",
       "mlb_debut": null,
       "level_hint": null,
@@ -42296,6 +42352,21 @@
           "pitches_r": 9,
           "miss_l": null,
           "miss_r": null
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "pitches": 2,
+          "usage": 5.0,
+          "velo": 78.8,
+          "spin": 2366,
+          "ivb": 3.9,
+          "hb_pitcher": 2.8,
+          "whiff": 0,
+          "raw_types": [
+            "Changeup"
+          ],
+          "hb_hitter": -2.8
         }
       ],
       "usage_by_count": {
@@ -43021,7 +43092,10 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": null
         }
-      }
+      },
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_quinones_luis.json (40 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_quinones_luis.json (40 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_quinones_luis.json (40 pitches typed)"
     },
     {
       "name": "Luis Ramos",
@@ -44922,7 +44996,8 @@
           "velo": 77.5,
           "spin": 861,
           "usage": 2.3,
-          "pitches": 1
+          "pitches": 1,
+          "whiff": null
         }
       ],
       "usage_by_count": {
@@ -45216,7 +45291,10 @@
       "arm_slot_image": "assets/advance/bentz_sebastian_delivery.jpg",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_bentz_sebastian.json (44 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_bentz_sebastian.json (44 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_bentz_sebastian.json (44 pitches typed)"
     },
     {
       "name": "Yariel Rodriguez",
@@ -90939,7 +91017,7 @@
           "usage": 49.7,
           "pitches": 84,
           "velo": 92.6,
-          "spin": null,
+          "spin": 2184,
           "ivb": 11.3,
           "hb_pitcher": 6.0,
           "hb_hitter": -6.0,
@@ -90964,10 +91042,10 @@
           "usage": 18.9,
           "pitches": 32,
           "velo": 79.8,
-          "spin": null,
-          "ivb": null,
-          "hb_pitcher": null,
-          "hb_hitter": null,
+          "spin": 2604,
+          "ivb": -14.3,
+          "hb_pitcher": -11.5,
+          "hb_hitter": 11.5,
           "ps_stuff": null,
           "whiff": 47.1,
           "xwoba": null,
@@ -90988,7 +91066,7 @@
           "usage": 16.6,
           "pitches": 28,
           "velo": 86.7,
-          "spin": null,
+          "spin": 2308,
           "ivb": -14.3,
           "hb_pitcher": -8.4,
           "hb_hitter": 8.4,
@@ -91013,7 +91091,7 @@
           "usage": 14.8,
           "pitches": 25,
           "velo": 80.6,
-          "spin": null,
+          "spin": 2020,
           "ivb": 5.4,
           "hb_pitcher": 16.7,
           "hb_hitter": -16.7,
@@ -91047,6 +91125,21 @@
           "pitches_l": 39,
           "usage_r": 2.6,
           "pitches_r": 10
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 4,
+          "usage": 3.0,
+          "velo": 91.8,
+          "spin": 2197,
+          "ivb": 12.3,
+          "hb_pitcher": 13.9,
+          "whiff": 0,
+          "raw_types": [
+            "Sinker"
+          ],
+          "hb_hitter": -13.9
         }
       ],
       "usage_by_count": {
@@ -91255,7 +91348,7 @@
       "synergy_hand_source": "Synergy events/filter pitcherId · Count + Left/Right (hitter)",
       "arm_slot_image": "assets/advance/demurias_eddie_delivery.jpg",
       "arsenal_image": "assets/advance/demurias_eddie_pitch_data.jpg",
-      "movement_source": "TruMedia pitcher-view plot grid, mirrored to hitter view",
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_demurias_eddy.json (134 pitches typed)",
       "count_hand_mix": {
         "overall": {
           "vs_LHB": [
@@ -91693,7 +91786,9 @@
           "cs_allowed": "MLB Stats API pitching caughtStealing",
           "fip": "Computed from MLB Stats API LMB HR/BB/HBP/K/IP with constant 3.10"
         }
-      }
+      },
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_demurias_eddy.json (134 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_demurias_eddy.json (134 pitches typed)"
     },
     {
       "name": "Aaron Mishoulam",
@@ -101024,7 +101119,8 @@
           "velo": 86.2,
           "spin": 2188,
           "usage": 3.0,
-          "pitches": 1
+          "pitches": 1,
+          "whiff": null
         }
       ],
       "usage_by_count": {
@@ -101238,7 +101334,10 @@
       "arm_slot_image": "assets/advance/colon_shadai_delivery.jpg",
       "statcast_source": "trackman_lbprc_2026",
       "statcast_seasons": [],
-      "statcast_pitches": null
+      "statcast_pitches": null,
+      "movement_source": "Trackman LBPRC 2026 indios_de_mayaguez_colon_shadai.json (33 pitches typed)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026 indios_de_mayaguez_colon_shadai.json (33 pitches typed)",
+      "trackman_lbprc_stem": "Trackman LBPRC 2026 indios_de_mayaguez_colon_shadai.json (33 pitches typed)"
     },
     {
       "name": "Charlee Soto",
@@ -115655,7 +115754,7 @@
       "synergy_id": "663901"
     }
   ],
-  "updated": "2026-12-07T20:15:57Z",
+  "updated": "2026-12-07T20:33:27Z",
   "view": "hitter",
   "count_buckets": [
     "0-0",
