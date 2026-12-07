@@ -22,15 +22,15 @@ PREGAME = ROOT / "pregame.html"
 NOW = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 SAN_LINEUP = [
-    (-365874407, "4"),
+    (-365874407, "6"),
     (671218, "DH"),
-    (691002, "3"),
+    (691002, "5"),
     (640459, "2"),
     (592656, "9"),
     (681023, "7"),
-    (643418, "6"),
-    (571685, "8"),
-    (605346, "5"),
+    (643418, "4"),
+    (571685, "3"),
+    (605346, "8"),
 ]
 SAN_SP = 605446
 # Dec 1 trade natives — on weekly roster but not Nov 30 official; omit from strategy pen.
