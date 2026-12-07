@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:15:58Z",
+  "updated": "2026-12-07T20:20:58Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -1325,6 +1325,29 @@
           "appeared_lbprc": true
         },
         {
+          "jersey": "69",
+          "name": "Shadai Colon",
+          "name_display": "Colon, Shadai (l)",
+          "throws": "L",
+          "mlb_id": -198603702,
+          "velo": {
+            "FB": "84-85",
+            "CB": "75-75",
+            "SL": "74-74",
+            "CH": "71-71",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 60%, CH 34%, SL 7%",
+          "freq_l": "FB 84%, CH 13%, SL 3%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, CH 34%, SL 7%</span><br><span class=\"freq-l\">LHH: FB 84%, CH 13%, SL 3%</span>",
+          "notes": "Soft tossing LHP, CH is primary offspeed, Lower slot, gets extended",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
           "jersey": "46",
           "name": "Sebastian Bentz",
           "name_display": "Bentz, Sebastian (l)",
@@ -1440,7 +1463,7 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "48",
+          "jersey": "52",
           "name": "Rafael Kelly",
           "name_display": "Kelly, Rafael",
           "throws": "",
@@ -1509,7 +1532,7 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "52",
+          "jersey": "54",
           "name": "Lucas Vega",
           "name_display": "Vega, Lucas",
           "throws": "R",
@@ -1538,24 +1561,22 @@
           "throws": "R",
           "mlb_id": 663901,
           "velo": {
-            "FB": "92-94\nSNK 92-93",
+            "FB": "",
             "CB": "",
-            "SL": "81-83",
+            "SL": "",
             "CH": "",
-            "CT": "89-90",
+            "CT": "",
             "SPL": ""
           },
-          "freq_r": "SW 40%, CUT 28%, FB 16%, SNK 15%",
-          "freq_l": "CUT 31%, FB 30%, SW 25%, SNK 14%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SW 40%, CUT 28%, FB 16%, SNK 15%</span><br><span class=\"freq-l\">LHH: CUT 31%, FB 30%, SW 25%, SNK 14%</span>",
-          "notes": "Prospect Savant 2026 AAA/MiLB (399 pitches): ST sweeper, FC cutter, FF/SI firm. Usage vs R/L from Stats API AAA pitching feeds 2025–2026 (sportId=11).",
-          "needs_data": false,
+          "freq_r": "",
+          "freq_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
           "appeared_lbprc": false
         }
       ],
-      "appeared_count": 12
+      "appeared_count": 13
     },
     "PON": {
       "team": "PON",
@@ -2447,10 +2468,10 @@
     }
   },
   "nov23_official_active_gate": {
-    "updated": "2026-12-07T20:11:21Z",
-    "source": "Dec 7 2026 MAY roster sheet: 13 pitchers for one-page / advance export (Goddard, Ausua, L. Ramos, Bentz, Quiñones, Stofel, A. Reyes, S. Reyes, Kelly, Manzano, Francisco, Vega, Flynn). Ausua, L. Ramos, Bentz scratched from game pen — strategy pen remains 10 active arms.",
-    "removed_n": 85,
-    "kept_n": 103,
+    "updated": "2026-12-07T20:20:58Z",
+    "source": "Dec 7 2026 MAY transactions: released Martinez/Nieves/Yariel Rodriguez; activated Colon (#69), Devin Ortiz (#56), Bentz (#46), Flynn (#45). 14 pitchers on one-page/export (Goddard set + Colon/Bentz/Flynn). Game pen: Bentz + Colon + Flynn with Ausua/L. Ramos still unavailable.",
+    "removed_n": 84,
+    "kept_n": 104,
     "added_stubs_n": 1,
     "removed": [
       {
@@ -2632,10 +2653,6 @@
       {
         "team": "MAY",
         "name": "Sean Barnett"
-      },
-      {
-        "team": "MAY",
-        "name": "Shadai Colon"
       },
       {
         "team": "MAY",
