@@ -380,6 +380,11 @@ def sync_card_jerseys() -> None:
         if p.get("id") == 668776:
             p["team"] = "MAY"
             p["jersey"] = "56"
+    for p in kept:
+        if p.get("id") == 687879:
+            p["team"] = "MAY"
+            p["jersey"] = "51"
+            p["roster_status"] = "Active"
     card["generated"] = NOW
     path.write_text(json.dumps(card, ensure_ascii=False) + "\n")
 
