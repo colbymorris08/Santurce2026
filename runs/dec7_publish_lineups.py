@@ -88,19 +88,28 @@ MAY_RELEASED = [
     {"id": 695758, "name": "Hector Nieves"},
 ]
 
-# Castro / Diaz / Rios / Arocho scratched; bench → RF/SS/DH/2B (Y. Rivera, R. Morales, Merced, Devin Ortiz).
+# Dec 7 MAY Excel Roster tab (MON) — batting order 1–9 + bench 10–17.
 MAY_LINEUP = [
-    (592680, "9"),
+    (657538, "9"),
     (683090, "8"),
-    (641896, "6"),
+    (656371, "6"),
     (656896, "5"),
     (815697, "3"),
-    (680107, "DH"),
+    (621458, "DH"),
     (676566, "2"),
     (-1082299000, "7"),
-    (668776, "4"),
+    (671080, "4"),
 ]
-MAY_BENCH = [703742, -402331610, 666128, 669909]
+MAY_BENCH = [
+    680107,
+    -402331610,
+    666128,
+    703742,
+    668776,
+    592680,
+    669909,
+    641896,
+]
 
 SAN_NAMES = [
     "Edwin Arroyo",
@@ -114,18 +123,22 @@ SAN_NAMES = [
     "Jack Lopez",
 ]
 MAY_NAMES = [
-    "Yadiel Rivera",
+    "Ruben Castro",
     "Matthew Lugo",
-    "Roy Morales",
+    "Isan Diaz",
     "Emmanuel Rivera",
     "Arturo Disla",
-    "Roberto Merced",
+    "Edwin Rios",
     "Shawn Ross",
     "Edison Mora",
-    "Devin Ortiz",
+    "Jeremy Arocho",
 ]
 
 MAY_JERSEYS = {
+    657538: "5",
+    656371: "28",
+    621458: "43",
+    671080: "2",
     680725: "63",
     682118: "61",
     624401: "39",
@@ -217,9 +230,8 @@ def publish_state() -> None:
     )
     d["note"] = (
         "Dec 7 SAN @ MAY: SAN lineup/SP from 12/7 daily schedule (D. Rodriguez). "
-        "MAY SP Goddard; game pen = sheet active arms (Ausua, L. Ramos, Bentz scratched). "
-        "Hitters Castro, Isan Diaz, Rios, Arocho scratched — "
-        "Y. Rivera RF, R. Morales SS, Merced DH, Devin Ortiz 2B. Exhibition off."
+        "MAY lineup/pen from Dec 7 Excel Roster tab (MON): Castro RF, Diaz SS, Rios DH, Arocho 2B; "
+        "SP Goddard; Ausua/L. Ramos/Bentz scratched; pen Quinones–Flynn. Exhibition off."
     )
     jo = d.setdefault("jersey_overrides", {})
     for rid in MAY_RELEASED_IDS:
@@ -240,9 +252,9 @@ def publish_state() -> None:
     ra["changed"] = True
     ra["message"] = (
         "Dec 7 SAN @ MAY published — SAN lineup from 12/7 schedule (SP D. Rodriguez). "
-        "MAY SP Goddard; pen Quinones/Stofel/Reyes/Kelly/Manzano/Francisco/Vega/Flynn "
-        "(Ausua/L. Ramos/Bentz scratched). Castro/Diaz/Rios/Arocho scratched; "
-        "Y. Rivera, R. Morales, Merced, Devin Ortiz start."
+        "MAY batting order from Excel Roster tab: Castro, Lugo, Diaz, E. Rivera, Disla, Rios, Ross, "
+        "Mora, Arocho. SP Goddard; pen Quinones/Stofel/Reyes/Kelly/Manzano/Francisco/Vega/Flynn "
+        "(Ausua/L. Ramos/Bentz scratched)."
     )
     ra["added"] = [{"team": "MAY", **a} for a in MAY_ACTIVATED]
     ra["removed"] = [{"team": "MAY", **r} for r in MAY_RELEASED]
