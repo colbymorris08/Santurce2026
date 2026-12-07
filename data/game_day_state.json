@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-03T19:55:15Z",
-  "label": "2026-12-03 SAN @ MAY",
-  "date_key": "2026-12-03",
-  "published_from": "Cangrejeros de Santurce 2026-12-03 Daily Schedule (away @ Mayagüez, FP 7:21) + Indios de Mayagüez lineup card (Thu Dec 3 2026). Disla = Arturo Disla (MLBAM 815697, #42).",
-  "note": "Official Dec. 3 SAN lineup from daily schedule; SP D. Lebron per STARTING LINEUP (schedule rotation panel lists Rafael Sanchez for 12/03 — Sanchez kept in SAN pen). MAY lineup, SP Ashton Goudeau, extras and pen from the Mayagüez card. Trade natives Arocho (2B, #2) and R. Morales (1B, #25) start for MAY vs their old club.",
+  "updated": "2026-12-07T17:57:02Z",
+  "label": "2026-12-07 SAN @ MAY",
+  "date_key": "2026-12-07",
+  "published_from": "Cangrejeros de Santurce 2026-12-07 Daily Schedule (away @ Mayagüez, FP 7:21) + Indios de Mayagüez lineup card (Sun Dec 7 2026). MAY SP J. Goddard; SAN SP D. Rodriguez.",
+  "note": "Official Dec. 7 SAN lineup and rotation from daily schedule (opponent starter Goddard on card). MAY batting order from Indios GAME LINE UP card; Roy Morales (Dec 3 starter) on bench; Disla 1B, Rios DH. Exhibition off — LBPRC regular season only.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 673933,
+        "sp": 605446,
         "pen": [
           572363,
           687900,
           800514,
           689713,
+          673933,
           688965,
           531565,
           803596,
@@ -20,7 +21,6 @@
           815048,
           -286366361,
           700842,
-          605446,
           681154,
           684841,
           572383,
@@ -33,8 +33,16 @@
             "pos": "4"
           },
           {
-            "id": 640459,
+            "id": 671218,
             "pos": "DH"
+          },
+          {
+            "id": 691002,
+            "pos": "3"
+          },
+          {
+            "id": 640459,
+            "pos": "2"
           },
           {
             "id": 592656,
@@ -45,27 +53,44 @@
             "pos": "7"
           },
           {
-            "id": 677690,
-            "pos": "3"
+            "id": 643418,
+            "pos": "6"
+          },
+          {
+            "id": 571685,
+            "pos": "8"
           },
           {
             "id": 605346,
             "pos": "5"
-          },
-          {
-            "id": 623205,
-            "pos": "6"
-          },
+          }
+        ],
+        "bench": [
           {
             "id": 543877,
-            "pos": "2"
+            "pos": ""
+          },
+          {
+            "id": 518542,
+            "pos": ""
           },
           {
             "id": 641561,
-            "pos": "8"
+            "pos": ""
+          },
+          {
+            "id": 623205,
+            "pos": ""
+          },
+          {
+            "id": 829166,
+            "pos": ""
+          },
+          {
+            "id": -108026908,
+            "pos": ""
           }
-        ],
-        "bench": []
+        ]
       },
       "CAG": {
         "sp": 488880,
@@ -227,7 +252,7 @@
         ]
       },
       "MAY": {
-        "sp": 623485,
+        "sp": 680725,
         "pen": [
           624401,
           682118,
@@ -240,7 +265,8 @@
           837223,
           670908,
           683803,
-          672795
+          672795,
+          623485
         ],
         "lineup": [
           {
@@ -261,15 +287,15 @@
           },
           {
             "id": 815697,
-            "pos": "DH"
-          },
-          {
-            "id": 641896,
             "pos": "3"
           },
           {
             "id": 676566,
-            "pos": "2"
+            "pos": "8"
+          },
+          {
+            "id": 621458,
+            "pos": "DH"
           },
           {
             "id": -1082299000,
@@ -281,6 +307,10 @@
           }
         ],
         "bench": [
+          {
+            "id": 641896,
+            "pos": ""
+          },
           {
             "id": 703742,
             "pos": ""
@@ -295,10 +325,6 @@
           },
           {
             "id": -840209350,
-            "pos": ""
-          },
-          {
-            "id": 621458,
             "pos": ""
           },
           {
@@ -446,7 +472,8 @@
     },
     "opponent": "MAY",
     "santurceHome": false,
-    "updated": "2026-12-03T19:55:15Z"
+    "updated": "2026-12-07T17:57:02Z",
+    "exhibition": false
   },
   "notes": {
     "team": "CAR",
@@ -1183,14 +1210,14 @@
     "lineups": {
       "SAN": [
         "Edwin Arroyo",
-        "Brian Navaretto",
+        "Heliot Ramos",
+        "Yohandy Morales",
+        "Brian Navarreto",
         "Henry Ramos",
         "Brian Rey",
-        "Diosbel Arias",
-        "Jack Lopez",
-        "Andrew Velazquez",
-        "Christian Vazquez",
-        "Johneswy Fargas"
+        "Shed Long",
+        "Anthony Garcia",
+        "Jack Lopez"
       ],
       "SJU": [
         "Matt McDermott",
@@ -1209,8 +1236,8 @@
         "Emmanuel Rivera",
         "Isan Diaz",
         "Arturo Disla",
-        "Roy Morales",
         "Shawn Ross",
+        "Edwin Rios",
         "Edison Mora",
         "Jeremy Arocho"
       ],
@@ -1655,7 +1682,7 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "teams": [
       "CAR",
       "MAY",
@@ -1663,7 +1690,7 @@
       "SAN",
       "SJU"
     ],
-    "source": "Dec 3 SAN schedule PDF + MAY lineup card; Disla id resolved via MLB Stats API",
+    "source": "Dec 7 SAN schedule PDF + MAY lineup card",
     "adds_drops": {
       "CAR": {
         "adds": 1,
