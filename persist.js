@@ -186,7 +186,7 @@
     const teams = strategy && strategy.teams;
     return isMap(teams) ? teams : {};
   }
-  function mergeStrategy(local, incoming, { forceIncoming, hydrate } = {}) {
+  function mergeStrategy(local, incoming, { forceIncoming, hydrate, hydrateDateKey } = {}) {
     const a = isMap(local) ? local : {};
     const b = isMap(incoming) ? incoming : {};
     const aTeams = teamMap(a);
@@ -200,6 +200,11 @@
     const exhibHome = String((hydrate ? b.home_team : '') || '').toUpperCase();
     const exhibAway = String((hydrate ? b.away_team : '') || '').toUpperCase();
     const exhibition = !!(hydrate && b.exhibition && exhibHome && exhibAway);
+    const forcePublishedToday = !!(
+      hydrate
+      && hydrateDateKey
+      && hydrateDateKey === todayKey()
+    );
     keys.forEach((abbr) => {
       if (hydrate) {
         // incoming = published JSON. JSON wins for SAN + today's opponent so
@@ -215,6 +220,11 @@
           if (teamFilled(aTeams[abbr]) > 0) {
             outTeams[abbr] = pickTeamPreferPrimary(aTeams[abbr], bTeams[abbr]);
           }
+          return;
+        }
+        const incTeam = bTeams[abbr];
+        if (forcePublishedToday && hasFullLineup(incTeam)) {
+          outTeams[abbr] = stripPitchersFromBench(cloneTeam(incTeam));
           return;
         }
         outTeams[abbr] = pickTeamPreferPrimary(bTeams[abbr], aTeams[abbr]);
@@ -282,17 +292,34 @@
     if (!isMap(raw)) return {};
     return isMap(raw.notes) ? raw.notes : raw;
   }
-  function mergePositioningMaps(cur, incoming) {
+  function mergePositioningMaps(cur, incoming, { forceLineupTeams } = {}) {
     const next = {
       of: Object.assign({}, (cur && cur.of) || {}, (incoming && incoming.of) || {}),
       inf: Object.assign({}, (cur && cur.inf) || {}, (incoming && incoming.inf) || {}),
       hands: Object.assign({}, (cur && cur.hands) || {}, (incoming && incoming.hands) || {}),
       lineups: Object.assign({}, (cur && cur.lineups) || {}, (incoming && incoming.lineups) || {}),
     };
+    const forceTeams = Array.isArray(forceLineupTeams) ? forceLineupTeams : [];
+    forceTeams.forEach((abbr) => {
+      const row = incoming && incoming.lineups && incoming.lineups[abbr];
+      if (Array.isArray(row) && row.length) next.lineups[abbr] = row.slice();
+    });
     if (incoming && incoming._posSeedVer) next._posSeedVer = incoming._posSeedVer;
     else if (cur && cur._posSeedVer) next._posSeedVer = cur._posSeedVer;
     if (cur && cur._migratedOfV1) next._migratedOfV1 = cur._migratedOfV1;
     return next;
+  }
+  function dailyTeamAbbrevsFromDoc(doc) {
+    if (!doc || typeof doc !== 'object') return [];
+    const st = doc.strategy;
+    if (!st || typeof st !== 'object') return [];
+    const exhibHome = String(st.home_team || '').toUpperCase();
+    const exhibAway = String(st.away_team || '').toUpperCase();
+    if (st.exhibition && exhibHome && exhibAway) return [exhibHome, exhibAway];
+    const opp = String(st.opponent || '').toUpperCase();
+    const out = ['SAN'];
+    if (opp && opp !== 'SAN') out.push(opp);
+    return out;
   }
   function unionMediaRefs(a, b) {
     const map = new Map();
@@ -412,7 +439,10 @@
         const cur = lsGet(STRATEGY_KEY, {}) || {};
         const incoming = Object.assign({}, doc.strategy);
         if (!incoming.updated && doc.updated) incoming.updated = doc.updated;
-        lsSet(STRATEGY_KEY, mergeStrategy(cur, incoming, { hydrate: true }));
+        lsSet(STRATEGY_KEY, mergeStrategy(cur, incoming, {
+          hydrate: true,
+          hydrateDateKey: doc.date_key || null,
+        }));
       }
       if (doc.notes && typeof doc.notes === 'object') {
         lsSet(NOTES_KEY, mergeNotes(lsGet(NOTES_KEY, { team: 'CAG', notes: {} }), doc.notes));
@@ -437,7 +467,11 @@
         lsSet(OF_KEY, mergeOverrideMaps(lsGet(OF_KEY, {}) || {}, doc.of_overrides));
       }
       if (doc.positioning && typeof doc.positioning === 'object') {
-        lsSet(POS_KEY, mergePositioningMaps(lsGet(POS_KEY, {}) || {}, doc.positioning));
+        const posOpts = {};
+        if (String(doc.date_key || '') === todayKey()) {
+          posOpts.forceLineupTeams = dailyTeamAbbrevsFromDoc(doc);
+        }
+        lsSet(POS_KEY, mergePositioningMaps(lsGet(POS_KEY, {}) || {}, doc.positioning, posOpts));
       }
     }
     try {
@@ -806,7 +840,17 @@
         if (remote && (!doc || isoTime(remote.updated) >= isoTime(doc.updated))) doc = remote;
       } catch (e) {}
     }
-    if (doc) applyGameDayState(doc, { quiet: true });
+    if (doc) {
+      applyGameDayState(doc, { quiet: true });
+      if (String(doc.date_key || '') === todayKey()) {
+        try {
+          if (window.CardApp && typeof CardApp.renderStrategy === 'function') CardApp.renderStrategy();
+          if (window.PosApp && typeof PosApp.render === 'function') PosApp.render();
+        } catch (e) {
+          console.warn('game-day post-hydrate render', e);
+        }
+      }
+    }
     await loadVersionsIndex();
     fillRevertDropdown();
     updateGameDayPersistNote();
