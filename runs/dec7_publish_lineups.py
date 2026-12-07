@@ -33,6 +33,8 @@ SAN_LINEUP = [
     (605346, "5"),
 ]
 SAN_SP = 605446
+# Dec 1 trade natives — on weekly roster but not Nov 30 official; omit from strategy pen.
+SAN_STRATEGY_PEN_EXCLUDE = {543071, 687560}
 SAN_BENCH = [
     (543877, ""),
     (518542, ""),
@@ -157,7 +159,11 @@ def publish_state() -> None:
     d = load("game_day_state.json")
     off = load("official_active_pitchers.json")
     san_active = [p["id"] for p in off["teams"]["SAN"]]
-    san_pen = [i for i in san_active if i != SAN_SP]
+    san_pen = [
+        i
+        for i in san_active
+        if i != SAN_SP and i not in SAN_STRATEGY_PEN_EXCLUDE
+    ]
 
     s = d["strategy"]
     s["exhibition"] = False
