@@ -56,8 +56,6 @@ MAY_GAME_PEN_IDS = [
     687956,
     837223,
     663901,
-    694547,
-    -198603702,
 ]
 MAY_PEN_IDS = [MAY_SP, *MAY_GAME_PEN_IDS]
 MAY_OFFICIAL_PITCHERS = [
@@ -90,7 +88,7 @@ MAY_RELEASED = [
     {"id": 695758, "name": "Hector Nieves"},
 ]
 
-# Castro / Diaz / Rios scratched; bench fill RF/SS/DH
+# Castro / Diaz / Rios / Arocho scratched; bench → RF/SS/DH/2B (Y. Rivera, R. Morales, Merced, Devin Ortiz).
 MAY_LINEUP = [
     (592680, "9"),
     (683090, "8"),
@@ -100,9 +98,9 @@ MAY_LINEUP = [
     (680107, "DH"),
     (676566, "2"),
     (-1082299000, "7"),
-    (671080, "4"),
+    (668776, "4"),
 ]
-MAY_BENCH = [703742, -402331610, 666128, 668776, 669909]
+MAY_BENCH = [703742, -402331610, 666128, 669909]
 
 SAN_NAMES = [
     "Edwin Arroyo",
@@ -124,7 +122,7 @@ MAY_NAMES = [
     "Roberto Merced",
     "Shawn Ross",
     "Edison Mora",
-    "Jeremy Arocho",
+    "Devin Ortiz",
 ]
 
 MAY_JERSEYS = {
@@ -218,10 +216,10 @@ def publish_state() -> None:
         "Indios de Mayagüez Dec 7 2026 Excel Roster tab (MON). MAY SP J. Goddard; SAN SP D. Rodriguez."
     )
     d["note"] = (
-        "Dec 7 MAY game roster: released Martinez, Nieves, Yariel Rodriguez; "
-        "activated Colon (pen), Bentz (pen), Flynn (pen), Devin Ortiz (bench #56). "
-        "Ausua, L. Ramos still unavailable. Hitters Castro, Isan Diaz, Rios scratched — "
-        "bench fills RF/SS/DH (Y. Rivera, R. Morales, Merced). Exhibition off."
+        "Dec 7 SAN @ MAY: SAN lineup/SP from 12/7 daily schedule (D. Rodriguez). "
+        "MAY SP Goddard; game pen = sheet active arms (Ausua, L. Ramos, Bentz scratched). "
+        "Hitters Castro, Isan Diaz, Rios, Arocho scratched — "
+        "Y. Rivera RF, R. Morales SS, Merced DH, Devin Ortiz 2B. Exhibition off."
     )
     jo = d.setdefault("jersey_overrides", {})
     for rid in MAY_RELEASED_IDS:
@@ -241,10 +239,10 @@ def publish_state() -> None:
     ra["updated"] = NOW
     ra["changed"] = True
     ra["message"] = (
-        "Dec 7 SAN @ MAY — MAY released Martinez, Nieves, Yariel Rodriguez; "
-        "activated Colon, Devin Ortiz, Bentz, Flynn. Game pen includes Bentz/Colon/Flynn; "
-        "Ausua/L. Ramos still out. Castro/Diaz/Rios scratched (Y. Rivera, R. Morales, Merced). "
-        "SAN unchanged."
+        "Dec 7 SAN @ MAY published — SAN lineup from 12/7 schedule (SP D. Rodriguez). "
+        "MAY SP Goddard; pen Quinones/Stofel/Reyes/Kelly/Manzano/Francisco/Vega/Flynn "
+        "(Ausua/L. Ramos/Bentz scratched). Castro/Diaz/Rios/Arocho scratched; "
+        "Y. Rivera, R. Morales, Merced, Devin Ortiz start."
     )
     ra["added"] = [{"team": "MAY", **a} for a in MAY_ACTIVATED]
     ra["removed"] = [{"team": "MAY", **r} for r in MAY_RELEASED]
@@ -252,15 +250,94 @@ def publish_state() -> None:
     dump("roster_change_alert.json", ra)
 
 
+def pos_cells(name: str, team: str, pts: list[dict], bats: str | None, force_default: bool = False):
+    of_map, inf_map = {}, {}
+    if force_default or not pts:
+        for hand in ("L", "R"):
+            for count in fp.OF_COUNTS:
+                for pos in fp.OF_POS:
+                    of_map[fp.of_key(team, name, pos, count, hand)] = "STRAIGHT"
+            for pos in fp.INF_POS:
+                for sit in fp.INF_SITS:
+                    code = (
+                        "H"
+                        if (sit == "DP" and pos == "3B")
+                        else "BAG"
+                        if (sit == "DP" and pos == "1B")
+                        else "N"
+                    )
+                    inf_map[fp.inf_key(team, name, pos, sit, hand)] = code
+        return of_map, inf_map
+    bats_eff = bats if bats in ("R", "L", "S") else "R"
+    for hand in ("L", "R"):
+        bh = ("L" if hand == "R" else "R") if bats_eff == "S" else bats_eff
+        for count in fp.OF_COUNTS:
+            two_k = count == "2K"
+            op = fp.filter_pts(pts, hand=hand, two_k=two_k, y_min=140)
+            if len(op) < fp.MIN_OF:
+                op = fp.filter_pts(pts, hand=hand, y_min=140)
+            codes = fp.of_codes(op, bh)
+            for pos in fp.OF_POS:
+                of_map[fp.of_key(team, name, pos, count, hand)] = codes[pos]
+        empty = fp.filter_pts(pts, hand=hand, risp=False, y_min=40, y_max=210)
+        risp = fp.filter_pts(pts, hand=hand, risp=True, y_min=40, y_max=210)
+        dp = fp.filter_pts(pts, hand=hand, y_min=40, y_max=210, dp_only=True)
+        allp = fp.filter_pts(pts, hand=hand, y_min=40, y_max=210)
+        eu = empty if len(empty) >= fp.MIN_INF else allp
+        ru = risp if len(risp) >= fp.MIN_INF else (dp if len(dp) >= fp.MIN_INF else allp)
+        for pos in fp.INF_POS:
+            for sit in fp.INF_SITS:
+                use = eu if sit == "EMPTY" else ru
+                inf_map[fp.inf_key(team, name, pos, sit, hand)] = (
+                    fp.inf_code_for(use, pos, sit, bh, dp) or "N"
+                )
+    return of_map, inf_map
+
+
 def positioning() -> None:
     pos = load("positioning_v2.json")
+    adv = {
+        (h["team"], h["name"]): h
+        for h in load("advance_opposing_hitters.json")["hitters"]
+    }
+    spray_doc = load("pregame_spray_charts.json")
+
+    def spray_pts(name: str) -> list[dict]:
+        ent = spray_doc.get(name) or spray_doc.get(name.replace("Navarreto", "Navaretto"))
+        return (ent or {}).get("points") or []
+
+    for nm in ("Roy Morales",):
+        k = fp.norm_name(nm)
+        src_of = {kk: v for kk, v in pos["of"].items() if kk.startswith(f"SAN|{k}|")}
+        src_inf = {kk: v for kk, v in pos["inf"].items() if kk.startswith(f"SAN|{k}|")}
+        pos["of"].update({kk.replace("SAN|", "MAY|", 1): v for kk, v in src_of.items()})
+        pos["inf"].update({kk.replace("SAN|", "MAY|", 1): v for kk, v in src_inf.items()})
+        h = pos["hands"].get(f"SAN|{k}")
+        if h:
+            pos["hands"][f"MAY|{k}"] = h
+
+    for nm, team in [(n, "SAN") for n in SAN_NAMES] + [(n, "MAY") for n in MAY_NAMES]:
+        key = f"{team}|{fp.norm_name(nm)}"
+        if any(k.startswith(f"{key}|") for k in pos["of"]):
+            continue
+        h = adv.get((team, nm)) or {}
+        pts = h.get("spray_points") or spray_pts(nm)
+        bats = h.get("bats") or pos["hands"].get(key)
+        of_map, inf_map = pos_cells(nm, team, pts, bats)
+        pos["of"].update(of_map)
+        pos["inf"].update(inf_map)
+        if bats:
+            pos["hands"][key] = bats
+
     pad = lambda names: names + [""] * (15 - len(names))
     pos["lineups"]["SAN"] = pad(SAN_NAMES)
     pos["lineups"]["MAY"] = pad(MAY_NAMES)
     pos["updated"] = NOW
     pos["meta"]["dec7_publish"] = {
         "updated": NOW,
-        "note": "Dec 7 MAY roster scratches applied; positioning cells reused from spray seeds",
+        "note": "Dec 7 SAN@MAY lineups; spray-seeded cells for any missing hitters",
+        "san_order": SAN_NAMES,
+        "may_order": MAY_NAMES,
     }
     dump("positioning_v2.json", pos)
 
