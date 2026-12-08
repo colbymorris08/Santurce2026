@@ -435,27 +435,44 @@
     return side === 'L' ? (p.synergy_vs_l || null) : (p.synergy_vs_r || null);
   }
 
-  function pitcherHandTitle(p, side, line, seasonLabel, seasonTitle) {
+  function pitcherWhiffTitle(p, side, line, seasonLabel, seasonTitle) {
     if (!line.split) return seasonTitle;
     const split = side === 'L' ? p.vs_l : p.vs_r;
     const tm = !!(split && split.tm);
     const syn = pitcherSynergyHand(p, side);
     const synN = syn && (syn.n != null ? syn.n : (syn.pitches != null ? syn.pitches : syn.sample));
     const synWh = syn && syn.wh != null ? `${Math.round(Number(syn.wh))}%` : null;
+    const tmN = (split && (split.tm_pitches != null ? split.tm_pitches : split.pitches)) || line.whPitches || line.sample;
     if (tm && synN != null) {
       return tr(
-        `Trackman vs ${side}HH · ${line.sample} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
-        `Trackman vs ${side}HH · ${line.sample} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
+        `Trackman vs ${side}HH · ${tmN} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
+        `Trackman vs ${side}HH · ${tmN} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
       );
     }
     if (tm) {
       return tr(
-        `Trackman vs ${side}HH · ${line.sample} pitches`,
-        `Trackman vs ${side}HH · ${line.sample} pitches`,
+        `Trackman vs ${side}HH · ${tmN} pitches`,
+        `Trackman vs ${side}HH · ${tmN} pitches`,
       );
     }
     const label = (split && split.src) || seasonLabel || 'Synergy';
     return tr(`${label} vs ${side}HH · ${line.sample}`, `${label} vs ${side}HH · ${line.sample}`);
+  }
+
+  function pitcherRateTitle(p, side, line, seasonLabel, seasonTitle) {
+    if (!line.split) return seasonTitle;
+    const split = side === 'L' ? p.vs_l : p.vs_r;
+    if (split && split.rate_src) {
+      return tr(
+        `${split.rate_src} · ${line.sample} BF`,
+        `${split.rate_src} · ${line.sample} BF`,
+      );
+    }
+    return pitcherWhiffTitle(p, side, line, seasonLabel, seasonTitle);
+  }
+
+  function pitcherHandTitle(p, side, line, seasonLabel, seasonTitle) {
+    return pitcherWhiffTitle(p, side, line, seasonLabel, seasonTitle);
   }
 
   function pitcherSideLine(p, side) {
@@ -468,6 +485,9 @@
       ? split.wh
       : ((side === 'L' && p.wh_l != null) ? p.wh_l : ((side === 'R' && p.wh_r != null) ? p.wh_r : p.wh));
     const whSample = useSplit && split.swings != null ? split.swings : sample;
+    const whPitches = useSplit && (split.tm_pitches != null || split.pitches != null)
+      ? (split.tm_pitches != null ? split.tm_pitches : split.pitches)
+      : null;
     return {
       k: useSplit && split.k != null ? split.k : p.k,
       gb: useSplit && split.gb != null ? split.gb : p.gb,
@@ -477,6 +497,7 @@
       wh,
       sample,
       whSample,
+      whPitches,
       split: useSplit,
     };
   }
@@ -500,13 +521,16 @@
     };
     const rowFor = (side) => {
       const line = pitcherSideLine(p, side);
-      const title = pitcherHandTitle(p, side, line, seasonLabel, seasonTitle);
+      const rateTitle = pitcherRateTitle(p, side, line, seasonLabel, seasonTitle);
+      const whTitle = line.wh == null
+        ? tr('No whiff in the arsenal cache', 'Sin whiff en el caché de arsenal')
+        : pitcherWhiffTitle(p, side, line, seasonLabel, seasonTitle);
       return [
-        statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), title),
-        statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), title),
-        statCell(fmtPct(line.wh), tonePitcher('wh', line.wh, line.whSample), line.wh == null ? tr('No whiff in the arsenal cache', 'Sin whiff en el caché de arsenal') : title),
-        statCell(fmtAvg(line.avg), avgTone(line.avg, line.sample), title),
-        statCell(fmtAvg(line.ops), tonePitcher('ops', line.ops, line.sample), title),
+        statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), rateTitle),
+        statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), rateTitle),
+        statCell(fmtPct(line.wh), tonePitcher('wh', line.wh, line.whSample), whTitle),
+        statCell(fmtAvg(line.avg), avgTone(line.avg, line.sample), rateTitle),
+        statCell(fmtAvg(line.ops), tonePitcher('ops', line.ops, line.sample), rateTitle),
       ].join('');
     };
     return `<tr>${whoHtml}<td class="sc-sb" rowspan="2"></td><td class="sc-vs">L</td>${rowFor('L')}</tr><tr><td class="sc-vs">R</td>${rowFor('R')}</tr>`;
@@ -524,13 +548,16 @@
     const seasonTitle = tr(`${seasonLabel} season line, repeated on L and R (no platoon split)`, `Línea ${seasonLabel}, repetida en L y R (sin split de platoon)`);
     const rowFor = (side) => {
       const line = pitcherSideLine(p, side);
-      const title = pitcherHandTitle(p, side, line, seasonLabel, seasonTitle);
+      const rateTitle = pitcherRateTitle(p, side, line, seasonLabel, seasonTitle);
+      const whTitle = line.wh == null
+        ? tr('No whiff in the arsenal cache', 'Sin whiff en el caché de arsenal')
+        : pitcherWhiffTitle(p, side, line, seasonLabel, seasonTitle);
       return [
-        statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), title),
-        statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), title),
-        statCell(fmtPct(line.wh), tonePitcher('wh', line.wh, line.whSample), line.wh == null ? tr('No whiff in the arsenal cache', 'Sin whiff en el caché de arsenal') : title),
-        statCell(fmtPct(line.bb), tonePitcher('bb', line.bb, line.sample), title),
-        statCell(fmtAvg(line.ops), tonePitcher('ops', line.ops, line.sample), title),
+        statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), rateTitle),
+        statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), rateTitle),
+        statCell(fmtPct(line.wh), tonePitcher('wh', line.wh, line.whSample), whTitle),
+        statCell(fmtPct(line.bb), tonePitcher('bb', line.bb, line.sample), rateTitle),
+        statCell(fmtAvg(line.ops), tonePitcher('ops', line.ops, line.sample), rateTitle),
       ].join('');
     };
     return `<tr>${whoHtml}${ttpCell}<td class="sc-vs">L</td>${rowFor('L')}</tr><tr><td class="sc-vs">R</td>${rowFor('R')}</tr>`;

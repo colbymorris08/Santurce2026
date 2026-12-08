@@ -1,0 +1,115 @@
+{
+  "updated": "2026-12-08T21:32:32Z",
+  "mlb_id": 685494,
+  "card_id": -173172553,
+  "inventory": {
+    "trackman": {
+      "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+      "sample": "Dec 3 only, 29 pitches (10 L / 19 R)",
+      "has": [
+        "whiff by hand",
+        "pitch mix by hand"
+      ],
+      "missing": [
+        "GB%",
+        "K%",
+        "AVG",
+        "OPS by hand \u2014 no PA batting-against aggregates"
+      ]
+    },
+    "synergy_2024_fallback": {
+      "n": {
+        "vs_LHH": 234,
+        "vs_RHH": 210
+      },
+      "has": [
+        "usage/mix by hand",
+        "overall pitch whiff (not hand-specific) used for mix-weighted WH"
+      ],
+      "missing": [
+        "K%",
+        "GB%",
+        "AVG",
+        "OPS"
+      ]
+    },
+    "statsapi_2026_lbprc": {
+      "sportId": 17,
+      "personId": 685494,
+      "overall_bf": 61,
+      "vs_l": {
+        "bf": 18,
+        "k": 11.1,
+        "gb": 30.0,
+        "bb": 0.0,
+        "avg": 0.294,
+        "ops": 0.627,
+        "go": 3,
+        "ao": 7,
+        "so": 2,
+        "h": 5,
+        "hr": 0,
+        "ip": "4.0",
+        "src": "StatsAPI 2026 LBPRC vs LHB"
+      },
+      "vs_r": {
+        "bf": 43,
+        "k": 18.6,
+        "gb": 63.6,
+        "bb": 2.3,
+        "avg": 0.268,
+        "ops": 0.79,
+        "go": 14,
+        "ao": 8,
+        "so": 8,
+        "h": 11,
+        "hr": 2,
+        "ip": "10.1",
+        "src": "StatsAPI 2026 LBPRC vs RHB"
+      },
+      "games": [
+        "2026-11-04",
+        "2026-11-10",
+        "2026-11-15",
+        "2026-11-24"
+      ],
+      "note": "Dec 3 TM outing not in StatsAPI season gameLog yet"
+    },
+    "fangraphs": "none in repo"
+  },
+  "card_fields": {
+    "vs_l": {
+      "wh": 0.0,
+      "gb": 30.0,
+      "k": 11.1,
+      "avg": 0.294,
+      "ops": 0.627,
+      "bf": 18,
+      "pitches": 10,
+      "swings": 4,
+      "rate_src": "StatsAPI 2026 LBPRC vs LHB"
+    },
+    "vs_r": {
+      "wh": 21.4,
+      "gb": 63.6,
+      "k": 18.6,
+      "avg": 0.268,
+      "ops": 0.79,
+      "bf": 43,
+      "pitches": 19,
+      "swings": 14,
+      "rate_src": "StatsAPI 2026 LBPRC vs RHB"
+    },
+    "overall": {
+      "bf": 61,
+      "k": 16.4,
+      "gb": 53.1,
+      "bb": 1.6,
+      "avg": 0.276,
+      "ops": 0.742,
+      "wh": 21.8,
+      "src": "StatsAPI 2026 LBPRC BF 61 (vl/vr); Trackman Dec3 WH (n=10/19); Synergy arsenal hands (234/210)"
+    }
+  },
+  "ASSET_V": "san413"
+}
