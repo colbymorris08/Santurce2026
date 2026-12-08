@@ -431,7 +431,7 @@
   function pitcherSideLine(p, side) {
     const split = side === 'L' ? p.vs_l : p.vs_r;
     const useSplit = !!(
-      split && (p.hand_split || split.tm || split.wh != null || split.k != null),
+      split && (p.hand_split || split.tm || split.wh != null || split.k != null)
     );
     const sample = useSplit ? (split.bf || split.pa || 0) : (p.bf || 0);
     const wh = useSplit && split.wh != null
