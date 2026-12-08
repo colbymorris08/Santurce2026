@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:56:04Z",
+  "updated": "2026-12-08T21:26:36Z",
   "source": "Synergy events/filter pitcherId \u00b7 PR roster + missing-count fill \u00b7 LBPRC + MLB/MiLB/LMB 2024\u20132026 \u00b7 Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -44741,51 +44741,56 @@
       "platoon": {
         "vs_LHB": [
           {
-            "type": "SL",
-            "pitches": 4,
-            "usage": 40.0
-          },
-          {
-            "type": "CU",
-            "pitches": 3,
-            "usage": 30.0
+            "type": "FF",
+            "pitches": 102,
+            "usage": 43.6
           },
           {
             "type": "FC",
-            "pitches": 2,
-            "usage": 20.0
+            "pitches": 55,
+            "usage": 23.5
           },
           {
-            "type": "FF",
-            "pitches": 1,
-            "usage": 10.0
+            "type": "CU",
+            "pitches": 33,
+            "usage": 14.1
+          },
+          {
+            "type": "SL",
+            "pitches": 23,
+            "usage": 9.8
+          },
+          {
+            "type": "FS",
+            "pitches": 21,
+            "usage": 9.0
           }
         ],
         "vs_RHB": [
           {
-            "type": "FS",
-            "pitches": 8,
-            "usage": 42.1
+            "type": "FF",
+            "pitches": 86,
+            "usage": 41.0
           },
           {
             "type": "SL",
-            "pitches": 5,
-            "usage": 26.3
+            "pitches": 37,
+            "usage": 17.6
           },
           {
-            "type": "FF",
-            "pitches": 3,
-            "usage": 15.8
+            "type": "FS",
+            "pitches": 33,
+            "usage": 15.7
           },
           {
             "type": "FC",
-            "pitches": 2,
-            "usage": 10.5
+            "pitches": 27,
+            "usage": 12.9
           },
           {
             "type": "CU",
-            "pitches": 1,
-            "usage": 5.3
+            "pitches": 27,
+            "usage": 12.9
           }
         ]
       },
@@ -44930,8 +44935,60 @@
       "arm_slot_image": "assets/advance/yokogawa_kai_delivery.jpg",
       "count_hand_mix": {
         "overall": {
-          "vs_LHB": [],
-          "vs_RHB": []
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 102,
+              "usage": 43.6
+            },
+            {
+              "type": "FC",
+              "pitches": 55,
+              "usage": 23.5
+            },
+            {
+              "type": "CU",
+              "pitches": 33,
+              "usage": 14.1
+            },
+            {
+              "type": "SL",
+              "pitches": 23,
+              "usage": 9.8
+            },
+            {
+              "type": "FS",
+              "pitches": 21,
+              "usage": 9.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 86,
+              "usage": 41.0
+            },
+            {
+              "type": "SL",
+              "pitches": 37,
+              "usage": 17.6
+            },
+            {
+              "type": "FS",
+              "pitches": 33,
+              "usage": 15.7
+            },
+            {
+              "type": "FC",
+              "pitches": 27,
+              "usage": 12.9
+            },
+            {
+              "type": "CU",
+              "pitches": 27,
+              "usage": 12.9
+            }
+          ]
         },
         "0-0": {
           "vs_LHB": [],
@@ -45261,11 +45318,12 @@
         "vs_RHH": 210
       },
       "view": "hitter",
-      "note": "Roster stub \u2014 run Synergy / Prospect Savant fills Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked.",
+      "note": "Synergy platoon / overall count vs LHH\u00b7RHH from arsenal pitches_l/r (2024 fallback). Trackman LBPRC movement + thin Dec 3 hand usage in trackman_usage (n=29).",
       "player_id": -173172553,
       "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (yokogawa, kai / Dec 3 sample)",
       "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (yokogawa, kai / Dec 3 sample)",
-      "trackman_id": "fd61c62c-4b83-4546-b7f9-2533c37282ea"
+      "trackman_id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+      "trackman_sample_note": "29 LBPRC pitches (2026-12-03 only); Synergy usage/platoon remain 2024 fallback (234/210)"
     },
     {
       "name": "Keito Matsuura",

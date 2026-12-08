@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=san410">
+<link rel="stylesheet" href="shared.css?v=san411">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.min.js"></script>
 </head>
 <body>
@@ -562,16 +562,16 @@
     <div class="note" id="revert-status" style="margin-top:10px"></div>
   </div>
 </main>
-<script src="i18n.js?v=san410"></script>
-<script src="cards.js?v=san410"></script>
-<script src="positioning.js?v=san410"></script>
+<script src="i18n.js?v=san411"></script>
+<script src="cards.js?v=san411"></script>
+<script src="positioning.js?v=san411"></script>
 <script src="advance-pdf-split.js?v=san371"></script>
-<script src="persist.js?v=san410"></script>
+<script src="persist.js?v=san411"></script>
 <script src="game-packet.js?v=san371"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san410';
+const ASSET_V = 'san411';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -2476,9 +2476,17 @@ function countMixForPlatoonHand(countRows, platHandRows){
     usage:Math.round(1000*(Number(r.usage)||0)/weightSum)/10,
   }));
 }
+function countHandMixHasRows(chm){
+  if(!chm||typeof chm!=='object') return false;
+  const o=chm.overall||{};
+  const l=o.vs_LHB||[];
+  const r=o.vs_RHB||[];
+  return (Array.isArray(l)&&l.length>0)||(Array.isArray(r)&&r.length>0);
+}
 function buildCountHandMixFromRow(row){
   if(!row) return null;
-  if(row.count_hand_mix) return row.count_hand_mix;
+  // Empty stub objects (overall L/R []) used to short-circuit Synergy platoon fallback.
+  if(countHandMixHasRows(row.count_hand_mix)) return row.count_hand_mix;
   const platoon=row.platoon||{};
   const cm=row.count_mix||{};
   const ubc=row.usage_by_count||{};
@@ -3450,7 +3458,7 @@ function resolvePitcherPacket(playerId){
       throws: full.throws || (row && row.throws) || 'R',
       team: (row && row.team) || full.team || 'CAG',
       summer_line: pitcherSummerLineFor(full) || rodriguezSummerLine(full),
-      count_hand_mix: (row && row.count_hand_mix) || buildCountHandMixFromFullPacket(full) || buildCountHandMixFromRow(row),
+      count_hand_mix: (countHandMixHasRows(row && row.count_hand_mix) ? row.count_hand_mix : null) || buildCountHandMixFromFullPacket(full) || buildCountHandMixFromRow(row),
       arm_slot_image: (row && row.arm_slot_image) || full.arm_slot_image || null,
       arsenal_image: (row && row.arsenal_image) || full.arsenal_image || null,
       // Curated Trackman HB matches catcher/hitter-facing (+ = 1B).

@@ -428,6 +428,36 @@
     return rows.join('');
   }
 
+  function pitcherSynergyHand(p, side) {
+    if (!p) return null;
+    const nested = side === 'L' ? (p.vs_l && p.vs_l.synergy) : (p.vs_r && p.vs_r.synergy);
+    if (nested && (nested.n != null || nested.wh != null)) return nested;
+    return side === 'L' ? (p.synergy_vs_l || null) : (p.synergy_vs_r || null);
+  }
+
+  function pitcherHandTitle(p, side, line, seasonLabel, seasonTitle) {
+    if (!line.split) return seasonTitle;
+    const split = side === 'L' ? p.vs_l : p.vs_r;
+    const tm = !!(split && split.tm);
+    const syn = pitcherSynergyHand(p, side);
+    const synN = syn && (syn.n != null ? syn.n : (syn.pitches != null ? syn.pitches : syn.sample));
+    const synWh = syn && syn.wh != null ? `${Math.round(Number(syn.wh))}%` : null;
+    if (tm && synN != null) {
+      return tr(
+        `Trackman vs ${side}HH · ${line.sample} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
+        `Trackman vs ${side}HH · ${line.sample} pitches (WH ${fmtPct(line.wh) || '—'}) · Synergy ${synN} pitches${synWh ? ` (WH ${synWh})` : ''}`,
+      );
+    }
+    if (tm) {
+      return tr(
+        `Trackman vs ${side}HH · ${line.sample} pitches`,
+        `Trackman vs ${side}HH · ${line.sample} pitches`,
+      );
+    }
+    const label = (split && split.src) || seasonLabel || 'Synergy';
+    return tr(`${label} vs ${side}HH · ${line.sample}`, `${label} vs ${side}HH · ${line.sample}`);
+  }
+
   function pitcherSideLine(p, side) {
     const split = side === 'L' ? p.vs_l : p.vs_r;
     const useSplit = !!(
@@ -470,9 +500,7 @@
     };
     const rowFor = (side) => {
       const line = pitcherSideLine(p, side);
-      const title = line.split
-        ? tr(`${seasonLabel} vs ${side}HH · ${line.sample} BF`, `${seasonLabel} vs ${side}HH · ${line.sample} BF`)
-        : seasonTitle;
+      const title = pitcherHandTitle(p, side, line, seasonLabel, seasonTitle);
       return [
         statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), title),
         statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), title),
@@ -496,9 +524,7 @@
     const seasonTitle = tr(`${seasonLabel} season line, repeated on L and R (no platoon split)`, `Línea ${seasonLabel}, repetida en L y R (sin split de platoon)`);
     const rowFor = (side) => {
       const line = pitcherSideLine(p, side);
-      const title = line.split
-        ? tr(`${seasonLabel} vs ${side}HH · ${line.sample} BF`, `${seasonLabel} vs ${side}HH · ${line.sample} BF`)
-        : seasonTitle;
+      const title = pitcherHandTitle(p, side, line, seasonLabel, seasonTitle);
       return [
         statCell(fmtPct(line.k), tonePitcher('k', line.k, line.sample), title),
         statCell(fmtPct(line.gb), tonePitcher('gb', line.gb, line.sample), title),

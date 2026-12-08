@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-08T21:26:36Z",
+  "ASSET_V": "san411",
+  "trackman_repull": {
+    "n_both": 29,
+    "n_l": 10,
+    "n_r": 19,
+    "evidence": "runs/dec8_yokogawa_trackman_repull.json"
+  },
+  "card": {
+    "vs_l": {
+      "bf": 10,
+      "sample": 10,
+      "pitches": 10,
+      "swings": 4,
+      "wh": 0.0,
+      "gb": null,
+      "tm": true,
+      "src": "Trackman LBPRC PBP 2026-12-03 Caguas vs Ponce (29 pitches) vs LHH",
+      "synergy": {
+        "n": 234,
+        "wh": 21.7,
+        "src": "Synergy arsenal vs LHH (2024 fallback; mix-weighted whiff)"
+      }
+    },
+    "vs_r": {
+      "bf": 19,
+      "sample": 19,
+      "pitches": 19,
+      "swings": 14,
+      "wh": 21.4,
+      "gb": null,
+      "tm": true,
+      "src": "Trackman LBPRC PBP 2026-12-03 Caguas vs Ponce (29 pitches) vs RHH",
+      "synergy": {
+        "n": 210,
+        "wh": 21.9,
+        "src": "Synergy arsenal vs RHH (2024 fallback; mix-weighted whiff)"
+      }
+    },
+    "synergy_vs_l": {
+      "bf": 234,
+      "sample": 234,
+      "pitches": 234,
+      "swings": 234,
+      "wh": 21.7,
+      "src": "Synergy arsenal vs LHH (2024 fallback; mix-weighted whiff)"
+    },
+    "synergy_vs_r": {
+      "bf": 210,
+      "sample": 210,
+      "pitches": 210,
+      "swings": 210,
+      "wh": 21.9,
+      "src": "Synergy arsenal vs RHH (2024 fallback; mix-weighted whiff)"
+    },
+    "src": "Trackman LBPRC Dec 3 (n=29) whiff + Synergy arsenal hands (234/210)",
+    "wh": 21.8
+  },
+  "arsenal": {
+    "synergy_hand_n": {
+      "vs_LHH": 234,
+      "vs_RHH": 210
+    },
+    "platoon_l_n": 234,
+    "platoon_r_n": 210,
+    "count_hand_mix_overall_filled": true,
+    "trackman_usage_n": {
+      "L": 10,
+      "R": 19,
+      "both": 29
+    }
+  },
+  "one_page_rebuilt": true,
+  "one_page_error": null
+}
