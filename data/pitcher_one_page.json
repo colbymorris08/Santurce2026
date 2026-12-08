@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:11:48Z",
+  "updated": "2026-12-08T19:19:13Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -9,104 +9,12 @@
     "CT",
     "SPL"
   ],
-  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). Freq order: RHH, RISP RHH, LHH, RISP LHH (RISP lines green) from count_hand_mix when present. Order: pitchers with 2026-27 LBPRC appearances first, then the rest. Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name).",
+  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits on advance packets when available; Synergy App PDFs supply overall mix when hand splits absent. Roster gate: Nov 23 2026 official active pitchers only (excludes released/inactive).",
   "teams": {
     "SAN": {
       "team": "SAN",
       "team_name": "Cangrejeros de Santurce",
       "pitchers": [
-        {
-          "jersey": "58",
-          "name": "Andrew Baker",
-          "name_display": "Baker, Andrew",
-          "throws": "",
-          "mlb_id": 687900,
-          "velo": {
-            "FB": "97-97",
-            "CB": "",
-            "SL": "85-85",
-            "CH": "87-87",
-            "CT": "88-88",
-            "SPL": ""
-          },
-          "freq_r": "CUT 57%, FB 29%, SL 14%",
-          "freq_l": "FB 49%, CUT 42%, SL 9%, CH 0%",
-          "freq_risp_r": "CUT 52%, FB 32%, SL 16%",
-          "freq_risp_l": "FB 51%, CUT 40%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: CUT 57%, FB 29%, SL 14%</span><br><span class=\"freq-risp\">RISP RHH: CUT 52%, FB 32%, SL 16%</span><br><span class=\"freq-l\">LHH: FB 49%, CUT 42%, SL 9%, CH 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CUT 40%, SL 9%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Trey Braithwaite",
-          "name_display": "Braithwaite, Trey",
-          "throws": "",
-          "mlb_id": -911774269,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Emmanuel Chapman",
-          "name_display": "Chapman, Emmanuel",
-          "throws": "R",
-          "mlb_id": 820888,
-          "velo": {
-            "FB": "95-95",
-            "CB": "",
-            "SL": "87-87",
-            "CH": "",
-            "CT": "",
-            "SPL": "84-84"
-          },
-          "freq_r": "FB 58%, SPL 32%, SNK 5%, SL 5%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 58%, SPL 32%, SNK 5%, SL 5%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "55",
-          "name": "Luis Leroy Cruz",
-          "name_display": "Cruz, Luis Leroy (l)",
-          "throws": "L",
-          "mlb_id": 543071,
-          "velo": {
-            "FB": "86-88",
-            "CB": "72-74",
-            "SL": "77-80",
-            "CH": "78-80",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "CH 38%, FB 33%, SNK 18%, CB 7%",
-          "freq_l": "FB 26%, SNK 24%, SL 24%, CB 21%",
-          "freq_risp_r": "CH 43%, FB 28%, SL 17%, CB 12%",
-          "freq_risp_l": "SL 48%, FB 41%, CB 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: CH 38%, FB 33%, SNK 18%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: CH 43%, FB 28%, SL 17%, CB 12%</span><br><span class=\"freq-l\">LHH: FB 26%, SNK 24%, SL 24%, CB 21%</span><br><span class=\"freq-risp\">RISP LHH: SL 48%, FB 41%, CB 12%</span>",
-          "notes": "Low 3/4 slot LHP, high IZ rates. T88, SL to LHH, CH to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
         {
           "jersey": "34",
           "name": "Bryan Escanio",
@@ -154,52 +62,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "51",
-          "name": "Jack Hartman",
-          "name_display": "Hartman, Jack",
-          "throws": "R",
-          "mlb_id": 689713,
-          "velo": {
-            "FB": "92-92",
-            "CB": "82-82",
-            "SL": "86-86",
-            "CH": "",
-            "CT": "88-88",
-            "SPL": ""
-          },
-          "freq_r": "SL 49%, FB 46%, CUT 4%, CB 1%",
-          "freq_l": "SL 50%, FB 43%, CUT 5%, CB 1%",
-          "freq_risp_r": "SL 54%, FB 41%, CUT 3%, CB 2%",
-          "freq_risp_l": "SL 53%, FB 38%, CUT 6%, CB 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 49%, FB 46%, CUT 4%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 54%, FB 41%, CUT 3%, CB 2%</span><br><span class=\"freq-l\">LHH: SL 50%, FB 43%, CUT 5%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: SL 53%, FB 38%, CUT 6%, CB 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "59",
-          "name": "Keylan Killgore",
-          "name_display": "Killgore, Keylan (l)",
-          "throws": "L",
-          "mlb_id": 681154,
-          "velo": {
-            "FB": "92-92\nSNK",
-            "CB": "",
-            "SL": "82-82",
-            "CH": "85-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SNK 52%, SL 28%, CH 14%, FB 4%",
-          "freq_l": "SL 47%, SNK 40%, FB 13%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 52%, SL 28%, CH 14%, FB 4%</span><br><span class=\"freq-l\">LHH: SL 47%, SNK 40%, FB 13%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "10",
           "name": "David Lebron",
           "name_display": "Lebron, David",
@@ -218,29 +80,6 @@
           "freq_risp_r": "FB 47%, SL 38%, CH 13%, CB 2%",
           "freq_risp_l": "FB 45%, CH 40%, SL 12%, CB 2%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 47%, SL 32%, CH 19%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 47%, SL 38%, CH 13%, CB 2%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 32%, CB 12%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, CH 40%, SL 12%, CB 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "35",
-          "name": "Michael Martinez",
-          "name_display": "Martinez, Michael",
-          "throws": "R",
-          "mlb_id": -286366361,
-          "velo": {
-            "FB": "93-93\nSNK 92-92",
-            "CB": "",
-            "SL": "83-83",
-            "CH": "89-89",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 62%, SNK 30%, FB 8%",
-          "freq_l": "SNK 43%, SL 37%, FB 18%, CH 2%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, SNK 30%, FB 8%</span><br><span class=\"freq-l\">LHH: SNK 43%, SL 37%, FB 18%, CH 2%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
@@ -288,144 +127,6 @@
           "freq_risp_l": "FB 43%, SL 21%, CH 20%, CUT 16%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 33%, CUT 24%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 31%, CUT 23%</span><br><span class=\"freq-l\">LHH: FB 46%, CH 27%, CUT 14%, SL 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 43%, SL 21%, CH 20%, CUT 16%</span>",
           "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "78",
-          "name": "Brian Moran",
-          "name_display": "Moran, Brian (l)",
-          "throws": "L",
-          "mlb_id": 572383,
-          "velo": {
-            "FB": "83-83",
-            "CB": "",
-            "SL": "69-69",
-            "CH": "80-80",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 59%, SW 27%, CH 14%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 59%, SW 27%, CH 14%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "75",
-          "name": "Ryan Munoz",
-          "name_display": "Munoz, Ryan (l)",
-          "throws": "L",
-          "mlb_id": 684841,
-          "velo": {
-            "FB": "87-89",
-            "CB": "72-72",
-            "SL": "74-78",
-            "CH": "75-75",
-            "CT": "84-84",
-            "SPL": ""
-          },
-          "freq_r": "SL 38%, FB 29%, CH 24%, CB 9%",
-          "freq_l": "SL 56%, FB 33%, CB 8%, CH 3%",
-          "freq_risp_r": "FB 30%, SL 30%, CH 28%, CB 13%",
-          "freq_risp_l": "SL 57%, FB 29%, CB 9%, CH 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 29%, CH 24%, CB 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 30%, SL 30%, CH 28%, CB 13%</span><br><span class=\"freq-l\">LHH: SL 56%, FB 33%, CB 8%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 57%, FB 29%, CB 9%, CH 5%</span>",
-          "notes": "High slot LHP. FB SL only, SL has depth and is scurvy. Damage middle in to RHH and same to LHH. Gets ahead and throws mostly SL unless behind in count.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "99",
-          "name": "Eduardo Rivera",
-          "name_display": "Rivera, Eduardo",
-          "throws": "R",
-          "mlb_id": 700842,
-          "velo": {
-            "FB": "94-94",
-            "CB": "",
-            "SL": "86-86",
-            "CH": "86-86",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 60%, SL 19%, CH 15%, SNK 4%",
-          "freq_l": "FB 64%, SL 29%, CUT 7%",
-          "freq_risp_r": "FB 36%, SL 34%, CH 27%, SNK 2%",
-          "freq_risp_l": "FB 46%, SL 43%, CH 8%, SNK 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 19%, CH 15%, SNK 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 36%, SL 34%, CH 27%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 64%, SL 29%, CUT 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, SL 43%, CH 8%, SNK 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "57",
-          "name": "Dereck Rodriguez",
-          "name_display": "Rodriguez, Dereck",
-          "throws": "R",
-          "mlb_id": 605446,
-          "velo": {
-            "FB": "89-89",
-            "CB": "76-76",
-            "SL": "86-86",
-            "CH": "82-82",
-            "CT": "88-88",
-            "SPL": ""
-          },
-          "freq_r": "FB 46%, SL 32%, CB 10%, SNK 5%",
-          "freq_l": "FB 35%, CH 25%, CB 24%, CUT 9%",
-          "freq_risp_r": "FB 38%, CUT 23%, CB 23%, SL 9%",
-          "freq_risp_l": "FB 38%, CUT 26%, SPL 20%, CB 13%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 32%, CB 10%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CUT 23%, CB 23%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 35%, CH 25%, CB 24%, CUT 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CUT 26%, SPL 20%, CB 13%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "38",
-          "name": "Jose Rodriguez",
-          "name_display": "Rodriguez, Jose",
-          "throws": "R",
-          "mlb_id": 692064,
-          "velo": {
-            "FB": "97-97\nSNK 96-96",
-            "CB": "",
-            "SL": "86-86",
-            "CH": "87-87",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SNK 29%, SL 27%, CH 22%, FB 21%",
-          "freq_l": "CH 40%, FB 29%, SNK 17%, SL 14%",
-          "freq_risp_r": "SL 32%, SNK 26%, CH 22%, FB 19%",
-          "freq_risp_l": "CH 36%, FB 32%, SNK 16%, SL 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 29%, SL 27%, CH 22%, FB 21%</span><br><span class=\"freq-risp\">RISP RHH: SL 32%, SNK 26%, CH 22%, FB 19%</span><br><span class=\"freq-l\">LHH: CH 40%, FB 29%, SNK 17%, SL 14%</span><br><span class=\"freq-risp\">RISP LHH: CH 36%, FB 32%, SNK 16%, SL 15%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "68",
-          "name": "Bryant Salgado",
-          "name_display": "Salgado, Bryant",
-          "throws": "R",
-          "mlb_id": 687560,
-          "velo": {
-            "FB": "90-92",
-            "CB": "80-80",
-            "SL": "82-84",
-            "CH": "84-85",
-            "CT": "86-87",
-            "SPL": "84-84"
-          },
-          "freq_r": "FB 56%, SL 41%, CB 2%, CUT 1%",
-          "freq_l": "FB 60%, SL 20%, CH 10%, CB 9%",
-          "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
-          "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 41%, CB 2%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 32%, CUT 6%, CB 5%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 20%, CH 10%, CB 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 17%, CH 6%, CUT 4%</span>",
-          "notes": "Low 90s high slot, avg shape, short SL primary offspeed.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -499,27 +200,188 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "36",
-          "name": "Edwin Alicea",
-          "name_display": "Alicea, Edwin",
-          "throws": "",
-          "mlb_id": -509515430,
+          "jersey": "35",
+          "name": "Michael Martinez",
+          "name_display": "Martinez, Michael",
+          "throws": "R",
+          "mlb_id": -286366361,
           "velo": {
-            "FB": "",
+            "FB": "93-93\nSNK 92-92",
             "CB": "",
-            "SL": "",
-            "CH": "",
+            "SL": "83-83",
+            "CH": "89-89",
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "",
+          "freq_r": "SL 62%, SNK 30%, FB 8%",
+          "freq_l": "SNK 43%, SL 37%, FB 18%, CH 2%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, SNK 30%, FB 8%</span><br><span class=\"freq-l\">LHH: SNK 43%, SL 37%, FB 18%, CH 2%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "99",
+          "name": "Eduardo Rivera",
+          "name_display": "Rivera, Eduardo",
+          "throws": "R",
+          "mlb_id": 700842,
+          "velo": {
+            "FB": "94-94",
+            "CB": "",
+            "SL": "86-86",
+            "CH": "86-86",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 60%, SL 19%, CH 15%, SNK 4%",
+          "freq_l": "FB 64%, SL 29%, CUT 7%",
+          "freq_risp_r": "FB 36%, SL 34%, CH 27%, SNK 2%",
+          "freq_risp_l": "FB 46%, SL 43%, CH 8%, SNK 2%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 60%, SL 19%, CH 15%, SNK 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 36%, SL 34%, CH 27%, SNK 2%</span><br><span class=\"freq-l\">LHH: FB 64%, SL 29%, CUT 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, SL 43%, CH 8%, SNK 2%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "57",
+          "name": "Dereck Rodriguez",
+          "name_display": "Rodriguez, Dereck",
+          "throws": "R",
+          "mlb_id": 605446,
+          "velo": {
+            "FB": "89-89",
+            "CB": "76-76",
+            "SL": "86-86",
+            "CH": "82-82",
+            "CT": "88-88",
+            "SPL": ""
+          },
+          "freq_r": "FB 46%, SL 32%, CB 10%, SNK 5%",
+          "freq_l": "FB 35%, CH 25%, CB 24%, CUT 9%",
+          "freq_risp_r": "FB 38%, CUT 23%, CB 23%, SL 9%",
+          "freq_risp_l": "FB 38%, CUT 26%, SPL 20%, CB 13%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 32%, CB 10%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CUT 23%, CB 23%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 35%, CH 25%, CB 24%, CUT 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CUT 26%, SPL 20%, CB 13%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "59",
+          "name": "Keylan Killgore",
+          "name_display": "Killgore, Keylan (l)",
+          "throws": "L",
+          "mlb_id": 681154,
+          "velo": {
+            "FB": "92-92\nSNK",
+            "CB": "",
+            "SL": "82-82",
+            "CH": "85-85",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "SNK 52%, SL 28%, CH 14%, FB 4%",
+          "freq_l": "SL 47%, SNK 40%, FB 13%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 52%, SL 28%, CH 14%, FB 4%</span><br><span class=\"freq-l\">LHH: SL 47%, SNK 40%, FB 13%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "75",
+          "name": "Ryan Munoz",
+          "name_display": "Munoz, Ryan (l)",
+          "throws": "L",
+          "mlb_id": 684841,
+          "velo": {
+            "FB": "87-89",
+            "CB": "72-72",
+            "SL": "74-78",
+            "CH": "75-75",
+            "CT": "84-84",
+            "SPL": ""
+          },
+          "freq_r": "SL 38%, FB 29%, CH 24%, CB 9%",
+          "freq_l": "SL 56%, FB 33%, CB 8%, CH 3%",
+          "freq_risp_r": "FB 30%, SL 30%, CH 28%, CB 13%",
+          "freq_risp_l": "SL 57%, FB 29%, CB 9%, CH 5%",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 29%, CH 24%, CB 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 30%, SL 30%, CH 28%, CB 13%</span><br><span class=\"freq-l\">LHH: SL 56%, FB 33%, CB 8%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 57%, FB 29%, CB 9%, CH 5%</span>",
+          "notes": "High slot LHP. FB SL only, SL has depth and is scurvy. Damage middle in to RHH and same to LHH. Gets ahead and throws mostly SL unless behind in count.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "78",
+          "name": "Brian Moran",
+          "name_display": "Moran, Brian (l)",
+          "throws": "L",
+          "mlb_id": 572383,
+          "velo": {
+            "FB": "83-83",
+            "CB": "",
+            "SL": "69-69",
+            "CH": "80-80",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 59%, SW 27%, CH 14%",
           "freq_l": "",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 59%, SW 27%, CH 14%</span>",
           "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "55",
+          "name": "Luis Leroy Cruz",
+          "name_display": "Cruz, Luis Leroy (l)",
+          "throws": "L",
+          "mlb_id": 543071,
+          "velo": {
+            "FB": "86-88",
+            "CB": "72-74",
+            "SL": "77-80",
+            "CH": "78-80",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "CH 38%, FB 33%, SNK 18%, CB 7%",
+          "freq_l": "FB 26%, SNK 24%, SL 24%, CB 21%",
+          "freq_risp_r": "CH 43%, FB 28%, SL 17%, CB 12%",
+          "freq_risp_l": "SL 48%, FB 41%, CB 12%",
+          "freq_html": "<span class=\"freq-r\">RHH: CH 38%, FB 33%, SNK 18%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: CH 43%, FB 28%, SL 17%, CB 12%</span><br><span class=\"freq-l\">LHH: FB 26%, SNK 24%, SL 24%, CB 21%</span><br><span class=\"freq-risp\">RISP LHH: SL 48%, FB 41%, CB 12%</span>",
+          "notes": "Low 3/4 slot LHP, high IZ rates. T88, SL to LHH, CH to RHH.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "68",
+          "name": "Bryant Salgado",
+          "name_display": "Salgado, Bryant",
+          "throws": "R",
+          "mlb_id": 687560,
+          "velo": {
+            "FB": "90-92",
+            "CB": "80-80",
+            "SL": "82-84",
+            "CH": "84-85",
+            "CT": "86-87",
+            "SPL": "84-84"
+          },
+          "freq_r": "FB 56%, SL 41%, CB 2%, CUT 1%",
+          "freq_l": "FB 60%, SL 20%, CH 10%, CB 9%",
+          "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
+          "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 41%, CB 2%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 32%, CUT 6%, CB 5%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 20%, CH 10%, CB 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 17%, CH 6%, CUT 4%</span>",
+          "notes": "Low 90s high slot, avg shape, short SL primary offspeed.",
+          "needs_data": false,
+          "appeared_lbprc": true
         },
         {
           "jersey": "51",
@@ -543,308 +405,9 @@
           "notes": "",
           "needs_data": true,
           "appeared_lbprc": false
-        },
-        {
-          "jersey": "39",
-          "name": "Luis Calderon",
-          "name_display": "Calderon, Luis",
-          "throws": "",
-          "mlb_id": -283863159,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "41",
-          "name": "Edgar Colon",
-          "name_display": "Colon, Edgar",
-          "throws": "",
-          "mlb_id": -301498672,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "43",
-          "name": "Fernando Cruz",
-          "name_display": "Cruz, Fernando",
-          "throws": "R",
-          "mlb_id": 518585,
-          "velo": {
-            "FB": "93-93\nSNK 92-92",
-            "CB": "",
-            "SL": "80-80",
-            "CH": "",
-            "CT": "",
-            "SPL": "79-79"
-          },
-          "freq_r": "SPL 48%, FB 28%, SL 18%, SNK 5%",
-          "freq_l": "SPL 52%, FB 36%, SL 11%, SNK 2%",
-          "freq_risp_r": "SPL 58%, FB 29%, SL 13%, SNK 1%",
-          "freq_risp_l": "SPL 55%, FB 34%, SL 9%, SNK 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SPL 48%, FB 28%, SL 18%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: SPL 58%, FB 29%, SL 13%, SNK 1%</span><br><span class=\"freq-l\">LHH: SPL 52%, FB 36%, SL 11%, SNK 2%</span><br><span class=\"freq-risp\">RISP LHH: SPL 55%, FB 34%, SL 9%, SNK 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "44",
-          "name": "Alexis Diaz",
-          "name_display": "Diaz, Alexis",
-          "throws": "R",
-          "mlb_id": 664747,
-          "velo": {
-            "FB": "94-94",
-            "CB": "82-82",
-            "SL": "86-86",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 54%, SL 46%, CB 0%",
-          "freq_l": "FB 58%, SL 42%, CB 0%",
-          "freq_risp_r": "SL 51%, FB 49%",
-          "freq_risp_l": "FB 53%, SL 47%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%, CB 0%</span><br><span class=\"freq-risp\">RISP RHH: SL 51%, FB 49%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 42%, CB 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, SL 47%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "46",
-          "name": "Jason Garcia",
-          "name_display": "Garcia, Jason",
-          "throws": "",
-          "mlb_id": 592329,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 55%, FB 40%, CUT 2%, CH 1%",
-          "freq_l": "FB 50%, SL 27%, CH 16%, CB 3%",
-          "freq_risp_r": "SL 63%, FB 32%, CUT 2%, CB 1%",
-          "freq_risp_l": "FB 40%, SL 37%, CH 17%, SNK 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 55%, FB 40%, CUT 2%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 63%, FB 32%, CUT 2%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 27%, CH 16%, CB 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 40%, SL 37%, CH 17%, SNK 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "49",
-          "name": "Dominic Hamel",
-          "name_display": "Hamel, Dominic",
-          "throws": "",
-          "mlb_id": -682585200,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 40%, SL 30%, SNK 10%, SW 8%",
-          "freq_l": "FB 39%, CB 18%, SL 15%, CH 14%",
-          "freq_risp_r": "FB 41%, SL 36%, SNK 13%, SW 8%",
-          "freq_risp_l": "FB 35%, SL 20%, CB 16%, CH 14%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 40%, SL 30%, SNK 10%, SW 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 41%, SL 36%, SNK 13%, SW 8%</span><br><span class=\"freq-l\">LHH: FB 39%, CB 18%, SL 15%, CH 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 35%, SL 20%, CB 16%, CH 14%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "7",
-          "name": "Angel Lopez",
-          "name_display": "Lopez, Angel",
-          "throws": "",
-          "mlb_id": 810862,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 63%, SL 26%, CB 4%, CUT 4%",
-          "freq_l": "FB 69%, SL 22%, CUT 5%, SNK 3%",
-          "freq_risp_r": "FB 57%, SL 26%, CB 8%, CUT 4%",
-          "freq_risp_l": "FB 70%, SL 21%, CUT 4%, SNK 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 26%, CB 4%, CUT 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 57%, SL 26%, CB 8%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 69%, SL 22%, CUT 5%, SNK 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 70%, SL 21%, CUT 4%, SNK 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "52",
-          "name": "Joseph Montalvo",
-          "name_display": "Montalvo, Joseph",
-          "throws": "",
-          "mlb_id": -145641423,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 48%, SL 36%, CH 8%, CUT 4%",
-          "freq_l": "FB 52%, CH 29%, SL 16%, CUT 2%",
-          "freq_risp_r": "FB 50%, SL 34%, CH 12%, CUT 3%",
-          "freq_risp_l": "FB 44%, CH 35%, SL 21%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 36%, CH 8%, CUT 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, SL 34%, CH 12%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 52%, CH 29%, SL 16%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, CH 35%, SL 21%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "53",
-          "name": "Jordan Morales",
-          "name_display": "Morales, Jordan",
-          "throws": "R",
-          "mlb_id": 803409,
-          "velo": {
-            "FB": "91-91",
-            "CB": "",
-            "SL": "",
-            "CH": "85-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 49%, SL 32%, CH 18%, CUT 0%",
-          "freq_l": "SL 48%, FB 48%, CH 3%, SNK 1%",
-          "freq_risp_r": "FB 46%, SL 36%, CH 18%",
-          "freq_risp_l": "FB 51%, SL 45%, SNK 3%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 32%, CH 18%, CUT 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 36%, CH 18%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 48%, CH 3%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, SL 45%, SNK 3%, CH 1%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "56",
-          "name": "Jose Pena",
-          "name_display": "Pena, Jose",
-          "throws": "R",
-          "mlb_id": 700247,
-          "velo": {
-            "FB": "94-94",
-            "CB": "81-81",
-            "SL": "88-88",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 53%, CB 25%, SL 19%, CUT 2%",
-          "freq_l": "FB 55%, CB 29%, SL 14%, CUT 1%",
-          "freq_risp_r": "FB 52%, SL 23%, CB 20%, CUT 3%",
-          "freq_risp_l": "FB 47%, CB 36%, SL 16%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CB 25%, SL 19%, CUT 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 23%, CB 20%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 55%, CB 29%, SL 14%, CUT 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, CB 36%, SL 16%, CUT 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "14",
-          "name": "Joshua Torres",
-          "name_display": "Torres, Joshua",
-          "throws": "",
-          "mlb_id": -114075284,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "62",
-          "name": "Nick Travieso",
-          "name_display": "Travieso, Nick",
-          "throws": "",
-          "mlb_id": -477757957,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 55%, SL 42%, CUT 3%",
-          "freq_l": "FB 75%, CH 10%, CUT 10%, PO 5%",
-          "freq_risp_r": "SL 58%, FB 33%, CUT 8%",
-          "freq_risp_l": "FB 50%, CUT 50%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 42%, CUT 3%</span><br><span class=\"freq-risp\">RISP RHH: SL 58%, FB 33%, CUT 8%</span><br><span class=\"freq-l\">LHH: FB 75%, CH 10%, CUT 10%, PO 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CUT 50%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "16",
-          "name": "Austin Warner",
-          "name_display": "Warner, Austin",
-          "throws": "",
-          "mlb_id": 677369,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 55%, CB 19%, CUT 13%, CH 8%",
-          "freq_l": "FB 62%, CB 25%, CUT 7%, SL 5%",
-          "freq_risp_r": "FB 59%, CB 17%, CUT 11%, CH 8%",
-          "freq_risp_l": "FB 57%, CB 31%, CUT 7%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, CB 19%, CUT 13%, CH 8%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, CB 17%, CUT 11%, CH 8%</span><br><span class=\"freq-l\">LHH: FB 62%, CB 25%, CUT 7%, SL 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, CB 31%, CUT 7%, CH 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
         }
       ],
-      "appeared_count": 21
+      "appeared_count": 16
     },
     "CAG": {
       "team": "CAG",
@@ -874,94 +437,25 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "63",
-          "name": "Tanner Burns",
-          "name_display": "Burns, Tanner",
+          "jersey": "87",
+          "name": "Jose De Leon",
+          "name_display": "Leon, Jose De",
           "throws": "R",
-          "mlb_id": 669142,
+          "mlb_id": 592254,
           "velo": {
-            "FB": "93-95",
-            "CB": "78-80",
-            "SL": "84-86",
-            "CH": "89-89",
-            "CT": "",
-            "SPL": "88-89"
-          },
-          "freq_r": "FB 63%, SL 23%, CB 11%, SPL 2%",
-          "freq_l": "FB 74%, CB 13%, SPL 7%, SL 6%",
-          "freq_risp_r": "FB 51%, SL 35%, SPL 10%, CB 4%",
-          "freq_risp_l": "FB 44%, SL 29%, SPL 15%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 23%, CB 11%, SPL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 35%, SPL 10%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 74%, CB 13%, SPL 7%, SL 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 29%, SPL 15%, CB 8%</span>",
-          "notes": "High 3/4. Ride and cut on 4S. Low to mid 90s. SL with some sweep mid 80s. SP has drop but not much run (gyros a bit). Damage up in zone.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "66",
-          "name": "Juan Javier Echavarria",
-          "name_display": "Echavarria, Juan Javier",
-          "throws": "R",
-          "mlb_id": 663499,
-          "velo": {
-            "FB": "87-89",
-            "CB": "72-72",
-            "SL": "74-76",
-            "CH": "78-80",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 44%, SL 38%, CH 16%, SNK 2%",
-          "freq_l": "FB 55%, CH 39%, SL 5%, CB 2%",
-          "freq_risp_r": "SL 46%, FB 41%, CH 11%, SNK 1%",
-          "freq_risp_l": "FB 53%, CH 42%, SL 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 38%, CH 16%, SNK 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 41%, CH 11%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 39%, SL 5%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 42%, SL 5%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "66",
-          "name": "Juan Echevarría",
-          "name_display": "Echevarría, Juan",
-          "throws": "",
-          "mlb_id": -3308755480,
-          "velo": {
-            "FB": "",
+            "FB": "88-91",
             "CB": "",
-            "SL": "",
-            "CH": "",
+            "SL": "75-81",
+            "CH": "81-83",
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "46",
-          "name": "Blayne Enlow",
-          "name_display": "Enlow, Blayne",
-          "throws": "R",
-          "mlb_id": 669416,
-          "velo": {
-            "FB": "94-96",
-            "CB": "82-84",
-            "SL": "86-86",
-            "CH": "91-91",
-            "CT": "92-93",
-            "SPL": ""
-          },
-          "freq_r": "SL 37%, FB 20%, CUT 19%, SNK 18%",
-          "freq_l": "CUT 29%, FB 23%, SL 23%, SNK 14%",
-          "freq_risp_r": "CUT 34%, FB 24%, CB 19%, SW 15%",
-          "freq_risp_l": "CUT 45%, CB 29%, FB 21%, CH 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 37%, FB 20%, CUT 19%, SNK 18%</span><br><span class=\"freq-risp\">RISP RHH: CUT 34%, FB 24%, CB 19%, SW 15%</span><br><span class=\"freq-l\">LHH: CUT 29%, FB 23%, SL 23%, SNK 14%</span><br><span class=\"freq-risp\">RISP LHH: CUT 45%, CB 29%, FB 21%, CH 4%</span>",
-          "notes": "",
+          "freq_r": "FB 48%, SL 29%, CB 11%, CH 10%",
+          "freq_l": "FB 43%, CH 26%, SL 21%, CB 5%",
+          "freq_risp_r": "FB 49%, SL 32%, CUT 10%, CH 8%",
+          "freq_risp_l": "FB 54%, CH 21%, SL 14%, CUT 11%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 29%, CB 11%, CH 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 32%, CUT 10%, CH 8%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 26%, SL 21%, CB 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 21%, SL 14%, CUT 11%</span>",
+          "notes": "Some ride, not much run on 4S. Cuttery SL. CH has good depth and run. Likes SL more though. Low 3/4 slot, good extension.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -1035,75 +529,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "87",
-          "name": "Jose De Leon",
-          "name_display": "Leon, Jose De",
-          "throws": "R",
-          "mlb_id": 592254,
-          "velo": {
-            "FB": "88-91",
-            "CB": "",
-            "SL": "75-81",
-            "CH": "81-83",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 48%, SL 29%, CB 11%, CH 10%",
-          "freq_l": "FB 43%, CH 26%, SL 21%, CB 5%",
-          "freq_risp_r": "FB 49%, SL 32%, CUT 10%, CH 8%",
-          "freq_risp_l": "FB 54%, CH 21%, SL 14%, CUT 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 29%, CB 11%, CH 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 32%, CUT 10%, CH 8%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 26%, SL 21%, CB 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 21%, SL 14%, CUT 11%</span>",
-          "notes": "Some ride, not much run on 4S. Cuttery SL. CH has good depth and run. Likes SL more though. Low 3/4 slot, good extension.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "49",
-          "name": "John McMillon",
-          "name_display": "McMillon, John",
-          "throws": "R",
-          "mlb_id": 669111,
-          "velo": {
-            "FB": "95-96",
-            "CB": "78-78",
-            "SL": "84-86",
-            "CH": "90-90",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 66%, FB 33%, CUT 1%",
-          "freq_l": "SL 53%, FB 47%",
-          "freq_risp_r": "SL 59%, FB 36%, CUT 4%",
-          "freq_risp_l": "FB 57%, SL 41%, CUT 1%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 66%, FB 33%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 59%, FB 36%, CUT 4%</span><br><span class=\"freq-l\">LHH: SL 53%, FB 47%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, SL 41%, CUT 1%, CH 1%</span>",
-          "notes": "High velo, high ride, high slot. Lives off FB, SL is gyro mid to upper 80s.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "62",
-          "name": "Aaron Mishoulam",
-          "name_display": "Mishoulam, Aaron",
-          "throws": "R",
-          "mlb_id": -840626507,
-          "velo": {
-            "FB": "92-93",
-            "CB": "80-80",
-            "SL": "81-82",
-            "CH": "84-86",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 39%, SNK 31%, SL 28%, CB 1%",
-          "freq_l": "FB 56%, SNK 31%, SL 7%, CH 6%",
-          "freq_risp_r": "FB 67%, SL 32%, CH 1%",
-          "freq_risp_l": "FB 77%, CH 14%, SL 8%, SNK 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SNK 31%, SL 28%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 67%, SL 32%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 56%, SNK 31%, SL 7%, CH 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 77%, CH 14%, SL 8%, SNK 1%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "40",
           "name": "Tyler Myrick",
           "name_display": "Myrick, Tyler",
@@ -1146,29 +571,6 @@
           "freq_risp_l": "SL 54%, FB 42%, CUT 3%, CH 1%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 34%, CH 25%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 41%, SL 33%, CH 24%, CUT 2%</span><br><span class=\"freq-l\">LHH: SL 48%, FB 47%, CH 2%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 42%, CUT 3%, CH 1%</span>",
           "notes": "High velo, high ride with some cut. SL is a cutter - primary offspeed. CH has some depth and some run. Damage up and in to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "45",
-          "name": "Yacksel Rios",
-          "name_display": "Rios, Yacksel",
-          "throws": "R",
-          "mlb_id": 605441,
-          "velo": {
-            "FB": "97-98",
-            "CB": "",
-            "SL": "86-88",
-            "CH": "",
-            "CT": "",
-            "SPL": "91-93"
-          },
-          "freq_r": "FB 61%, SL 25%, SNK 13%, SPL 1%",
-          "freq_l": "FB 54%, SL 23%, SPL 13%, SNK 9%",
-          "freq_risp_r": "FB 46%, SL 35%, SNK 11%, SPL 8%",
-          "freq_risp_l": "FB 56%, SL 27%, SPL 10%, SNK 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, SL 25%, SNK 13%, SPL 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 35%, SNK 11%, SPL 8%</span><br><span class=\"freq-l\">LHH: FB 54%, SL 23%, SPL 13%, SNK 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SL 27%, SPL 10%, SNK 7%</span>",
-          "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -1219,29 +621,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "59",
-          "name": "Tyler Santana",
-          "name_display": "Santana, Tyler",
-          "throws": "R",
-          "mlb_id": 687825,
-          "velo": {
-            "FB": "93-94",
-            "CB": "79-80",
-            "SL": "82-84",
-            "CH": "86-87",
-            "CT": "88-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 31%, SL 25%, SNK 17%, CB 13%",
-          "freq_l": "FB 40%, SNK 17%, SL 14%, CB 11%",
-          "freq_risp_r": "FB 34%, SL 20%, CH 17%, CB 16%",
-          "freq_risp_l": "FB 38%, CH 29%, CB 16%, CUT 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 31%, SL 25%, SNK 17%, CB 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 34%, SL 20%, CH 17%, CB 16%</span><br><span class=\"freq-l\">LHH: FB 40%, SNK 17%, SL 14%, CB 11%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CH 29%, CB 16%, CUT 9%</span>",
-          "notes": "No ride, no run to FB - bad shape. CH has depth not much run. SL has some sweep also has short cutter.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "53",
           "name": "Hector Santiago",
           "name_display": "Santiago, Hector (l)",
@@ -1288,52 +667,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "58",
-          "name": "Zach Veen",
-          "name_display": "Veen, Zach (l)",
-          "throws": "L",
-          "mlb_id": 805731,
-          "velo": {
-            "FB": "89-91\nSNK",
-            "CB": "",
-            "SL": "77-80",
-            "CH": "",
-            "CT": "",
-            "SPL": "76-76"
-          },
-          "freq_r": "FB 73%, SL 20%, CH 6%, SW 1%",
-          "freq_l": "FB 61%, SL 37%, CH 1%, SW 0%",
-          "freq_risp_r": "FB 74%, SL 24%, CB 1%, SNK 1%",
-          "freq_risp_l": "FB 65%, SL 35%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 20%, CH 6%, SW 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 74%, SL 24%, CB 1%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 37%, CH 1%, SW 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 65%, SL 35%</span>",
-          "notes": "More run than depth on 2S. Some sweep to SL. Also has cutter at 81.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Jarret Whorff",
-          "name_display": "Whorff, Jarret",
-          "throws": "",
-          "mlb_id": -1333196724,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "Some run no depth to 2S. Mid 80s. CT is close to a gyro at 88. CH has depth and run. Also mixes SW with gloveside.",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "60",
           "name": "Jarrett Whorff",
           "name_display": "Whorff, Jarrett",
@@ -1357,173 +690,150 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "63",
-          "name": "Magdiel Cotto",
-          "name_display": "Cotto, Magdiel (l)",
-          "throws": "L",
-          "mlb_id": 694365,
+          "jersey": "49",
+          "name": "John McMillon",
+          "name_display": "McMillon, John",
+          "throws": "R",
+          "mlb_id": 669111,
           "velo": {
-            "FB": "90-91\nSNK 90-92",
-            "CB": "",
-            "SL": "80-82",
-            "CH": "82-85",
+            "FB": "95-96",
+            "CB": "78-78",
+            "SL": "84-86",
+            "CH": "90-90",
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "SNK 33%, CH 30%, FB 25%, SL 12%",
-          "freq_l": "FB 34%, SNK 32%, SL 32%, CH 1%",
-          "freq_risp_r": "CH 35%, FB 29%, SNK 24%, SL 12%",
-          "freq_risp_l": "FB 40%, SL 30%, SNK 30%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CH 30%, FB 25%, SL 12%</span><br><span class=\"freq-risp\">RISP RHH: CH 35%, FB 29%, SNK 24%, SL 12%</span><br><span class=\"freq-l\">LHH: FB 34%, SNK 32%, SL 32%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 40%, SL 30%, SNK 30%</span>",
+          "freq_r": "SL 66%, FB 33%, CUT 1%",
+          "freq_l": "SL 53%, FB 47%",
+          "freq_risp_r": "SL 59%, FB 36%, CUT 4%",
+          "freq_risp_l": "FB 57%, SL 41%, CUT 1%, CH 1%",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 66%, FB 33%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 59%, FB 36%, CUT 4%</span><br><span class=\"freq-l\">LHH: SL 53%, FB 47%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, SL 41%, CUT 1%, CH 1%</span>",
+          "notes": "High velo, high ride, high slot. Lives off FB, SL is gyro mid to upper 80s.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "59",
+          "name": "Tyler Santana",
+          "name_display": "Santana, Tyler",
+          "throws": "R",
+          "mlb_id": 687825,
+          "velo": {
+            "FB": "93-94",
+            "CB": "79-80",
+            "SL": "82-84",
+            "CH": "86-87",
+            "CT": "88-89",
+            "SPL": ""
+          },
+          "freq_r": "FB 31%, SL 25%, SNK 17%, CB 13%",
+          "freq_l": "FB 40%, SNK 17%, SL 14%, CB 11%",
+          "freq_risp_r": "FB 34%, SL 20%, CH 17%, CB 16%",
+          "freq_risp_l": "FB 38%, CH 29%, CB 16%, CUT 9%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 31%, SL 25%, SNK 17%, CB 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 34%, SL 20%, CH 17%, CB 16%</span><br><span class=\"freq-l\">LHH: FB 40%, SNK 17%, SL 14%, CB 11%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CH 29%, CB 16%, CUT 9%</span>",
+          "notes": "No ride, no run to FB - bad shape. CH has depth not much run. SL has some sweep also has short cutter.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "46",
+          "name": "Blayne Enlow",
+          "name_display": "Enlow, Blayne",
+          "throws": "R",
+          "mlb_id": 669416,
+          "velo": {
+            "FB": "94-96",
+            "CB": "82-84",
+            "SL": "86-86",
+            "CH": "91-91",
+            "CT": "92-93",
+            "SPL": ""
+          },
+          "freq_r": "SL 37%, FB 20%, CUT 19%, SNK 18%",
+          "freq_l": "CUT 29%, FB 23%, SL 23%, SNK 14%",
+          "freq_risp_r": "CUT 34%, FB 24%, CB 19%, SW 15%",
+          "freq_risp_l": "CUT 45%, CB 29%, FB 21%, CH 4%",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 37%, FB 20%, CUT 19%, SNK 18%</span><br><span class=\"freq-risp\">RISP RHH: CUT 34%, FB 24%, CB 19%, SW 15%</span><br><span class=\"freq-l\">LHH: CUT 29%, FB 23%, SL 23%, SNK 14%</span><br><span class=\"freq-risp\">RISP LHH: CUT 45%, CB 29%, FB 21%, CH 4%</span>",
           "notes": "",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
         },
         {
           "jersey": "66",
-          "name": "Steven Echavarria",
-          "name_display": "Echavarria, Steven",
+          "name": "Juan Javier Echavarria",
+          "name_display": "Echavarria, Juan Javier",
           "throws": "R",
-          "mlb_id": 806064,
+          "mlb_id": 663499,
           "velo": {
-            "FB": "94-96",
-            "CB": "79-81",
-            "SL": "86-88",
-            "CH": "85-87",
-            "CT": "88-90",
+            "FB": "87-89",
+            "CB": "72-72",
+            "SL": "74-76",
+            "CH": "78-80",
+            "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 57%, SL 28%, CB 8%, CUT 4%",
-          "freq_l": "FB 57%, CH 21%, CB 10%, SL 9%",
-          "freq_risp_r": "FB 52%, SL 36%, CB 7%, SPL 3%",
-          "freq_risp_l": "FB 53%, CH 29%, SL 8%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 28%, CB 8%, CUT 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 36%, CB 7%, SPL 3%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 21%, CB 10%, SL 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 29%, SL 8%, CB 8%</span>",
+          "freq_r": "FB 44%, SL 38%, CH 16%, SNK 2%",
+          "freq_l": "FB 55%, CH 39%, SL 5%, CB 2%",
+          "freq_risp_r": "SL 46%, FB 41%, CH 11%, SNK 1%",
+          "freq_risp_l": "FB 53%, CH 42%, SL 5%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, SL 38%, CH 16%, SNK 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 41%, CH 11%, SNK 1%</span><br><span class=\"freq-l\">LHH: FB 55%, CH 39%, SL 5%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 42%, SL 5%</span>",
           "notes": "",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
         },
         {
-          "jersey": "51",
-          "name": "Duane Underwood Jr.",
-          "name_display": "Jr., Duane Underwood",
+          "jersey": "63",
+          "name": "Tanner Burns",
+          "name_display": "Burns, Tanner",
           "throws": "R",
-          "mlb_id": 621249,
-          "velo": {
-            "FB": "90-91\nSNK 88-90",
-            "CB": "80-82",
-            "SL": "",
-            "CH": "85-87",
-            "CT": "87-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 41%, CUT 26%, CB 17%, SNK 11%",
-          "freq_l": "FB 43%, CUT 22%, CH 16%, CB 11%",
-          "freq_risp_r": "SNK 36%, CUT 28%, CB 17%, FB 15%",
-          "freq_risp_l": "CUT 36%, FB 23%, CH 18%, SNK 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, CUT 26%, CB 17%, SNK 11%</span><br><span class=\"freq-risp\">RISP RHH: SNK 36%, CUT 28%, CB 17%, FB 15%</span><br><span class=\"freq-l\">LHH: FB 43%, CUT 22%, CH 16%, CB 11%</span><br><span class=\"freq-risp\">RISP LHH: CUT 36%, FB 23%, CH 18%, SNK 15%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "38",
-          "name": "Anthony Maldonado",
-          "name_display": "Maldonado, Anthony",
-          "throws": "R",
-          "mlb_id": 687424,
-          "velo": {
-            "FB": "92-92",
-            "CB": "",
-            "SL": "84-85",
-            "CH": "86-87",
-            "CT": "92-92",
-            "SPL": ""
-          },
-          "freq_r": "SL 59%, FB 23%, SNK 17%, CH 1%",
-          "freq_l": "SL 40%, FB 26%, CH 24%, SNK 10%",
-          "freq_risp_r": "SL 66%, FB 18%, SNK 12%, CH 2%",
-          "freq_risp_l": "SL 43%, FB 31%, CH 21%, SNK 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 23%, SNK 17%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 66%, FB 18%, SNK 12%, CH 2%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 26%, CH 24%, SNK 10%</span><br><span class=\"freq-risp\">RISP LHH: SL 43%, FB 31%, CH 21%, SNK 5%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "32",
-          "name": "Nicholas Padilla",
-          "name_display": "Padilla, Nicholas",
-          "throws": "R",
-          "mlb_id": 656820,
-          "velo": {
-            "FB": "91-92\nSNK",
-            "CB": "77-79",
-            "SL": "79-80",
-            "CH": "",
-            "CT": "89-90",
-            "SPL": ""
-          },
-          "freq_r": "SW 40%, SNK 28%, CUT 25%, CB 5%",
-          "freq_l": "CUT 47%, CB 23%, SW 17%, SNK 10%",
-          "freq_risp_r": "SW 49%, SNK 26%, CUT 19%, CB 6%",
-          "freq_risp_l": "CUT 43%, CB 30%, SW 17%, SNK 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: SW 40%, SNK 28%, CUT 25%, CB 5%</span><br><span class=\"freq-risp\">RISP RHH: SW 49%, SNK 26%, CUT 19%, CB 6%</span><br><span class=\"freq-l\">LHH: CUT 47%, CB 23%, SW 17%, SNK 10%</span><br><span class=\"freq-risp\">RISP LHH: CUT 43%, CB 30%, SW 17%, SNK 9%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Carlos Torres",
-          "name_display": "Torres, Carlos",
-          "throws": "R",
-          "mlb_id": 688876,
+          "mlb_id": 669142,
           "velo": {
             "FB": "93-95",
-            "CB": "80-82",
-            "SL": "86-88",
-            "CH": "88-88",
-            "CT": "88-88",
-            "SPL": "88-88"
+            "CB": "78-80",
+            "SL": "84-86",
+            "CH": "89-89",
+            "CT": "",
+            "SPL": "88-89"
           },
-          "freq_r": "SL 58%, FB 27%, CB 5%, SNK 5%",
-          "freq_l": "FB 45%, SL 26%, CB 22%, SPL 2%",
-          "freq_risp_r": "SL 67%, FB 21%, CB 6%, SNK 3%",
-          "freq_risp_l": "FB 42%, SL 39%, CB 14%, SPL 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 58%, FB 27%, CB 5%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: SL 67%, FB 21%, CB 6%, SNK 3%</span><br><span class=\"freq-l\">LHH: FB 45%, SL 26%, CB 22%, SPL 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 42%, SL 39%, CB 14%, SPL 5%</span>",
+          "freq_r": "FB 63%, SL 23%, CB 11%, SPL 2%",
+          "freq_l": "FB 74%, CB 13%, SPL 7%, SL 6%",
+          "freq_risp_r": "FB 51%, SL 35%, SPL 10%, CB 4%",
+          "freq_risp_l": "FB 44%, SL 29%, SPL 15%, CB 8%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 23%, CB 11%, SPL 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 35%, SPL 10%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 74%, CB 13%, SPL 7%, SL 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 29%, SPL 15%, CB 8%</span>",
+          "notes": "High 3/4. Ride and cut on 4S. Low to mid 90s. SL with some sweep mid 80s. SP has drop but not much run (gyros a bit). Damage up in zone.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "62",
+          "name": "Aaron Mishoulam",
+          "name_display": "Mishoulam, Aaron",
+          "throws": "R",
+          "mlb_id": -840626507,
+          "velo": {
+            "FB": "92-93",
+            "CB": "80-80",
+            "SL": "81-82",
+            "CH": "84-86",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 39%, SNK 31%, SL 28%, CB 1%",
+          "freq_l": "FB 56%, SNK 31%, SL 7%, CH 6%",
+          "freq_risp_r": "FB 67%, SL 32%, CH 1%",
+          "freq_risp_l": "FB 77%, CH 14%, SL 8%, SNK 1%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SNK 31%, SL 28%, CB 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 67%, SL 32%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 56%, SNK 31%, SL 7%, CH 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 77%, CH 14%, SL 8%, SNK 1%</span>",
           "notes": "",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
         }
       ],
-      "appeared_count": 22
+      "appeared_count": 18
     },
     "CAR": {
       "team": "CAR",
       "team_name": "Gigantes de Carolina",
       "pitchers": [
-        {
-          "jersey": "18",
-          "name": "Miguel Ausua",
-          "name_display": "Ausua, Miguel (l)",
-          "throws": "L",
-          "mlb_id": 682118,
-          "velo": {
-            "FB": "82-84",
-            "CB": "75-75",
-            "SL": "77-77",
-            "CH": "75-77",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 72%, CH 22%, SL 6%",
-          "freq_l": "FB 77%, SL 18%, CH 5%",
-          "freq_risp_r": "FB 54%, CH 34%, SL 12%",
-          "freq_risp_l": "FB 60%, SL 29%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 72%, CH 22%, SL 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, CH 34%, SL 12%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 18%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 29%, CH 11%</span>",
-          "notes": "3/4 slot LHP, low velo, high FB usage. CH 30% to RHH, SL 30% to LHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
         {
           "jersey": "34",
           "name": "Osvaldo Berrios",
@@ -1544,52 +854,6 @@
           "freq_risp_l": "SPL 36%, FB 29%, SL 19%, CB 17%",
           "freq_html": "<span class=\"freq-r\">RHH: SL 45%, FB 35%, CH 12%, CB 3%</span><br><span class=\"freq-risp\">RISP RHH: SL 46%, FB 28%, SPL 21%, SNK 4%</span><br><span class=\"freq-l\">LHH: FB 45%, CH 35%, CB 13%, SL 4%</span><br><span class=\"freq-risp\">RISP LHH: SPL 36%, FB 29%, SL 19%, CB 17%</span>",
           "notes": "High split usage to LHH, high SL usage to RHH. FB ~40%, avg ride no run. T94. SL is short and cuttery. SP has depth, not much run. Good extension. ",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "36",
-          "name": "Alexander Castro",
-          "name_display": "Castro, Alexander",
-          "throws": "R",
-          "mlb_id": -3872462934,
-          "velo": {
-            "FB": "92-94",
-            "CB": "80-80",
-            "SL": "81-84",
-            "CH": "83-84",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 62%, FB 33%, SNK 5%",
-          "freq_l": "FB 51%, SL 36%, CH 13%",
-          "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
-          "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, SL 34%, CB 2%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CH 25%, SL 21%, CUT 2%</span>",
-          "notes": "High fb usage, wild. Leans on SL to RHH (mid 80s). Low 90s with FB. Damage down to RHH and middle in to LHH. ",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "44",
-          "name": "Gabriel Cotto",
-          "name_display": "Cotto, Gabriel (l)",
-          "throws": "L",
-          "mlb_id": 681813,
-          "velo": {
-            "FB": "89-91",
-            "CB": "",
-            "SL": "81-85",
-            "CH": "82-86",
-            "CT": "85-86",
-            "SPL": ""
-          },
-          "freq_r": "FB 82%, CH 16%, SL 3%",
-          "freq_l": "FB 88%, SL 12%",
-          "freq_risp_r": "FB 50%, CH 20%, CUT 19%, SL 11%",
-          "freq_risp_l": "FB 62%, SL 22%, CUT 14%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, CH 16%, SL 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, CH 20%, CUT 19%, SL 11%</span><br><span class=\"freq-l\">LHH: FB 88%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, SL 22%, CUT 14%, CH 2%</span>",
-          "notes": "90% FB usage in hitter ahead counts. 55% otherwise. Mixes SL/CT to LHH and SL CT CH to RHH. Fb is SNK, has run. SL has some sweep (mid 80's), CT is same velo (might be same pitch) and shorter. CH same shape as FB. ",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -1617,121 +881,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "51",
-          "name": "Riley Gowens",
-          "name_display": "Gowens, Riley",
-          "throws": "R",
-          "mlb_id": 803035,
-          "velo": {
-            "FB": "93-94",
-            "CB": "80-81",
-            "SL": "86-87",
-            "CH": "87-87",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 50%, SL 40%, CH 4%, SNK 4%",
-          "freq_l": "SL 39%, FB 36%, CB 10%, CH 10%",
-          "freq_risp_r": "FB 46%, SL 43%, CUT 9%, CB 2%",
-          "freq_risp_l": "FB 45%, SL 38%, CB 15%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 40%, CH 4%, SNK 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 43%, CUT 9%, CB 2%</span><br><span class=\"freq-l\">LHH: SL 39%, FB 36%, CB 10%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, SL 38%, CB 15%, CH 2%</span>",
-          "notes": "3/4 slot, 4S primary, high usage in full count, not much ride or run. Short slider upper 80's, damage up in the zone.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "38",
-          "name": "Jake Gozzo",
-          "name_display": "Gozzo, Jake",
-          "throws": "R",
-          "mlb_id": 689214,
-          "velo": {
-            "FB": "94-96",
-            "CB": "",
-            "SL": "86-87",
-            "CH": "83-85",
-            "CT": "92-92",
-            "SPL": ""
-          },
-          "freq_r": "FB 43%, SL 43%, CH 10%, CUT 4%",
-          "freq_l": "FB 54%, CH 38%, SL 8%",
-          "freq_risp_r": "FB 53%, SL 45%, CH 2%",
-          "freq_risp_l": "FB 53%, CH 41%, SL 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 43%, CH 10%, CUT 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, SL 45%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 38%, SL 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 41%, SL 6%</span>",
-          "notes": "More in zone to RHH, high FB usage. Uses SL to RHH CH to LHH. Ride and high velo. SL is short CH has run. High slot. Damage up (and whiff) in zone. See it in zone.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "51",
-          "name": "Devereaux Harrison",
-          "name_display": "Harrison, Devereaux",
-          "throws": "R",
-          "mlb_id": 687288,
-          "velo": {
-            "FB": "93-93",
-            "CB": "76-76",
-            "SL": "82-82",
-            "CH": "83-83",
-            "CT": "87-87",
-            "SPL": ""
-          },
-          "freq_r": "FB 44%, SW 27%, CB 13%, CUT 12%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 44%, SW 27%, CB 13%, CUT 12%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "43",
-          "name": "Kenen Irizarry",
-          "name_display": "Irizarry, Kenen",
-          "throws": "",
-          "mlb_id": 681515,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "77",
-          "name": "Joe Jimenez",
-          "name_display": "Jimenez, Joe",
-          "throws": "R",
-          "mlb_id": 641729,
-          "velo": {
-            "FB": "94-95",
-            "CB": "",
-            "SL": "84-86",
-            "CH": "89-91",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 54%, SL 46%",
-          "freq_l": "FB 71%, CH 21%, SL 8%",
-          "freq_risp_r": "FB 53%, SL 46%, CH 0%",
-          "freq_risp_l": "FB 57%, SL 34%, CH 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 46%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, SL 46%, CH 0%</span><br><span class=\"freq-l\">LHH: FB 71%, CH 21%, SL 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 57%, SL 34%, CH 8%</span>",
-          "notes": "High FB usage especially hitter ahead. 50% SL to RHH. High slot, good ride, some sweep on SL. CH has run.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "46",
           "name": "Chris Kachmar",
           "name_display": "Kachmar, Chris",
@@ -1751,98 +900,6 @@
           "freq_risp_l": "FB 42%, CB 22%, CH 19%, CUT 12%",
           "freq_html": "<span class=\"freq-r\">RHH: SL 41%, FB 35%, CB 18%, CH 6%</span><br><span class=\"freq-risp\">RISP RHH: SL 35%, FB 32%, CUT 17%, CB 14%</span><br><span class=\"freq-l\">LHH: FB 40%, CB 24%, CH 21%, SL 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 42%, CB 22%, CH 19%, CUT 12%</span>",
           "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "6",
-          "name": "Bryan Marrero",
-          "name_display": "Marrero, Bryan",
-          "throws": "",
-          "mlb_id": -176877749,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Bryan Marrrero",
-          "name_display": "Marrrero, Bryan",
-          "throws": "",
-          "mlb_id": -1618473172,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "62",
-          "name": "Keishin Nagamizu",
-          "name_display": "Nagamizu, Keishin (l)",
-          "throws": "L",
-          "mlb_id": -742329386,
-          "velo": {
-            "FB": "88-90\nSNK 90-90",
-            "CB": "72-72",
-            "SL": "78-79",
-            "CH": "77-80",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 36%, CB 24%, CH 21%, SNK 17%",
-          "freq_l": "FB 44%, SL 28%, SNK 15%, CB 12%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 36%, CB 24%, CH 21%, SNK 17%</span><br><span class=\"freq-l\">LHH: FB 44%, SL 28%, SNK 15%, CB 12%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "5",
-          "name": "Albert Oliva",
-          "name_display": "Oliva, Albert",
-          "throws": "R",
-          "mlb_id": 806309,
-          "velo": {
-            "FB": "91-92",
-            "CB": "74-76",
-            "SL": "74-76",
-            "CH": "79-82",
-            "CT": "81-81",
-            "SPL": "79-79"
-          },
-          "freq_r": "FB 57%, CB 20%, SL 18%, CH 4%",
-          "freq_l": "FB 65%, CB 16%, CH 14%, SL 3%",
-          "freq_risp_r": "FB 63%, SL 23%, CB 10%, SPL 3%",
-          "freq_risp_l": "FB 73%, CB 18%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, CB 20%, SL 18%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 63%, SL 23%, CB 10%, SPL 3%</span><br><span class=\"freq-l\">LHH: FB 65%, CB 16%, CH 14%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 73%, CB 18%, SL 9%</span>",
-          "notes": "only FB hitter ahead. ~10% usage on SL and CB. High 3/4 slot damage up and in to RHH. Low 90s, highest whiff on CB. ",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -1893,29 +950,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "28",
-          "name": "Luis Rodriguez",
-          "name_display": "Rodriguez, Luis",
-          "throws": "R",
-          "mlb_id": 693543,
-          "velo": {
-            "FB": "94-94",
-            "CB": "",
-            "SL": "84-84",
-            "CH": "",
-            "CT": "88-88",
-            "SPL": ""
-          },
-          "freq_r": "FB 82%, SL 18%",
-          "freq_l": "FB 81%, SL 19%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, SL 18%</span><br><span class=\"freq-l\">LHH: FB 81%, SL 19%</span>",
-          "notes": "Almost all FB, high extension high velo. Short SL.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "41",
           "name": "Ramon Rodriguez",
           "name_display": "Rodriguez, Ramon (l)",
@@ -1962,25 +996,117 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "59",
-          "name": "Yusei Tobita",
-          "name_display": "Tobita, Yusei",
-          "throws": "R",
-          "mlb_id": -758984765,
+          "jersey": "39",
+          "name": "Jose Acosta",
+          "name_display": "Acosta, Jose (l)",
+          "throws": "L",
+          "mlb_id": -574529855,
           "velo": {
-            "FB": "91-93",
-            "CB": "75-78",
-            "SL": "81-81",
-            "CH": "82-83",
-            "CT": "89-89",
+            "FB": "90-90",
+            "CB": "",
+            "SL": "80-80",
+            "CH": "85-85",
+            "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 52%, CH 28%, CB 12%, SL 4%",
-          "freq_l": "FB 79%, CH 21%",
+          "freq_r": "FB 43%, SL 33%, CH 10%",
+          "freq_l": "",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, CH 28%, CB 12%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 79%, CH 21%</span>",
-          "notes": "",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 43%, SL 33%, CH 10%</span>",
+          "notes": "3/4 release with some extension and long arm action. 2-plane FB movement and a 2-plane BB with some sweep. Didn't see a CH but likely has one for RHH.",
+          "needs_data": false,
+          "appeared_lbprc": false
+        },
+        {
+          "jersey": "44",
+          "name": "Gabriel Cotto",
+          "name_display": "Cotto, Gabriel (l)",
+          "throws": "L",
+          "mlb_id": 681813,
+          "velo": {
+            "FB": "89-91",
+            "CB": "",
+            "SL": "81-85",
+            "CH": "82-86",
+            "CT": "85-86",
+            "SPL": ""
+          },
+          "freq_r": "FB 82%, CH 16%, SL 3%",
+          "freq_l": "FB 88%, SL 12%",
+          "freq_risp_r": "FB 50%, CH 20%, CUT 19%, SL 11%",
+          "freq_risp_l": "FB 62%, SL 22%, CUT 14%, CH 2%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, CH 16%, SL 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, CH 20%, CUT 19%, SL 11%</span><br><span class=\"freq-l\">LHH: FB 88%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, SL 22%, CUT 14%, CH 2%</span>",
+          "notes": "90% FB usage in hitter ahead counts. 55% otherwise. Mixes SL/CT to LHH and SL CT CH to RHH. Fb is SNK, has run. SL has some sweep (mid 80's), CT is same velo (might be same pitch) and shorter. CH same shape as FB. ",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "28",
+          "name": "Luis Rodriguez",
+          "name_display": "Rodriguez, Luis",
+          "throws": "R",
+          "mlb_id": 693543,
+          "velo": {
+            "FB": "94-94",
+            "CB": "",
+            "SL": "84-84",
+            "CH": "",
+            "CT": "88-88",
+            "SPL": ""
+          },
+          "freq_r": "FB 82%, SL 18%",
+          "freq_l": "FB 81%, SL 19%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 82%, SL 18%</span><br><span class=\"freq-l\">LHH: FB 81%, SL 19%</span>",
+          "notes": "Almost all FB, high extension high velo. Short SL.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "5",
+          "name": "Albert Oliva",
+          "name_display": "Oliva, Albert",
+          "throws": "R",
+          "mlb_id": 806309,
+          "velo": {
+            "FB": "91-92",
+            "CB": "74-76",
+            "SL": "74-76",
+            "CH": "79-82",
+            "CT": "81-81",
+            "SPL": "79-79"
+          },
+          "freq_r": "FB 57%, CB 20%, SL 18%, CH 4%",
+          "freq_l": "FB 65%, CB 16%, CH 14%, SL 3%",
+          "freq_risp_r": "FB 63%, SL 23%, CB 10%, SPL 3%",
+          "freq_risp_l": "FB 73%, CB 18%, SL 9%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, CB 20%, SL 18%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 63%, SL 23%, CB 10%, SPL 3%</span><br><span class=\"freq-l\">LHH: FB 65%, CB 16%, CH 14%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 73%, CB 18%, SL 9%</span>",
+          "notes": "only FB hitter ahead. ~10% usage on SL and CB. High 3/4 slot damage up and in to RHH. Low 90s, highest whiff on CB. ",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "38",
+          "name": "Jake Gozzo",
+          "name_display": "Gozzo, Jake",
+          "throws": "R",
+          "mlb_id": 689214,
+          "velo": {
+            "FB": "94-96",
+            "CB": "",
+            "SL": "86-87",
+            "CH": "83-85",
+            "CT": "92-92",
+            "SPL": ""
+          },
+          "freq_r": "FB 43%, SL 43%, CH 10%, CUT 4%",
+          "freq_l": "FB 54%, CH 38%, SL 8%",
+          "freq_risp_r": "FB 53%, SL 45%, CH 2%",
+          "freq_risp_l": "FB 53%, CH 41%, SL 6%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 43%, SL 43%, CH 10%, CUT 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, SL 45%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 54%, CH 38%, SL 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, CH 41%, SL 6%</span>",
+          "notes": "More in zone to RHH, high FB usage. Uses SL to RHH CH to LHH. Ride and high velo. SL is short CH has run. High slot. Damage up (and whiff) in zone. See it in zone.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2008,126 +1134,57 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "23",
-          "name": "Ricardo Velez",
-          "name_display": "Velez, Ricardo",
+          "jersey": "59",
+          "name": "Yusei Tobita",
+          "name_display": "Tobita, Yusei",
           "throws": "R",
-          "mlb_id": 703106,
+          "mlb_id": -758984765,
           "velo": {
-            "FB": "92-93",
-            "CB": "",
-            "SL": "85-87",
-            "CH": "85-87",
-            "CT": "",
+            "FB": "91-93",
+            "CB": "75-78",
+            "SL": "81-81",
+            "CH": "82-83",
+            "CT": "89-89",
             "SPL": ""
           },
-          "freq_r": "SL 51%, FB 28%, CH 11%, CUT 10%",
-          "freq_l": "FB 36%, CH 32%, SL 24%, CUT 8%",
-          "freq_risp_r": "SL 52%, FB 19%, CUT 16%, CH 12%",
-          "freq_risp_l": "FB 35%, CH 33%, SL 21%, CUT 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 28%, CH 11%, CUT 10%</span><br><span class=\"freq-risp\">RISP RHH: SL 52%, FB 19%, CUT 16%, CH 12%</span><br><span class=\"freq-l\">LHH: FB 36%, CH 32%, SL 24%, CUT 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 35%, CH 33%, SL 21%, CUT 9%</span>",
-          "notes": "Higher in zone to LHH, 4S/CH/SL to LHH and just FB SL to RHH. Short SL with some gloveside movement mid 80s. CH has depth and run. RB up to 94 with no ride and some run. High 3/4. ",
+          "freq_r": "FB 52%, CH 28%, CB 12%, SL 4%",
+          "freq_l": "FB 79%, CH 21%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, CH 28%, CB 12%, SL 4%</span><br><span class=\"freq-l\">LHH: FB 79%, CH 21%</span>",
+          "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
         {
-          "jersey": "39",
-          "name": "Jose Acosta",
-          "name_display": "Acosta, Jose (l)",
-          "throws": "L",
-          "mlb_id": -574529855,
+          "jersey": "36",
+          "name": "Alexander Castro",
+          "name_display": "Castro, Alexander",
+          "throws": "R",
+          "mlb_id": -3872462934,
           "velo": {
-            "FB": "90-90",
-            "CB": "",
-            "SL": "80-80",
-            "CH": "85-85",
+            "FB": "92-94",
+            "CB": "80-80",
+            "SL": "81-84",
+            "CH": "83-84",
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 43%, SL 33%, CH 10%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 43%, SL 33%, CH 10%</span>",
-          "notes": "3/4 release with some extension and long arm action. 2-plane FB movement and a 2-plane BB with some sweep. Didn't see a CH but likely has one for RHH.",
+          "freq_r": "SL 62%, FB 33%, SNK 5%",
+          "freq_l": "FB 51%, SL 36%, CH 13%",
+          "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
+          "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, SL 34%, CB 2%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CH 25%, SL 21%, CUT 2%</span>",
+          "notes": "High fb usage, wild. Leans on SL to RHH (mid 80s). Low 90s with FB. Damage down to RHH and middle in to LHH. ",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
         },
         {
-          "jersey": "",
-          "name": "Cody Bolton",
-          "name_display": "Bolton, Cody",
-          "throws": "R",
-          "mlb_id": 675989,
-          "velo": {
-            "FB": "94-96\nSNK",
-            "CB": "78-81",
-            "SL": "82-84",
-            "CH": "88-90",
-            "CT": "90-92",
-            "SPL": ""
-          },
-          "freq_r": "SNK 32%, FB 26%, SW 19%, CUT 15%",
-          "freq_l": "FB 36%, CUT 22%, CB 20%, CH 14%",
-          "freq_risp_r": "FB 30%, SW 26%, SNK 25%, CUT 16%",
-          "freq_risp_l": "FB 31%, CB 22%, CUT 22%, CH 18%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 32%, FB 26%, SW 19%, CUT 15%</span><br><span class=\"freq-risp\">RISP RHH: FB 30%, SW 26%, SNK 25%, CUT 16%</span><br><span class=\"freq-l\">LHH: FB 36%, CUT 22%, CB 20%, CH 14%</span><br><span class=\"freq-risp\">RISP LHH: FB 31%, CB 22%, CUT 22%, CH 18%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "78",
-          "name": "Jarrette Bonet",
-          "name_display": "Bonet, Jarrette",
-          "throws": "R",
-          "mlb_id": -359955779,
-          "velo": {
-            "FB": "93-93",
-            "CB": "81-81",
-            "SL": "83-83",
-            "CH": "86-86",
-            "CT": "88-88",
-            "SPL": ""
-          },
-          "freq_r": "FB 55%, SL 32%, CUT 9%, SNK 3%",
-          "freq_l": "FB 55%, SL 24%, CUT 13%, CH 6%",
-          "freq_risp_r": "FB 54%, SL 34%, CUT 7%, SNK 4%",
-          "freq_risp_l": "FB 61%, SL 25%, CUT 10%, CH 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 32%, CUT 9%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 34%, CUT 7%, SNK 4%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 24%, CUT 13%, CH 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 61%, SL 25%, CUT 10%, CH 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "36",
-          "name": "Raymond Burgos",
-          "name_display": "Burgos, Raymond (l)",
-          "throws": "L",
-          "mlb_id": 670103,
-          "velo": {
-            "FB": "89-90\nSNK 89-91",
-            "CB": "",
-            "SL": "77-79",
-            "CH": "84-85",
-            "CT": "84-86",
-            "SPL": ""
-          },
-          "freq_r": "SNK 33%, CUT 24%, SW 19%, CH 14%",
-          "freq_l": "SNK 43%, SW 32%, CUT 15%, FB 6%",
-          "freq_risp_r": "SNK 31%, CUT 26%, SW 17%, CH 13%",
-          "freq_risp_l": "SNK 41%, SW 35%, CUT 16%, FB 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CUT 24%, SW 19%, CH 14%</span><br><span class=\"freq-risp\">RISP RHH: SNK 31%, CUT 26%, SW 17%, CH 13%</span><br><span class=\"freq-l\">LHH: SNK 43%, SW 32%, CUT 15%, FB 6%</span><br><span class=\"freq-risp\">RISP LHH: SNK 41%, SW 35%, CUT 16%, FB 6%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "58",
-          "name": "Saul Gonzalez",
-          "name_display": "Gonzalez, Saul (l)",
-          "throws": "L",
-          "mlb_id": -779812433,
+          "jersey": "6",
+          "name": "Bryan Marrero",
+          "name_display": "Marrero, Bryan",
+          "throws": "",
+          "mlb_id": -176877749,
           "velo": {
             "FB": "",
             "CB": "",
@@ -2136,37 +1193,37 @@
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 77%, CB 19%, CH 4%",
+          "freq_r": "",
           "freq_l": "",
-          "freq_risp_r": "FB 70%, CB 30%",
-          "freq_risp_l": "FB 60%, CB 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, CB 19%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 70%, CB 30%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, CB 40%</span>",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "",
           "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
+          "needs_data": true,
+          "appeared_lbprc": true
         },
         {
-          "jersey": "13",
-          "name": "Adiel Melendez",
-          "name_display": "Melendez, Adiel (l)",
-          "throws": "L",
-          "mlb_id": -158179355,
+          "jersey": "51",
+          "name": "Devereaux Harrison",
+          "name_display": "Harrison, Devereaux",
+          "throws": "R",
+          "mlb_id": 687288,
           "velo": {
-            "FB": "89-91",
-            "CB": "77-78",
-            "SL": "78-79",
-            "CH": "83-84",
-            "CT": "",
+            "FB": "93-93",
+            "CB": "76-76",
+            "SL": "82-82",
+            "CH": "83-83",
+            "CT": "87-87",
             "SPL": ""
           },
-          "freq_r": "FB 48%, SL 27%, CH 21%, CB 4%",
-          "freq_l": "SL 57%, FB 39%, CB 3%, CH 0%",
-          "freq_risp_r": "FB 38%, SL 33%, CH 26%, CB 3%",
-          "freq_risp_l": "SL 66%, FB 30%, CH 2%, CB 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 48%, SL 27%, CH 21%, CB 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, SL 33%, CH 26%, CB 3%</span><br><span class=\"freq-l\">LHH: SL 57%, FB 39%, CB 3%, CH 0%</span><br><span class=\"freq-risp\">RISP LHH: SL 66%, FB 30%, CH 2%, CB 1%</span>",
+          "freq_r": "FB 44%, SW 27%, CB 13%, CUT 12%",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 44%, SW 27%, CB 13%, CUT 12%</span>",
           "notes": "",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
         },
         {
           "jersey": "43",
@@ -2190,129 +1247,37 @@
           "notes": "",
           "needs_data": true,
           "appeared_lbprc": false
-        },
-        {
-          "jersey": "47",
-          "name": "Johzan Oquendo",
-          "name_display": "Oquendo, Johzan",
-          "throws": "R",
-          "mlb_id": -268179393,
-          "velo": {
-            "FB": "90-92",
-            "CB": "",
-            "SL": "82-84",
-            "CH": "",
-            "CT": "89-91",
-            "SPL": ""
-          },
-          "freq_r": "SL 56%, CUT 26%, FB 18%",
-          "freq_l": "SL 40%, FB 30%, CUT 28%, CB 1%",
-          "freq_risp_r": "SL 60%, CUT 29%, FB 11%",
-          "freq_risp_l": "SL 43%, CUT 33%, FB 22%, CH 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 56%, CUT 26%, FB 18%</span><br><span class=\"freq-risp\">RISP RHH: SL 60%, CUT 29%, FB 11%</span><br><span class=\"freq-l\">LHH: SL 40%, FB 30%, CUT 28%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: SL 43%, CUT 33%, FB 22%, CH 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "63",
-          "name": "JeanPierre Ortiz",
-          "name_display": "Ortiz, JeanPierre",
-          "throws": "R",
-          "mlb_id": -863509874,
-          "velo": {
-            "FB": "93-94",
-            "CB": "80-80",
-            "SL": "83-85",
-            "CH": "85-87",
-            "CT": "86-86",
-            "SPL": ""
-          },
-          "freq_r": "FB 54%, SL 31%, CH 13%, CUT 1%",
-          "freq_l": "FB 61%, SL 21%, CH 17%, CB 0%",
-          "freq_risp_r": "SL 45%, FB 43%, CH 9%, CUT 2%",
-          "freq_risp_l": "FB 72%, CH 16%, SL 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, CH 13%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 45%, FB 43%, CH 9%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 21%, CH 17%, CB 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 72%, CH 16%, SL 12%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "60",
-          "name": "Elmer Rodriguez",
-          "name_display": "Rodriguez, Elmer",
-          "throws": "R",
-          "mlb_id": 695684,
-          "velo": {
-            "FB": "96-97\nSNK",
-            "CB": "78-80",
-            "SL": "80-82",
-            "CH": "88-89",
-            "CT": "89-89",
-            "SPL": ""
-          },
-          "freq_r": "SNK 48%, SW 18%, CB 14%, FB 9%",
-          "freq_l": "CB 24%, SNK 22%, CH 22%, FB 21%",
-          "freq_risp_r": "SNK 47%, SW 30%, CB 14%, FB 7%",
-          "freq_risp_l": "CB 28%, CH 26%, SNK 20%, FB 15%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 48%, SW 18%, CB 14%, FB 9%</span><br><span class=\"freq-risp\">RISP RHH: SNK 47%, SW 30%, CB 14%, FB 7%</span><br><span class=\"freq-l\">LHH: CB 24%, SNK 22%, CH 22%, FB 21%</span><br><span class=\"freq-risp\">RISP LHH: CB 28%, CH 26%, SNK 20%, FB 15%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "68",
-          "name": "Pitterson Rosa",
-          "name_display": "Rosa, Pitterson",
-          "throws": "",
-          "mlb_id": 800278,
-          "velo": {
-            "FB": "92-92",
-            "CB": "80-80",
-            "SL": "82-82",
-            "CH": "84-84",
-            "CT": "89-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 54%, SL 34%, CB 6%, CH 4%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 54%, SL 34%, CB 6%, CH 4%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "67",
-          "name": "Nathan Torres",
-          "name_display": "Torres, Nathan",
-          "throws": "",
-          "mlb_id": -894470771,
-          "velo": {
-            "FB": "89-89",
-            "CB": "",
-            "SL": "82-82",
-            "CH": "85-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 75%, SL 20%, CH 2%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 75%, SL 20%, CH 2%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
         }
       ],
-      "appeared_count": 23
+      "appeared_count": 16
     },
     "MAY": {
       "team": "MAY",
       "team_name": "Indios de Mayaguez",
       "pitchers": [
+        {
+          "jersey": "63",
+          "name": "Jackson Goddard",
+          "name_display": "Goddard, Jackson",
+          "throws": "R",
+          "mlb_id": 680725,
+          "velo": {
+            "FB": "93-93",
+            "CB": "79-79",
+            "SL": "84-84",
+            "CH": "86-86",
+            "CT": "87-87",
+            "SPL": "86-86"
+          },
+          "freq_r": "FB 57%, SL 23%, CB 9%, SPL 9%",
+          "freq_l": "FB 59%, SPL 18%, SL 12%, CB 6%",
+          "freq_risp_r": "FB 56%, SL 22%, CB 9%, SPL 9%",
+          "freq_risp_l": "FB 60%, SPL 16%, SL 13%, CB 6%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 23%, CB 9%, SPL 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 22%, CB 9%, SPL 9%</span><br><span class=\"freq-l\">LHH: FB 59%, SPL 18%, SL 12%, CB 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SPL 16%, SL 13%, CB 6%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
         {
           "jersey": "2",
           "name": "Miguel Ausua",
@@ -2337,48 +1302,25 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "72",
-          "name": "Sean Barnett",
-          "name_display": "Barnett, Sean",
-          "throws": "R",
-          "mlb_id": 826141,
+          "jersey": "39",
+          "name": "Luis Ramos",
+          "name_display": "Ramos, Luis (l)",
+          "throws": "L",
+          "mlb_id": 624401,
           "velo": {
-            "FB": "96-98",
-            "CB": "81-81",
-            "SL": "84-86",
-            "CH": "",
-            "CT": "91-93",
+            "FB": "85-89",
+            "CB": "",
+            "SL": "80-82",
+            "CH": "82-83",
+            "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 62%, SL 21%, CUT 15%, CB 2%",
-          "freq_l": "FB 73%, SL 13%, CUT 12%, CB 1%",
-          "freq_risp_r": "FB 56%, SL 27%, CUT 15%, CB 1%",
-          "freq_risp_l": "FB 71%, SL 16%, CUT 12%, CB 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 21%, CUT 15%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 27%, CUT 15%, CB 1%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 13%, CUT 12%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, SL 16%, CUT 12%, CB 2%</span>",
-          "notes": "High velocity very FB dominant. Short SL, no CH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "46",
-          "name": "Sebastian Bentz",
-          "name_display": "Bentz, Sebastian (l)",
-          "throws": "L",
-          "mlb_id": 694547,
-          "velo": {
-            "FB": "82-84",
-            "CB": "71-71",
-            "SL": "78-82",
-            "CH": "82-84",
-            "CT": "79-79",
-            "SPL": "78-78"
-          },
-          "freq_r": "FB 73%, CH 17%, CB 6%, SL 2%",
-          "freq_l": "FB 69%, CB 13%, CUT 12%, CH 4%",
+          "freq_r": "FB 84%, SL 13%, CH 3%",
+          "freq_l": "FB 83%, SL 17%",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, CH 17%, CB 6%, SL 2%</span><br><span class=\"freq-l\">LHH: FB 69%, CB 13%, CUT 12%, CH 4%</span>",
-          "notes": "Soft tossing LHP, Still Fb heavy. High slot, short extension.",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 84%, SL 13%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 83%, SL 17%</span>",
+          "notes": "Low slot LHP with extension, upper 80s with low 80s short SL.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2406,278 +1348,25 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "",
-          "name": "Luis Leroy Cruz",
-          "name_display": "Cruz, Luis Leroy (l)",
+          "jersey": "46",
+          "name": "Sebastian Bentz",
+          "name_display": "Bentz, Sebastian (l)",
           "throws": "L",
-          "mlb_id": -3825261661,
+          "mlb_id": 694547,
           "velo": {
-            "FB": "86-88",
-            "CB": "72-74",
-            "SL": "77-80",
-            "CH": "78-80",
-            "CT": "",
-            "SPL": ""
+            "FB": "82-84",
+            "CB": "71-71",
+            "SL": "78-82",
+            "CH": "82-84",
+            "CT": "79-79",
+            "SPL": "78-78"
           },
-          "freq_r": "CH 38%, FB 33%, SNK 18%, CB 7%",
-          "freq_l": "FB 26%, SNK 24%, SL 24%, CB 21%",
-          "freq_risp_r": "CH 43%, FB 28%, SL 17%, CB 12%",
-          "freq_risp_l": "SL 48%, FB 41%, CB 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: CH 38%, FB 33%, SNK 18%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: CH 43%, FB 28%, SL 17%, CB 12%</span><br><span class=\"freq-l\">LHH: FB 26%, SNK 24%, SL 24%, CB 21%</span><br><span class=\"freq-risp\">RISP LHH: SL 48%, FB 41%, CB 12%</span>",
-          "notes": "Low 3/4 slot LHP, high IZ rates. T88, SL to LHH, CH to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "60",
-          "name": "Eddy Demurias",
-          "name_display": "Demurias, Eddy",
-          "throws": "R",
-          "mlb_id": -583294609,
-          "velo": {
-            "FB": "93-93",
-            "CB": "79-79",
-            "SL": "86-86",
-            "CH": "79-79",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 45%, SL 22%, CB 19%, CH 12%",
-          "freq_l": "FB 48%, CH 37%, CB 11%, SNK 3%",
+          "freq_r": "FB 73%, CH 17%, CB 6%, SL 2%",
+          "freq_l": "FB 69%, CB 13%, CUT 12%, CH 4%",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 45%, SL 22%, CB 19%, CH 12%</span><br><span class=\"freq-l\">LHH: FB 48%, CH 37%, CB 11%, SNK 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "66",
-          "name": "Carlos Francisco",
-          "name_display": "Francisco, Carlos",
-          "throws": "R",
-          "mlb_id": 687956,
-          "velo": {
-            "FB": "92-94\nSNK 91-91",
-            "CB": "",
-            "SL": "84-86",
-            "CH": "87-87",
-            "CT": "",
-            "SPL": "84-84"
-          },
-          "freq_r": "FB 62%, SL 19%, SPL 17%, SNK 3%",
-          "freq_l": "FB 72%, SPL 24%, SL 2%, SNK 1%",
-          "freq_risp_r": "FB 55%, SL 25%, SPL 9%, SNK 8%",
-          "freq_risp_l": "FB 56%, SPL 36%, SNK 5%, SL 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 19%, SPL 17%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 55%, SL 25%, SPL 9%, SNK 8%</span><br><span class=\"freq-l\">LHH: FB 72%, SPL 24%, SL 2%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SPL 36%, SNK 5%, SL 3%</span>",
-          "notes": "Almost all FB, some run. mid 90s. Low 3/4. Short SL - uses to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "48",
-          "name": "Nelvin Fuentes",
-          "name_display": "Fuentes, Nelvin (l)",
-          "throws": "L",
-          "mlb_id": -346943911,
-          "velo": {
-            "FB": "87-89",
-            "CB": "79-79",
-            "SL": "82-83",
-            "CH": "83-83",
-            "CT": "81-81",
-            "SPL": "81-82"
-          },
-          "freq_r": "FB 56%, SPL 31%, SL 12%, CH 2%",
-          "freq_l": "FB 66%, SL 30%, SPL 2%, CH 1%",
-          "freq_risp_r": "FB 52%, SPL 34%, SL 12%, CH 3%",
-          "freq_risp_l": "SL 55%, FB 43%, SPL 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SPL 31%, SL 12%, CH 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SPL 34%, SL 12%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 30%, SPL 2%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: SL 55%, FB 43%, SPL 2%</span>",
-          "notes": "High FB usage, below 90. Damage up in zone. High slot.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "63",
-          "name": "Jackson Goddard",
-          "name_display": "Goddard, Jackson",
-          "throws": "R",
-          "mlb_id": 680725,
-          "velo": {
-            "FB": "93-93",
-            "CB": "79-79",
-            "SL": "84-84",
-            "CH": "86-86",
-            "CT": "87-87",
-            "SPL": "86-86"
-          },
-          "freq_r": "FB 57%, SL 23%, CB 9%, SPL 9%",
-          "freq_l": "FB 59%, SPL 18%, SL 12%, CB 6%",
-          "freq_risp_r": "FB 56%, SL 22%, CB 9%, SPL 9%",
-          "freq_risp_l": "FB 60%, SPL 16%, SL 13%, CB 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 57%, SL 23%, CB 9%, SPL 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 22%, CB 9%, SPL 9%</span><br><span class=\"freq-l\">LHH: FB 59%, SPL 18%, SL 12%, CB 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SPL 16%, SL 13%, CB 6%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "47",
-          "name": "Ashton Goudeau",
-          "name_display": "Goudeau, Ashton",
-          "throws": "R",
-          "mlb_id": 623485,
-          "velo": {
-            "FB": "88-91",
-            "CB": "73-76",
-            "SL": "81-82",
-            "CH": "84-84",
-            "CT": "",
-            "SPL": "80-80"
-          },
-          "freq_r": "FB 54%, SL 24%, CB 14%, CH 4%",
-          "freq_l": "FB 46%, CB 20%, CH 16%, SL 12%",
-          "freq_risp_r": "FB 50%, CB 28%, SL 19%, CUT 3%",
-          "freq_risp_l": "FB 50%, CB 38%, CH 10%, SPL 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 24%, CB 14%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, CB 28%, SL 19%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 46%, CB 20%, CH 16%, SL 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CB 38%, CH 10%, SPL 2%</span>",
-          "notes": "Some ride to 4S, high slot. Slow CB primary offspeed, slurvy. SL is more of a CT, uses to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "64",
-          "name": "Jonathan Haab",
-          "name_display": "Haab, Jonathan",
-          "throws": "R",
-          "mlb_id": 805248,
-          "velo": {
-            "FB": "91-93",
-            "CB": "77-80",
-            "SL": "82-84",
-            "CH": "86-88",
-            "CT": "87-87",
-            "SPL": "87-87"
-          },
-          "freq_r": "FB 50%, SL 38%, CB 11%, CH 1%",
-          "freq_l": "FB 55%, SL 19%, CB 13%, SPL 6%",
-          "freq_risp_r": "FB 52%, SL 34%, CB 11%, CH 2%",
-          "freq_risp_l": "FB 50%, SL 20%, SPL 13%, CB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 50%, SL 38%, CB 11%, CH 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 34%, CB 11%, CH 2%</span><br><span class=\"freq-l\">LHH: FB 55%, SL 19%, CB 13%, SPL 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, SL 20%, SPL 13%, CB 8%</span>",
-          "notes": "High FB usage, some ride, no run on 4S. Low 90s, High slot with torso tilt to 1B. Sweep on SL, good velo on it, uses to both sides.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "20",
-          "name": "Hector Hernandez",
-          "name_display": "Hernandez, Hector (l)",
-          "throws": "L",
-          "mlb_id": 571772,
-          "velo": {
-            "FB": "85-87",
-            "CB": "70-71",
-            "SL": "76-78",
-            "CH": "82-83",
-            "CT": "83-85",
-            "SPL": "81-82"
-          },
-          "freq_r": "FB 44%, CB 21%, CH 10%, SPL 10%",
-          "freq_l": "FB 43%, SL 32%, CUT 16%, CB 8%",
-          "freq_risp_r": "FB 32%, CB 25%, SL 15%, CUT 10%",
-          "freq_risp_l": "FB 45%, SL 44%, CB 7%, CUT 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CB 21%, CH 10%, SPL 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 32%, CB 25%, SL 15%, CUT 10%</span><br><span class=\"freq-l\">LHH: FB 43%, SL 32%, CUT 16%, CB 8%</span><br><span class=\"freq-risp\">RISP LHH: FB 45%, SL 44%, CB 7%, CUT 4%</span>",
-          "notes": "Low velocity LHP, mixes all pitches. Likes SL to LHH and CB to RHH. Avg slot.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "48",
-          "name": "Rafael Kelly",
-          "name_display": "Kelly, Rafael",
-          "throws": "",
-          "mlb_id": 670908,
-          "velo": {
-            "FB": "91-91",
-            "CB": "",
-            "SL": "84-84",
-            "CH": "84-84",
-            "CT": "",
-            "SPL": "84-84"
-          },
-          "freq_r": "FB 38%, SPL 33%, SL 2%, CH 1%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 38%, SPL 33%, SL 2%, CH 1%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "38",
-          "name": "Jorge Lopez",
-          "name_display": "Lopez, Jorge",
-          "throws": "R",
-          "mlb_id": 605347,
-          "velo": {
-            "FB": "92-94",
-            "CB": "78-81",
-            "SL": "84-86",
-            "CH": "84-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SNK 54%, SL 35%, CB 8%, FB 2%",
-          "freq_l": "FB 38%, CB 27%, SL 27%, SNK 7%",
-          "freq_risp_r": "SL 37%, SNK 35%, FB 19%, CB 4%",
-          "freq_risp_l": "FB 54%, CH 14%, CB 13%, SNK 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 54%, SL 35%, CB 8%, FB 2%</span><br><span class=\"freq-risp\">RISP RHH: SL 37%, SNK 35%, FB 19%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 38%, CB 27%, SL 27%, SNK 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, CH 14%, CB 13%, SNK 8%</span>",
-          "notes": "No ride, a little run. Short SL, Flashes 2S. Lives in zone, damage in to RHH and in to LHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "72",
-          "name": "Mikell Manzano",
-          "name_display": "Manzano, Mikell",
-          "throws": "R",
-          "mlb_id": 692350,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "44",
-          "name": "Miguel Martinez",
-          "name_display": "Martinez, Miguel (l)",
-          "throws": "L",
-          "mlb_id": 446651,
-          "velo": {
-            "FB": "78-80",
-            "CB": "67-68",
-            "SL": "72-74",
-            "CH": "72-74",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 58%, CH 18%, CB 14%, SL 10%",
-          "freq_l": "FB 53%, SL 32%, CB 10%, CH 5%",
-          "freq_risp_r": "FB 44%, CH 19%, CB 16%, SL 13%",
-          "freq_risp_l": "FB 44%, SL 22%, CB 17%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, CH 18%, CB 14%, SL 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, CH 19%, CB 16%, SL 13%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 32%, CB 10%, CH 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 22%, CB 17%, CH 11%</span>",
-          "notes": "High IZ rates, very low velocity high slot LHP. Damage in to RHH.",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, CH 17%, CB 6%, SL 2%</span><br><span class=\"freq-l\">LHH: FB 69%, CB 13%, CUT 12%, CH 4%</span>",
+          "notes": "Soft tossing LHP, Still Fb heavy. High slot, short extension.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2705,25 +1394,25 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "39",
-          "name": "Luis Ramos",
-          "name_display": "Ramos, Luis (l)",
-          "throws": "L",
-          "mlb_id": 624401,
+          "jersey": "64",
+          "name": "Luke Stofel",
+          "name_display": "Stofel, Luke",
+          "throws": "R",
+          "mlb_id": 814477,
           "velo": {
-            "FB": "85-89",
-            "CB": "",
-            "SL": "80-82",
-            "CH": "82-83",
-            "CT": "",
+            "FB": "93-93\nSNK",
+            "CB": "81-81",
+            "SL": "84-84",
+            "CH": "87-87",
+            "CT": "87-87",
             "SPL": ""
           },
-          "freq_r": "FB 84%, SL 13%, CH 3%",
-          "freq_l": "FB 83%, SL 17%",
+          "freq_r": "SNK 43%, SL 24%, FB 18%, CUT 8%",
+          "freq_l": "FB 51%, CH 16%, SL 14%, SNK 12%",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 84%, SL 13%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 83%, SL 17%</span>",
-          "notes": "Low slot LHP with extension, upper 80s with low 80s short SL.",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 43%, SL 24%, FB 18%, CUT 8%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 16%, SL 14%, SNK 12%</span>",
+          "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2774,94 +1463,71 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "45",
-          "name": "Yariel Rodriguez",
-          "name_display": "Rodriguez, Yariel",
-          "throws": "R",
-          "mlb_id": 684320,
+          "jersey": "48",
+          "name": "Rafael Kelly",
+          "name_display": "Kelly, Rafael",
+          "throws": "",
+          "mlb_id": 670908,
           "velo": {
-            "FB": "94-96",
+            "FB": "91-91",
             "CB": "",
-            "SL": "84-86",
-            "CH": "",
+            "SL": "84-84",
+            "CH": "84-84",
             "CT": "",
-            "SPL": "87-88"
-          },
-          "freq_r": "SL 51%, FB 21%, SPL 14%, SNK 14%",
-          "freq_l": "SPL 38%, SL 31%, FB 25%, SNK 6%",
-          "freq_risp_r": "SL 62%, FB 19%, SNK 12%, SPL 8%",
-          "freq_risp_l": "SPL 39%, SL 31%, FB 20%, SNK 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 51%, FB 21%, SPL 14%, SNK 14%</span><br><span class=\"freq-risp\">RISP RHH: SL 62%, FB 19%, SNK 12%, SPL 8%</span><br><span class=\"freq-l\">LHH: SPL 38%, SL 31%, FB 25%, SNK 6%</span><br><span class=\"freq-risp\">RISP LHH: SPL 39%, SL 31%, FB 20%, SNK 11%</span>",
-          "notes": "High velo 4S, avg ride, no run, lives off SL (short, @ 87).",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Bryant Salgado",
-          "name_display": "Salgado, Bryant",
-          "throws": "R",
-          "mlb_id": -827088231,
-          "velo": {
-            "FB": "90-92",
-            "CB": "80-80",
-            "SL": "82-84",
-            "CH": "84-85",
-            "CT": "86-87",
             "SPL": "84-84"
           },
-          "freq_r": "FB 56%, SL 41%, CB 2%, CUT 1%",
-          "freq_l": "FB 60%, SL 20%, CH 10%, CB 9%",
-          "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
-          "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 41%, CB 2%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, SL 32%, CUT 6%, CB 5%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 20%, CH 10%, CB 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, SL 17%, CH 6%, CUT 4%</span>",
-          "notes": "Low 90s high slot, avg shape, short SL primary offspeed.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "64",
-          "name": "Luke Stofel",
-          "name_display": "Stofel, Luke",
-          "throws": "R",
-          "mlb_id": 814477,
-          "velo": {
-            "FB": "93-93\nSNK",
-            "CB": "81-81",
-            "SL": "84-84",
-            "CH": "87-87",
-            "CT": "87-87",
-            "SPL": ""
-          },
-          "freq_r": "SNK 43%, SL 24%, FB 18%, CUT 8%",
-          "freq_l": "FB 51%, CH 16%, SL 14%, SNK 12%",
+          "freq_r": "FB 38%, SPL 33%, SL 2%, CH 1%",
+          "freq_l": "",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 43%, SL 24%, FB 18%, CUT 8%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 16%, SL 14%, SNK 12%</span>",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 38%, SPL 33%, SL 2%, CH 1%</span>",
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
         {
-          "jersey": "70",
-          "name": "Kazuto Taguchi",
-          "name_display": "Taguchi, Kazuto (l)",
-          "throws": "L",
-          "mlb_id": 683803,
+          "jersey": "72",
+          "name": "Mikell Manzano",
+          "name_display": "Manzano, Mikell",
+          "throws": "R",
+          "mlb_id": 692350,
           "velo": {
-            "FB": "89-91",
-            "CB": "71-71",
-            "SL": "81-83",
-            "CH": "78-81",
-            "CT": "84-84",
-            "SPL": "80-80"
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
           },
-          "freq_r": "SNK 33%, CH 24%, CB 21%, FB 11%",
-          "freq_l": "SL 45%, SNK 34%, CB 8%, CH 7%",
-          "freq_risp_r": "SL 53%, FB 34%, CUT 8%, CH 4%",
-          "freq_risp_l": "FB 53%, SL 47%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 33%, CH 24%, CB 21%, FB 11%</span><br><span class=\"freq-risp\">RISP RHH: SL 53%, FB 34%, CUT 8%, CH 4%</span><br><span class=\"freq-l\">LHH: SL 45%, SNK 34%, CB 8%, CH 7%</span><br><span class=\"freq-risp\">RISP LHH: FB 53%, SL 47%</span>",
-          "notes": "Avg slot, upper 80s, leans both FB and SL, SL is best pitch.",
+          "freq_r": "",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "66",
+          "name": "Carlos Francisco",
+          "name_display": "Francisco, Carlos",
+          "throws": "R",
+          "mlb_id": 687956,
+          "velo": {
+            "FB": "92-94\nSNK 91-91",
+            "CB": "",
+            "SL": "84-86",
+            "CH": "87-87",
+            "CT": "",
+            "SPL": "84-84"
+          },
+          "freq_r": "FB 62%, SL 19%, SPL 17%, SNK 3%",
+          "freq_l": "FB 72%, SPL 24%, SL 2%, SNK 1%",
+          "freq_risp_r": "FB 55%, SL 25%, SPL 9%, SNK 8%",
+          "freq_risp_l": "FB 56%, SPL 36%, SNK 5%, SL 3%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 62%, SL 19%, SPL 17%, SNK 3%</span><br><span class=\"freq-risp\">RISP RHH: FB 55%, SL 25%, SPL 9%, SNK 8%</span><br><span class=\"freq-l\">LHH: FB 72%, SPL 24%, SL 2%, SNK 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SPL 36%, SNK 5%, SL 3%</span>",
+          "notes": "Almost all FB, some run. mid 90s. Low 3/4. Short SL - uses to RHH.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2889,52 +1555,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "36",
-          "name": "Alexander Castro",
-          "name_display": "Castro, Alexander",
-          "throws": "R",
-          "mlb_id": 669418,
-          "velo": {
-            "FB": "92-94",
-            "CB": "80-80",
-            "SL": "81-84",
-            "CH": "83-84",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 62%, FB 33%, SNK 5%",
-          "freq_l": "FB 51%, SL 36%, CH 13%",
-          "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
-          "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 62%, FB 33%, SNK 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 62%, SL 34%, CB 2%, CUT 2%</span><br><span class=\"freq-l\">LHH: FB 51%, SL 36%, CH 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 51%, CH 25%, SL 21%, CUT 2%</span>",
-          "notes": "High fb usage, wild. Leans on SL to RHH (mid 80s). Low 90s with FB. Damage down to RHH and middle in to LHH. ",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "60",
-          "name": "Eddie Demurias",
-          "name_display": "Demurias, Eddie",
-          "throws": "R",
-          "mlb_id": 681493,
-          "velo": {
-            "FB": "92-93",
-            "CB": "79-80",
-            "SL": "86-88",
-            "CH": "80-81",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 52%, SL 22%, CB 20%, CH 6%",
-          "freq_l": "FB 43%, CH 35%, CB 18%, SL 4%",
-          "freq_risp_r": "FB 51%, SL 34%, CB 7%, CUT 4%",
-          "freq_risp_l": "CH 42%, FB 27%, CUT 19%, SL 12%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 22%, CB 20%, CH 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 34%, CB 7%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 35%, CB 18%, SL 4%</span><br><span class=\"freq-risp\">RISP LHH: CH 42%, FB 27%, CUT 19%, SL 12%</span>",
-          "notes": "FB dominant, low 90's, no ride. High slot, cuts it a bit. Big CB, leans CH to LHH, has depth and run.",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
           "jersey": "45",
           "name": "Michael Flynn",
           "name_display": "Flynn, Michael",
@@ -2956,152 +1576,14 @@
           "notes": "",
           "needs_data": false,
           "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Davian Garcia",
-          "name_display": "Garcia, Davian",
-          "throws": "R",
-          "mlb_id": 807485,
-          "velo": {
-            "FB": "93-94",
-            "CB": "81-81",
-            "SL": "83-86",
-            "CH": "",
-            "CT": "89-89",
-            "SPL": "85-85"
-          },
-          "freq_r": "SL 59%, FB 32%, CUT 7%, SPL 1%",
-          "freq_l": "FB 52%, SL 34%, SPL 11%, CUT 3%",
-          "freq_risp_r": "SL 54%, FB 37%, CUT 6%, SPL 3%",
-          "freq_risp_l": "FB 56%, SL 27%, SPL 14%, CUT 3%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 59%, FB 32%, CUT 7%, SPL 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 54%, FB 37%, CUT 6%, SPL 3%</span><br><span class=\"freq-l\">LHH: FB 52%, SL 34%, SPL 11%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 56%, SL 27%, SPL 14%, CUT 3%</span>",
-          "notes": "Wild, uses SL to LHH and RHH as primary offspeed. High 80s with SL. up to 95, has good ride. High slot",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "51",
-          "name": "Luis Quinonez",
-          "name_display": "Quinonez, Luis",
-          "throws": "",
-          "mlb_id": -362011314,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "Gets extended with high slot, cuts FB, very on top. high splitter usage to both sides (drop and no run).",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Devin Rivera",
-          "name_display": "Rivera, Devin",
-          "throws": "R",
-          "mlb_id": -465760315,
-          "velo": {
-            "FB": "89-91",
-            "CB": "74-76",
-            "SL": "81-83",
-            "CH": "84-85",
-            "CT": "85-86",
-            "SPL": "84-84"
-          },
-          "freq_r": "FB 42%, SL 36%, CB 12%, CH 4%",
-          "freq_l": "FB 54%, CB 14%, SL 13%, CH 12%",
-          "freq_risp_r": "FB 36%, SL 31%, CUT 15%, CH 12%",
-          "freq_risp_l": "FB 50%, CB 12%, CH 12%, SL 9%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 42%, SL 36%, CB 12%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 36%, SL 31%, CUT 15%, CH 12%</span><br><span class=\"freq-l\">LHH: FB 54%, CB 14%, SL 13%, CH 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 50%, CB 12%, CH 12%, SL 9%</span>",
-          "notes": "High IZ rates, 90 velo, Avg slot, damage middle of zone and in to RHH, high SL usage to RHH (short, low 80s).",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Antonio Velez",
-          "name_display": "Velez, Antonio (l)",
-          "throws": "L",
-          "mlb_id": -165648089,
-          "velo": {
-            "FB": "89-90",
-            "CB": "",
-            "SL": "81-84",
-            "CH": "80-82",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 56%, SL 19%, CH 18%, CB 4%",
-          "freq_l": "FB 48%, SL 38%, CB 9%, CUT 3%",
-          "freq_risp_r": "FB 39%, CH 35%, SL 19%, CUT 4%",
-          "freq_risp_l": "SL 49%, FB 32%, CB 11%, CH 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 56%, SL 19%, CH 18%, CB 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 39%, CH 35%, SL 19%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 48%, SL 38%, CB 9%, CUT 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 49%, FB 32%, CB 11%, CH 8%</span>",
-          "notes": "High slot LHP, short stride, CH to RHH and SL to LHH.",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "47",
-          "name": "Derek West",
-          "name_display": "West, Derek",
-          "throws": "R",
-          "mlb_id": 663723,
-          "velo": {
-            "FB": "94-95",
-            "CB": "80-80",
-            "SL": "83-85",
-            "CH": "86-86",
-            "CT": "88-88",
-            "SPL": "85-85"
-          },
-          "freq_r": "FB 58%, SL 26%, CB 8%, CUT 7%",
-          "freq_l": "FB 64%, CB 16%, SL 9%, CUT 6%",
-          "freq_risp_r": "FB 59%, SL 22%, CB 10%, CUT 8%",
-          "freq_risp_l": "FB 59%, SL 15%, CB 15%, IB 8%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 58%, SL 26%, CB 8%, CUT 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 22%, CB 10%, CUT 8%</span><br><span class=\"freq-l\">LHH: FB 64%, CB 16%, SL 9%, CUT 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 59%, SL 15%, CB 15%, IB 8%</span>",
-          "notes": "High velo, avg 4S shape, some sweep to SL mid 80s uses more to RHH. Leans heavy FB and gets it in zone top rail. Damage middle up. ",
-          "needs_data": false,
-          "appeared_lbprc": false
         }
       ],
-      "appeared_count": 25
+      "appeared_count": 13
     },
     "PON": {
       "team": "PON",
       "team_name": "Leones de Ponce",
       "pitchers": [
-        {
-          "jersey": "57",
-          "name": "John Aponte",
-          "name_display": "Aponte, John",
-          "throws": "R",
-          "mlb_id": -539643335,
-          "velo": {
-            "FB": "85-86",
-            "CB": "78-78",
-            "SL": "80-80",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 35%, SPL 30%, FB 20%, CB 15%",
-          "freq_l": "FB 50%, SPL 31%, CH 12%, SL 6%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 35%, SPL 30%, FB 20%, CB 15%</span><br><span class=\"freq-l\">LHH: FB 50%, SPL 31%, CH 12%, SL 6%</span>",
-          "notes": "Extension and low release height. works up with FB",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
         {
           "jersey": "41",
           "name": "Jonathan Bermudez",
@@ -3123,29 +1605,6 @@
           "freq_html": "<span class=\"freq-r\">RHH: SNK 27%, SL 25%, CH 24%, FB 16%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, CH 37%, SL 11%, CUT 4%</span><br><span class=\"freq-l\">LHH: SNK 33%, SL 26%, CB 20%, FB 18%</span><br><span class=\"freq-risp\">RISP LHH: SL 39%, FB 37%, CH 10%, CB 9%</span>",
           "notes": "FB average shape, primary offspeed big sweeper, average CH, flashes SL/CT shape vs LHH",
           "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "65",
-          "name": "Junior Cerda",
-          "name_display": "Cerda, Junior",
-          "throws": "R",
-          "mlb_id": -886598351,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
           "appeared_lbprc": true
         },
         {
@@ -3191,75 +1650,6 @@
           "freq_risp_l": "FB 47%, CH 41%, SL 10%, CUT 2%",
           "freq_html": "<span class=\"freq-r\">RHH: CB 28%, FB 28%, SL 28%, SNK 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 54%, SL 35%, CB 5%, CH 5%</span><br><span class=\"freq-l\">LHH: FB 39%, SL 22%, CH 17%, CB 11%</span><br><span class=\"freq-risp\">RISP LHH: FB 47%, CH 41%, SL 10%, CUT 2%</span>",
           "notes": "FB does not have ride, SL is gyro shape, CH has good depth and throws only to LHH",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Sidney Duprey",
-          "name_display": "Duprey, Sidney (l)",
-          "throws": "L",
-          "mlb_id": -2350194618,
-          "velo": {
-            "FB": "84-86",
-            "CB": "72-79",
-            "SL": "80-80",
-            "CH": "75-86",
-            "CT": "",
-            "SPL": "76-80"
-          },
-          "freq_r": "FB 54%, CH 41%, SL 4%",
-          "freq_l": "FB 58%, SL 31%, CH 10%",
-          "freq_risp_r": "FB 56%, CH 34%, SL 9%",
-          "freq_risp_l": "FB 67%, CH 11%, SL 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, CH 34%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, CH 11%, SL 11%</span>",
-          "notes": "High extension LHP, more run than ride on FB. CB has some sweep and is smaller. Mostly FB.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "70",
-          "name": "Sydney Duprey",
-          "name_display": "Duprey, Sydney (l)",
-          "throws": "L",
-          "mlb_id": 656389,
-          "velo": {
-            "FB": "84-86",
-            "CB": "72-79",
-            "SL": "80-80",
-            "CH": "75-86",
-            "CT": "",
-            "SPL": "76-80"
-          },
-          "freq_r": "FB 54%, CH 41%, SL 4%",
-          "freq_l": "FB 58%, SL 31%, CH 10%",
-          "freq_risp_r": "FB 56%, CH 34%, SL 9%",
-          "freq_risp_l": "FB 67%, CH 11%, SL 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, CH 34%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, CH 11%, SL 11%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "60",
-          "name": "Conner Floyd",
-          "name_display": "Floyd, Conner",
-          "throws": "R",
-          "mlb_id": -560516092,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 73%, SL 27%",
-          "freq_l": "FB 73%, SL 27%",
-          "freq_risp_r": "FB 59%, SL 41%",
-          "freq_risp_l": "FB 60%, SL 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 41%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 40%</span>",
-          "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -3310,29 +1700,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "49",
-          "name": "Juan Marcano",
-          "name_display": "Marcano, Juan",
-          "throws": "R",
-          "mlb_id": 807620,
-          "velo": {
-            "FB": "88-90",
-            "CB": "",
-            "SL": "78-79",
-            "CH": "83-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 55%, SL 43%, CH 1%, SNK 1%",
-          "freq_l": "FB 51%, CH 29%, SL 20%",
-          "freq_risp_r": "FB 44%, SL 43%, CB 10%, CH 3%",
-          "freq_risp_l": "FB 62%, SL 17%, CH 16%, CB 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 43%, CH 1%, SNK 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 44%, SL 43%, CB 10%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 51%, CH 29%, SL 20%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, SL 17%, CH 16%, CB 5%</span>",
-          "notes": ">50% FB, leans on SL to RHH, some CH to LHH",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "63",
           "name": "Andrew Marrero",
           "name_display": "Marrero, Andrew",
@@ -3352,29 +1719,6 @@
           "freq_risp_l": "FB 58%, SL 34%, CH 3%, SNK 2%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 52%, SL 43%, CB 3%, SNK 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 52%, SL 46%, CH 1%, SPL 1%</span><br><span class=\"freq-l\">LHH: FB 67%, SL 21%, SNK 10%, CB 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 58%, SL 34%, CH 3%, SNK 2%</span>",
           "notes": "Avg. ride on 4S, high release. SL has some sweep, 50/50 FB SL to RHH",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "46",
-          "name": "Keito Matsuura",
-          "name_display": "Matsuura, Keito (l)",
-          "throws": "L",
-          "mlb_id": -799554792,
-          "velo": {
-            "FB": "90-91",
-            "CB": "69-69",
-            "SL": "81-83",
-            "CH": "85-85",
-            "CT": "84-87",
-            "SPL": "83-85"
-          },
-          "freq_r": "FB 44%, CH 23%, SL 17%, CUT 7%",
-          "freq_l": "FB 63%, SL 16%, CUT 8%, CH 6%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CH 23%, SL 17%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 63%, SL 16%, CUT 8%, CH 6%</span>",
-          "notes": "High FB usage, low 90's",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -3402,29 +1746,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "40",
-          "name": "Ryan Murphy",
-          "name_display": "Murphy, Ryan",
-          "throws": "R",
-          "mlb_id": 694885,
-          "velo": {
-            "FB": "93-94\nSNK 92-94",
-            "CB": "81-86",
-            "SL": "84-84",
-            "CH": "88-88",
-            "CT": "87-88",
-            "SPL": ""
-          },
-          "freq_r": "SNK 43%, CB 27%, CUT 13%, FB 12%",
-          "freq_l": "SNK 36%, CB 25%, FB 14%, CUT 13%",
-          "freq_risp_r": "SNK 48%, CB 28%, CUT 14%, FB 7%",
-          "freq_risp_l": "SNK 39%, CB 27%, CUT 17%, SL 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 43%, CB 27%, CUT 13%, FB 12%</span><br><span class=\"freq-risp\">RISP RHH: SNK 48%, CB 28%, CUT 14%, FB 7%</span><br><span class=\"freq-l\">LHH: SNK 36%, CB 25%, FB 14%, CUT 13%</span><br><span class=\"freq-risp\">RISP LHH: SNK 39%, CB 27%, CUT 17%, SL 6%</span>",
-          "notes": "Hitch in delivery, SL for chase to RHH, SNK primary",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "29",
           "name": "Hector Quinones",
           "name_display": "Quinones, Hector",
@@ -3444,29 +1765,6 @@
           "freq_risp_l": "FB 46%, CH 23%, SPL 23%, SL 8%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 54%, SL 31%, SPL 14%, CH 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 49%, SL 27%, SPL 20%, CH 4%</span><br><span class=\"freq-l\">LHH: FB 57%, SPL 26%, CH 10%, SL 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 46%, CH 23%, SPL 23%, SL 8%</span>",
           "notes": "Damage down, average release height, SL to RHH, SP to LHH",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "19",
-          "name": "Gabriel Rodriguez",
-          "name_display": "Rodriguez, Gabriel (l)",
-          "throws": "L",
-          "mlb_id": 676082,
-          "velo": {
-            "FB": "92-94",
-            "CB": "",
-            "SL": "81-84",
-            "CH": "84-84",
-            "CT": "",
-            "SPL": "85-85"
-          },
-          "freq_r": "FB 63%, SL 23%, SPL 7%, CH 6%",
-          "freq_l": "FB 61%, SL 36%, SPL 1%, CUT 1%",
-          "freq_risp_r": "FB 64%, SL 20%, SPL 12%, CH 5%",
-          "freq_risp_l": "FB 60%, SL 40%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 63%, SL 23%, SPL 7%, CH 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 64%, SL 20%, SPL 12%, CH 5%</span><br><span class=\"freq-l\">LHH: FB 61%, SL 36%, SPL 1%, CUT 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 40%</span>",
-          "notes": "Ride on FB, low spin on splitter, wobbles - throws to RHH. high release. Short slider to LHH",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -3517,25 +1815,25 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "40",
-          "name": "Nick Trabacchi",
-          "name_display": "Trabacchi, Nick",
-          "throws": "R",
-          "mlb_id": 806713,
+          "jersey": "46",
+          "name": "Keito Matsuura",
+          "name_display": "Matsuura, Keito (l)",
+          "throws": "L",
+          "mlb_id": -799554792,
           "velo": {
-            "FB": "92-92",
-            "CB": "79-79",
-            "SL": "84-84",
-            "CH": "84-84",
-            "CT": "86-86",
-            "SPL": ""
+            "FB": "90-91",
+            "CB": "69-69",
+            "SL": "81-83",
+            "CH": "85-85",
+            "CT": "84-87",
+            "SPL": "83-85"
           },
-          "freq_r": "FB 49%, SL 34%, CH 13%, CB 1%",
-          "freq_l": "",
+          "freq_r": "FB 44%, CH 23%, SL 17%, CUT 7%",
+          "freq_l": "FB 63%, SL 16%, CUT 8%, CH 6%",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 49%, SL 34%, CH 13%, CB 1%</span>",
-          "notes": "",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CH 23%, SL 17%, CUT 7%</span><br><span class=\"freq-l\">LHH: FB 63%, SL 16%, CUT 8%, CH 6%</span>",
+          "notes": "High FB usage, low 90's",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -3586,260 +1884,122 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "",
-          "name": "Ricky Castro",
-          "name_display": "Castro, Ricky",
+          "jersey": "57",
+          "name": "John Aponte",
+          "name_display": "Aponte, John",
           "throws": "R",
-          "mlb_id": 690462,
+          "mlb_id": -539643335,
           "velo": {
-            "FB": "92-94",
-            "CB": "78-80",
-            "SL": "82-83",
-            "CH": "82-84",
-            "CT": "88-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 44%, CUT 21%, CH 14%, SL 14%",
-          "freq_l": "FB 40%, CH 25%, CUT 16%, CB 13%",
-          "freq_risp_r": "FB 46%, CUT 19%, SL 14%, SW 12%",
-          "freq_risp_l": "FB 34%, CH 28%, CUT 21%, CB 14%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 44%, CUT 21%, CH 14%, SL 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, CUT 19%, SL 14%, SW 12%</span><br><span class=\"freq-l\">LHH: FB 40%, CH 25%, CUT 16%, CB 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 34%, CH 28%, CUT 21%, CB 14%</span>",
-          "notes": "Ride on FB, high release. CH has some depth, CT is primary BB. More SL to RHH, CH to LHH",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Tyler Gough",
-          "name_display": "Gough, Tyler",
-          "throws": "R",
-          "mlb_id": -368999174,
-          "velo": {
-            "FB": "89-92",
-            "CB": "73-75",
-            "SL": "73-75",
-            "CH": "77-79",
-            "CT": "87-87",
-            "SPL": ""
-          },
-          "freq_r": "FB 46%, SL 20%, CB 18%, CH 13%",
-          "freq_l": "FB 43%, CH 31%, CB 20%, SL 5%",
-          "freq_risp_r": "FB 32%, SL 22%, CH 18%, CB 16%",
-          "freq_risp_l": "CH 44%, CB 26%, FB 25%, SL 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 46%, SL 20%, CB 18%, CH 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 32%, SL 22%, CH 18%, CB 16%</span><br><span class=\"freq-l\">LHH: FB 43%, CH 31%, CB 20%, SL 5%</span><br><span class=\"freq-risp\">RISP LHH: CH 44%, CB 26%, FB 25%, SL 4%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "76",
-          "name": "Josh James",
-          "name_display": "James, Josh",
-          "throws": "R",
-          "mlb_id": 657624,
-          "velo": {
-            "FB": "91-93",
-            "CB": "78-79",
-            "SL": "79-82",
-            "CH": "84-86",
-            "CT": "85-88",
-            "SPL": ""
-          },
-          "freq_r": "SL 69%, FB 31%",
-          "freq_l": "FB 50%, SL 38%, CH 12%",
-          "freq_risp_r": "FB 51%, SL 37%, CH 4%, CUT 4%",
-          "freq_risp_l": "FB 44%, SL 30%, CH 20%, CB 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 69%, FB 31%</span><br><span class=\"freq-risp\">RISP RHH: FB 51%, SL 37%, CH 4%, CUT 4%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 38%, CH 12%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, SL 30%, CH 20%, CB 4%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Michael Morales",
-          "name_display": "Morales, Michael",
-          "throws": "R",
-          "mlb_id": 691786,
-          "velo": {
-            "FB": "89-90",
-            "CB": "76-78",
-            "SL": "84-84",
-            "CH": "83-83",
-            "CT": "85-86",
-            "SPL": ""
-          },
-          "freq_r": "FB 30%, SL 26%, CUT 26%, CB 14%",
-          "freq_l": "FB 31%, CUT 20%, CH 19%, CB 18%",
-          "freq_risp_r": "FB 38%, CUT 29%, SL 23%, CB 10%",
-          "freq_risp_l": "FB 26%, CH 23%, CB 18%, SL 17%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 30%, SL 26%, CUT 26%, CB 14%</span><br><span class=\"freq-risp\">RISP RHH: FB 38%, CUT 29%, SL 23%, CB 10%</span><br><span class=\"freq-l\">LHH: FB 31%, CUT 20%, CH 19%, CB 18%</span><br><span class=\"freq-risp\">RISP LHH: FB 26%, CH 23%, CB 18%, SL 17%</span>",
-          "notes": "Avg. ride, some cut to 4S. Good extension. Sweeper to RHH, CB/CT to LHH. CB has depth and sweep",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "27",
-          "name": "Orlando Ortiz-Mayr",
-          "name_display": "Ortiz-Mayr, Orlando",
-          "throws": "R",
-          "mlb_id": 689508,
-          "velo": {
-            "FB": "91-92\nSNK 92-92",
-            "CB": "",
-            "SL": "81-82",
-            "CH": "86-86",
-            "CT": "87-87",
-            "SPL": ""
-          },
-          "freq_r": "SL 38%, FB 36%, CUT 17%, CH 4%",
-          "freq_l": "FB 30%, SL 30%, CH 19%, CUT 17%",
-          "freq_risp_r": "SL 52%, FB 26%, CUT 15%, CH 5%",
-          "freq_risp_l": "CH 30%, SL 29%, FB 23%, CUT 19%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 36%, CUT 17%, CH 4%</span><br><span class=\"freq-risp\">RISP RHH: SL 52%, FB 26%, CUT 15%, CH 5%</span><br><span class=\"freq-l\">LHH: FB 30%, SL 30%, CH 19%, CUT 17%</span><br><span class=\"freq-risp\">RISP LHH: CH 30%, SL 29%, FB 23%, CUT 19%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "42",
-          "name": "Noel Pinto",
-          "name_display": "Pinto, Noel (l)",
-          "throws": "L",
-          "mlb_id": 676984,
-          "velo": {
-            "FB": "83-84",
-            "CB": "70-70",
-            "SL": "72-74",
-            "CH": "75-78",
-            "CT": "81-81",
-            "SPL": ""
-          },
-          "freq_r": "FB 61%, CH 25%, SL 13%, CUT 1%",
-          "freq_l": "FB 60%, SL 33%, CH 4%, CUT 2%",
-          "freq_risp_r": "FB 46%, CH 34%, SL 19%, CUT 1%",
-          "freq_risp_l": "FB 68%, SL 21%, CH 10%, CUT 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 61%, CH 25%, SL 13%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, CH 34%, SL 19%, CUT 1%</span><br><span class=\"freq-l\">LHH: FB 60%, SL 33%, CH 4%, CUT 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 68%, SL 21%, CH 10%, CUT 1%</span>",
-          "notes": "Tons of FB, CH to RHH. Damage down in zone",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "9",
-          "name": "Erik Rivera",
-          "name_display": "Rivera, Erik (l)",
-          "throws": "L",
-          "mlb_id": 682992,
-          "velo": {
-            "FB": "94-95",
-            "CB": "",
-            "SL": "86-87",
-            "CH": "86-86",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 65%, SL 23%, CH 6%, CB 2%",
-          "freq_l": "FB 66%, SL 27%, CUT 2%, CB 2%",
-          "freq_risp_r": "FB 68%, SL 20%, CH 7%, CUT 3%",
-          "freq_risp_l": "FB 75%, SL 25%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 65%, SL 23%, CH 6%, CB 2%</span><br><span class=\"freq-risp\">RISP RHH: FB 68%, SL 20%, CH 7%, CUT 3%</span><br><span class=\"freq-l\">LHH: FB 66%, SL 27%, CUT 2%, CB 2%</span><br><span class=\"freq-risp\">RISP LHH: FB 75%, SL 25%</span>",
-          "notes": "Some ride on FB, short slider, high extension. Damage in to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Alex Santos",
-          "name_display": "Santos, Alex",
-          "throws": "R",
-          "mlb_id": 691012,
-          "velo": {
-            "FB": "93-94",
-            "CB": "81-82",
-            "SL": "81-82",
-            "CH": "93-93",
-            "CT": "87-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 47%, SL 30%, CUT 11%, SW 10%",
-          "freq_l": "FB 50%, SL 20%, CUT 17%, CB 6%",
-          "freq_risp_r": "FB 46%, SL 31%, SW 11%, CUT 10%",
-          "freq_risp_l": "FB 44%, CUT 23%, SL 21%, SW 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 47%, SL 30%, CUT 11%, SW 10%</span><br><span class=\"freq-risp\">RISP RHH: FB 46%, SL 31%, SW 11%, CUT 10%</span><br><span class=\"freq-l\">LHH: FB 50%, SL 20%, CUT 17%, CB 6%</span><br><span class=\"freq-risp\">RISP LHH: FB 44%, CUT 23%, SL 21%, SW 7%</span>",
-          "notes": "Avg FB movement, good sweeper with lift and sweep. Cutter to LHH SW to RHH. Wide release",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Charlee Soto",
-          "name_display": "Soto, Charlee",
-          "throws": "R",
-          "mlb_id": -458228708,
-          "velo": {
-            "FB": "96-98",
-            "CB": "",
-            "SL": "86-87",
-            "CH": "87-89",
-            "CT": "88-89",
-            "SPL": ""
-          },
-          "freq_r": "FB 39%, SL 27%, CUT 21%, SNK 6%",
-          "freq_l": "FB 57%, CH 19%, CUT 10%, SL 10%",
-          "freq_risp_r": "FB 37%, SL 26%, SNK 18%, CH 14%",
-          "freq_risp_l": "FB 38%, CH 29%, SNK 19%, SL 10%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 39%, SL 27%, CUT 21%, SNK 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 37%, SL 26%, SNK 18%, CH 14%</span><br><span class=\"freq-l\">LHH: FB 57%, CH 19%, CUT 10%, SL 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 38%, CH 29%, SNK 19%, SL 10%</span>",
-          "notes": "Ride and run, short slider, most pitches move arm side. Damage up and in to LHH, middle to RHH.",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "37",
-          "name": "Eric Torres",
-          "name_display": "Torres, Eric (l)",
-          "throws": "L",
-          "mlb_id": 701539,
-          "velo": {
-            "FB": "89-90\nSNK",
-            "CB": "75-75",
-            "SL": "75-77",
-            "CH": "89-89",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 77%, SL 15%, CH 7%, CB 0%",
-          "freq_l": "FB 77%, SL 22%, CH 1%, CUT 0%",
-          "freq_risp_r": "FB 82%, SL 15%, CH 3%",
-          "freq_risp_l": "FB 74%, SL 24%, CH 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 77%, SL 15%, CH 7%, CB 0%</span><br><span class=\"freq-risp\">RISP RHH: FB 82%, SL 15%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 77%, SL 22%, CH 1%, CUT 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 74%, SL 24%, CH 1%</span>",
-          "notes": "Run on FB, Sweeper to LHH, low/wide release",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Mario Zabala",
-          "name_display": "Zabala, Mario",
-          "throws": "R",
-          "mlb_id": -174792236,
-          "velo": {
-            "FB": "92-93",
-            "CB": "",
-            "SL": "79-81",
+            "FB": "85-86",
+            "CB": "78-78",
+            "SL": "80-80",
             "CH": "",
             "CT": "",
             "SPL": ""
           },
-          "freq_r": "FB 71%, SL 29%",
-          "freq_l": "FB 73%, SL 27%",
-          "freq_risp_r": "FB 72%, SL 26%, CH 1%",
-          "freq_risp_l": "FB 70%, SL 30%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 71%, SL 29%</span><br><span class=\"freq-risp\">RISP RHH: FB 72%, SL 26%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP LHH: FB 70%, SL 30%</span>",
-          "notes": "Good extension, some ride and short slider. High FB usage. See it up.",
+          "freq_r": "SL 35%, SPL 30%, FB 20%, CB 15%",
+          "freq_l": "FB 50%, SPL 31%, CH 12%, SL 6%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 35%, SPL 30%, FB 20%, CB 15%</span><br><span class=\"freq-l\">LHH: FB 50%, SPL 31%, CH 12%, SL 6%</span>",
+          "notes": "Extension and low release height. works up with FB",
           "needs_data": false,
-          "appeared_lbprc": false
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "40",
+          "name": "Nick Trabacchi",
+          "name_display": "Trabacchi, Nick",
+          "throws": "R",
+          "mlb_id": 806713,
+          "velo": {
+            "FB": "92-92",
+            "CB": "79-79",
+            "SL": "84-84",
+            "CH": "84-84",
+            "CT": "86-86",
+            "SPL": ""
+          },
+          "freq_r": "FB 49%, SL 34%, CH 13%, CB 1%",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 49%, SL 34%, CH 13%, CB 1%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "60",
+          "name": "Conner Floyd",
+          "name_display": "Floyd, Conner",
+          "throws": "R",
+          "mlb_id": -560516092,
+          "velo": {
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 73%, SL 27%",
+          "freq_l": "FB 73%, SL 27%",
+          "freq_risp_r": "FB 59%, SL 41%",
+          "freq_risp_l": "FB 60%, SL 40%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 41%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 27%</span><br><span class=\"freq-risp\">RISP LHH: FB 60%, SL 40%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "70",
+          "name": "Sydney Duprey",
+          "name_display": "Duprey, Sydney (l)",
+          "throws": "L",
+          "mlb_id": 656389,
+          "velo": {
+            "FB": "84-86",
+            "CB": "72-79",
+            "SL": "80-80",
+            "CH": "75-86",
+            "CT": "",
+            "SPL": "76-80"
+          },
+          "freq_r": "FB 54%, CH 41%, SL 4%",
+          "freq_l": "FB 58%, SL 31%, CH 10%",
+          "freq_risp_r": "FB 56%, CH 34%, SL 9%",
+          "freq_risp_l": "FB 67%, CH 11%, SL 11%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, CH 34%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, CH 11%, SL 11%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "65",
+          "name": "Junior Cerda",
+          "name_display": "Cerda, Junior",
+          "throws": "R",
+          "mlb_id": -886598351,
+          "velo": {
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": true
         }
       ],
-      "appeared_count": 22
+      "appeared_count": 18
     },
     "SJU": {
       "team": "SJU",
@@ -3869,52 +2029,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "46",
-          "name": "Freddie Cabrera",
-          "name_display": "Cabrera, Freddie",
-          "throws": "R",
-          "mlb_id": 605167,
-          "velo": {
-            "FB": "82-83\nSNK 87-87",
-            "CB": "71-71",
-            "SL": "79-83",
-            "CH": "73-85",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SL 38%, FB 35%, SNK 18%, CH 5%",
-          "freq_l": "FB 31%, CH 24%, SNK 21%, SL 20%",
-          "freq_risp_r": "FB 40%, SL 33%, CH 20%",
-          "freq_risp_l": "CH 33%, SNK 33%, SL 33%",
-          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 35%, SNK 18%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 40%, SL 33%, CH 20%</span><br><span class=\"freq-l\">LHH: FB 31%, CH 24%, SNK 21%, SL 20%</span><br><span class=\"freq-risp\">RISP LHH: CH 33%, SNK 33%, SL 33%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "43",
-          "name": "Miguel Cirino",
-          "name_display": "Cirino, Miguel",
-          "throws": "R",
-          "mlb_id": 690616,
-          "velo": {
-            "FB": "90-92",
-            "CB": "73-78",
-            "SL": "77-79",
-            "CH": "84-87",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 49%, SL 25%, SNK 15%, CB 6%",
-          "freq_l": "FB 50%, CH 25%, SNK 18%, SL 3%",
-          "freq_risp_r": "FB 47%, SL 45%, SNK 5%, CH 3%",
-          "freq_risp_l": "FB 54%, SL 21%, CH 19%, SNK 6%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 49%, SL 25%, SNK 15%, CB 6%</span><br><span class=\"freq-risp\">RISP RHH: FB 47%, SL 45%, SNK 5%, CH 3%</span><br><span class=\"freq-l\">LHH: FB 50%, CH 25%, SNK 18%, SL 3%</span><br><span class=\"freq-risp\">RISP LHH: FB 54%, SL 21%, CH 19%, SNK 6%</span>",
-          "notes": "Lives in zone to LHH, very high FB usage to LHH. to RHH more even between SL and FB, heavy SL usage with 2K.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "58",
           "name": "Jose Cruz",
           "name_display": "Cruz, Jose",
@@ -3938,52 +2052,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "",
-          "name": "Sidney Duprey",
-          "name_display": "Duprey, Sidney (l)",
-          "throws": "L",
-          "mlb_id": -2222463738,
-          "velo": {
-            "FB": "84-86",
-            "CB": "72-79",
-            "SL": "80-80",
-            "CH": "75-86",
-            "CT": "",
-            "SPL": "76-80"
-          },
-          "freq_r": "FB 54%, CH 41%, SL 4%",
-          "freq_l": "FB 58%, SL 31%, CH 10%",
-          "freq_risp_r": "FB 56%, CH 34%, SL 9%",
-          "freq_risp_l": "FB 67%, CH 11%, SL 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 54%, CH 41%, SL 4%</span><br><span class=\"freq-risp\">RISP RHH: FB 56%, CH 34%, SL 9%</span><br><span class=\"freq-l\">LHH: FB 58%, SL 31%, CH 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 67%, CH 11%, SL 11%</span>",
-          "notes": "High extension LHP, more run than ride on FB. CB has some sweep and is smaller. Mostly FB.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Narita Haruse",
-          "name_display": "Haruse, Narita",
-          "throws": "",
-          "mlb_id": -3814123481,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "High extension, high FB usage, mostly FB CT. High velocity up to 96. Damage middle away to LHH.",
-          "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "56",
           "name": "Ivan Houellemont",
           "name_display": "Houellemont, Ivan",
@@ -4003,52 +2071,6 @@
           "freq_risp_l": "FB 55%, SL 20%, CH 12%, CB 6%",
           "freq_html": "<span class=\"freq-r\">RHH: SL 49%, CUT 20%, CH 16%, FB 16%</span><br><span class=\"freq-risp\">RISP RHH: SL 39%, FB 38%, CB 14%, CH 7%</span><br><span class=\"freq-l\">LHH: CH 37%, FB 30%, CUT 17%, SL 13%</span><br><span class=\"freq-risp\">RISP LHH: FB 55%, SL 20%, CH 12%, CB 6%</span>",
           "notes": "Heavy FB usage, low velocity, damage away to both sides.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "33",
-          "name": "Ralph Garza Jr.",
-          "name_display": "Jr., Ralph Garza",
-          "throws": "R",
-          "mlb_id": 621248,
-          "velo": {
-            "FB": "91-92\nSNK 87-88",
-            "CB": "79-81",
-            "SL": "77-78",
-            "CH": "82-84",
-            "CT": "89-90",
-            "SPL": ""
-          },
-          "freq_r": "SNK 51%, SL 44%, CUT 3%, FB 1%",
-          "freq_l": "FB 39%, CH 34%, CUT 19%, CB 7%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 51%, SL 44%, CUT 3%, FB 1%</span><br><span class=\"freq-l\">LHH: FB 39%, CH 34%, CUT 19%, CB 7%</span>",
-          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "91",
-          "name": "Victor Lopez",
-          "name_display": "Lopez, Victor",
-          "throws": "",
-          "mlb_id": -405746445,
-          "velo": {
-            "FB": "92-92",
-            "CB": "81-81",
-            "SL": "84-84",
-            "CH": "85-85",
-            "CT": "86-86",
-            "SPL": ""
-          },
-          "freq_r": "FB 41%, SL 28%, SNK 17%, CH 10%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 41%, SL 28%, SNK 17%, CH 10%</span>",
-          "notes": "",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -4076,7 +2098,7 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "",
+          "jersey": "99",
           "name": "Jean Ortega",
           "name_display": "Ortega, Jean",
           "throws": "R",
@@ -4096,52 +2118,6 @@
           "freq_html": "",
           "notes": "",
           "needs_data": true,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Julio Ortiz",
-          "name_display": "Ortiz, Julio",
-          "throws": "R",
-          "mlb_id": -429393160,
-          "velo": {
-            "FB": "96-96",
-            "CB": "",
-            "SL": "87-87",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 83%, SL 17%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: FB 83%, SL 17%</span>",
-          "notes": "FB SL only but 75% FB. High velocity, has ride but can get hit if in zone even on top rail. SL is short like a cutter/gyro. Generally not in zone at all.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "14",
-          "name": "Andrew Peters",
-          "name_display": "Peters, Andrew",
-          "throws": "R",
-          "mlb_id": 687107,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 64%, SL 32%",
-          "freq_l": "FB 46%, SL 31%, CH 9%",
-          "freq_risp_r": "FB 69%, SL 25%",
-          "freq_risp_l": "FB 37%, SL 33%, CH 11%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 64%, SL 32%</span><br><span class=\"freq-risp\">RISP RHH: FB 69%, SL 25%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 31%, CH 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 37%, SL 33%, CH 11%</span>",
-          "notes": "",
-          "needs_data": false,
           "appeared_lbprc": true
         },
         {
@@ -4187,29 +2163,6 @@
           "freq_risp_l": "FB 71%, SL 25%, CB 2%, CH 1%",
           "freq_html": "<span class=\"freq-r\">RHH: FB 69%, SL 22%, CH 8%, SPL 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 59%, SL 40%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 79%, SL 20%, CH 1%</span><br><span class=\"freq-risp\">RISP LHH: FB 71%, SL 25%, CB 2%, CH 1%</span>",
           "notes": "High fb usage, low slot LHP. Cuts the heater, no ride, not much run. Good shape on sweeper, throws at 30% for both sides. Nothing arm side.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "95",
-          "name": "Matthew Rivera",
-          "name_display": "Rivera, Matthew",
-          "throws": "R",
-          "mlb_id": 681344,
-          "velo": {
-            "FB": "87-90",
-            "CB": "72-74",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "CB 78%, FB 22%",
-          "freq_l": "FB 54%, CB 46%",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: CB 78%, FB 22%</span><br><span class=\"freq-l\">LHH: FB 54%, CB 46%</span>",
-          "notes": "Even FB and CB usage (small sample). Normal release height.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -4260,121 +2213,6 @@
           "appeared_lbprc": true
         },
         {
-          "jersey": "54",
-          "name": "Ryder Ryan",
-          "name_display": "Ryan, Ryder",
-          "throws": "R",
-          "mlb_id": 656924,
-          "velo": {
-            "FB": "92-93\nSNK",
-            "CB": "",
-            "SL": "81-82",
-            "CH": "87-89",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SNK 76%, SL 23%, FB 1%",
-          "freq_l": "SNK 72%, CH 14%, SL 12%, FB 2%",
-          "freq_risp_r": "SL 42%, SNK 32%, FB 12%, CH 11%",
-          "freq_risp_l": "SL 34%, CH 24%, FB 22%, SNK 18%",
-          "freq_html": "<span class=\"freq-r\">RHH: SNK 76%, SL 23%, FB 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 42%, SNK 32%, FB 12%, CH 11%</span><br><span class=\"freq-l\">LHH: SNK 72%, CH 14%, SL 12%, FB 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 34%, CH 24%, FB 22%, SNK 18%</span>",
-          "notes": "Low FB usage. Uses SNK more. High SL usage to RHH and will throw both SL and CH to LHH. SL has some sweep in low 80s, SNK is heavy and has run up to 94. 4S shape not much ride, some run. CH has depth, similar shape to SNK and only 4 mph off. Funky release, opens front side early, low slow. Damage in to RHH and in to LHH.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "96",
-          "name": "Keishin Saito",
-          "name_display": "Saito, Keishin",
-          "throws": "R",
-          "mlb_id": -322791781,
-          "velo": {
-            "FB": "92-92",
-            "CB": "77-77",
-            "SL": "85-85",
-            "CH": "86-86",
-            "CT": "89-89",
-            "SPL": "85-85"
-          },
-          "freq_r": "SL 40%, FB 34%, CB 15%, SPL 6%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: SL 40%, FB 34%, CB 15%, SPL 6%</span>",
-          "notes": "Wild in small sample.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "67",
-          "name": "Giovanni Soto",
-          "name_display": "Soto, Giovanni (l)",
-          "throws": "L",
-          "mlb_id": 543803,
-          "velo": {
-            "FB": "86-88",
-            "CB": "71-74",
-            "SL": "75-81",
-            "CH": "73-77",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 53%, CH 28%, SL 12%, CB 7%",
-          "freq_l": "FB 53%, SL 37%, CB 6%, CH 3%",
-          "freq_risp_r": "FB 53%, CH 29%, SL 13%, CB 4%",
-          "freq_risp_l": "SL 54%, FB 41%, CB 4%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CH 28%, SL 12%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, CH 29%, SL 13%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 37%, CB 6%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 41%, CB 4%</span>",
-          "notes": "Low slot LHP, high FB usage. Upper 80s, gets whiff on SL and CH. SL to LHH and CH to RHH. HIGH in zone rates in hitter ahead counts and almost always a heater.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "3",
-          "name": "Brady Tedesco",
-          "name_display": "Tedesco, Brady (l)",
-          "throws": "L",
-          "mlb_id": 805749,
-          "velo": {
-            "FB": "84-85\nSNK 86-86",
-            "CB": "73-75",
-            "SL": "77-77",
-            "CH": "78-79",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "CH 46%, CB 20%, SNK 14%, FB 13%",
-          "freq_l": "CH 46%, CB 24%, SPL 11%, FB 10%",
-          "freq_risp_r": "FB 42%, CH 39%, SL 10%, CB 7%",
-          "freq_risp_l": "FB 41%, SL 36%, CB 13%, CH 7%",
-          "freq_html": "<span class=\"freq-r\">RHH: CH 46%, CB 20%, SNK 14%, FB 13%</span><br><span class=\"freq-risp\">RISP RHH: FB 42%, CH 39%, SL 10%, CB 7%</span><br><span class=\"freq-l\">LHH: CH 46%, CB 24%, SPL 11%, FB 10%</span><br><span class=\"freq-risp\">RISP LHH: FB 41%, SL 36%, CB 13%, CH 7%</span>",
-          "notes": "Wide release LHP. High FB usage, some ride some run. High CH usage to RHH, CB to LHH. Some ride some run, slurve shape to CH, and CH not much depth with run, in upper 70s.",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
-          "jersey": "55",
-          "name": "Matt Tenuta",
-          "name_display": "Tenuta, Matt (l)",
-          "throws": "L",
-          "mlb_id": 621343,
-          "velo": {
-            "FB": "90-90\nSNK 89-89",
-            "CB": "78-78",
-            "SL": "79-79",
-            "CH": "86-86",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "SNK 56%, CH 33%, SL 5%, CB 3%",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">ALL: SNK 56%, CH 33%, SL 5%, CB 3%</span>",
-          "notes": "",
-          "needs_data": false,
-          "appeared_lbprc": true
-        },
-        {
           "jersey": "29",
           "name": "Alexuan Vega",
           "name_display": "Vega, Alexuan (l)",
@@ -4421,6 +2259,211 @@
           "appeared_lbprc": true
         },
         {
+          "jersey": "92",
+          "name": "Haruse Narita",
+          "name_display": "Haruse Narita",
+          "throws": "R",
+          "mlb_id": -670692245,
+          "velo": {
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "",
+          "freq_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": false
+        },
+        {
+          "jersey": "67",
+          "name": "Giovanni Soto",
+          "name_display": "Soto, Giovanni (l)",
+          "throws": "L",
+          "mlb_id": 543803,
+          "velo": {
+            "FB": "86-88",
+            "CB": "71-74",
+            "SL": "75-81",
+            "CH": "73-77",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 53%, CH 28%, SL 12%, CB 7%",
+          "freq_l": "FB 53%, SL 37%, CB 6%, CH 3%",
+          "freq_risp_r": "FB 53%, CH 29%, SL 13%, CB 4%",
+          "freq_risp_l": "SL 54%, FB 41%, CB 4%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 53%, CH 28%, SL 12%, CB 7%</span><br><span class=\"freq-risp\">RISP RHH: FB 53%, CH 29%, SL 13%, CB 4%</span><br><span class=\"freq-l\">LHH: FB 53%, SL 37%, CB 6%, CH 3%</span><br><span class=\"freq-risp\">RISP LHH: SL 54%, FB 41%, CB 4%</span>",
+          "notes": "Low slot LHP, high FB usage. Upper 80s, gets whiff on SL and CH. SL to LHH and CH to RHH. HIGH in zone rates in hitter ahead counts and almost always a heater.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "95",
+          "name": "Matthew Rivera",
+          "name_display": "Rivera, Matthew",
+          "throws": "R",
+          "mlb_id": 681344,
+          "velo": {
+            "FB": "87-90",
+            "CB": "72-74",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "CB 78%, FB 22%",
+          "freq_l": "FB 54%, CB 46%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: CB 78%, FB 22%</span><br><span class=\"freq-l\">LHH: FB 54%, CB 46%</span>",
+          "notes": "Even FB and CB usage (small sample). Normal release height.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "54",
+          "name": "Ryder Ryan",
+          "name_display": "Ryan, Ryder",
+          "throws": "R",
+          "mlb_id": 656924,
+          "velo": {
+            "FB": "92-93\nSNK",
+            "CB": "",
+            "SL": "81-82",
+            "CH": "87-89",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "SNK 76%, SL 23%, FB 1%",
+          "freq_l": "SNK 72%, CH 14%, SL 12%, FB 2%",
+          "freq_risp_r": "SL 42%, SNK 32%, FB 12%, CH 11%",
+          "freq_risp_l": "SL 34%, CH 24%, FB 22%, SNK 18%",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 76%, SL 23%, FB 1%</span><br><span class=\"freq-risp\">RISP RHH: SL 42%, SNK 32%, FB 12%, CH 11%</span><br><span class=\"freq-l\">LHH: SNK 72%, CH 14%, SL 12%, FB 2%</span><br><span class=\"freq-risp\">RISP LHH: SL 34%, CH 24%, FB 22%, SNK 18%</span>",
+          "notes": "Low FB usage. Uses SNK more. High SL usage to RHH and will throw both SL and CH to LHH. SL has some sweep in low 80s, SNK is heavy and has run up to 94. 4S shape not much ride, some run. CH has depth, similar shape to SNK and only 4 mph off. Funky release, opens front side early, low slow. Damage in to RHH and in to LHH.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "46",
+          "name": "Freddie Cabrera",
+          "name_display": "Cabrera, Freddie",
+          "throws": "R",
+          "mlb_id": 605167,
+          "velo": {
+            "FB": "82-83\nSNK 87-87",
+            "CB": "71-71",
+            "SL": "79-83",
+            "CH": "73-85",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "SL 38%, FB 35%, SNK 18%, CH 5%",
+          "freq_l": "FB 31%, CH 24%, SNK 21%, SL 20%",
+          "freq_risp_r": "FB 40%, SL 33%, CH 20%",
+          "freq_risp_l": "CH 33%, SNK 33%, SL 33%",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 38%, FB 35%, SNK 18%, CH 5%</span><br><span class=\"freq-risp\">RISP RHH: FB 40%, SL 33%, CH 20%</span><br><span class=\"freq-l\">LHH: FB 31%, CH 24%, SNK 21%, SL 20%</span><br><span class=\"freq-risp\">RISP LHH: CH 33%, SNK 33%, SL 33%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "55",
+          "name": "Matt Tenuta",
+          "name_display": "Tenuta, Matt (l)",
+          "throws": "L",
+          "mlb_id": 621343,
+          "velo": {
+            "FB": "90-90\nSNK 89-89",
+            "CB": "78-78",
+            "SL": "79-79",
+            "CH": "86-86",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "SNK 56%, CH 33%, SL 5%, CB 3%",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">ALL: SNK 56%, CH 33%, SL 5%, CB 3%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "33",
+          "name": "Ralph Garza Jr.",
+          "name_display": "Jr., Ralph Garza",
+          "throws": "R",
+          "mlb_id": 621248,
+          "velo": {
+            "FB": "91-92\nSNK 87-88",
+            "CB": "79-81",
+            "SL": "77-78",
+            "CH": "82-84",
+            "CT": "89-90",
+            "SPL": ""
+          },
+          "freq_r": "SNK 51%, SL 44%, CUT 3%, FB 1%",
+          "freq_l": "FB 39%, CH 34%, CUT 19%, CB 7%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: SNK 51%, SL 44%, CUT 3%, FB 1%</span><br><span class=\"freq-l\">LHH: FB 39%, CH 34%, CUT 19%, CB 7%</span>",
+          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "91",
+          "name": "Victor Lopez",
+          "name_display": "Lopez, Victor",
+          "throws": "",
+          "mlb_id": -405746445,
+          "velo": {
+            "FB": "92-92",
+            "CB": "81-81",
+            "SL": "84-84",
+            "CH": "85-85",
+            "CT": "86-86",
+            "SPL": ""
+          },
+          "freq_r": "FB 41%, SL 28%, SNK 17%, CH 10%",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">ALL: FB 41%, SL 28%, SNK 17%, CH 10%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
+          "jersey": "14",
+          "name": "Andrew Peters",
+          "name_display": "Peters, Andrew",
+          "throws": "R",
+          "mlb_id": 687107,
+          "velo": {
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "FB 64%, SL 32%",
+          "freq_l": "FB 46%, SL 31%, CH 9%",
+          "freq_risp_r": "FB 69%, SL 25%",
+          "freq_risp_l": "FB 37%, SL 33%, CH 11%",
+          "freq_html": "<span class=\"freq-r\">RHH: FB 64%, SL 32%</span><br><span class=\"freq-risp\">RISP RHH: FB 69%, SL 25%</span><br><span class=\"freq-l\">LHH: FB 46%, SL 31%, CH 9%</span><br><span class=\"freq-risp\">RISP LHH: FB 37%, SL 33%, CH 11%</span>",
+          "notes": "",
+          "needs_data": false,
+          "appeared_lbprc": true
+        },
+        {
           "jersey": "3",
           "name": "Cameron Gann",
           "name_display": "Gann, Cameron",
@@ -4442,78 +2485,380 @@
           "notes": "",
           "needs_data": true,
           "appeared_lbprc": false
-        },
-        {
-          "jersey": "99",
-          "name": "Jean Felix Ortega",
-          "name_display": "Ortega, Jean Felix",
-          "throws": "",
-          "mlb_id": 458960,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "36",
-          "name": "Julio Cesar Ortiz",
-          "name_display": "Ortiz, Julio Cesar",
-          "throws": "R",
-          "mlb_id": 683650,
-          "velo": {
-            "FB": "95-97",
-            "CB": "",
-            "SL": "84-87",
-            "CH": "86-86",
-            "CT": "87-87",
-            "SPL": "87-87"
-          },
-          "freq_r": "FB 68%, SL 30%, CH 1%, CUT 1%",
-          "freq_l": "FB 73%, SL 25%, CUT 1%, CH 0%",
-          "freq_risp_r": "FB 58%, SL 30%, CUT 10%, CH 1%",
-          "freq_risp_l": "FB 72%, SL 20%, CUT 6%, SNK 1%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 68%, SL 30%, CH 1%, CUT 1%</span><br><span class=\"freq-risp\">RISP RHH: FB 58%, SL 30%, CUT 10%, CH 1%</span><br><span class=\"freq-l\">LHH: FB 73%, SL 25%, CUT 1%, CH 0%</span><br><span class=\"freq-risp\">RISP LHH: FB 72%, SL 20%, CUT 6%, SNK 1%</span>",
-          "notes": "FB SL only but 75% FB. High velocity, has ride but can get hit if in zone even on top rail. SL is short like a cutter/gyro. Generally not in zone at all.",
-          "needs_data": false,
-          "appeared_lbprc": false
-        },
-        {
-          "jersey": "",
-          "name": "Randy Ramnarace",
-          "name_display": "Ramnarace, Randy",
-          "throws": "R",
-          "mlb_id": -842689811,
-          "velo": {
-            "FB": "90-92",
-            "CB": "77-79",
-            "SL": "86-88",
-            "CH": "87-87",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "FB 55%, SL 26%, CUT 9%, CB 9%",
-          "freq_l": "FB 61%, CB 18%, SL 14%, CUT 5%",
-          "freq_risp_r": "FB 50%, SL 28%, CUT 12%, CB 8%",
-          "freq_risp_l": "FB 62%, CB 17%, SL 15%, CUT 5%",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 55%, SL 26%, CUT 9%, CB 9%</span><br><span class=\"freq-risp\">RISP RHH: FB 50%, SL 28%, CUT 12%, CB 8%</span><br><span class=\"freq-l\">LHH: FB 61%, CB 18%, SL 14%, CUT 5%</span><br><span class=\"freq-risp\">RISP LHH: FB 62%, CB 17%, SL 15%, CUT 5%</span>",
-          "notes": "High slot RHP, Heavy fb usage. CB to LHH and SL to RHH. Cut ride to the FB and some life and sweep on SL. CB is slurve. SL is best pitch (up to 89). Damage away to RHH, middle to LHH.",
-          "needs_data": false,
-          "appeared_lbprc": false
         }
       ],
-      "appeared_count": 25
+      "appeared_count": 19
     }
+  },
+  "nov23_official_active_gate": {
+    "updated": "2026-12-08T19:19:13Z",
+    "source": "Dec 7 2026 MAY transactions: released Martinez/Nieves/Yariel Rodriguez; activated Colon (#69), Devin Ortiz (#56), Bentz (#46), Flynn (#45). 14 pitchers on one-page/export (Goddard set + Colon/Bentz/Flynn). Game pen: Bentz + Colon + Flynn with Ausua/L. Ramos still unavailable.",
+    "removed_n": 89,
+    "kept_n": 105,
+    "added_stubs_n": 1,
+    "removed": [
+      {
+        "team": "SAN",
+        "name": "Andrew Baker"
+      },
+      {
+        "team": "SAN",
+        "name": "Trey Braithwaite"
+      },
+      {
+        "team": "SAN",
+        "name": "Emmanuel Chapman"
+      },
+      {
+        "team": "SAN",
+        "name": "Jack Hartman"
+      },
+      {
+        "team": "SAN",
+        "name": "Jose Rodriguez"
+      },
+      {
+        "team": "SAN",
+        "name": "Edwin Alicea"
+      },
+      {
+        "team": "SAN",
+        "name": "Luis Calderon"
+      },
+      {
+        "team": "SAN",
+        "name": "Edgar Colon"
+      },
+      {
+        "team": "SAN",
+        "name": "Fernando Cruz"
+      },
+      {
+        "team": "SAN",
+        "name": "Alexis Diaz"
+      },
+      {
+        "team": "SAN",
+        "name": "Jason Garcia"
+      },
+      {
+        "team": "SAN",
+        "name": "Dominic Hamel"
+      },
+      {
+        "team": "SAN",
+        "name": "Angel Lopez"
+      },
+      {
+        "team": "SAN",
+        "name": "Joseph Montalvo"
+      },
+      {
+        "team": "SAN",
+        "name": "Jordan Morales"
+      },
+      {
+        "team": "SAN",
+        "name": "Jose Pena"
+      },
+      {
+        "team": "SAN",
+        "name": "Joshua Torres"
+      },
+      {
+        "team": "SAN",
+        "name": "Nick Travieso"
+      },
+      {
+        "team": "SAN",
+        "name": "Austin Warner"
+      },
+      {
+        "team": "CAG",
+        "name": "Juan Echevarría"
+      },
+      {
+        "team": "CAG",
+        "name": "Yacksel Rios"
+      },
+      {
+        "team": "CAG",
+        "name": "Zach Veen"
+      },
+      {
+        "team": "CAG",
+        "name": "Jarret Whorff"
+      },
+      {
+        "team": "CAG",
+        "name": "Magdiel Cotto"
+      },
+      {
+        "team": "CAG",
+        "name": "Steven Echavarria"
+      },
+      {
+        "team": "CAG",
+        "name": "Duane Underwood Jr."
+      },
+      {
+        "team": "CAG",
+        "name": "Anthony Maldonado"
+      },
+      {
+        "team": "CAG",
+        "name": "Nicholas Padilla"
+      },
+      {
+        "team": "CAG",
+        "name": "Carlos Torres"
+      },
+      {
+        "team": "CAR",
+        "name": "Miguel Ausua"
+      },
+      {
+        "team": "CAR",
+        "name": "Riley Gowens"
+      },
+      {
+        "team": "CAR",
+        "name": "Kenen Irizarry"
+      },
+      {
+        "team": "CAR",
+        "name": "Joe Jimenez"
+      },
+      {
+        "team": "CAR",
+        "name": "Bryan Marrrero"
+      },
+      {
+        "team": "CAR",
+        "name": "Keishin Nagamizu"
+      },
+      {
+        "team": "CAR",
+        "name": "Ricardo Velez"
+      },
+      {
+        "team": "CAR",
+        "name": "Cody Bolton"
+      },
+      {
+        "team": "CAR",
+        "name": "Jarrette Bonet"
+      },
+      {
+        "team": "CAR",
+        "name": "Raymond Burgos"
+      },
+      {
+        "team": "CAR",
+        "name": "Saul Gonzalez"
+      },
+      {
+        "team": "CAR",
+        "name": "Adiel Melendez"
+      },
+      {
+        "team": "CAR",
+        "name": "Johzan Oquendo"
+      },
+      {
+        "team": "CAR",
+        "name": "JeanPierre Ortiz"
+      },
+      {
+        "team": "CAR",
+        "name": "Elmer Rodriguez"
+      },
+      {
+        "team": "CAR",
+        "name": "Pitterson Rosa"
+      },
+      {
+        "team": "CAR",
+        "name": "Nathan Torres"
+      },
+      {
+        "team": "MAY",
+        "name": "Sean Barnett"
+      },
+      {
+        "team": "MAY",
+        "name": "Luis Leroy Cruz"
+      },
+      {
+        "team": "MAY",
+        "name": "Eddy Demurias"
+      },
+      {
+        "team": "MAY",
+        "name": "Nelvin Fuentes"
+      },
+      {
+        "team": "MAY",
+        "name": "Ashton Goudeau"
+      },
+      {
+        "team": "MAY",
+        "name": "Jonathan Haab"
+      },
+      {
+        "team": "MAY",
+        "name": "Hector Hernandez"
+      },
+      {
+        "team": "MAY",
+        "name": "Jorge Lopez"
+      },
+      {
+        "team": "MAY",
+        "name": "Miguel Martinez"
+      },
+      {
+        "team": "MAY",
+        "name": "Yariel Rodriguez"
+      },
+      {
+        "team": "MAY",
+        "name": "Bryant Salgado"
+      },
+      {
+        "team": "MAY",
+        "name": "Kazuto Taguchi"
+      },
+      {
+        "team": "MAY",
+        "name": "Alexander Castro"
+      },
+      {
+        "team": "MAY",
+        "name": "Eddie Demurias"
+      },
+      {
+        "team": "MAY",
+        "name": "Davian Garcia"
+      },
+      {
+        "team": "MAY",
+        "name": "Luis Quinonez"
+      },
+      {
+        "team": "MAY",
+        "name": "Devin Rivera"
+      },
+      {
+        "team": "MAY",
+        "name": "Antonio Velez"
+      },
+      {
+        "team": "MAY",
+        "name": "Derek West"
+      },
+      {
+        "team": "PON",
+        "name": "Sidney Duprey"
+      },
+      {
+        "team": "PON",
+        "name": "Juan Marcano"
+      },
+      {
+        "team": "PON",
+        "name": "Ryan Murphy"
+      },
+      {
+        "team": "PON",
+        "name": "Gabriel Rodriguez"
+      },
+      {
+        "team": "PON",
+        "name": "Ricky Castro"
+      },
+      {
+        "team": "PON",
+        "name": "Tyler Gough"
+      },
+      {
+        "team": "PON",
+        "name": "Josh James"
+      },
+      {
+        "team": "PON",
+        "name": "Michael Morales"
+      },
+      {
+        "team": "PON",
+        "name": "Orlando Ortiz-Mayr"
+      },
+      {
+        "team": "PON",
+        "name": "Noel Pinto"
+      },
+      {
+        "team": "PON",
+        "name": "Erik Rivera"
+      },
+      {
+        "team": "PON",
+        "name": "Alex Santos"
+      },
+      {
+        "team": "PON",
+        "name": "Charlee Soto"
+      },
+      {
+        "team": "PON",
+        "name": "Eric Torres"
+      },
+      {
+        "team": "PON",
+        "name": "Mario Zabala"
+      },
+      {
+        "team": "SJU",
+        "name": "Miguel Cirino"
+      },
+      {
+        "team": "SJU",
+        "name": "Sidney Duprey"
+      },
+      {
+        "team": "SJU",
+        "name": "Narita Haruse"
+      },
+      {
+        "team": "SJU",
+        "name": "Julio Ortiz"
+      },
+      {
+        "team": "SJU",
+        "name": "Keishin Saito"
+      },
+      {
+        "team": "SJU",
+        "name": "Brady Tedesco"
+      },
+      {
+        "team": "SJU",
+        "name": "Jean Felix Ortega"
+      },
+      {
+        "team": "SJU",
+        "name": "Julio Cesar Ortiz"
+      },
+      {
+        "team": "SJU",
+        "name": "Randy Ramnarace"
+      }
+    ],
+    "added_stubs": [
+      {
+        "team": "SJU",
+        "name": "Haruse Narita"
+      }
+    ]
   }
 }
