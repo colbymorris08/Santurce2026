@@ -1,15 +1,18 @@
 {
-  "updated": "2026-12-08T20:05:13Z",
+  "updated": "2026-12-08T20:18:11Z",
   "filled_hitters": [],
   "filled_pitchers": [],
   "null_hitters": [],
   "null_pitchers": [],
   "yokogawa": {
     "source": "Synergy arsenal hand pitches (no Trackman lookup)",
+    "trackman_found": false,
     "pitches": {
       "L": 234,
       "R": 210
-    }
+    },
+    "whiff_note": "Overall arsenal whiff 15.5% applied; Synergy has no per-hand whiff/GB",
+    "evidence": "runs/dec8_yokogawa_trackman_probe.json \u2014 0 name hits local + API across 4 date windows (134\u2013244 pitchers); Ponce winter list has no Yokogawa"
   },
   "pulled": [],
   "garcia_pbp": true

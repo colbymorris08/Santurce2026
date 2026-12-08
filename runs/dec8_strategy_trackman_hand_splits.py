@@ -7,6 +7,10 @@ Pitchers: pitcherAggregated playerHandedness Left/Right (= vs LHH / vs RHH).
 
 Writes data/pregame_card_stats.json vs_l / vs_r (whiff, GB, K, AVG, OPS when present).
 Full wire for Kai Yokogawa when Trackman sample exists.
+
+Note (dec8 probe): Kai Yokogawa is NOT in Trackman LBPRC pitcher lookup
+(any team / spelling / date window). See runs/dec8_yokogawa_trackman_probe.py.
+Card hands stay Synergy until a Trackman player id appears.
 """
 from __future__ import annotations
 
@@ -934,7 +938,9 @@ def repair_card_from_cache(card: dict, targets: list[dict], report: dict) -> Non
                     pit["hand_split"] = bool(vl and vr)
                     report["yokogawa"] = {
                         "source": "Synergy arsenal hand pitches (no Trackman lookup)",
+                        "trackman_found": False,
                         "pitches": {"L": (vl or {}).get("pitches"), "R": (vr or {}).get("pitches")},
+                        "evidence": "runs/dec8_yokogawa_trackman_probe.json",
                     }
             # fix pitcher k on thin so+bb
             for side in (pit.get("vs_l"), pit.get("vs_r")):
