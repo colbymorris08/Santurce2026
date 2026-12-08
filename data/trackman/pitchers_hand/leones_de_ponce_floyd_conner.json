@@ -1,0 +1,53 @@
+{
+  "name": "Floyd, Conner",
+  "team": "Leones de Ponce",
+  "trackman_id": "06bd5050-b302-4159-0ca7-08d857bb36d7",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 3
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 15
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 6
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "FourSeam": 3,
+    "Slider": 2
+  },
+  "vs_RHH": {
+    "Cutter": 1,
+    "FourSeam": 15,
+    "Slider": 6
+  }
+}

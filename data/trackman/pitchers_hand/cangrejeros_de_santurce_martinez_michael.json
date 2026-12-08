@@ -1,30 +1,13 @@
 {
   "name": "Martinez, Michael",
-  "trackman_id": "fc387206-624d-400a-aaeb-ef40c79e5611",
   "team": "Cangrejeros de Santurce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "fc387206-624d-400a-aaeb-ef40c79e5611",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Changeup": 1,
-    "FourSeam": 12,
-    "Sinker": 28,
-    "Slider": 24
-  },
-  "vs_RHH": {
-    "FourSeam": 7,
-    "Sinker": 25,
-    "Slider": 52
-  },
   "hands": {
     "Left": {
       "http_status": 200,
@@ -35,15 +18,15 @@
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 12
+          "pitches": 15
         },
         {
           "pitchType": "Sinker",
-          "pitches": 28
+          "pitches": 34
         },
         {
           "pitchType": "Slider",
-          "pitches": 24
+          "pitches": 30
         }
       ]
     },
@@ -52,17 +35,29 @@
       "statsByPitchType": [
         {
           "pitchType": "FourSeam",
-          "pitches": 7
+          "pitches": 8
         },
         {
           "pitchType": "Sinker",
-          "pitches": 25
+          "pitches": 33
         },
         {
           "pitchType": "Slider",
-          "pitches": 52
+          "pitches": 71
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 1,
+    "FourSeam": 15,
+    "Sinker": 34,
+    "Slider": 30
+  },
+  "vs_RHH": {
+    "FourSeam": 8,
+    "Sinker": 33,
+    "Slider": 71
   }
 }

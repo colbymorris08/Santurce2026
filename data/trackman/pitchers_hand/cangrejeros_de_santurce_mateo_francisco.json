@@ -1,33 +1,13 @@
 {
   "name": "Mateo, Francisco",
-  "trackman_id": "8dd3ed88-0df2-42e1-81c2-551fabc4e6e3",
   "team": "Cangrejeros de Santurce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "8dd3ed88-0df2-42e1-81c2-551fabc4e6e3",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Changeup": 25,
-    "Curveball": 3,
-    "FourSeam": 30,
-    "Sinker": 8,
-    "Slider": 15
-  },
-  "vs_RHH": {
-    "Changeup": 8,
-    "Curveball": 5,
-    "FourSeam": 48,
-    "Sinker": 6,
-    "Slider": 41
-  },
   "hands": {
     "Left": {
       "http_status": 200,
@@ -42,7 +22,7 @@
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 30
+          "pitches": 31
         },
         {
           "pitchType": "Sinker",
@@ -66,8 +46,12 @@
           "pitches": 5
         },
         {
+          "pitchType": "Cutter",
+          "pitches": 1
+        },
+        {
           "pitchType": "FourSeam",
-          "pitches": 48
+          "pitches": 53
         },
         {
           "pitchType": "Sinker",
@@ -75,9 +59,25 @@
         },
         {
           "pitchType": "Slider",
-          "pitches": 41
+          "pitches": 43
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 25,
+    "Curveball": 3,
+    "FourSeam": 31,
+    "Sinker": 8,
+    "Slider": 15
+  },
+  "vs_RHH": {
+    "Changeup": 8,
+    "Curveball": 5,
+    "Cutter": 1,
+    "FourSeam": 53,
+    "Sinker": 6,
+    "Slider": 43
   }
 }

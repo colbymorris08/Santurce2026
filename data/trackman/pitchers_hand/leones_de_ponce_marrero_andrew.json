@@ -1,31 +1,13 @@
 {
   "name": "Marrero, Andrew",
-  "trackman_id": "58c38679-e2fe-438f-980c-3bb312d136b3",
   "team": "Leones de Ponce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "58c38679-e2fe-438f-980c-3bb312d136b3",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Curveball": 1,
-    "FourSeam": 64,
-    "Sinker": 10,
-    "Slider": 20
-  },
-  "vs_RHH": {
-    "Curveball": 3,
-    "FourSeam": 47,
-    "Sinker": 2,
-    "Slider": 39
-  },
   "hands": {
     "Left": {
       "http_status": 200,
@@ -36,15 +18,15 @@
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 64
+          "pitches": 44
         },
         {
           "pitchType": "Sinker",
-          "pitches": 10
+          "pitches": 4
         },
         {
           "pitchType": "Slider",
-          "pitches": 20
+          "pitches": 15
         }
       ]
     },
@@ -53,21 +35,34 @@
       "statsByPitchType": [
         {
           "pitchType": "Curveball",
-          "pitches": 3
-        },
-        {
-          "pitchType": "FourSeam",
-          "pitches": 47
-        },
-        {
-          "pitchType": "Sinker",
           "pitches": 2
         },
         {
+          "pitchType": "FourSeam",
+          "pitches": 29
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
           "pitchType": "Slider",
-          "pitches": 39
+          "pitches": 27
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Curveball": 1,
+    "FourSeam": 44,
+    "Sinker": 4,
+    "Slider": 15
+  },
+  "vs_RHH": {
+    "Curveball": 2,
+    "FourSeam": 29,
+    "Sinker": 1,
+    "Slider": 27
   }
 }

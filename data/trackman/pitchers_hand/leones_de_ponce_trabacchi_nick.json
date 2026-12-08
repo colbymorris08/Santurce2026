@@ -1,0 +1,48 @@
+{
+  "name": "Trabacchi, Nick",
+  "team": "Leones de Ponce",
+  "trackman_id": "507821dc-f17d-4349-a596-0301f68ef7ef",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 3
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 3
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "FourSeam": 3
+  },
+  "vs_RHH": {
+    "FourSeam": 4,
+    "Sinker": 1,
+    "Slider": 3
+  }
+}

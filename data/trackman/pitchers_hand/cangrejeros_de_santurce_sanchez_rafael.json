@@ -1,44 +1,20 @@
 {
   "name": "Sanchez, Rafael",
-  "trackman_id": "ec73d278-5d89-4b6f-fb4e-08da38e0ab5d",
   "team": "Cangrejeros de Santurce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "ec73d278-5d89-4b6f-fb4e-08da38e0ab5d",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Changeup": 48,
-    "Curveball": 23,
-    "FourSeam": 48,
-    "Sinker": 2,
-    "Slider": 2,
-    "Splitter": 4,
-    "Undefined": 1
-  },
-  "vs_RHH": {
-    "Changeup": 32,
-    "Curveball": 18,
-    "Cutter": 10,
-    "FourSeam": 67,
-    "Sinker": 7,
-    "Slider": 16,
-    "Splitter": 1
-  },
   "hands": {
     "Left": {
       "http_status": 200,
       "statsByPitchType": [
         {
           "pitchType": "Changeup",
-          "pitches": 48
+          "pitches": 52
         },
         {
           "pitchType": "Curveball",
@@ -46,7 +22,7 @@
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 48
+          "pitches": 51
         },
         {
           "pitchType": "Sinker",
@@ -71,19 +47,19 @@
       "statsByPitchType": [
         {
           "pitchType": "Changeup",
-          "pitches": 32
+          "pitches": 36
         },
         {
           "pitchType": "Curveball",
-          "pitches": 18
+          "pitches": 19
         },
         {
           "pitchType": "Cutter",
-          "pitches": 10
+          "pitches": 11
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 67
+          "pitches": 76
         },
         {
           "pitchType": "Sinker",
@@ -91,7 +67,7 @@
         },
         {
           "pitchType": "Slider",
-          "pitches": 16
+          "pitches": 17
         },
         {
           "pitchType": "Splitter",
@@ -99,5 +75,24 @@
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 52,
+    "Curveball": 23,
+    "FourSeam": 51,
+    "Sinker": 2,
+    "Slider": 2,
+    "Splitter": 4,
+    "Undefined": 1
+  },
+  "vs_RHH": {
+    "Changeup": 36,
+    "Curveball": 19,
+    "Cutter": 11,
+    "FourSeam": 76,
+    "Sinker": 7,
+    "Slider": 17,
+    "Splitter": 1
   }
 }

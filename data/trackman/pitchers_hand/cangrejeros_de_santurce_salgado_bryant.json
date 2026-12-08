@@ -1,0 +1,48 @@
+{
+  "name": "Salgado, Bryant",
+  "team": "Cangrejeros de Santurce",
+  "trackman_id": "0b28c33a-50fa-4471-a602-7d51c9deb5ad",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 6
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "FourSeam": 6,
+    "Slider": 2
+  },
+  "vs_RHH": {
+    "Curveball": 1,
+    "Slider": 2
+  }
+}

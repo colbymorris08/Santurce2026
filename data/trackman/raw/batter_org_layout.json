@@ -1,0 +1,296 @@
+{
+  "configData": {
+    "batterSessionHeatmapChartConfig": {
+      "viewChartAs": "GridHeatmap",
+      "viewDataAs": "PlayerStat",
+      "playerStat": "ExitSpeed",
+      "availableStats": [
+        "ExitSpeed",
+        "BattingAverage",
+        "Slugging"
+      ],
+      "chartId": "BatterSessionHeatmapChart",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionSprayChartConfig": {
+      "viewChartAs": "SprayChart",
+      "chartId": "BatterSessionSprayChart",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionStatsByPitchTypeChartConfig": {
+      "visibleStats": [
+        {
+          "key": "pitchType",
+          "checked": true,
+          "order": 1
+        },
+        {
+          "key": "againstPercent",
+          "checked": true,
+          "order": 2
+        },
+        {
+          "key": "pitches",
+          "checked": false,
+          "order": 3
+        },
+        {
+          "key": "plateAppearances",
+          "checked": false,
+          "order": 4
+        },
+        {
+          "key": "atBats",
+          "checked": false,
+          "order": 5
+        },
+        {
+          "key": "hits",
+          "checked": false,
+          "order": 6
+        },
+        {
+          "key": "homeRuns",
+          "checked": false,
+          "order": 7
+        },
+        {
+          "key": "strikeouts",
+          "checked": false,
+          "order": 8
+        },
+        {
+          "key": "battingAverage",
+          "checked": true,
+          "order": 9
+        },
+        {
+          "key": "slugging",
+          "checked": true,
+          "order": 10
+        },
+        {
+          "key": "exitSpeed",
+          "checked": true,
+          "order": 11
+        },
+        {
+          "key": "launchAngle",
+          "checked": true,
+          "order": 12
+        },
+        {
+          "key": "swingPercent",
+          "checked": true,
+          "order": 13
+        },
+        {
+          "key": "chasePercent",
+          "checked": true,
+          "order": 14
+        },
+        {
+          "key": "whiffPercent",
+          "checked": true,
+          "order": 15
+        },
+        {
+          "key": "flyBallPercent",
+          "checked": true,
+          "order": 16
+        },
+        {
+          "key": "groundBallPercent",
+          "checked": true,
+          "order": 17
+        }
+      ],
+      "chartId": "BatterSessionStatsByPitchTypeChart",
+      "chartDrawingInfo": {
+        "width": 6,
+        "height": 3,
+        "position": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionTimelineChartConfig_1": {
+      "playerStat": "ExitSpeed",
+      "availableStats": [
+        "PlateAppearances",
+        "AtBats",
+        "Hits",
+        "BattingAverage",
+        "OnBasePercent",
+        "Slugging",
+        "OnBasePlusSlugging",
+        "HomeRuns",
+        "Strikeouts",
+        "Walks",
+        "ExitSpeed",
+        "MaxExitSpeed",
+        "LaunchAngle",
+        "SwingPercent",
+        "ContactPercent",
+        "ChasePercent",
+        "WhiffPercent",
+        "FlyBallPercent",
+        "GroundBallPercent"
+      ],
+      "chartId": "BatterSessionTimelineChart_1",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 0,
+          "y": 6
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionTimelineChartConfig_2": {
+      "playerStat": "LaunchAngle",
+      "availableStats": [
+        "PlateAppearances",
+        "AtBats",
+        "Hits",
+        "BattingAverage",
+        "OnBasePercent",
+        "Slugging",
+        "OnBasePlusSlugging",
+        "HomeRuns",
+        "Strikeouts",
+        "Walks",
+        "ExitSpeed",
+        "MaxExitSpeed",
+        "LaunchAngle",
+        "SwingPercent",
+        "ContactPercent",
+        "ChasePercent",
+        "WhiffPercent",
+        "FlyBallPercent",
+        "GroundBallPercent"
+      ],
+      "chartId": "BatterSessionTimelineChart_2",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 3,
+          "y": 6
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionTimelineChartConfig_3": {
+      "playerStat": "ContactPercent",
+      "availableStats": [
+        "PlateAppearances",
+        "AtBats",
+        "Hits",
+        "BattingAverage",
+        "OnBasePercent",
+        "Slugging",
+        "OnBasePlusSlugging",
+        "HomeRuns",
+        "Strikeouts",
+        "Walks",
+        "ExitSpeed",
+        "MaxExitSpeed",
+        "LaunchAngle",
+        "SwingPercent",
+        "ContactPercent",
+        "ChasePercent",
+        "WhiffPercent",
+        "FlyBallPercent",
+        "GroundBallPercent"
+      ],
+      "chartId": "BatterSessionTimelineChart_3",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 0,
+          "y": 9
+        }
+      },
+      "isHidden": false
+    },
+    "batterSessionTimelineChartConfig_4": {
+      "playerStat": "ChasePercent",
+      "availableStats": [
+        "PlateAppearances",
+        "AtBats",
+        "Hits",
+        "BattingAverage",
+        "OnBasePercent",
+        "Slugging",
+        "OnBasePlusSlugging",
+        "HomeRuns",
+        "Strikeouts",
+        "Walks",
+        "ExitSpeed",
+        "MaxExitSpeed",
+        "LaunchAngle",
+        "SwingPercent",
+        "ContactPercent",
+        "ChasePercent",
+        "WhiffPercent",
+        "FlyBallPercent",
+        "GroundBallPercent"
+      ],
+      "chartId": "BatterSessionTimelineChart_4",
+      "chartDrawingInfo": {
+        "width": 3,
+        "height": 3,
+        "position": {
+          "x": 3,
+          "y": 9
+        }
+      },
+      "isHidden": false
+    }
+  },
+  "reportContentConfig": {
+    "pitchTagging": "Auto",
+    "playerHandedness": "Both",
+    "pitchGrouping": "Types",
+    "pitchTypes": [
+      "Changeup",
+      "Curveball",
+      "Cutter",
+      "Fastball",
+      "Knuckleball",
+      "FourSeam",
+      "Sinker",
+      "Slider",
+      "Splitter",
+      "Sweeper",
+      "Undefined"
+    ],
+    "pitchTypeGroups": [
+      "Breaking",
+      "Fastballs",
+      "Offspeed",
+      "Undefined"
+    ]
+  }
+}

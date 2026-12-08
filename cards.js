@@ -339,7 +339,12 @@
     if (handWh != null) return { wh: handWh, pa: handPa, swings: handSw, src: 'hand' };
     const split = side === 'L' ? h.vs_l : h.vs_r;
     if (split && split.wh != null) {
-      return { wh: split.wh, pa: split.pa, swings: split.swings, src: 'hand' };
+      return {
+        wh: split.wh,
+        pa: split.pa,
+        swings: split.swings != null ? split.swings : split.pitches,
+        src: 'hand',
+      };
     }
     if (h.wh != null) return { wh: h.wh, pa: null, swings: null, src: 'overall' };
     return { wh: null, pa: null, swings: null, src: null };
@@ -384,11 +389,27 @@
       const sample = line.sample || 0;
       const seasonLabel = h.src || 'LBPRC 2025';
       const seasonTitle = tr(`${seasonLabel} season line (no platoon split)`, `Línea ${seasonLabel} (sin split de platoon)`);
+      const split = side === 'L' ? h.vs_l : h.vs_r;
+      const tmHand = !!(split && split.tm);
       const splitTitle = line.split
-        ? tr(`Platoon vs ${side}HP · ${line.sample} PA`, `Platoon vs ${side}HP · ${line.sample} PA`)
+        ? tr(
+            tmHand
+              ? `Trackman vs ${side}HP · ${line.sample} PA`
+              : `Platoon vs ${side}HP · ${line.sample} PA`,
+            tmHand
+              ? `Trackman vs ${side}HP · ${line.sample} PA`
+              : `Platoon vs ${side}HP · ${line.sample} PA`,
+          )
         : '';
       const whTitle = line.whSrc === 'hand'
-        ? tr(`Synergy whiff vs ${side}HP · ${line.whPa} PA`, `Whiff Synergy vs ${side}HP · ${line.whPa} PA`)
+        ? tr(
+            tmHand
+              ? `Trackman whiff vs ${side}HP · ${line.whSample || line.whPa || '?'} swings`
+              : `Synergy whiff vs ${side}HP · ${line.whPa} PA`,
+            tmHand
+              ? `Whiff Trackman vs ${side}HP · ${line.whSample || line.whPa || '?'} swings`
+              : `Whiff Synergy vs ${side}HP · ${line.whPa} PA`,
+          )
         : (line.whSrc === 'overall'
           ? tr('Synergy overall whiff % (hitter advance)', 'Whiff general Synergy (advance de bateadores)')
           : tr('No whiff in the hitter advance file', 'Sin whiff en el archivo de advance'));
@@ -409,7 +430,9 @@
 
   function pitcherSideLine(p, side) {
     const split = side === 'L' ? p.vs_l : p.vs_r;
-    const useSplit = !!(p.hand_split && split);
+    const useSplit = !!(
+      split && (p.hand_split || split.tm || split.wh != null || split.k != null),
+    );
     const sample = useSplit ? (split.bf || split.pa || 0) : (p.bf || 0);
     const wh = useSplit && split.wh != null
       ? split.wh

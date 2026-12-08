@@ -1,0 +1,42 @@
+{
+  "player": {
+    "id": "29c0e21d-3980-11e6-947f-000d3a10640a",
+    "name": "Gonzalez, Yariel"
+  },
+  "team": {
+    "id": "b714036c-6a06-4d25-5658-08dcff323b9a",
+    "name": "Senadores de San Juan"
+  },
+  "generate": {
+    "status": 400,
+    "body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "ConfigData.BatterSessionSprayChartConfig": [
+          "The BatterSessionSprayChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionHeatmapChartConfig": [
+          "The BatterSessionHeatmapChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_1": [
+          "The BatterSessionTimelineChartConfig_1 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_2": [
+          "The BatterSessionTimelineChartConfig_2 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_3": [
+          "The BatterSessionTimelineChartConfig_3 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_4": [
+          "The BatterSessionTimelineChartConfig_4 field is required."
+        ],
+        "ConfigData.BatterSessionStatsByPitchTypeChartConfig": [
+          "The BatterSessionStatsByPitchTypeChartConfig field is required."
+        ]
+      },
+      "traceId": "00-a89ca7b63c436b4b02ea3c7be80946d2-586cf4bb383de678-00"
+    }
+  }
+}

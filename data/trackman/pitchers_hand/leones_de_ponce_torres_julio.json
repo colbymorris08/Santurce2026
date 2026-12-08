@@ -1,44 +1,24 @@
 {
   "name": "Torres, Julio",
-  "trackman_id": "6b9fc4ac-959f-4ad7-0e76-08d9a136ec6c",
   "team": "Leones de Ponce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "6b9fc4ac-959f-4ad7-0e76-08d9a136ec6c",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Changeup": 4,
-    "Cutter": 8,
-    "FourSeam": 2,
-    "Sinker": 3,
-    "Slider": 15
-  },
-  "vs_RHH": {
-    "Changeup": 36,
-    "Cutter": 12,
-    "FourSeam": 8,
-    "Sinker": 5,
-    "Slider": 5
-  },
   "hands": {
     "Left": {
       "http_status": 200,
       "statsByPitchType": [
         {
           "pitchType": "Changeup",
-          "pitches": 4
+          "pitches": 5
         },
         {
           "pitchType": "Cutter",
-          "pitches": 8
+          "pitches": 9
         },
         {
           "pitchType": "FourSeam",
@@ -50,7 +30,7 @@
         },
         {
           "pitchType": "Slider",
-          "pitches": 15
+          "pitches": 21
         }
       ]
     },
@@ -59,11 +39,11 @@
       "statsByPitchType": [
         {
           "pitchType": "Changeup",
-          "pitches": 36
+          "pitches": 49
         },
         {
           "pitchType": "Cutter",
-          "pitches": 12
+          "pitches": 16
         },
         {
           "pitchType": "FourSeam",
@@ -71,13 +51,28 @@
         },
         {
           "pitchType": "Sinker",
-          "pitches": 5
+          "pitches": 6
         },
         {
           "pitchType": "Slider",
-          "pitches": 5
+          "pitches": 10
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 5,
+    "Cutter": 9,
+    "FourSeam": 2,
+    "Sinker": 3,
+    "Slider": 21
+  },
+  "vs_RHH": {
+    "Changeup": 49,
+    "Cutter": 16,
+    "FourSeam": 8,
+    "Sinker": 6,
+    "Slider": 10
   }
 }

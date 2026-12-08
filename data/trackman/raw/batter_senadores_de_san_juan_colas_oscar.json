@@ -1,0 +1,42 @@
+{
+  "player": {
+    "id": "df569f56-5034-4693-8a0e-d0199bbd8c9e",
+    "name": "Colas, Oscar"
+  },
+  "team": {
+    "id": "b714036c-6a06-4d25-5658-08dcff323b9a",
+    "name": "Senadores de San Juan"
+  },
+  "generate": {
+    "status": 400,
+    "body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "ConfigData.BatterSessionSprayChartConfig": [
+          "The BatterSessionSprayChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionHeatmapChartConfig": [
+          "The BatterSessionHeatmapChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_1": [
+          "The BatterSessionTimelineChartConfig_1 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_2": [
+          "The BatterSessionTimelineChartConfig_2 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_3": [
+          "The BatterSessionTimelineChartConfig_3 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_4": [
+          "The BatterSessionTimelineChartConfig_4 field is required."
+        ],
+        "ConfigData.BatterSessionStatsByPitchTypeChartConfig": [
+          "The BatterSessionStatsByPitchTypeChartConfig field is required."
+        ]
+      },
+      "traceId": "00-034b6229a9db5f426f5c05a7beb92e06-f3b1f16c29b84101-00"
+    }
+  }
+}

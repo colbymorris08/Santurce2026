@@ -1,0 +1,58 @@
+{
+  "name": "Melendez, Omar",
+  "team": "Leones de Ponce",
+  "trackman_id": "77392fb9-0b58-40f3-92d1-0354acf509a1",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Curveball",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 11
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 4
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 1
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Curveball": 1,
+    "FourSeam": 1
+  },
+  "vs_RHH": {
+    "Changeup": 11,
+    "Curveball": 4,
+    "FourSeam": 1,
+    "Slider": 1
+  }
+}

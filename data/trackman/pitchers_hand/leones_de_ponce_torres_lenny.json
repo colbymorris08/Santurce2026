@@ -1,34 +1,13 @@
 {
   "name": "Torres, Lenny",
-  "trackman_id": "f4b75ea0-f405-44a9-a7a4-07aa8ed64c79",
   "team": "Leones de Ponce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "f4b75ea0-f405-44a9-a7a4-07aa8ed64c79",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "FourSeam": 17,
-    "Sinker": 19,
-    "Slider": 5
-  },
-  "vs_RHH": {
-    "Changeup": 107,
-    "Curveball": 57,
-    "Cutter": 26,
-    "FourSeam": 159,
-    "Sinker": 83,
-    "Slider": 132,
-    "Splitter": 1,
-    "Undefined": 1
-  },
   "hands": {
     "Left": {
       "http_status": 200,
@@ -84,5 +63,21 @@
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "FourSeam": 17,
+    "Sinker": 19,
+    "Slider": 5
+  },
+  "vs_RHH": {
+    "Changeup": 107,
+    "Curveball": 57,
+    "Cutter": 26,
+    "FourSeam": 159,
+    "Sinker": 83,
+    "Slider": 132,
+    "Splitter": 1,
+    "Undefined": 1
   }
 }

@@ -1,0 +1,119 @@
+{
+  "name": "Rodriguez, Ramon",
+  "trackman_id": "853d19f8-7fed-4d1f-b14d-767f1f9b318a",
+  "team": "Gigantes de Carolina",
+  "team_id": "05c2a82f-9df4-4d87-2993-08dd1f793923",
+  "throws": null,
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated",
+  "located_pitches": 4,
+  "groups": {
+    "CH_OFF": {
+      "n": 1,
+      "in_optima": 1,
+      "pct_in_optima": 100.0,
+      "avg_miss_in": 0.0,
+      "median_miss_in": 0.0,
+      "optima": "arm-side lower quadrant + 3in OZ arm-side/below",
+      "by_type": {
+        "Changeup": 1
+      }
+    },
+    "BREAK": {
+      "n": 3,
+      "in_optima": 0,
+      "pct_in_optima": 0.0,
+      "avg_miss_in": 4.54,
+      "median_miss_in": 1.82,
+      "optima": "gloveside lower quadrant + 3in OZ gloveside/below",
+      "by_type": {
+        "Slider": 3
+      }
+    }
+  },
+  "headline": "CH_OFF: 100.0% in optima (n=1, avg miss 0.0in); BREAK: 0.0% in optima (n=3, avg miss 4.54in)",
+  "stats_by_pitch_type": {
+    "statsByPitchType": [
+      {
+        "pitchType": "Changeup",
+        "pitches": 1,
+        "usage": 25.0,
+        "velocity": 87.3,
+        "spinRate": 2472,
+        "inducedVerticalBreak": 13.0,
+        "horizontalBreak": -17.7,
+        "tilt": "10:00",
+        "extension": 5.73,
+        "releaseHeight": 5.34,
+        "releaseSide": -3.05,
+        "inZonePercent": 100,
+        "whiffPercent": 0,
+        "chasePercent": null,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "pitchType": "Slider",
+        "pitches": 3,
+        "usage": 75.0,
+        "velocity": 80.6,
+        "spinRate": 2905,
+        "inducedVerticalBreak": 2.6,
+        "horizontalBreak": 9.7,
+        "tilt": "2:45",
+        "extension": 5.06,
+        "releaseHeight": 5.35,
+        "releaseSide": -3.1,
+        "inZonePercent": 33.3,
+        "whiffPercent": 0,
+        "chasePercent": 0,
+        "strikeouts": 0,
+        "walks": 0
+      }
+    ]
+  },
+  "movement_scatter_present": true,
+  "velo_ranges": {
+    "pitchTypeRanges": [
+      {
+        "pitchType": "Slider",
+        "minValue": 80.42,
+        "avgValue": 80.57,
+        "maxValue": 80.83
+      },
+      {
+        "pitchType": "Changeup",
+        "minValue": 87.33,
+        "avgValue": 87.33,
+        "maxValue": 87.33
+      }
+    ]
+  },
+  "location_points": [
+    {
+      "pitch_type": "Changeup",
+      "x_in": -5.54905529568,
+      "y_in": 27.99244184064,
+      "pitch_of_game": 312
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -1.82271659376,
+      "y_in": 23.82318973872,
+      "pitch_of_game": 309
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 13.09444923792,
+      "y_in": 23.95437084528,
+      "pitch_of_game": 310
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 6.1903545288,
+      "y_in": 4.79791353936,
+      "pitch_of_game": 311
+    }
+  ],
+  "http_status": 200
+}

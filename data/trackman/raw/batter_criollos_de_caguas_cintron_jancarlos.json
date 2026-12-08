@@ -1,0 +1,42 @@
+{
+  "player": {
+    "id": "180462a6-ffde-4b63-bca5-af00fb972a05",
+    "name": "Cintron, Jancarlos"
+  },
+  "team": {
+    "id": "c50adcc5-dd52-4a95-2213-08dab8e3b765",
+    "name": "Criollos de Caguas"
+  },
+  "generate": {
+    "status": 400,
+    "body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "ConfigData.BatterSessionSprayChartConfig": [
+          "The BatterSessionSprayChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionHeatmapChartConfig": [
+          "The BatterSessionHeatmapChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_1": [
+          "The BatterSessionTimelineChartConfig_1 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_2": [
+          "The BatterSessionTimelineChartConfig_2 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_3": [
+          "The BatterSessionTimelineChartConfig_3 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_4": [
+          "The BatterSessionTimelineChartConfig_4 field is required."
+        ],
+        "ConfigData.BatterSessionStatsByPitchTypeChartConfig": [
+          "The BatterSessionStatsByPitchTypeChartConfig field is required."
+        ]
+      },
+      "traceId": "00-c7930120c425bdb5ca18260213ecfd31-6dc21279f0b16180-00"
+    }
+  }
+}

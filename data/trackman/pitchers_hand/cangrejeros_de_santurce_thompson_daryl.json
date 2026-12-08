@@ -1,50 +1,32 @@
 {
   "name": "Thompson, Daryl",
-  "trackman_id": "10289229-5212-4d50-a31f-b09e80aa8c29",
   "team": "Cangrejeros de Santurce",
-  "season": "LBPRC 2026",
-  "source": "trackman_reports_pitcherAggregated playerHandedness=Left/Right (batter side)",
+  "trackman_id": "10289229-5212-4d50-a31f-b09e80aa8c29",
   "date_ranges": [
     {
-      "utcDateFrom": "2026-01-01T00:00:00",
-      "utcDateTo": "2026-12-31T00:00:00"
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
     }
   ],
-  "http_status": {
-    "vs_LHH": 200,
-    "vs_RHH": 200
-  },
-  "vs_LHH": {
-    "Changeup": 19,
-    "Curveball": 19,
-    "FourSeam": 40,
-    "Slider": 9
-  },
-  "vs_RHH": {
-    "Changeup": 17,
-    "Curveball": 10,
-    "FourSeam": 54,
-    "Slider": 38
-  },
   "hands": {
     "Left": {
       "http_status": 200,
       "statsByPitchType": [
         {
           "pitchType": "Changeup",
-          "pitches": 19
+          "pitches": 17
         },
         {
           "pitchType": "Curveball",
-          "pitches": 19
+          "pitches": 16
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 40
+          "pitches": 35
         },
         {
           "pitchType": "Slider",
-          "pitches": 9
+          "pitches": 7
         }
       ]
     },
@@ -57,17 +39,30 @@
         },
         {
           "pitchType": "Curveball",
-          "pitches": 10
+          "pitches": 7
         },
         {
           "pitchType": "FourSeam",
-          "pitches": 54
+          "pitches": 38
         },
         {
           "pitchType": "Slider",
-          "pitches": 38
+          "pitches": 28
         }
       ]
     }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 17,
+    "Curveball": 16,
+    "FourSeam": 35,
+    "Slider": 7
+  },
+  "vs_RHH": {
+    "Changeup": 17,
+    "Curveball": 7,
+    "FourSeam": 38,
+    "Slider": 28
   }
 }

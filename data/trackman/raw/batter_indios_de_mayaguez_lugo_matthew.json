@@ -1,0 +1,42 @@
+{
+  "player": {
+    "id": "cd6579a7-d5a3-47d7-b75d-7792e9695d31",
+    "name": "Lugo, Matthew"
+  },
+  "team": {
+    "id": "595ffbd6-383a-4d58-2994-08dd1f793923",
+    "name": "Indios de Mayaguez"
+  },
+  "generate": {
+    "status": 400,
+    "body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "ConfigData.BatterSessionSprayChartConfig": [
+          "The BatterSessionSprayChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionHeatmapChartConfig": [
+          "The BatterSessionHeatmapChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_1": [
+          "The BatterSessionTimelineChartConfig_1 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_2": [
+          "The BatterSessionTimelineChartConfig_2 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_3": [
+          "The BatterSessionTimelineChartConfig_3 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_4": [
+          "The BatterSessionTimelineChartConfig_4 field is required."
+        ],
+        "ConfigData.BatterSessionStatsByPitchTypeChartConfig": [
+          "The BatterSessionStatsByPitchTypeChartConfig field is required."
+        ]
+      },
+      "traceId": "00-c1a8f39abf4f4c5d1206f67b499e479e-bc070b489027657b-00"
+    }
+  }
+}

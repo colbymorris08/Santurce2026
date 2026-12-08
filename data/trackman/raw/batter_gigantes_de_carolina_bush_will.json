@@ -1,0 +1,42 @@
+{
+  "player": {
+    "id": "8745e2a4-688d-42d6-9952-10a4036e1fff",
+    "name": "Bush, Will"
+  },
+  "team": {
+    "id": "05c2a82f-9df4-4d87-2993-08dd1f793923",
+    "name": "Gigantes de Carolina"
+  },
+  "generate": {
+    "status": 400,
+    "body": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+      "title": "One or more validation errors occurred.",
+      "status": 400,
+      "errors": {
+        "ConfigData.BatterSessionSprayChartConfig": [
+          "The BatterSessionSprayChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionHeatmapChartConfig": [
+          "The BatterSessionHeatmapChartConfig field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_1": [
+          "The BatterSessionTimelineChartConfig_1 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_2": [
+          "The BatterSessionTimelineChartConfig_2 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_3": [
+          "The BatterSessionTimelineChartConfig_3 field is required."
+        ],
+        "ConfigData.BatterSessionTimelineChartConfig_4": [
+          "The BatterSessionTimelineChartConfig_4 field is required."
+        ],
+        "ConfigData.BatterSessionStatsByPitchTypeChartConfig": [
+          "The BatterSessionStatsByPitchTypeChartConfig field is required."
+        ]
+      },
+      "traceId": "00-7a3e249e6cbc11f625ea02f54d2e9e9a-34ff4f4ccdc83cbf-00"
+    }
+  }
+}

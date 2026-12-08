@@ -1,0 +1,73 @@
+{
+  "name": "Escanio, Bryan",
+  "team": "Cangrejeros de Santurce",
+  "trackman_id": "47a93219-fd0b-4567-35e5-08d9a208ef8c",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 25
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 3
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 13
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 2
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 2
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 8
+        },
+        {
+          "pitchType": "Curveball",
+          "pitches": 16
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 26
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 6
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "Changeup": 25,
+    "Curveball": 3,
+    "FourSeam": 13,
+    "Sinker": 2,
+    "Slider": 2
+  },
+  "vs_RHH": {
+    "Changeup": 8,
+    "Curveball": 16,
+    "FourSeam": 26,
+    "Slider": 6
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "player": {
+    "id": "1b345e5a-9c8c-4bb3-8239-74226bdd2a75",
+    "name": "Regalado, Nicholas"
+  },
+  "team": {
+    "id": "05c2a82f-9df4-4d87-2993-08dd1f793923",
+    "name": "Gigantes de Carolina"
+  },
+  "generate": {
+    "status": 200,
+    "body": {
+      "chartData": [
+        {
+          "pitcherSessionPitchTypeRangesChartData": {
+            "pitchTypeRanges": [
+              {
+                "pitchType": "Changeup",
+                "minValue": 81.42,
+                "avgValue": 82.48,
+                "maxValue": 83.36
+              },
+              {
+                "pitchType": "Slider",
+                "minValue": 76.97,
+                "avgValue": 77.76,
+                "maxValue": 78.77
+              },
+              {
+                "pitchType": "Sinker",
+                "minValue": 88.12,
+                "avgValue": 89.37,
+                "maxValue": 90.25
+              }
+            ]
+          },
+          "pitcherSessionHeatmapChartData": null,
+          "pitcherSessionPitchLocationChartData": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "pitchOfGame": 256,
+                    "strikeZone": null,
+                    "x": -1.73787407136,
+                    "y": 22.29047315424
+                  },
+                  {
+                    "pitchOfGame": 262,
+                    "strikeZone": null,
+                    "x": -17.66173284864,
+                    "y": 8.64720500112
+                  },
+                  {
+                    "pitchOfGame": 263,
+                    "strikeZone": null,
+                    "x": -5.84393719488,
+                    "y": 36.09696965904
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "pitchOfGame": 253,
+                    "strikeZone": null,
+                    "x": 27.93885916176,
+                    "y": 37.63275710976
+                  },
+                  {
+                    "pitchOfGame": 254,
+                    "strikeZone": null,
+                    "x": -13.96689021072,
+                    "y": 31.56846557712
+                  },
+                  {
+                    "pitchOfGame": 255,
+                    "strikeZone": null,
+                    "x": -7.51031520096,
+                    "y": 30.288386796
+                  },
+                  {
+                    "pitchOfGame": 258,
+                    "strikeZone": null,
+                    "x": 7.65023646528,
+                    "y": 40.78098555696
+                  },
+                  {
+                    "pitchOfGame": 259,
+                    "strikeZone": null,
+                    "x": 5.58732301344,
+                    "y": 36.4911429
+                  },
+                  {
+                    "pitchOfGame": 260,
+                    "strikeZone": null,
+                    "x": 7.91401600128,
+                    "y": 30.6576781464
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "pitchOfGame": 257,
+                    "strikeZone": null,
+                    "x": -1.36314964992,
+                    "y": 43.59334785168
+                  },
+                  {
+                    "pitchOfGame": 261,
+                    "strikeZone": null,
+                    "x": -2.723425284,
+                    "y": 47.08732434144
+                  },
+                  {
+                    "pitchOfGame": 264,
+                    "strikeZone": null,
+                    "x": 2.70370087392,
+                    "y": 38.80972565136
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionScatterChartData_1": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "x": 15.5747721899,
+                    "y": 3.4829152666
+                  },
+                  {
+                    "x": 13.481503343,
+                    "y": 7.4701615142
+                  },
+                  {
+                    "x": 13.0019361549,
+                    "y": 2.4638202281
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "x": 15.0413073349,
+                    "y": 9.3172491258
+                  },
+                  {
+                    "x": 14.7186299953,
+                    "y": 8.4361069177
+                  },
+                  {
+                    "x": 18.8026479487,
+                    "y": 5.1549240435
+                  },
+                  {
+                    "x": 15.1844963886,
+                    "y": 12.7418572743
+                  },
+                  {
+                    "x": 15.9050085887,
+                    "y": 7.8153979211
+                  },
+                  {
+                    "x": 20.6259166498,
+                    "y": 5.6153179929
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "x": -19.0531992651,
+                    "y": -1.3285440245
+                  },
+                  {
+                    "x": -13.0933928972,
+                    "y": 0.6974806916
+                  },
+                  {
+                    "x": -16.6281192154,
+                    "y": -0.8447248656
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionScatterChartData_2": null,
+          "pitcherSessionScatterChartData_3": null,
+          "pitcherSessionStatsByPitchTypeChartData": {
+            "statsByPitchType": [
+              {
+                "pitchType": "Changeup",
+                "pitches": 3,
+                "usage": 25.0,
+                "velocity": 82.5,
+                "spinRate": 1256,
+                "inducedVerticalBreak": 4.5,
+                "horizontalBreak": 14.0,
+                "tilt": "2:30",
+                "extension": 6.56,
+                "releaseHeight": 5.37,
+                "releaseSide": 1.85,
+                "inZonePercent": 66.7,
+                "whiffPercent": 100,
+                "chasePercent": 0,
+                "strikeouts": 0,
+                "walks": 0
+              },
+              {
+                "pitchType": "Sinker",
+                "pitches": 6,
+                "usage": 50.0,
+                "velocity": 89.4,
+                "spinRate": 2058,
+                "inducedVerticalBreak": 8.2,
+                "horizontalBreak": 16.7,
+                "tilt": "2:15",
+                "extension": 6.38,
+                "releaseHeight": 5.28,
+                "releaseSide": 1.92,
+                "inZonePercent": 66.7,
+                "whiffPercent": 0,
+                "chasePercent": 0,
+                "strikeouts": 0,
+                "walks": 0
+              },
+              {
+                "pitchType": "Slider",
+                "pitches": 3,
+                "usage": 25.0,
+                "velocity": 77.8,
+                "spinRate": 2307,
+                "inducedVerticalBreak": -0.5,
+                "horizontalBreak": -16.3,
+                "tilt": "8:45",
+                "extension": 5.75,
+                "releaseHeight": 5.37,
+                "releaseSide": 1.8,
+                "inZonePercent": 33.3,
+                "whiffPercent": 100,
+                "chasePercent": 0,
+                "strikeouts": 2,
+                "walks": 0
+              }
+            ]
+          },
+          "pitcherSessionTiltChartData": null,
+          "pitcherSessionTimelineChartData_1": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 82.5
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 89.4
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 77.8
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_2": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 1256.0
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 2057.8
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 2307.2
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_3": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 4.47
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 8.18
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": -0.49
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_4": {
+            "datasets": [
+              {
+                "label": "Changeup",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 14.02
+                  }
+                ]
+              },
+              {
+                "label": "Sinker",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": 16.71
+                  }
+                ]
+              },
+              {
+                "label": "Slider",
+                "points": [
+                  {
+                    "x": "2026-01-07T00:00:00",
+                    "y": -16.26
+                  }
+                ]
+              }
+            ]
+          },
+          "playerName": "Regalado, Nicholas",
+          "playerId": "1b345e5a-9c8c-4bb3-8239-74226bdd2a75"
+        }
+      ],
+      "configData": {
+        "pitcherSessionPitchTypeRangesChartConfig": {
+          "selectedMeasurementOption": "Velocity",
+          "chartId": "PitcherSessionPitchTypeRangesChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionHeatmapChartConfig": {
+          "viewChartAs": "GridHeatmap",
+          "viewDataAs": "PitchLocation",
+          "playerStat": "ExitSpeed",
+          "availableStats": [
+            "ExitSpeed",
+            "BattingAverage",
+            "Slugging"
+          ],
+          "chartId": "PitcherSessionHeatmapChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionPitchLocationChartConfig": {
+          "pitchLocationGrouping": "GroupOrType",
+          "chartId": "PitcherSessionPitchLocationChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 4,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionScatterChartConfig_1": {
+          "xAxis": "HorizontalBreak",
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_1",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionScatterChartConfig_2": {
+          "xAxis": "ReleaseSide",
+          "yAxis": "ReleaseHeight",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_2",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionScatterChartConfig_3": {
+          "xAxis": "Velocity",
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_3",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionStatsByPitchTypeChartConfig": {
+          "visibleStats": [
+            {
+              "key": "pitchType",
+              "checked": true,
+              "order": 1
+            },
+            {
+              "key": "pitches",
+              "checked": true,
+              "order": 2
+            },
+            {
+              "key": "usage",
+              "checked": true,
+              "order": 3
+            },
+            {
+              "key": "velocity",
+              "checked": true,
+              "order": 4
+            },
+            {
+              "key": "spinRate",
+              "checked": true,
+              "order": 5
+            },
+            {
+              "key": "inducedVerticalBreak",
+              "checked": true,
+              "order": 6
+            },
+            {
+              "key": "horizontalBreak",
+              "checked": true,
+              "order": 7
+            },
+            {
+              "key": "tilt",
+              "checked": true,
+              "order": 8
+            },
+            {
+              "key": "extension",
+              "checked": true,
+              "order": 9
+            },
+            {
+              "key": "releaseHeight",
+              "checked": true,
+              "order": 10
+            },
+            {
+              "key": "releaseSide",
+              "checked": true,
+              "order": 11
+            },
+            {
+              "key": "inZonePercent",
+              "checked": false,
+              "order": 12
+            },
+            {
+              "key": "whiffPercent",
+              "checked": false,
+              "order": 13
+            },
+            {
+              "key": "chasePercent",
+              "checked": false,
+              "order": 14
+            },
+            {
+              "key": "strikeouts",
+              "checked": false,
+              "order": 15
+            }
+          ],
+          "chartId": "PitcherSessionStatsByPitchTypeChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 3
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTiltChartConfig": {
+          "chartId": "PitcherSessionTiltChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 12
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionTimelineChartConfig_1": {
+          "xAxis": null,
+          "yAxis": "Velocity",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_1",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 6
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_2": {
+          "xAxis": null,
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_2",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 3,
+              "y": 6
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_3": {
+          "xAxis": null,
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_3",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 9
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_4": {
+          "xAxis": null,
+          "yAxis": "HorizontalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_4",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 3,
+              "y": 9
+            }
+          },
+          "isHidden": false
+        }
+      },
+      "reportContentConfig": {
+        "pitchTagging": "Auto",
+        "playerHandedness": "Both",
+        "pitchGrouping": "Types",
+        "pitchTypes": [
+          "All",
+          "Changeup",
+          "Curveball",
+          "Cutter",
+          "Fastball",
+          "FourSeam",
+          "Knuckleball",
+          "Sinker",
+          "Slider",
+          "Splitter",
+          "Sweeper",
+          "Undefined"
+        ],
+        "pitchTypeGroups": [
+          "All",
+          "Breaking",
+          "Fastballs",
+          "Offspeed",
+          "Undefined"
+        ]
+      },
+      "pitchTypeInfo": {
+        "availableAutoPitchTypes": [
+          "Sinker",
+          "Slider",
+          "Changeup"
+        ],
+        "availableAutoPitchTypeGroups": [
+          "Breaking",
+          "Fastballs",
+          "Offspeed"
+        ],
+        "availableManualPitchTypes": [
+          "Fastball",
+          "Slider",
+          "Changeup"
+        ],
+        "availableManualPitchTypeGroups": [
+          "Breaking",
+          "Fastballs",
+          "Offspeed"
+        ]
+      },
+      "levelName": "Puerto Rico Winter League",
+      "teamName": "Gigantes de Carolina",
+      "gameType": "All",
+      "reportId": "aa2a205f-02a9-4f57-9bb4-3b9125c7833b",
+      "reportType": "SessionReviewReport",
+      "reportSubType": "PitcherAggregated",
+      "seasonNames": [
+        "2026"
+      ],
+      "dateRanges": [
+        {
+          "utcDateFrom": "2026-01-01T00:00:00",
+          "utcDateTo": "2026-12-31T00:00:00"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "player": {
+    "id": "507821dc-f17d-4349-a596-0301f68ef7ef",
+    "name": "Trabacchi, Nick"
+  },
+  "team": {
+    "id": "0c9bf405-7e97-41cb-443e-08dbdbb86bbf",
+    "name": "Leones de Ponce"
+  },
+  "generate": {
+    "status": 200,
+    "body": {
+      "chartData": [
+        {
+          "pitcherSessionPitchTypeRangesChartData": {
+            "pitchTypeRanges": [
+              {
+                "pitchType": "FourSeam",
+                "minValue": 92.7,
+                "avgValue": 93.15,
+                "maxValue": 93.55
+              }
+            ]
+          },
+          "pitcherSessionHeatmapChartData": null,
+          "pitcherSessionPitchLocationChartData": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "pitchOfGame": 200,
+                    "strikeZone": null,
+                    "x": 1.27374019824,
+                    "y": 42.41539505808
+                  },
+                  {
+                    "pitchOfGame": 201,
+                    "strikeZone": null,
+                    "x": 4.38401588832,
+                    "y": 37.33830828144
+                  },
+                  {
+                    "pitchOfGame": 202,
+                    "strikeZone": null,
+                    "x": 3.80700799584,
+                    "y": 34.26019794672
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionScatterChartData_1": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "x": 12.7329990018,
+                    "y": 17.8553639726
+                  },
+                  {
+                    "x": 11.518903858,
+                    "y": 19.627963355
+                  },
+                  {
+                    "x": 12.848432135,
+                    "y": 21.3772162681
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionScatterChartData_2": null,
+          "pitcherSessionScatterChartData_3": null,
+          "pitcherSessionStatsByPitchTypeChartData": {
+            "statsByPitchType": [
+              {
+                "pitchType": "FourSeam",
+                "pitches": 3,
+                "usage": 27.3,
+                "velocity": 93.1,
+                "spinRate": 2215,
+                "inducedVerticalBreak": 19.6,
+                "horizontalBreak": 12.4,
+                "tilt": "1:15",
+                "extension": 5.94,
+                "releaseHeight": 5.83,
+                "releaseSide": 1.26,
+                "inZonePercent": 66.7,
+                "whiffPercent": 100,
+                "chasePercent": 0,
+                "strikeouts": 1,
+                "walks": 0
+              }
+            ]
+          },
+          "pitcherSessionTiltChartData": null,
+          "pitcherSessionTimelineChartData_1": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "x": "2026-11-30T00:00:00",
+                    "y": 93.1
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_2": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "x": "2026-11-30T00:00:00",
+                    "y": 2215.4
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_3": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "x": "2026-11-30T00:00:00",
+                    "y": 19.62
+                  }
+                ]
+              }
+            ]
+          },
+          "pitcherSessionTimelineChartData_4": {
+            "datasets": [
+              {
+                "label": "FourSeam",
+                "points": [
+                  {
+                    "x": "2026-11-30T00:00:00",
+                    "y": 12.37
+                  }
+                ]
+              }
+            ]
+          },
+          "playerName": "Trabacchi, Nick",
+          "playerId": "507821dc-f17d-4349-a596-0301f68ef7ef"
+        }
+      ],
+      "configData": {
+        "pitcherSessionPitchTypeRangesChartConfig": {
+          "selectedMeasurementOption": "Velocity",
+          "chartId": "PitcherSessionPitchTypeRangesChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionHeatmapChartConfig": {
+          "viewChartAs": "GridHeatmap",
+          "viewDataAs": "PitchLocation",
+          "playerStat": "ExitSpeed",
+          "availableStats": [
+            "ExitSpeed",
+            "BattingAverage",
+            "Slugging"
+          ],
+          "chartId": "PitcherSessionHeatmapChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionPitchLocationChartConfig": {
+          "pitchLocationGrouping": "GroupOrType",
+          "chartId": "PitcherSessionPitchLocationChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 4,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionScatterChartConfig_1": {
+          "xAxis": "HorizontalBreak",
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_1",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionScatterChartConfig_2": {
+          "xAxis": "ReleaseSide",
+          "yAxis": "ReleaseHeight",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_2",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionScatterChartConfig_3": {
+          "xAxis": "Velocity",
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSessionScatterChart_3",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 0
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionStatsByPitchTypeChartConfig": {
+          "visibleStats": [
+            {
+              "key": "pitchType",
+              "checked": true,
+              "order": 1
+            },
+            {
+              "key": "pitches",
+              "checked": true,
+              "order": 2
+            },
+            {
+              "key": "usage",
+              "checked": true,
+              "order": 3
+            },
+            {
+              "key": "velocity",
+              "checked": true,
+              "order": 4
+            },
+            {
+              "key": "spinRate",
+              "checked": true,
+              "order": 5
+            },
+            {
+              "key": "inducedVerticalBreak",
+              "checked": true,
+              "order": 6
+            },
+            {
+              "key": "horizontalBreak",
+              "checked": true,
+              "order": 7
+            },
+            {
+              "key": "tilt",
+              "checked": true,
+              "order": 8
+            },
+            {
+              "key": "extension",
+              "checked": true,
+              "order": 9
+            },
+            {
+              "key": "releaseHeight",
+              "checked": true,
+              "order": 10
+            },
+            {
+              "key": "releaseSide",
+              "checked": true,
+              "order": 11
+            },
+            {
+              "key": "inZonePercent",
+              "checked": false,
+              "order": 12
+            },
+            {
+              "key": "whiffPercent",
+              "checked": false,
+              "order": 13
+            },
+            {
+              "key": "chasePercent",
+              "checked": false,
+              "order": 14
+            },
+            {
+              "key": "strikeouts",
+              "checked": false,
+              "order": 15
+            }
+          ],
+          "chartId": "PitcherSessionStatsByPitchTypeChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 3
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTiltChartConfig": {
+          "chartId": "PitcherSessionTiltChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 12
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSessionTimelineChartConfig_1": {
+          "xAxis": null,
+          "yAxis": "Velocity",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_1",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 6
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_2": {
+          "xAxis": null,
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_2",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 3,
+              "y": 6
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_3": {
+          "xAxis": null,
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_3",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 9
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSessionTimelineChartConfig_4": {
+          "xAxis": null,
+          "yAxis": "HorizontalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "InZonePercent",
+            "WhiffPercent",
+            "ChasePercent"
+          ],
+          "chartId": "PitcherSessionTimelineChart_4",
+          "chartDrawingInfo": {
+            "width": 3,
+            "height": 3,
+            "position": {
+              "x": 3,
+              "y": 9
+            }
+          },
+          "isHidden": false
+        }
+      },
+      "reportContentConfig": {
+        "pitchTagging": "Auto",
+        "playerHandedness": "Left",
+        "pitchGrouping": "Types",
+        "pitchTypes": [
+          "All",
+          "Changeup",
+          "Curveball",
+          "Cutter",
+          "Fastball",
+          "FourSeam",
+          "Knuckleball",
+          "Sinker",
+          "Slider",
+          "Splitter",
+          "Sweeper",
+          "Undefined"
+        ],
+        "pitchTypeGroups": [
+          "All",
+          "Breaking",
+          "Fastballs",
+          "Offspeed",
+          "Undefined"
+        ]
+      },
+      "pitchTypeInfo": {
+        "availableAutoPitchTypes": [
+          "FourSeam",
+          "Sinker",
+          "Slider"
+        ],
+        "availableAutoPitchTypeGroups": [
+          "Breaking",
+          "Fastballs"
+        ],
+        "availableManualPitchTypes": [
+          "Cutter",
+          "Fastball"
+        ],
+        "availableManualPitchTypeGroups": [
+          "Fastballs"
+        ]
+      },
+      "levelName": "Puerto Rico Winter League",
+      "teamName": "Leones de Ponce",
+      "gameType": "All",
+      "reportId": "6bb3ded5-0c3c-4a32-bf75-03b7f072e10c",
+      "reportType": "SessionReviewReport",
+      "reportSubType": "PitcherAggregated",
+      "seasonNames": [
+        "2026"
+      ],
+      "dateRanges": [
+        {
+          "utcDateFrom": "2026-10-01T00:00:00",
+          "utcDateTo": "2027-03-31T00:00:00"
+        }
+      ]
+    }
+  }
+}

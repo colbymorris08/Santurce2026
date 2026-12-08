@@ -1,0 +1,68 @@
+{
+  "name": "Garcia, Eric",
+  "team": "Leones de Ponce",
+  "trackman_id": "f8a92e9e-fd11-419d-0c88-08da7baf932b",
+  "date_ranges": [
+    {
+      "utcDateFrom": "2026-10-01T00:00:00",
+      "utcDateTo": "2027-03-31T00:00:00"
+    }
+  ],
+  "hands": {
+    "Left": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "FourSeam",
+          "pitches": 1
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 23
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 5
+        },
+        {
+          "pitchType": "Splitter",
+          "pitches": 1
+        }
+      ]
+    },
+    "Right": {
+      "http_status": 200,
+      "statsByPitchType": [
+        {
+          "pitchType": "Changeup",
+          "pitches": 1
+        },
+        {
+          "pitchType": "FourSeam",
+          "pitches": 4
+        },
+        {
+          "pitchType": "Sinker",
+          "pitches": 55
+        },
+        {
+          "pitchType": "Slider",
+          "pitches": 18
+        }
+      ]
+    }
+  },
+  "source": "dec8_strategy_trackman_hand_splits pitcherAggregated L/R",
+  "vs_LHH": {
+    "FourSeam": 1,
+    "Sinker": 23,
+    "Slider": 5,
+    "Splitter": 1
+  },
+  "vs_RHH": {
+    "Changeup": 1,
+    "FourSeam": 4,
+    "Sinker": 55,
+    "Slider": 18
+  }
+}
