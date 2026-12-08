@@ -8,8 +8,9 @@ Pitchers: pitcherAggregated playerHandedness Left/Right (= vs LHH / vs RHH).
 Writes data/pregame_card_stats.json vs_l / vs_r (whiff, GB, K, AVG, OPS when present).
 Full wire for Kai Yokogawa when Trackman sample exists.
 
-Note (dec8 probe): Kai Yokogawa is NOT in Trackman LBPRC pitcher lookup
-(any team / spelling / date window). See runs/dec8_yokogawa_trackman_probe.py.
+Note (dec8 probe+wire): Kai Yokogawa IS in Trackman as lowercase
+`yokogawa, kai` (id fd61c62c-…), but only 29 LBPRC pitches (2026-12-03).
+See runs/dec8_yokogawa_trackman_probe.py / dec8_yokogawa_trackman_wire_report.json.
 Card hands stay Synergy until a Trackman player id appears.
 """
 from __future__ import annotations

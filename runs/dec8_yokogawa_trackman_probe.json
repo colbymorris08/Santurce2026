@@ -1,12 +1,161 @@
 {
-  "updated": "2026-12-08T20:18:11Z",
+  "updated": "2026-12-08T20:58:57Z",
+  "yokogawa_site_ids": {
+    "synergy_id": "5c86c33285b96ae2ac03c22a",
+    "mlb_stub": -173172553
+  },
+  "hypothesis": {
+    "why_user_sees_lots": "Synergy still shows 444 pitches (2024 fallback heatmaps/arsenal). Trackman ID yokogawa, kai only has 29 LBPRC pitches from Dec 3.",
+    "prior_probe_miss": "Player absent from Lookup/pitchers at 20:18Z; present by 20:42Z as lowercase yokogawa, kai."
+  },
+  "levels": {
+    "probes": [
+      {
+        "method": "GET",
+        "path": "/api/v1/Lookup/levels",
+        "body_keys": null,
+        "http": "skip",
+        "body_type": "str",
+        "body_preview": "no api_get"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/Lookup/level",
+        "body_keys": null,
+        "http": "skip",
+        "body_type": "str",
+        "body_preview": "no api_get"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/Lookup/levels",
+        "body_keys": [
+          "dateRanges"
+        ],
+        "http": 200,
+        "body_type": "list",
+        "body_preview": "[{'id': '33163592-5ba9-4a2a-57c4-08dd0e50bf0a', 'name': 'Puerto Rico Winter League'}]"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/Lookup/level",
+        "body_keys": [
+          "dateRanges"
+        ],
+        "http": 404,
+        "body_type": "NoneType",
+        "body_preview": "None"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/Report/sessionReviewReport/pitcherAggregated/org-layout",
+        "body_keys": null,
+        "http": "skip",
+        "body_type": "str",
+        "body_preview": "no api_get"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/Lookup/pitcher/teams",
+        "body_keys": [
+          "dateRanges",
+          "gameType"
+        ],
+        "http": 400,
+        "body_type": "dict",
+        "body_preview": "{'type': 'https://tools.ietf.org/html/rfc9110#section-15.5.1', 'title': 'One or more validation errors occurred.', 'status': 400, 'errors': {'LevelId': ['The LevelId field is required.']}, 'traceId': '00-d03e45a20ea0ef836848f74cf914b7ed-669f376ad6f04d7a-00'}"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/Lookup/pitcher/teams",
+        "body_keys": [
+          "dateRanges",
+          "levelId",
+          "gameType"
+        ],
+        "http": 500,
+        "body_type": "dict",
+        "body_preview": "{'errors': [{'error_code': 50, 'error_details': {'_exception_type': 'TrackMan.Shared.HttpWrapper.Exceptions.HttpDependencyCallException', '_exception_message': 'Dependency error. HTTP response code: BadRequest.'}}]}"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/Lookup/pitcher/teams",
+        "body_keys": [
+          "dateRanges",
+          "levelId",
+          "gameType"
+        ],
+        "http": 400,
+        "body_type": "dict",
+        "body_preview": "{'type': 'https://tools.ietf.org/html/rfc9110#section-15.5.1', 'title': 'One or more validation errors occurred.', 'status': 400, 'errors': {'LevelId': ['The LevelId field is required.']}, 'traceId': '00-af11d5042e6edd56be48c1a022f93059-4b8acc5f7792318c-00'}"
+      }
+    ],
+    "levels": [
+      {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      }
+    ],
+    "default_level": {
+      "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+      "name": "Puerto Rico Winter League"
+    }
+  },
   "windows": {
-    "winter_2026_27": {
+    "Puerto Rico Winter League::winter_2026_27": {
+      "level": {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      },
       "teams_http": 200,
       "n_teams": 6,
-      "n_pitchers": 134,
-      "matches": [],
-      "near": [],
+      "n_pitchers": 135,
+      "matches": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null
+        }
+      ],
+      "controls": [
+        {
+          "team": "Gigantes de Carolina",
+          "name": "Uchino, Kaito",
+          "id": "eec668a9-6c2d-493f-4f7c-08db13aebbd1",
+          "throws": null
+        },
+        {
+          "team": "Indios de Mayaguez",
+          "name": "Taguchi, Kazuto",
+          "id": "d341ca9c-eaad-4336-8bd7-44e4318d9b17",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Cortijo, Harold",
+          "id": "08e42415-f113-4494-b025-7cf13a26665d",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Matsuura, Keito",
+          "id": "9392579c-032e-422e-3369-08d9f34ceda7",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Yamashiro, Kyohei",
+          "id": "ca0156ba-9fa6-4714-9966-08dbb2ce1b6a",
+          "throws": null
+        },
+        {
+          "team": "Senadores de San Juan",
+          "name": "Haruse, Narita",
+          "id": "55791a03-5398-4c0d-425b-08df3aaa75d3",
+          "throws": null
+        }
+      ],
       "ponce_names": [
         "Aponte, John",
         "Bermudez, Jonathan",
@@ -25,16 +174,208 @@
         "Torres, Julio",
         "Torres, Lenny",
         "Trabacchi, Nick",
-        "Yamashiro, Kyohei"
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
       ],
-      "all_names_n": 129
+      "fuzzy_top": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null,
+          "fuzzy_score": 0,
+          "last_norm": "yokogawa",
+          "first_norm": "kai"
+        }
+      ],
+      "all_names_n": 130,
+      "all_names": [
+        "Aponte, John",
+        "Ausua, Miguel",
+        "Baker, Andrew",
+        "Barnett, Sean",
+        "Benitez, Jorge",
+        "Bentz, Sebastian",
+        "Bermudez, Jonathan",
+        "Berrios, Osvaldo",
+        "Bonilla, Fabian",
+        "Borrero, Anthony",
+        "Braithwaite, Trey",
+        "Burns, Tanner",
+        "Cabrera, Freddie",
+        "Castro, Alexander",
+        "Cerda, Junior",
+        "Chapman, Emmanuel",
+        "Cirino, Miguel",
+        "Claudio, Alex",
+        "Colon, Shadai",
+        "Cortijo, Harold",
+        "Cotto, Gabriel",
+        "Cruz, Jose",
+        "Cruz, Luis Leroy",
+        "De Leon, Jose",
+        "Demurias, Eddy",
+        "Duprey, Sidney",
+        "Echevarria, Juan",
+        "Enlow, Blayne",
+        "Escanio, Bryan",
+        "Espada, Jose",
+        "Espinosa, Carlos",
+        "Flores, Adalberto",
+        "Floyd, Conner",
+        "Francisco, Carlos A.",
+        "Fuentes, Nelvin",
+        "Garcia, Eric",
+        "Garcia, Manny",
+        "Garza, Ralph",
+        "Givin, Matt",
+        "Goddard, Jackson",
+        "Gorgas, Marvin",
+        "Goudeau, Ashton",
+        "Gowens, Riley",
+        "Gozzo, Jake",
+        "Haab, Jonathan",
+        "Happ, Jonathan",
+        "Harrison, Devereaux",
+        "Hartman, Jack",
+        "Haruse, Narita",
+        "Hernandez, Hector",
+        "Houellemont, Ivan",
+        "Irizarry, Kenen",
+        "Jimenez, Joe",
+        "Kachmar, Chris",
+        "Kelly, Rafael",
+        "Killgore, Keylan",
+        "LaBoy, Jorhan",
+        "Lebron, David",
+        "Lopez, Jorge",
+        "Lopez, Victor",
+        "Manzano, Mikell",
+        "Marcano, Juan",
+        "Marrero, Andrew",
+        "Marrrero, Bryan",
+        "Martinez, Michael",
+        "Martinez, Miguel",
+        "Mateo, Francisco",
+        "Matsuura, Keito",
+        "McMillon, John",
+        "Mejia, Miguel",
+        "Melendez, Omar",
+        "Miranda, Agnel",
+        "Mishoulam, Aaron",
+        "Moran, Brian",
+        "Munoz, Ryan",
+        "Myrick, Tyler",
+        "Nagamizu, Keishin",
+        "Oliva, Albert",
+        "Ortiz, Julio",
+        "Penrod, Zach",
+        "Peters, Andrew",
+        "QUINONES, HECTOR",
+        "Quinones, Luis",
+        "Ramirez, Ruben",
+        "Ramos, Luis",
+        "Reyes, Angel",
+        "Reyes, Samuel",
+        "Reynoso, Eddy",
+        "Riley, Joe",
+        "Rios, Yacksel",
+        "Rivera, Eduardo",
+        "Rivera, Jerryell",
+        "Rivera, Raul",
+        "Rodriguez, Dereck",
+        "Rodriguez, Joe Joe",
+        "Rodriguez, Jose",
+        "Rodriguez, Leonardo",
+        "Rodriguez, Luis",
+        "Rodriguez, Ramon",
+        "Rodriguez, Sebastian",
+        "Rodriguez, Yariel",
+        "Rosa, Ramesis",
+        "Ryan, Ryder",
+        "Saito, Keishin",
+        "Salgado, Bryant",
+        "Sanchez, Edwin",
+        "Sanchez, Rafael",
+        "Santana, Tyler",
+        "Santiago, Hector",
+        "Soto, Giovanni",
+        "Stofel, Luke",
+        "Taguchi, Kazuto",
+        "Tedesco, Brady",
+        "Tenuta, Matt",
+        "Thompson, Daryl",
+        "Tobita, Yusei",
+        "Torres, Christian",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Trabacchi, Nick",
+        "Trentadue, Josh",
+        "Uchino, Kaito",
+        "Veen, Zach",
+        "Vega, Alexuan",
+        "Vega, Lucas",
+        "Velazquez, Ryan",
+        "Velez, Ricardo",
+        "Whorff, Jarret",
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
+      ]
     },
-    "calendar_2026": {
+    "Puerto Rico Winter League::calendar_2026": {
+      "level": {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      },
       "teams_http": 200,
       "n_teams": 6,
-      "n_pitchers": 160,
-      "matches": [],
-      "near": [],
+      "n_pitchers": 161,
+      "matches": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null
+        }
+      ],
+      "controls": [
+        {
+          "team": "Gigantes de Carolina",
+          "name": "Uchino, Kaito",
+          "id": "eec668a9-6c2d-493f-4f7c-08db13aebbd1",
+          "throws": null
+        },
+        {
+          "team": "Indios de Mayaguez",
+          "name": "Taguchi, Kazuto",
+          "id": "d341ca9c-eaad-4336-8bd7-44e4318d9b17",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Cortijo, Harold",
+          "id": "08e42415-f113-4494-b025-7cf13a26665d",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Matsuura, Keito",
+          "id": "9392579c-032e-422e-3369-08d9f34ceda7",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Yamashiro, Kyohei",
+          "id": "ca0156ba-9fa6-4714-9966-08dbb2ce1b6a",
+          "throws": null
+        },
+        {
+          "team": "Senadores de San Juan",
+          "name": "Haruse, Narita",
+          "id": "55791a03-5398-4c0d-425b-08df3aaa75d3",
+          "throws": null
+        }
+      ],
       "ponce_names": [
         "Aponte, John",
         "Bermudez, Jonathan",
@@ -59,16 +400,194 @@
         "Torres, Julio",
         "Torres, Lenny",
         "Trabacchi, Nick",
-        "Yamashiro, Kyohei"
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
       ],
-      "all_names_n": 152
+      "fuzzy_top": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null,
+          "fuzzy_score": 0,
+          "last_norm": "yokogawa",
+          "first_norm": "kai"
+        }
+      ],
+      "all_names_n": 153,
+      "all_names": [
+        "Abeyta, Blane",
+        "Aponte, John",
+        "Ausua, Miguel",
+        "Baker, Andrew",
+        "Barnett, Sean",
+        "Benitez, Jorge",
+        "Bentz, Sebastian",
+        "Bermudez, Jonathan",
+        "Berrios, Osvaldo",
+        "Bonilla, Fabian",
+        "Borrero, Anthony",
+        "Braithwaite, Trey",
+        "Burgos, Raymond",
+        "Burns, Tanner",
+        "Cabrera, Freddie",
+        "Castro, Alexander",
+        "Cerda, Junior",
+        "Chapman, Emmanuel",
+        "Cirino, Miguel",
+        "Claudio, Alex",
+        "Colon, Shadai",
+        "Cortijo, Harold",
+        "Cotto, Gabriel",
+        "Crowley, Garrett",
+        "Cruz, Jose",
+        "Cruz, Luis Leroy",
+        "De Leon, Jose",
+        "Demurias, Eddy",
+        "Duprey, Sidney",
+        "Echevarria, Juan",
+        "Enlow, Blayne",
+        "Escanio, Bryan",
+        "Espada, Jose",
+        "Espinosa, Carlos",
+        "Fernander, Chavez",
+        "Flores, Adalberto",
+        "Floyd, Conner",
+        "Francisco, Carlos A.",
+        "Fuentes, Nelvin",
+        "Garcia, Eric",
+        "Garcia, Manny",
+        "Garza, Ralph",
+        "Gaston, Sandy",
+        "Givin, Matt",
+        "Goddard, Jackson",
+        "Gorgas, Marvin",
+        "Goudeau, Ashton",
+        "Gowens, Riley",
+        "Gozzo, Jake",
+        "Gsellman, Robert",
+        "Haab, Jonathan",
+        "Happ, Jonathan",
+        "Harrison, Devereaux",
+        "Hartman, Jack",
+        "Haruse, Narita",
+        "Hernandez, Hector",
+        "Houellemont, Ivan",
+        "Irizarry, Kenen",
+        "Jimenez, Joe",
+        "Kachmar, Chris",
+        "Kaminer, Brandon",
+        "Kelly, Rafael",
+        "Killgore, Keylan",
+        "LaBoy, Jorhan",
+        "Lebron, David",
+        "Lopez, Jorge",
+        "Lopez, Victor",
+        "Maldonado, Anthony",
+        "Manzano, Mikell",
+        "Marcano, Juan",
+        "Marrero, Andrew",
+        "Marrrero, Bryan",
+        "Martinez, Michael",
+        "Martinez, Miguel",
+        "Martinez, R.J.",
+        "Mateo, Francisco",
+        "Matsuura, Keito",
+        "McMillon, John",
+        "Mejia, Miguel",
+        "Melendez, Omar",
+        "Miller, Jalen",
+        "Miranda, Agnel",
+        "Mishoulam, Aaron",
+        "Morales, Jordan",
+        "Moran, Brian",
+        "Munoz, Ryan",
+        "Myrick, Tyler",
+        "Nagamizu, Keishin",
+        "Oliva, Albert",
+        "Ortiz, Julio",
+        "Ortiz-Mayr, Orlando",
+        "Padilla, Nicholas",
+        "Penrod, Zach",
+        "Peters, Andrew",
+        "QUINONES, HECTOR",
+        "Quinones, Luis",
+        "Ramirez, Roel",
+        "Ramirez, Ruben",
+        "Ramos, Luis",
+        "Regalado, Nicholas",
+        "Reyes, Angel",
+        "Reyes, Samuel",
+        "Reynoso, Eddy",
+        "Riley, Joe",
+        "Rios, Yacksel",
+        "Rivera, Eduardo",
+        "Rivera, Jerryell",
+        "Rivera, Raul",
+        "Rodriguez, Dereck",
+        "Rodriguez, Gabriel",
+        "Rodriguez, Joe Joe",
+        "Rodriguez, Jose",
+        "Rodriguez, Leonardo",
+        "Rodriguez, Luis",
+        "Rodriguez, Ramon",
+        "Rodriguez, Sebastian",
+        "Rodriguez, Yariel",
+        "Rosa, Ramesis",
+        "Ryan, Ryder",
+        "Saito, Keishin",
+        "Salgado, Bryant",
+        "Sanchez, Edwin",
+        "Sanchez, Rafael",
+        "Santana, Tyler",
+        "Santiago, Hector",
+        "Santos, Pedro",
+        "Soto, Giovanni",
+        "Stofel, Luke",
+        "Taggart, Luke",
+        "Taguchi, Kazuto",
+        "Tedesco, Brady",
+        "Tenuta, Matt",
+        "Thompson, Daryl",
+        "Tobita, Yusei",
+        "Torres, Christian",
+        "Torres, Eric",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Trabacchi, Nick",
+        "Trentadue, Josh",
+        "Uchino, Kaito",
+        "Underwood, Duane",
+        "Vasquez, Andrew",
+        "Veen, Zach",
+        "Vega, Alexuan",
+        "Vega, Lucas",
+        "Velazquez, Ryan",
+        "Velez, Ricardo",
+        "West, Derek",
+        "Whorff, Jarret",
+        "Wiles, Collin",
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
+      ]
     },
-    "winter_2025_26": {
+    "Puerto Rico Winter League::winter_2025_26": {
+      "level": {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      },
       "teams_http": 200,
       "n_teams": 10,
       "n_pitchers": 149,
       "matches": [],
-      "near": [],
+      "controls": [
+        {
+          "team": "Leones de Ponce",
+          "name": "Cortijo, Harold",
+          "id": "08e42415-f113-4494-b025-7cf13a26665d",
+          "throws": null
+        }
+      ],
       "ponce_names": [
         "Cabrera, Fernando",
         "Cabrera, Freddie",
@@ -94,14 +613,182 @@
         "Torres, Julio",
         "Torres, Lenny"
       ],
-      "all_names_n": 117
+      "fuzzy_top": [],
+      "all_names_n": 117,
+      "all_names": [
+        "Abeyta, Blane",
+        "Alexander, Nathan",
+        "Ausua, Miguel",
+        "Baker, Andrew",
+        "Benitez, Jorge",
+        "Bergner, Austin",
+        "Bermudez, Jonathan",
+        "Berrios, Osvaldo",
+        "Burgos, Raymond",
+        "CELLUCI, BRENDAN",
+        "Cabrera, Fernando",
+        "Cabrera, Freddie",
+        "Castro, Alexander",
+        "Cellucci, Brendan",
+        "Claudio, Alex",
+        "Correa, Yanzel",
+        "Cortijo, Harold",
+        "Cotto, Gabriel",
+        "Cotto, Magdiel",
+        "Cousin, Josimar",
+        "Crowley, Garrett",
+        "Cruz, Luis Leroy",
+        "De Leon, Jose",
+        "Diaz, Alexis",
+        "Duprey, Sidney",
+        "Echevaria, Juan",
+        "Echevarria, Juan",
+        "Ellerts, Magnus",
+        "Escanio, Bryan",
+        "Espada, Jose",
+        "Espino, Paolo",
+        "Fernander, Chavez",
+        "Francis, Harrison",
+        "Francisco, Carlos",
+        "Francisco, Carlos A.",
+        "Garcia, Eric",
+        "Garcia, Jason",
+        "Garnett, Tristan",
+        "Gaston, Sandy",
+        "Givin, Matt",
+        "Goddard, Jackson",
+        "Gonzalez, Luis",
+        "Gorgas, Marvin",
+        "Goudeau, Ashton",
+        "Gsellman, Robert",
+        "Halligan, Patrick",
+        "Hernandez, Hector",
+        "Houellemont, Ivan",
+        "Kaminer, Brandon",
+        "Killgore, Keylan",
+        "Komar, Brandon",
+        "Lebron, David",
+        "Lindow, Ethan",
+        "Lopez, Jorge",
+        "Lopez-Soto, Francisco",
+        "Maldonado, Anthony",
+        "Mallitz, Josh",
+        "Marrero, Andrew",
+        "Martinez, Miguel",
+        "Martinez, R.J.",
+        "Mateo, Francisco",
+        "Matter, Case",
+        "Mejia, Miguel",
+        "Melendez, Omar",
+        "Miller, Jalen",
+        "Miranda, Agnel",
+        "Morales, Jordan",
+        "Moran, Brian",
+        "Moran, Jovani",
+        "Mukunoki, Ren",
+        "Nieves, Efrain",
+        "Ohno, Kazuo",
+        "Olds, Wyatt",
+        "Ortega, Jean",
+        "Ortiz-Mayr, Orlando",
+        "Padilla, Nicholas",
+        "Pena, Jose",
+        "Pinto, Noel",
+        "Quinones, Luis",
+        "Ramirez, Roel",
+        "Ramirez, Ruben",
+        "Reed, Michael",
+        "Regalado, Nicholas",
+        "Reyes, Angel",
+        "Reynoso, Eddy",
+        "Rios, Yacksel",
+        "Rivera, Eduardo",
+        "Rivera, Eduardo ",
+        "Rivera, Jerryell",
+        "Rodriguez, Dereck",
+        "Rodriguez, Gabriel",
+        "Rodriguez, Luis",
+        "Rosa, Pitterson",
+        "Rosa, Ramesis",
+        "Rosario, Aneuris",
+        "Salgado, Bryant",
+        "Santiago, Hector",
+        "Santos, Pedro",
+        "Scrubb, Andre",
+        "Stasio, Cole",
+        "Taggart, Luke",
+        "Tedesco, Brady",
+        "Tenuta, Matt",
+        "Thompson, Daryl",
+        "Torres, Christian",
+        "Torres, Eric",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Toumatsu, Kaisei",
+        "Underwood, Duane",
+        "Vallimont, Chris",
+        "Vasquez, Andrew",
+        "Vega, Lucas",
+        "Velazquez, Ryan",
+        "Velez, Ricardo",
+        "West, Derek",
+        "Wiles, Collin"
+      ]
     },
-    "broad_2025_27": {
+    "Puerto Rico Winter League::broad_2025_27": {
+      "level": {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      },
       "teams_http": 200,
       "n_teams": 10,
-      "n_pitchers": 244,
-      "matches": [],
-      "near": [],
+      "n_pitchers": 245,
+      "matches": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null
+        }
+      ],
+      "controls": [
+        {
+          "team": "Gigantes de Carolina",
+          "name": "Uchino, Kaito",
+          "id": "eec668a9-6c2d-493f-4f7c-08db13aebbd1",
+          "throws": null
+        },
+        {
+          "team": "Indios de Mayaguez",
+          "name": "Taguchi, Kazuto",
+          "id": "d341ca9c-eaad-4336-8bd7-44e4318d9b17",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Cortijo, Harold",
+          "id": "08e42415-f113-4494-b025-7cf13a26665d",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Matsuura, Keito",
+          "id": "9392579c-032e-422e-3369-08d9f34ceda7",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Yamashiro, Kyohei",
+          "id": "ca0156ba-9fa6-4714-9966-08dbb2ce1b6a",
+          "throws": null
+        },
+        {
+          "team": "Senadores de San Juan",
+          "name": "Haruse, Narita",
+          "id": "55791a03-5398-4c0d-425b-08df3aaa75d3",
+          "throws": null
+        }
+      ],
       "ponce_names": [
         "Aponte, John",
         "Bermudez, Jonathan",
@@ -138,155 +825,1255 @@
         "Torres, Lenny",
         "Torres, Lenny",
         "Trabacchi, Nick",
-        "Yamashiro, Kyohei"
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
       ],
-      "all_names_n": 191
+      "fuzzy_top": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null,
+          "fuzzy_score": 0,
+          "last_norm": "yokogawa",
+          "first_norm": "kai"
+        }
+      ],
+      "all_names_n": 192,
+      "all_names": [
+        "Abeyta, Blane",
+        "Alexander, Nathan",
+        "Aponte, John",
+        "Ausua, Miguel",
+        "Baker, Andrew",
+        "Barnett, Sean",
+        "Benitez, Jorge",
+        "Bentz, Sebastian",
+        "Bergner, Austin",
+        "Bermudez, Jonathan",
+        "Berrios, Osvaldo",
+        "Bonilla, Fabian",
+        "Borrero, Anthony",
+        "Braithwaite, Trey",
+        "Burgos, Raymond",
+        "Burns, Tanner",
+        "CELLUCI, BRENDAN",
+        "Cabrera, Fernando",
+        "Cabrera, Freddie",
+        "Castro, Alexander",
+        "Cellucci, Brendan",
+        "Cerda, Junior",
+        "Chapman, Emmanuel",
+        "Cirino, Miguel",
+        "Claudio, Alex",
+        "Colon, Shadai",
+        "Correa, Yanzel",
+        "Cortijo, Harold",
+        "Cotto, Gabriel",
+        "Cotto, Magdiel",
+        "Cousin, Josimar",
+        "Crowley, Garrett",
+        "Cruz, Jose",
+        "Cruz, Luis Leroy",
+        "De Leon, Jose",
+        "Demurias, Eddy",
+        "Diaz, Alexis",
+        "Duprey, Sidney",
+        "Echevaria, Juan",
+        "Echevarria, Juan",
+        "Ellerts, Magnus",
+        "Enlow, Blayne",
+        "Escanio, Bryan",
+        "Espada, Jose",
+        "Espino, Paolo",
+        "Espinosa, Carlos",
+        "Fernander, Chavez",
+        "Flores, Adalberto",
+        "Floyd, Conner",
+        "Francis, Harrison",
+        "Francisco, Carlos",
+        "Francisco, Carlos A.",
+        "Fuentes, Nelvin",
+        "Garcia, Eric",
+        "Garcia, Jason",
+        "Garcia, Manny",
+        "Garnett, Tristan",
+        "Garza, Ralph",
+        "Gaston, Sandy",
+        "Givin, Matt",
+        "Goddard, Jackson",
+        "Gonzalez, Luis",
+        "Gorgas, Marvin",
+        "Goudeau, Ashton",
+        "Gowens, Riley",
+        "Gozzo, Jake",
+        "Gsellman, Robert",
+        "Haab, Jonathan",
+        "Halligan, Patrick",
+        "Happ, Jonathan",
+        "Harrison, Devereaux",
+        "Hartman, Jack",
+        "Haruse, Narita",
+        "Hernandez, Hector",
+        "Houellemont, Ivan",
+        "Irizarry, Kenen",
+        "Jimenez, Joe",
+        "Kachmar, Chris",
+        "Kaminer, Brandon",
+        "Kelly, Rafael",
+        "Killgore, Keylan",
+        "Komar, Brandon",
+        "LaBoy, Jorhan",
+        "Lebron, David",
+        "Lindow, Ethan",
+        "Lopez, Jorge",
+        "Lopez, Victor",
+        "Lopez-Soto, Francisco",
+        "Maldonado, Anthony",
+        "Mallitz, Josh",
+        "Manzano, Mikell",
+        "Marcano, Juan",
+        "Marrero, Andrew",
+        "Marrrero, Bryan",
+        "Martinez, Michael",
+        "Martinez, Miguel",
+        "Martinez, R.J.",
+        "Mateo, Francisco",
+        "Matsuura, Keito",
+        "Matter, Case",
+        "McMillon, John",
+        "Mejia, Miguel",
+        "Melendez, Omar",
+        "Miller, Jalen",
+        "Miranda, Agnel",
+        "Mishoulam, Aaron",
+        "Morales, Jordan",
+        "Moran, Brian",
+        "Moran, Jovani",
+        "Mukunoki, Ren",
+        "Munoz, Ryan",
+        "Myrick, Tyler",
+        "Nagamizu, Keishin",
+        "Nieves, Efrain",
+        "Ohno, Kazuo",
+        "Olds, Wyatt",
+        "Oliva, Albert",
+        "Ortega, Jean",
+        "Ortiz, Julio",
+        "Ortiz-Mayr, Orlando",
+        "Padilla, Nicholas",
+        "Pena, Jose",
+        "Penrod, Zach",
+        "Peters, Andrew",
+        "Pinto, Noel",
+        "QUINONES, HECTOR",
+        "Quinones, Luis",
+        "Ramirez, Roel",
+        "Ramirez, Ruben",
+        "Ramos, Luis",
+        "Reed, Michael",
+        "Regalado, Nicholas",
+        "Reyes, Angel",
+        "Reyes, Samuel",
+        "Reynoso, Eddy",
+        "Riley, Joe",
+        "Rios, Yacksel",
+        "Rivera, Eduardo",
+        "Rivera, Eduardo ",
+        "Rivera, Jerryell",
+        "Rivera, Raul",
+        "Rodriguez, Dereck",
+        "Rodriguez, Gabriel",
+        "Rodriguez, Joe Joe",
+        "Rodriguez, Jose",
+        "Rodriguez, Leonardo",
+        "Rodriguez, Luis",
+        "Rodriguez, Ramon",
+        "Rodriguez, Sebastian",
+        "Rodriguez, Yariel",
+        "Rosa, Pitterson",
+        "Rosa, Ramesis",
+        "Rosario, Aneuris",
+        "Ryan, Ryder",
+        "Saito, Keishin",
+        "Salgado, Bryant",
+        "Sanchez, Edwin",
+        "Sanchez, Rafael",
+        "Santana, Tyler",
+        "Santiago, Hector",
+        "Santos, Pedro",
+        "Scrubb, Andre",
+        "Soto, Giovanni",
+        "Stasio, Cole",
+        "Stofel, Luke",
+        "Taggart, Luke",
+        "Taguchi, Kazuto",
+        "Tedesco, Brady",
+        "Tenuta, Matt",
+        "Thompson, Daryl",
+        "Tobita, Yusei",
+        "Torres, Christian",
+        "Torres, Eric",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Toumatsu, Kaisei",
+        "Trabacchi, Nick",
+        "Trentadue, Josh",
+        "Uchino, Kaito",
+        "Underwood, Duane",
+        "Vallimont, Chris",
+        "Vasquez, Andrew",
+        "Veen, Zach",
+        "Vega, Alexuan",
+        "Vega, Lucas",
+        "Velazquez, Ryan",
+        "Velez, Ricardo",
+        "West, Derek",
+        "Whorff, Jarret",
+        "Wiles, Collin",
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
+      ]
+    },
+    "Puerto Rico Winter League::lbprc_season_to_dec8": {
+      "level": {
+        "id": "33163592-5ba9-4a2a-57c4-08dd0e50bf0a",
+        "name": "Puerto Rico Winter League"
+      },
+      "teams_http": 200,
+      "n_teams": 10,
+      "n_pitchers": 245,
+      "matches": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null
+        }
+      ],
+      "controls": [
+        {
+          "team": "Gigantes de Carolina",
+          "name": "Uchino, Kaito",
+          "id": "eec668a9-6c2d-493f-4f7c-08db13aebbd1",
+          "throws": null
+        },
+        {
+          "team": "Indios de Mayaguez",
+          "name": "Taguchi, Kazuto",
+          "id": "d341ca9c-eaad-4336-8bd7-44e4318d9b17",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Cortijo, Harold",
+          "id": "08e42415-f113-4494-b025-7cf13a26665d",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Matsuura, Keito",
+          "id": "9392579c-032e-422e-3369-08d9f34ceda7",
+          "throws": null
+        },
+        {
+          "team": "Leones de Ponce",
+          "name": "Yamashiro, Kyohei",
+          "id": "ca0156ba-9fa6-4714-9966-08dbb2ce1b6a",
+          "throws": null
+        },
+        {
+          "team": "Senadores de San Juan",
+          "name": "Haruse, Narita",
+          "id": "55791a03-5398-4c0d-425b-08df3aaa75d3",
+          "throws": null
+        }
+      ],
+      "ponce_names": [
+        "Aponte, John",
+        "Bermudez, Jonathan",
+        "Cabrera, Fernando",
+        "Cabrera, Freddie",
+        "Cerda, Junior",
+        "Claudio, Alex",
+        "Cortijo, Harold",
+        "Duprey, Sidney",
+        "Echevaria, Juan",
+        "Echevarria, Juan",
+        "Echevarria, Juan",
+        "Floyd, Conner",
+        "Garcia, Eric",
+        "Goddard, Jackson",
+        "Kaminer, Brandon",
+        "LaBoy, Jorhan",
+        "Marcano, Juan",
+        "Marrero, Andrew",
+        "Marrero, Andrew",
+        "Matsuura, Keito",
+        "Melendez, Omar",
+        "Melendez, Omar",
+        "Miller, Jalen",
+        "Ortiz-Mayr, Orlando",
+        "Pinto, Noel",
+        "QUINONES, HECTOR",
+        "Rodriguez, Gabriel",
+        "Rodriguez, Gabriel",
+        "Salgado, Bryant",
+        "Tedesco, Brady",
+        "Torres, Eric",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Torres, Lenny",
+        "Trabacchi, Nick",
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
+      ],
+      "fuzzy_top": [
+        {
+          "team": "Leones de Ponce",
+          "name": "yokogawa, kai",
+          "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+          "throws": null,
+          "fuzzy_score": 0,
+          "last_norm": "yokogawa",
+          "first_norm": "kai"
+        }
+      ],
+      "all_names_n": 192,
+      "all_names": [
+        "Abeyta, Blane",
+        "Alexander, Nathan",
+        "Aponte, John",
+        "Ausua, Miguel",
+        "Baker, Andrew",
+        "Barnett, Sean",
+        "Benitez, Jorge",
+        "Bentz, Sebastian",
+        "Bergner, Austin",
+        "Bermudez, Jonathan",
+        "Berrios, Osvaldo",
+        "Bonilla, Fabian",
+        "Borrero, Anthony",
+        "Braithwaite, Trey",
+        "Burgos, Raymond",
+        "Burns, Tanner",
+        "CELLUCI, BRENDAN",
+        "Cabrera, Fernando",
+        "Cabrera, Freddie",
+        "Castro, Alexander",
+        "Cellucci, Brendan",
+        "Cerda, Junior",
+        "Chapman, Emmanuel",
+        "Cirino, Miguel",
+        "Claudio, Alex",
+        "Colon, Shadai",
+        "Correa, Yanzel",
+        "Cortijo, Harold",
+        "Cotto, Gabriel",
+        "Cotto, Magdiel",
+        "Cousin, Josimar",
+        "Crowley, Garrett",
+        "Cruz, Jose",
+        "Cruz, Luis Leroy",
+        "De Leon, Jose",
+        "Demurias, Eddy",
+        "Diaz, Alexis",
+        "Duprey, Sidney",
+        "Echevaria, Juan",
+        "Echevarria, Juan",
+        "Ellerts, Magnus",
+        "Enlow, Blayne",
+        "Escanio, Bryan",
+        "Espada, Jose",
+        "Espino, Paolo",
+        "Espinosa, Carlos",
+        "Fernander, Chavez",
+        "Flores, Adalberto",
+        "Floyd, Conner",
+        "Francis, Harrison",
+        "Francisco, Carlos",
+        "Francisco, Carlos A.",
+        "Fuentes, Nelvin",
+        "Garcia, Eric",
+        "Garcia, Jason",
+        "Garcia, Manny",
+        "Garnett, Tristan",
+        "Garza, Ralph",
+        "Gaston, Sandy",
+        "Givin, Matt",
+        "Goddard, Jackson",
+        "Gonzalez, Luis",
+        "Gorgas, Marvin",
+        "Goudeau, Ashton",
+        "Gowens, Riley",
+        "Gozzo, Jake",
+        "Gsellman, Robert",
+        "Haab, Jonathan",
+        "Halligan, Patrick",
+        "Happ, Jonathan",
+        "Harrison, Devereaux",
+        "Hartman, Jack",
+        "Haruse, Narita",
+        "Hernandez, Hector",
+        "Houellemont, Ivan",
+        "Irizarry, Kenen",
+        "Jimenez, Joe",
+        "Kachmar, Chris",
+        "Kaminer, Brandon",
+        "Kelly, Rafael",
+        "Killgore, Keylan",
+        "Komar, Brandon",
+        "LaBoy, Jorhan",
+        "Lebron, David",
+        "Lindow, Ethan",
+        "Lopez, Jorge",
+        "Lopez, Victor",
+        "Lopez-Soto, Francisco",
+        "Maldonado, Anthony",
+        "Mallitz, Josh",
+        "Manzano, Mikell",
+        "Marcano, Juan",
+        "Marrero, Andrew",
+        "Marrrero, Bryan",
+        "Martinez, Michael",
+        "Martinez, Miguel",
+        "Martinez, R.J.",
+        "Mateo, Francisco",
+        "Matsuura, Keito",
+        "Matter, Case",
+        "McMillon, John",
+        "Mejia, Miguel",
+        "Melendez, Omar",
+        "Miller, Jalen",
+        "Miranda, Agnel",
+        "Mishoulam, Aaron",
+        "Morales, Jordan",
+        "Moran, Brian",
+        "Moran, Jovani",
+        "Mukunoki, Ren",
+        "Munoz, Ryan",
+        "Myrick, Tyler",
+        "Nagamizu, Keishin",
+        "Nieves, Efrain",
+        "Ohno, Kazuo",
+        "Olds, Wyatt",
+        "Oliva, Albert",
+        "Ortega, Jean",
+        "Ortiz, Julio",
+        "Ortiz-Mayr, Orlando",
+        "Padilla, Nicholas",
+        "Pena, Jose",
+        "Penrod, Zach",
+        "Peters, Andrew",
+        "Pinto, Noel",
+        "QUINONES, HECTOR",
+        "Quinones, Luis",
+        "Ramirez, Roel",
+        "Ramirez, Ruben",
+        "Ramos, Luis",
+        "Reed, Michael",
+        "Regalado, Nicholas",
+        "Reyes, Angel",
+        "Reyes, Samuel",
+        "Reynoso, Eddy",
+        "Riley, Joe",
+        "Rios, Yacksel",
+        "Rivera, Eduardo",
+        "Rivera, Eduardo ",
+        "Rivera, Jerryell",
+        "Rivera, Raul",
+        "Rodriguez, Dereck",
+        "Rodriguez, Gabriel",
+        "Rodriguez, Joe Joe",
+        "Rodriguez, Jose",
+        "Rodriguez, Leonardo",
+        "Rodriguez, Luis",
+        "Rodriguez, Ramon",
+        "Rodriguez, Sebastian",
+        "Rodriguez, Yariel",
+        "Rosa, Pitterson",
+        "Rosa, Ramesis",
+        "Rosario, Aneuris",
+        "Ryan, Ryder",
+        "Saito, Keishin",
+        "Salgado, Bryant",
+        "Sanchez, Edwin",
+        "Sanchez, Rafael",
+        "Santana, Tyler",
+        "Santiago, Hector",
+        "Santos, Pedro",
+        "Scrubb, Andre",
+        "Soto, Giovanni",
+        "Stasio, Cole",
+        "Stofel, Luke",
+        "Taggart, Luke",
+        "Taguchi, Kazuto",
+        "Tedesco, Brady",
+        "Tenuta, Matt",
+        "Thompson, Daryl",
+        "Tobita, Yusei",
+        "Torres, Christian",
+        "Torres, Eric",
+        "Torres, Julio",
+        "Torres, Lenny",
+        "Toumatsu, Kaisei",
+        "Trabacchi, Nick",
+        "Trentadue, Josh",
+        "Uchino, Kaito",
+        "Underwood, Duane",
+        "Vallimont, Chris",
+        "Vasquez, Andrew",
+        "Veen, Zach",
+        "Vega, Alexuan",
+        "Vega, Lucas",
+        "Velazquez, Ryan",
+        "Velez, Ricardo",
+        "West, Derek",
+        "Whorff, Jarret",
+        "Wiles, Collin",
+        "Yamashiro, Kyohei",
+        "yokogawa, kai"
+      ]
     }
   },
-  "local_index_ponce": [
-    {
-      "name": "Aponte, John",
-      "id": "940fdab2-6475-445b-4257-08df3aaa75d3",
-      "located": 25
-    },
-    {
-      "name": "Bermudez, Jonathan",
-      "id": "3ce3c2da-3013-49fa-8c6b-80a641ffbe37",
-      "located": 143
-    },
-    {
-      "name": "Claudio, Alex",
-      "id": "b6657d25-e5f9-4861-a84a-319a66d1984b",
-      "located": 48
-    },
-    {
-      "name": "Cortijo, Harold",
-      "id": "08e42415-f113-4494-b025-7cf13a26665d",
-      "located": 31
-    },
-    {
-      "name": "Garcia, Eric",
-      "id": "f8a92e9e-fd11-419d-0c88-08da7baf932b",
-      "located": 54
-    },
-    {
-      "name": "Kaminer, Brandon",
-      "id": "cd15b766-1e93-11e6-ac43-000d3a10640a",
-      "located": 13
-    },
-    {
-      "name": "Marrero, Andrew",
-      "id": "58c38679-e2fe-438f-980c-3bb312d136b3",
-      "located": 131
-    },
-    {
-      "name": "Matsuura, Keito",
-      "id": "9392579c-032e-422e-3369-08d9f34ceda7",
-      "located": 82
-    },
-    {
-      "name": "Miller, Jalen",
-      "id": "7ea394f3-674a-45f5-a160-76e417c6f319",
-      "located": 29
-    },
-    {
-      "name": "Ortiz-Mayr, Orlando",
-      "id": "46d4b5b8-d191-4811-b44f-001ee6a2ad56",
-      "located": 70
-    },
-    {
-      "name": "QUINONES, HECTOR",
-      "id": "33b11626-527a-497b-8c7d-32f6931d21ec",
-      "located": 71
-    },
-    {
-      "name": "Rodriguez, Gabriel",
-      "id": "86da4514-aeb7-4bd3-9784-fe0d2d469691",
-      "located": 40
-    },
-    {
-      "name": "Tedesco, Brady",
-      "id": "99df96e4-60e7-4c41-4276-08db809051e0",
-      "located": 166
-    },
-    {
-      "name": "Torres, Eric",
-      "id": "407dd3b8-4ce5-4c06-b48e-ba44e80d84fe",
-      "located": 44
-    },
-    {
-      "name": "Torres, Julio",
-      "id": "6b9fc4ac-959f-4ad7-0e76-08d9a136ec6c",
-      "located": 53
-    },
-    {
-      "name": "Torres, Lenny",
-      "id": "f4b75ea0-f405-44a9-a7a4-07aa8ed64c79",
-      "located": 34
-    }
-  ],
-  "candidates": [],
-  "pulled": null,
-  "conclusion": {
-    "trackman_found": false,
-    "trackman_player_id": null,
-    "card_source_retained": "Synergy arsenal hand pitches (2024 fallback counts; overall whiff 15.5%)",
-    "synergy_hand_n": {
-      "vs_LHH": 234,
-      "vs_RHH": 210
-    },
-    "lbprc_official_ip": "14.2",
-    "searched": {
-      "local_files": {
-        "INDEX.json_name_hits": 0,
-        "pitchers_dir_name_hits": 0,
-        "pitchers_hand_name_hits": 0,
-        "raw_dir_name_hits": 0,
-        "pbp_dir_content_hits": 0,
-        "stadium_csv_pitcher_hits": 0,
-        "rg_data_trackman_content_hits": 0
-      },
-      "api": {
-        "level": "Puerto Rico Winter League only (Lookup/levels returns 1 level)",
-        "windows": [
-          "winter_2026_27",
-          "calendar_2026",
-          "winter_2025_26",
-          "broad_2025_27"
-        ],
-        "pitchers_scanned_by_window": {
-          "winter_2026_27": 134,
-          "calendar_2026": 160,
-          "winter_2025_26": 149,
-          "broad_2025_27": 244
+  "peer_sessions": {
+    "Cortijo, Harold": {
+      "http": 200,
+      "n": 54,
+      "games": [
+        {
+          "id": "f89c55f2-3f3c-4f43-affd-bc7c83ee5b6b",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-04T00:00:00"
         },
-        "name_matches": 0,
-        "ponce_winter_2026_27_pitchers": [
-          "Aponte, John",
-          "Bermudez, Jonathan",
-          "Cerda, Junior",
-          "Claudio, Alex",
-          "Cortijo, Harold",
-          "Duprey, Sidney",
-          "Floyd, Conner",
-          "Garcia, Eric",
-          "LaBoy, Jorhan",
-          "Marcano, Juan",
-          "Marrero, Andrew",
-          "Matsuura, Keito",
-          "Melendez, Omar",
-          "QUINONES, HECTOR",
-          "Torres, Julio",
-          "Torres, Lenny",
-          "Trabacchi, Nick",
-          "Yamashiro, Kyohei"
-        ],
-        "note": "Kai Yokogawa absent from Leones de Ponce pitcher lookup; Japanese LBPRC arms present are Matsuura/Yamashiro/Uchino/etc., not Yokogawa."
+        {
+          "id": "37580039-56e5-40a3-8310-c8fe4eeb885e",
+          "game": "Indios de Mayaguez vs Gigantes de Carolina",
+          "gameDate": "2026-11-05T00:00:00"
+        },
+        {
+          "id": "6ce3f6b6-56aa-4619-a1cf-133e5c5831a9",
+          "game": "Gigantes de Carolina vs Senadores de San Juan",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "9971ac37-9e89-48ab-8f7b-0fb0ac00cd40",
+          "game": "Criollos de Caguas vs Leones de Ponce",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "ef64a45c-f926-4990-8c8f-9f71fd86dddd",
+          "game": "Indios de Mayaguez vs Criollos de Caguas",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "fd4c49aa-8a5c-4413-807d-de2d0ca80b17",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "58553a04-c15b-431b-9528-547d4db30bcd",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "82a57ca2-c214-4c76-a328-78a00e384bc3",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "a5ab170b-90ed-4d75-8d6f-5a05de8e4ee9",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "e2772d4c-a8f1-4acd-9a33-854c4b84ee36",
+          "game": "Indios de Mayaguez vs Leones de Ponce",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "ae0377e6-61bc-433c-a322-93d949e9c35b",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "64f9a959-8bb0-4016-8722-0c5af659b0a7",
+          "game": "Criollos de Caguas vs Indios de Mayaguez",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "774c79ff-7777-4442-a67b-fdfa23cb3864",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "d0ef1e4d-e272-461d-ad9a-d638eb216272",
+          "game": "Gigantes de Carolina vs Leones de Ponce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "51bf3e8a-aa38-4781-80dd-967c1bb2e2b3",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-15T00:00:00"
+        },
+        {
+          "id": "1db437d9-b6a1-4d96-9e46-8d5e09d72325",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-17T00:00:00"
+        },
+        {
+          "id": "93b1d516-d85f-4c55-8258-95736cb8e2a1",
+          "game": "Gigantes de Carolina vs Criollos de Caguas",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "eccca35a-c34a-4f07-8879-e9e16c4f46b7",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "a54fe9dd-ed4e-45a5-9734-05a76894c368",
+          "game": "Cangrejeros de Santurce vs Indios de Mayaguez",
+          "gameDate": "2026-11-19T00:00:00"
+        },
+        {
+          "id": "d80adf4a-ef05-413e-9068-5b1451031e74",
+          "game": "Cangrejeros de Santurce vs Gigantes de Carolina",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "d4b6b0c2-0bb6-4a07-847a-ecb00afb8553",
+          "game": "Indios de Mayaguez vs Senadores de San Juan",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "720efcc6-f1ac-4f15-9937-2a91dbc48338",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "42dc5d4d-4818-420b-888c-4511ca34c9ed",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "7e4431da-88db-4ae6-807e-c05684ec53f7",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-22T00:00:00"
+        },
+        {
+          "id": "2b82df9f-cb8c-48cd-a50b-6e5e0877107a",
+          "game": "Senadores de San Juan vs Criollos de Caguas",
+          "gameDate": "2026-11-23T00:00:00"
+        },
+        {
+          "id": "f0d26687-a2a6-4131-82cd-db1a70422eb4",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "3287ab95-0ac7-432f-a6dc-151dfa1a80e1",
+          "game": "Senadores de San Juan vs Indios de Mayaguez",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "71960884-5d43-4425-8f59-b646f3267d30",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "16e4d61d-6ae3-4245-b413-14f0b4df3f1f",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "d86568a7-f21f-4d5f-b7ce-b1533df60d14",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        }
+      ]
+    },
+    "Matsuura, Keito": {
+      "http": 200,
+      "n": 54,
+      "games": [
+        {
+          "id": "f89c55f2-3f3c-4f43-affd-bc7c83ee5b6b",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-04T00:00:00"
+        },
+        {
+          "id": "37580039-56e5-40a3-8310-c8fe4eeb885e",
+          "game": "Indios de Mayaguez vs Gigantes de Carolina",
+          "gameDate": "2026-11-05T00:00:00"
+        },
+        {
+          "id": "6ce3f6b6-56aa-4619-a1cf-133e5c5831a9",
+          "game": "Gigantes de Carolina vs Senadores de San Juan",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "9971ac37-9e89-48ab-8f7b-0fb0ac00cd40",
+          "game": "Criollos de Caguas vs Leones de Ponce",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "ef64a45c-f926-4990-8c8f-9f71fd86dddd",
+          "game": "Indios de Mayaguez vs Criollos de Caguas",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "fd4c49aa-8a5c-4413-807d-de2d0ca80b17",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "58553a04-c15b-431b-9528-547d4db30bcd",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "82a57ca2-c214-4c76-a328-78a00e384bc3",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "a5ab170b-90ed-4d75-8d6f-5a05de8e4ee9",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "e2772d4c-a8f1-4acd-9a33-854c4b84ee36",
+          "game": "Indios de Mayaguez vs Leones de Ponce",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "ae0377e6-61bc-433c-a322-93d949e9c35b",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "64f9a959-8bb0-4016-8722-0c5af659b0a7",
+          "game": "Criollos de Caguas vs Indios de Mayaguez",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "774c79ff-7777-4442-a67b-fdfa23cb3864",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "d0ef1e4d-e272-461d-ad9a-d638eb216272",
+          "game": "Gigantes de Carolina vs Leones de Ponce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "51bf3e8a-aa38-4781-80dd-967c1bb2e2b3",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-15T00:00:00"
+        },
+        {
+          "id": "1db437d9-b6a1-4d96-9e46-8d5e09d72325",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-17T00:00:00"
+        },
+        {
+          "id": "93b1d516-d85f-4c55-8258-95736cb8e2a1",
+          "game": "Gigantes de Carolina vs Criollos de Caguas",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "eccca35a-c34a-4f07-8879-e9e16c4f46b7",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "a54fe9dd-ed4e-45a5-9734-05a76894c368",
+          "game": "Cangrejeros de Santurce vs Indios de Mayaguez",
+          "gameDate": "2026-11-19T00:00:00"
+        },
+        {
+          "id": "d80adf4a-ef05-413e-9068-5b1451031e74",
+          "game": "Cangrejeros de Santurce vs Gigantes de Carolina",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "d4b6b0c2-0bb6-4a07-847a-ecb00afb8553",
+          "game": "Indios de Mayaguez vs Senadores de San Juan",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "720efcc6-f1ac-4f15-9937-2a91dbc48338",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "42dc5d4d-4818-420b-888c-4511ca34c9ed",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "7e4431da-88db-4ae6-807e-c05684ec53f7",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-22T00:00:00"
+        },
+        {
+          "id": "2b82df9f-cb8c-48cd-a50b-6e5e0877107a",
+          "game": "Senadores de San Juan vs Criollos de Caguas",
+          "gameDate": "2026-11-23T00:00:00"
+        },
+        {
+          "id": "f0d26687-a2a6-4131-82cd-db1a70422eb4",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "3287ab95-0ac7-432f-a6dc-151dfa1a80e1",
+          "game": "Senadores de San Juan vs Indios de Mayaguez",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "71960884-5d43-4425-8f59-b646f3267d30",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "16e4d61d-6ae3-4245-b413-14f0b4df3f1f",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "d86568a7-f21f-4d5f-b7ce-b1533df60d14",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        }
+      ]
+    },
+    "Yamashiro, Kyohei": {
+      "http": 200,
+      "n": 54,
+      "games": [
+        {
+          "id": "f89c55f2-3f3c-4f43-affd-bc7c83ee5b6b",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-04T00:00:00"
+        },
+        {
+          "id": "37580039-56e5-40a3-8310-c8fe4eeb885e",
+          "game": "Indios de Mayaguez vs Gigantes de Carolina",
+          "gameDate": "2026-11-05T00:00:00"
+        },
+        {
+          "id": "6ce3f6b6-56aa-4619-a1cf-133e5c5831a9",
+          "game": "Gigantes de Carolina vs Senadores de San Juan",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "9971ac37-9e89-48ab-8f7b-0fb0ac00cd40",
+          "game": "Criollos de Caguas vs Leones de Ponce",
+          "gameDate": "2026-11-06T00:00:00"
+        },
+        {
+          "id": "ef64a45c-f926-4990-8c8f-9f71fd86dddd",
+          "game": "Indios de Mayaguez vs Criollos de Caguas",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "fd4c49aa-8a5c-4413-807d-de2d0ca80b17",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-08T00:00:00"
+        },
+        {
+          "id": "58553a04-c15b-431b-9528-547d4db30bcd",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "82a57ca2-c214-4c76-a328-78a00e384bc3",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-10T00:00:00"
+        },
+        {
+          "id": "a5ab170b-90ed-4d75-8d6f-5a05de8e4ee9",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "e2772d4c-a8f1-4acd-9a33-854c4b84ee36",
+          "game": "Indios de Mayaguez vs Leones de Ponce",
+          "gameDate": "2026-11-11T00:00:00"
+        },
+        {
+          "id": "ae0377e6-61bc-433c-a322-93d949e9c35b",
+          "game": "Criollos de Caguas vs Criollos de Caguas",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "64f9a959-8bb0-4016-8722-0c5af659b0a7",
+          "game": "Criollos de Caguas vs Indios de Mayaguez",
+          "gameDate": "2026-11-13T00:00:00"
+        },
+        {
+          "id": "774c79ff-7777-4442-a67b-fdfa23cb3864",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "d0ef1e4d-e272-461d-ad9a-d638eb216272",
+          "game": "Gigantes de Carolina vs Leones de Ponce",
+          "gameDate": "2026-11-14T00:00:00"
+        },
+        {
+          "id": "51bf3e8a-aa38-4781-80dd-967c1bb2e2b3",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-15T00:00:00"
+        },
+        {
+          "id": "1db437d9-b6a1-4d96-9e46-8d5e09d72325",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-17T00:00:00"
+        },
+        {
+          "id": "93b1d516-d85f-4c55-8258-95736cb8e2a1",
+          "game": "Gigantes de Carolina vs Criollos de Caguas",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "eccca35a-c34a-4f07-8879-e9e16c4f46b7",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-18T00:00:00"
+        },
+        {
+          "id": "a54fe9dd-ed4e-45a5-9734-05a76894c368",
+          "game": "Cangrejeros de Santurce vs Indios de Mayaguez",
+          "gameDate": "2026-11-19T00:00:00"
+        },
+        {
+          "id": "d80adf4a-ef05-413e-9068-5b1451031e74",
+          "game": "Cangrejeros de Santurce vs Gigantes de Carolina",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "d4b6b0c2-0bb6-4a07-847a-ecb00afb8553",
+          "game": "Indios de Mayaguez vs Senadores de San Juan",
+          "gameDate": "2026-11-20T00:00:00"
+        },
+        {
+          "id": "720efcc6-f1ac-4f15-9937-2a91dbc48338",
+          "game": "Criollos de Caguas vs Gigantes de Carolina",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "42dc5d4d-4818-420b-888c-4511ca34c9ed",
+          "game": "Cangrejeros de Santurce vs Senadores de San Juan",
+          "gameDate": "2026-11-21T00:00:00"
+        },
+        {
+          "id": "7e4431da-88db-4ae6-807e-c05684ec53f7",
+          "game": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-22T00:00:00"
+        },
+        {
+          "id": "2b82df9f-cb8c-48cd-a50b-6e5e0877107a",
+          "game": "Senadores de San Juan vs Criollos de Caguas",
+          "gameDate": "2026-11-23T00:00:00"
+        },
+        {
+          "id": "f0d26687-a2a6-4131-82cd-db1a70422eb4",
+          "game": "Criollos de Caguas vs Cangrejeros de Santurce",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "3287ab95-0ac7-432f-a6dc-151dfa1a80e1",
+          "game": "Senadores de San Juan vs Indios de Mayaguez",
+          "gameDate": "2026-11-24T00:00:00"
+        },
+        {
+          "id": "71960884-5d43-4425-8f59-b646f3267d30",
+          "game": "Gigantes de Carolina vs Indios de Mayaguez",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "16e4d61d-6ae3-4245-b413-14f0b4df3f1f",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        },
+        {
+          "id": "d86568a7-f21f-4d5f-b7ce-b1533df60d14",
+          "game": "Criollos de Caguas vs Senadores de San Juan",
+          "gameDate": "2026-11-25T00:00:00"
+        }
+      ]
+    },
+    "_ponce_roster_api": [
+      "Aponte, John",
+      "Bermudez, Jonathan",
+      "Cerda, Junior",
+      "Claudio, Alex",
+      "Cortijo, Harold",
+      "Duprey, Sidney",
+      "Floyd, Conner",
+      "Garcia, Eric",
+      "LaBoy, Jorhan",
+      "Marcano, Juan",
+      "Marrero, Andrew",
+      "Matsuura, Keito",
+      "Melendez, Omar",
+      "QUINONES, HECTOR",
+      "Torres, Julio",
+      "Torres, Lenny",
+      "Trabacchi, Nick",
+      "Yamashiro, Kyohei",
+      "yokogawa, kai"
+    ]
+  },
+  "pulled": {
+    "name": "yokogawa, kai",
+    "id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
+    "n_both": 29,
+    "n_l": 10,
+    "n_r": 19,
+    "game": "2026-12-03 Criollos de Caguas vs Leones de Ponce",
+    "whiff_pbp": {
+      "L": 0.0,
+      "R": 21.4
+    },
+    "gb": null
+  },
+  "verdict": "FOUND_PARTIAL_TRACKMAN",
+  "local": {
+    "index_pitchers_n": 129,
+    "index_name_hits": [],
+    "index_ponce": [
+      {
+        "name": "Aponte, John",
+        "id": "940fdab2-6475-445b-4257-08df3aaa75d3",
+        "located": 25,
+        "path": "data/trackman/pitchers/leones_de_ponce_aponte_john.json"
       },
-      "prior_reports": {
-        "dec2_trackman_pitcher_usage": "tm_n=0 / no_trackman_untouched",
-        "dec8_hand_splits_log": "P Kai Yokogawa L None R None"
+      {
+        "name": "Bermudez, Jonathan",
+        "id": "3ce3c2da-3013-49fa-8c6b-80a641ffbe37",
+        "located": 143,
+        "path": "data/trackman/pitchers/leones_de_ponce_bermudez_jonathan.json"
+      },
+      {
+        "name": "Claudio, Alex",
+        "id": "b6657d25-e5f9-4861-a84a-319a66d1984b",
+        "located": 48,
+        "path": "data/trackman/pitchers/leones_de_ponce_claudio_alex.json"
+      },
+      {
+        "name": "Cortijo, Harold",
+        "id": "08e42415-f113-4494-b025-7cf13a26665d",
+        "located": 31,
+        "path": "data/trackman/pitchers/leones_de_ponce_cortijo_harold.json"
+      },
+      {
+        "name": "Garcia, Eric",
+        "id": "f8a92e9e-fd11-419d-0c88-08da7baf932b",
+        "located": 54,
+        "path": "data/trackman/pitchers/leones_de_ponce_garcia_eric.json"
+      },
+      {
+        "name": "Kaminer, Brandon",
+        "id": "cd15b766-1e93-11e6-ac43-000d3a10640a",
+        "located": 13,
+        "path": "data/trackman/pitchers/leones_de_ponce_kaminer_brandon.json"
+      },
+      {
+        "name": "Marrero, Andrew",
+        "id": "58c38679-e2fe-438f-980c-3bb312d136b3",
+        "located": 131,
+        "path": "data/trackman/pitchers/leones_de_ponce_marrero_andrew.json"
+      },
+      {
+        "name": "Matsuura, Keito",
+        "id": "9392579c-032e-422e-3369-08d9f34ceda7",
+        "located": 82,
+        "path": "data/trackman/pitchers/leones_de_ponce_matsuura_keito.json"
+      },
+      {
+        "name": "Miller, Jalen",
+        "id": "7ea394f3-674a-45f5-a160-76e417c6f319",
+        "located": 29,
+        "path": "data/trackman/pitchers/leones_de_ponce_miller_jalen.json"
+      },
+      {
+        "name": "Ortiz-Mayr, Orlando",
+        "id": "46d4b5b8-d191-4811-b44f-001ee6a2ad56",
+        "located": 70,
+        "path": "data/trackman/pitchers/leones_de_ponce_ortiz_mayr_orlando.json"
+      },
+      {
+        "name": "QUINONES, HECTOR",
+        "id": "33b11626-527a-497b-8c7d-32f6931d21ec",
+        "located": 71,
+        "path": "data/trackman/pitchers/leones_de_ponce_quinones_hector.json"
+      },
+      {
+        "name": "Rodriguez, Gabriel",
+        "id": "86da4514-aeb7-4bd3-9784-fe0d2d469691",
+        "located": 40,
+        "path": "data/trackman/pitchers/leones_de_ponce_rodriguez_gabriel.json"
+      },
+      {
+        "name": "Tedesco, Brady",
+        "id": "99df96e4-60e7-4c41-4276-08db809051e0",
+        "located": 166,
+        "path": "data/trackman/pitchers/leones_de_ponce_tedesco_brady.json"
+      },
+      {
+        "name": "Torres, Eric",
+        "id": "407dd3b8-4ce5-4c06-b48e-ba44e80d84fe",
+        "located": 44,
+        "path": "data/trackman/pitchers/leones_de_ponce_torres_eric.json"
+      },
+      {
+        "name": "Torres, Julio",
+        "id": "6b9fc4ac-959f-4ad7-0e76-08d9a136ec6c",
+        "located": 53,
+        "path": "data/trackman/pitchers/leones_de_ponce_torres_julio.json"
+      },
+      {
+        "name": "Torres, Lenny",
+        "id": "f4b75ea0-f405-44a9-a7a4-07aa8ed64c79",
+        "located": 34,
+        "path": "data/trackman/pitchers/leones_de_ponce_torres_lenny.json"
+      }
+    ],
+    "pitcher_files": [],
+    "raw_files": [],
+    "pbp_needle_files": [],
+    "stadium_csv_needle_files": [],
+    "heatmap": {
+      "name": "Kai Yokogawa",
+      "located": 444,
+      "window": "MLB/MiLB/LMB 2026 + LBPRC 2025",
+      "window_used": "2024 fallback",
+      "sources": {
+        "581ce39b8e614e21fcc68fdc 2024": 444
+      },
+      "synergy_id": "5c86c33285b96ae2ac03c22a",
+      "mlb_id": -173172553,
+      "vs_l_located": 234,
+      "vs_r_located": 210
+    },
+    "arsenal": {
+      "name": "Kai Yokogawa",
+      "pitches": 444,
+      "synergy_count_source": "2024 fallback",
+      "synergy_hand_source": "2024 fallback",
+      "synergy_years": [
+        2024
+      ],
+      "synergy_id": "5c86c33285b96ae2ac03c22a",
+      "velo_band_source": "Synergy pitchSpeedMph 2026+2025",
+      "trackman_usage_present": false,
+      "statcast_source": null,
+      "movement_nulls": {
+        "FF": {
+          "ivb": null,
+          "hb_pitcher": null,
+          "spin": null
+        },
+        "FC": {
+          "ivb": null,
+          "hb_pitcher": null,
+          "spin": null
+        },
+        "CU": {
+          "ivb": null,
+          "hb_pitcher": null,
+          "spin": null
+        },
+        "SL": {
+          "ivb": null,
+          "hb_pitcher": null,
+          "spin": null
+        },
+        "FS": {
+          "ivb": null,
+          "hb_pitcher": null,
+          "spin": null
+        }
+      },
+      "note": "Roster stub \u2014 run Synergy / Prospect Savant fills Count (overall/0-0/2K) + vs LHH/RHH from Synergy pitcherId events (Count + Left/Right filters). Movement stays Prospect Savant when tracked."
+    },
+    "positive_control_local": {
+      "Uchino": {
+        "name": "Uchino, Kaito",
+        "located": 216,
+        "team": "Gigantes de Carolina",
+        "path": "data/trackman/pitchers/gigantes_de_carolina_uchino_kaito.json"
+      },
+      "Taguchi": {
+        "name": "Taguchi, Kazuto",
+        "located": 161,
+        "team": "Indios de Mayaguez",
+        "path": "data/trackman/pitchers/indios_de_mayaguez_taguchi_kazuto.json"
+      },
+      "Cortijo": {
+        "name": "Cortijo, Harold",
+        "located": 31,
+        "team": "Leones de Ponce",
+        "path": "data/trackman/pitchers/leones_de_ponce_cortijo_harold.json"
+      },
+      "Matsuura": {
+        "name": "Matsuura, Keito",
+        "located": 82,
+        "team": "Leones de Ponce",
+        "path": "data/trackman/pitchers/leones_de_ponce_matsuura_keito.json"
+      },
+      "Haruse": {
+        "name": "Haruse, Narita",
+        "located": 65,
+        "team": "Senadores de San Juan",
+        "path": "data/trackman/pitchers/senadores_de_san_juan_haruse_narita.json"
+      }
+    },
+    "peer_arsenal_compare": {
+      "Keito Matsuura": {
+        "pitches": 102,
+        "statcast_source": "trackman_lbprc_2026",
+        "trackman_usage": true,
+        "synergy_count_source": "2024 fallback",
+        "synergy_years": [
+          2024
+        ],
+        "has_ivb": true
+      },
+      "Kyohei Yamashiro": {
+        "pitches": 218,
+        "statcast_source": null,
+        "trackman_usage": false,
+        "synergy_count_source": null,
+        "synergy_years": [
+          2026
+        ],
+        "has_ivb": false
+      },
+      "Harold Cortijo": {
+        "pitches": 283,
+        "statcast_source": null,
+        "trackman_usage": true,
+        "synergy_count_source": "Synergy events/filter pitcherId \u00b7 Count + Left/Right (hitter)",
+        "synergy_years": [
+          2025
+        ],
+        "has_ivb": true
+      },
+      "Kai Yokogawa": {
+        "pitches": 444,
+        "statcast_source": null,
+        "trackman_usage": false,
+        "synergy_count_source": "2024 fallback",
+        "synergy_years": [
+          2024
+        ],
+        "has_ivb": false
       }
     }
-  }
+  },
+  "ASSET_V": "san408"
 }
