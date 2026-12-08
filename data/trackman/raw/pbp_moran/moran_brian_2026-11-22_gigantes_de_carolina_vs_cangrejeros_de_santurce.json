@@ -1,0 +1,625 @@
+{
+  "player": {
+    "id": "d1556df0-fd61-4918-a751-676112523508",
+    "name": "Moran, Brian"
+  },
+  "team": {
+    "id": "24182177-abd9-408c-443d-08dbdbb86bbf",
+    "name": "Cangrejeros de Santurce"
+  },
+  "session": {
+    "id": "7e4431da-88db-4ae6-807e-c05684ec53f7",
+    "name": "Gigantes de Carolina vs Cangrejeros de Santurce",
+    "gameDate": "2026-11-22T00:00:00",
+    "game": "Gigantes de Carolina vs Cangrejeros de Santurce"
+  },
+  "generate": {
+    "status": 200,
+    "body": {
+      "chartData": [
+        {
+          "pitcherSingleSessionPitchTypeUsageChartData": {
+            "totalPitchCount": 0,
+            "pitchTypeUsages": []
+          },
+          "pitcherSingleSessionGameStatsChartData": {
+            "inningsPitched": 0.0,
+            "walksAndHitsPerInningPitched": null,
+            "hits": 0,
+            "runs": 0,
+            "strikeouts": 0,
+            "walks": 0,
+            "homeRuns": 0,
+            "inZonePercent": null,
+            "whiffPercent": null,
+            "chasePercent": null
+          },
+          "pitcherSingleSessionPitchTypeRangesChartData": {
+            "pitchTypeRanges": []
+          },
+          "pitcherSingleSessionHeatmapChartData": null,
+          "pitcherSingleSessionPitchLocationChartData": {
+            "datasets": []
+          },
+          "pitcherSingleSessionScatterChartData_1": {
+            "datasets": []
+          },
+          "pitcherSingleSessionScatterChartData_2": null,
+          "pitcherSingleSessionScatterChartData_3": null,
+          "pitcherSingleSessionStatsByPitchTypeChartData": {
+            "statsByPitchType": []
+          },
+          "pitcherSingleSessionPitchByPitchStatsChartData": {
+            "pitchByPitchStats": []
+          },
+          "pitcherSingleSessionPitchByPitchLineChartData_1": null,
+          "pitcherSingleSessionPitchByPitchLineChartData_2": null,
+          "pitcherSingleSessionPitchByPitchLineChartData_3": null,
+          "pitcherSingleSessionPitchByPitchLineChartData_4": null,
+          "sessionName": "Gigantes de Carolina vs Cangrejeros de Santurce",
+          "sessionId": "7e4431da-88db-4ae6-807e-c05684ec53f7",
+          "playerName": "Moran, Brian",
+          "playerId": "d1556df0-fd61-4918-a751-676112523508"
+        }
+      ],
+      "configData": {
+        "pitcherSingleSessionPitchTypeUsageChartConfig": {
+          "chartId": "PitcherSingleSessionPitchTypeUsageChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 1,
+            "position": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionGameStatsChartConfig": {
+          "visibleStats": [
+            {
+              "key": "inningsPitched",
+              "checked": true,
+              "order": 1
+            },
+            {
+              "key": "walksAndHitsPerInningPitched",
+              "checked": true,
+              "order": 2
+            },
+            {
+              "key": "hits",
+              "checked": false,
+              "order": 3
+            },
+            {
+              "key": "runs",
+              "checked": false,
+              "order": 4
+            },
+            {
+              "key": "strikeouts",
+              "checked": true,
+              "order": 5
+            },
+            {
+              "key": "walks",
+              "checked": true,
+              "order": 6
+            },
+            {
+              "key": "homeRuns",
+              "checked": false,
+              "order": 7
+            },
+            {
+              "key": "inZonePercent",
+              "checked": false,
+              "order": 8
+            },
+            {
+              "key": "whiffPercent",
+              "checked": false,
+              "order": 9
+            },
+            {
+              "key": "chasePercent",
+              "checked": false,
+              "order": 10
+            }
+          ],
+          "chartId": "PitcherSingleSessionGameStatsChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 1,
+            "position": {
+              "x": 0,
+              "y": 1
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionPitchTypeRangesChartConfig": {
+          "selectedMeasurementOption": "Velocity",
+          "chartId": "PitcherSingleSessionPitchTypeRangesChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 2
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionHeatmapChartConfig": {
+          "viewChartAs": "GridHeatmap",
+          "viewDataAs": "PitchLocation",
+          "playerStat": "ExitSpeed",
+          "availableStats": [
+            "ExitSpeed",
+            "BattingAverage",
+            "Slugging"
+          ],
+          "chartId": "PitcherSingleSessionHeatmapChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 2
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionPitchLocationChartConfig": {
+          "pitchLocationGrouping": "GroupOrType",
+          "chartId": "PitcherSingleSessionPitchLocationChart",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 4,
+              "y": 2
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionScatterChartConfig_1": {
+          "xAxis": "HorizontalBreak",
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionScatterChart_1",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 2
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionScatterChartConfig_2": {
+          "xAxis": "ReleaseSide",
+          "yAxis": "ReleaseHeight",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionScatterChart_2",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 2
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionScatterChartConfig_3": {
+          "xAxis": "Velocity",
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "EffectiveSpeed",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionScatterChart_3",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 2
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionStatsByPitchTypeChartConfig": {
+          "visibleStats": [
+            {
+              "key": "pitchType",
+              "checked": true,
+              "order": 1
+            },
+            {
+              "key": "pitches",
+              "checked": true,
+              "order": 2
+            },
+            {
+              "key": "usage",
+              "checked": true,
+              "order": 3
+            },
+            {
+              "key": "velocity",
+              "checked": true,
+              "order": 4
+            },
+            {
+              "key": "spinRate",
+              "checked": true,
+              "order": 5
+            },
+            {
+              "key": "inducedVerticalBreak",
+              "checked": true,
+              "order": 6
+            },
+            {
+              "key": "horizontalBreak",
+              "checked": true,
+              "order": 7
+            },
+            {
+              "key": "tilt",
+              "checked": true,
+              "order": 8
+            },
+            {
+              "key": "extension",
+              "checked": true,
+              "order": 9
+            },
+            {
+              "key": "releaseHeight",
+              "checked": true,
+              "order": 10
+            },
+            {
+              "key": "releaseSide",
+              "checked": true,
+              "order": 11
+            },
+            {
+              "key": "inZonePercent",
+              "checked": false,
+              "order": 12
+            },
+            {
+              "key": "whiffPercent",
+              "checked": false,
+              "order": 13
+            },
+            {
+              "key": "chasePercent",
+              "checked": false,
+              "order": 14
+            },
+            {
+              "key": "strikeouts",
+              "checked": false,
+              "order": 15
+            }
+          ],
+          "chartId": "PitcherSingleSessionStatsByPitchTypeChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 5
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionPitchByPitchStatsChartConfig": {
+          "visibleStats": [
+            {
+              "key": "batter",
+              "checked": true,
+              "order": 1
+            },
+            {
+              "key": "inning",
+              "checked": true,
+              "order": 2
+            },
+            {
+              "key": "paOfInning",
+              "checked": true,
+              "order": 3
+            },
+            {
+              "key": "pitchOfPa",
+              "checked": true,
+              "order": 4
+            },
+            {
+              "key": "pitchOfGame",
+              "checked": true,
+              "order": 5
+            },
+            {
+              "key": "count",
+              "checked": true,
+              "order": 6
+            },
+            {
+              "key": "pitchCall",
+              "checked": true,
+              "order": 7
+            },
+            {
+              "key": "pitchLocation",
+              "checked": true,
+              "order": 8
+            },
+            {
+              "key": "pitchType",
+              "checked": true,
+              "order": 9
+            },
+            {
+              "key": "velocity",
+              "checked": true,
+              "order": 10
+            },
+            {
+              "key": "spinRate",
+              "checked": true,
+              "order": 11
+            },
+            {
+              "key": "inducedVerticalBreak",
+              "checked": true,
+              "order": 12
+            },
+            {
+              "key": "horizontalBreak",
+              "checked": true,
+              "order": 13
+            },
+            {
+              "key": "tilt",
+              "checked": true,
+              "order": 14
+            },
+            {
+              "key": "extension",
+              "checked": true,
+              "order": 15
+            },
+            {
+              "key": "releaseHeight",
+              "checked": true,
+              "order": 16
+            },
+            {
+              "key": "releaseSide",
+              "checked": true,
+              "order": 17
+            }
+          ],
+          "chartId": "PitcherSingleSessionPitchByPitchStatsChart",
+          "chartDrawingInfo": {
+            "width": 6,
+            "height": 5,
+            "position": {
+              "x": 0,
+              "y": 8
+            }
+          },
+          "isHidden": false
+        },
+        "pitcherSingleSessionPitchByPitchLineChartConfig_1": {
+          "xAxis": null,
+          "yAxis": "Velocity",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionPitchByPitchLineChart_1",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 13
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionPitchByPitchLineChartConfig_2": {
+          "xAxis": null,
+          "yAxis": "SpinRate",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionPitchByPitchLineChart_2",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 2,
+              "y": 13
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionPitchByPitchLineChartConfig_3": {
+          "xAxis": null,
+          "yAxis": "InducedVerticalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionPitchByPitchLineChart_3",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 4,
+              "y": 13
+            }
+          },
+          "isHidden": true
+        },
+        "pitcherSingleSessionPitchByPitchLineChartConfig_4": {
+          "xAxis": null,
+          "yAxis": "HorizontalBreak",
+          "availableStats": [
+            "Velocity",
+            "SpinRate",
+            "ReleaseHeight",
+            "ReleaseSide",
+            "Extension",
+            "InducedVerticalBreak",
+            "HorizontalBreak",
+            "VerticalReleaseAngle",
+            "HorizontalReleaseAngle",
+            "VerticalApproachAngle",
+            "HorizontalApproachAngle",
+            "SpinAxis"
+          ],
+          "chartId": "PitcherSingleSessionPitchByPitchLineChart_4",
+          "chartDrawingInfo": {
+            "width": 2,
+            "height": 3,
+            "position": {
+              "x": 0,
+              "y": 16
+            }
+          },
+          "isHidden": true
+        }
+      },
+      "reportContentConfig": {
+        "pitchTagging": "Auto",
+        "playerHandedness": "Both",
+        "pitchGrouping": "Types",
+        "pitchTypes": [
+          "All",
+          "Changeup",
+          "Curveball",
+          "Cutter",
+          "Fastball",
+          "FourSeam",
+          "Knuckleball",
+          "Sinker",
+          "Slider",
+          "Splitter",
+          "Sweeper",
+          "Undefined"
+        ],
+        "pitchTypeGroups": [
+          "All",
+          "Breaking",
+          "Fastballs",
+          "Offspeed",
+          "Undefined"
+        ]
+      },
+      "pitchTypeInfo": {
+        "availableAutoPitchTypes": [],
+        "availableAutoPitchTypeGroups": [],
+        "availableManualPitchTypes": [],
+        "availableManualPitchTypeGroups": []
+      },
+      "levelName": "Puerto Rico Winter League",
+      "teamName": "Cangrejeros de Santurce",
+      "gameType": "All",
+      "reportId": "0286acba-7840-479d-90ee-a4a1a2b45142",
+      "reportType": "SessionReviewReport",
+      "reportSubType": "BatterSingleSession",
+      "seasonNames": [
+        "2026"
+      ],
+      "dateRanges": [
+        {
+          "utcDateFrom": "2026-10-01T00:00:00",
+          "utcDateTo": "2027-03-31T00:00:00"
+        }
+      ]
+    }
+  }
+}
