@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:20:35Z",
+  "updated": "2026-12-09T21:42:42Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -9,7 +9,7 @@
     "CT",
     "SPL"
   ],
-  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits on advance packets when available; Synergy App PDFs supply overall mix when hand splits absent. Roster gate: Nov 23 2026 official active pitchers only (excludes released/inactive).",
+  "note": "Velo bands from pregame arsenals (p25\u2013p75 when tracked). Pitch frequency from Synergy platoon splits on advance packets when available; Synergy App PDFs supply overall mix when hand splits absent. Roster gate: Nov 23 2026 official active pitchers only (excludes released/inactive).",
   "teams": {
     "SAN": {
       "team": "SAN",
@@ -403,6 +403,29 @@
           "freq_risp_l": "",
           "freq_html": "",
           "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": false
+        },
+        {
+          "jersey": "",
+          "name": "Anthony Hoopii-Tuionetoa",
+          "name_display": "Hoopii-Tuionetoa, Anthony (r)",
+          "throws": "R",
+          "mlb_id": 681896,
+          "velo": {
+            "FB": "93-95\nSNK 94-95",
+            "CB": "80-81",
+            "SL": "81-83",
+            "CH": "84-86",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "SL 44%, FB 28%, SNK 22%, CH 3%",
+          "freq_l": "SNK 37%, CH 29%, FB 16%, SL 11%",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "<span class=\"freq-r\">RHH: SL 44%, FB 28%, SNK 22%, CH 3%</span><br><span class=\"freq-l\">LHH: SNK 37%, CH 29%, FB 16%, SL 11%</span>",
+          "notes": "0 LBPRC apps yet. Platoon mix from 2024 AAA + 2026 ST (231p): SL 44% vs RHB; SI 37% / CH 29% vs LHB. Prospect Savant 2024 AAA (n=184): SI 93.6 (106 Stuff+, 13\" HB), FF 93.0 (100 Stuff+, 16\" IVB), SL 82.6 (46% whiff, .082 xwOBA), CH 84.4 (99 Stuff+). MiLB 2024 AA/AAA + 2026 High-A (223 BF): vs L .203/.533 (22.7% K, 28.4% WH); vs R .205/.587 (23.8% K, 27.0% WH).",
           "needs_data": true,
           "appeared_lbprc": false
         }
@@ -1372,8 +1395,8 @@
         },
         {
           "jersey": "51",
-          "name": "Luis Quiñones",
-          "name_display": "Quiñones, Luis",
+          "name": "Luis Qui\u00f1ones",
+          "name_display": "Qui\u00f1ones, Luis",
           "throws": "R",
           "mlb_id": 687879,
           "velo": {
@@ -1997,29 +2020,6 @@
           "notes": "",
           "needs_data": true,
           "appeared_lbprc": true
-        },
-        {
-          "jersey": "",
-          "name": "Anthony Hoopii-Tuionetoa",
-          "name_display": "Hoopii-Tuionetoa, Anthony (r)",
-          "throws": "R",
-          "mlb_id": 681896,
-          "velo": {
-            "FB": "93-95\nSNK 94-95",
-            "CB": "80-81",
-            "SL": "81-83",
-            "CH": "84-86",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-note\">No 2026-27 LBPRC data yet (2026 ST: SI 36%, FF 23%, CH 15%, CU 15%, SL 11%)</span>",
-          "notes": "2026 ST (TEX, n=47) / 2024 AAA (CWS, n=184): RHP reliever; SI 93-95 (T96, 12-13\" ASR), FF 93-95 (16\" IVB), SL 81-83 (46% whiff in 2024 AAA), CH 84-86, CU 80-81. 2026 High-A Hub City: 9.0 IP, 0.00 ERA, 5 K, 2 BB. 0 LBPRC pitches yet.",
-          "needs_data": true,
-          "appeared_lbprc": false
         }
       ],
       "appeared_count": 18
@@ -2436,7 +2436,7 @@
           "freq_risp_r": "",
           "freq_risp_l": "",
           "freq_html": "<span class=\"freq-r\">RHH: SNK 51%, SL 44%, CUT 3%, FB 1%</span><br><span class=\"freq-l\">LHH: FB 39%, CH 34%, CUT 19%, CB 7%</span>",
-          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
+          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
           "needs_data": false,
           "appeared_lbprc": true
         },
@@ -2598,7 +2598,7 @@
       },
       {
         "team": "CAG",
-        "name": "Juan Echevarría"
+        "name": "Juan Echevarr\u00eda"
       },
       {
         "team": "CAG",
