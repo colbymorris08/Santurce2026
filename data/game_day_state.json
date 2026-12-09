@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T22:09:38Z",
-  "label": "2026-12-08 PON @ SAN",
-  "date_key": "2026-12-08",
-  "published_from": "Cangrejeros de Santurce 2026-12-08 official batting-order PDF + Leones de Ponce 2026-12-08 lineup card (Yokogawa SP). SAN home per lbprc_2026_27_schedule.",
-  "note": "Dec 8 PON @ SAN: SAN lineup/SP Thompson from 12/8 PDF; PON lineup/SP Yokogawa from official card. SAN pen matches active bullpen sheet (excl. Lebron/Rodriguez/SP); Cheng removed (SS).",
+  "updated": "2026-12-09T20:06:07Z",
+  "label": "2026-12-09 SAN @ PON",
+  "date_key": "2026-12-09",
+  "published_from": "Cangrejeros de Santurce 2026-12-09 official Schedule PDF (SP Eduardo Rivera) + Leones de Ponce 2026-12-09 official lineup card (SP Jonathan Bermudez). SAN away at Ponce.",
+  "note": "Dec 9 SAN @ PON: SAN lineup/SP Rivera from 12/9 PDF; PON lineup/SP Bermudez from official card. Strategy order syncs spray, INF/OF positioning, and hitter/pitcher advance.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 444354,
+        "sp": 700842,
         "pen": [
           572363,
           688965,
@@ -29,14 +29,6 @@
             "pos": "6"
           },
           {
-            "id": 605346,
-            "pos": "9"
-          },
-          {
-            "id": 640459,
-            "pos": "DH"
-          },
-          {
             "id": 691002,
             "pos": "5"
           },
@@ -45,33 +37,45 @@
             "pos": "7"
           },
           {
-            "id": 571685,
+            "id": 592656,
+            "pos": "9"
+          },
+          {
+            "id": -108026908,
             "pos": "3"
           },
           {
-            "id": 643418,
+            "id": 605346,
             "pos": "4"
           },
           {
-            "id": 641561,
+            "id": 518542,
+            "pos": "2"
+          },
+          {
+            "id": 623205,
             "pos": "8"
           },
           {
-            "id": 543877,
-            "pos": "2"
+            "id": 691907,
+            "pos": "DH"
           }
         ],
         "bench": [
           {
-            "id": 518542,
+            "id": 640459,
             "pos": ""
           },
           {
-            "id": 592656,
+            "id": 543877,
             "pos": ""
           },
           {
-            "id": 623205,
+            "id": 643418,
+            "pos": ""
+          },
+          {
+            "id": 571685,
             "pos": ""
           },
           {
@@ -79,11 +83,7 @@
             "pos": ""
           },
           {
-            "id": -533438595,
-            "pos": ""
-          },
-          {
-            "id": -108026908,
+            "id": 641561,
             "pos": ""
           }
         ]
@@ -404,25 +404,28 @@
         "bench": []
       },
       "PON": {
-        "sp": -173172553,
+        "sp": 642834,
         "pen": [
-          676435,
-          806586,
-          592222,
-          -886598351,
-          806713,
-          801018,
-          -560516092,
-          692937,
+          -346674215,
           687817,
           678013,
+          676435,
+          806586,
+          806713,
+          -560516092,
+          -886598351,
           656389,
-          -172871700,
-          -346674215
+          692937,
+          592222,
+          801018
         ],
         "lineup": [
           {
             "id": 702501,
+            "pos": "7"
+          },
+          {
+            "id": 700083,
             "pos": "8"
           },
           {
@@ -434,10 +437,6 @@
             "pos": "9"
           },
           {
-            "id": 701360,
-            "pos": "7"
-          },
-          {
             "id": 621044,
             "pos": "4"
           },
@@ -446,12 +445,12 @@
             "pos": "3"
           },
           {
-            "id": 667576,
-            "pos": "5"
-          },
-          {
             "id": 686766,
             "pos": "2"
+          },
+          {
+            "id": 667576,
+            "pos": "5"
           },
           {
             "id": 686958,
@@ -460,7 +459,7 @@
         ],
         "bench": [
           {
-            "id": 695467,
+            "id": 701360,
             "pos": ""
           },
           {
@@ -469,10 +468,6 @@
           },
           {
             "id": 656896,
-            "pos": ""
-          },
-          {
-            "id": 700083,
             "pos": ""
           },
           {
@@ -486,13 +481,17 @@
           {
             "id": 664757,
             "pos": ""
+          },
+          {
+            "id": 695467,
+            "pos": ""
           }
         ]
       }
     },
     "opponent": "PON",
-    "santurceHome": true,
-    "updated": "2026-12-08T19:19:12Z",
+    "santurceHome": false,
+    "updated": "2026-12-09T20:06:07Z",
     "exhibition": false
   },
   "notes": {
@@ -719,7 +718,8 @@
     "663901": "45",
     "668776": "56",
     "703804": "38",
-    "691002": "81"
+    "691002": "81",
+    "691907": "58"
   },
   "one_page_notes": {
     "agnelmiranda": "All FB hitter ahead. Lower slot RHP. FB SL to both sides, only 12% CH to LHH.",
@@ -822,8 +822,8 @@
     "luisquinonez": "Gets extended with high slot, cuts FB, very on top. high splitter usage to both sides (drop and no run).",
     "devinrivera": "High IZ rates, 90 velo, Avg slot, damage middle of zone and in to RHH, high SL usage to RHH (short, low 80s).",
     "antoniovelez": "High slot LHP, short stride, CH to RHH and SL to LHH.",
-    "ralphgarzajr": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
-    "ralphgarza": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
+    "ralphgarzajr": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
+    "ralphgarza": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
     "joseacosta": "3/4 release with some extension and long arm action. 2-plane FB movement and a 2-plane BB with some sweep. Didn't see a CH but likely has one for RHH."
   },
   "tth_overrides": {
@@ -1233,14 +1233,14 @@
     "lineups": {
       "SAN": [
         "Edwin Arroyo",
-        "Jack Lopez",
-        "Brian Navarreto",
         "Yohandy Morales",
         "Brian Rey",
-        "Anthony Garcia",
-        "Shed Long",
-        "Johneswy Fargas",
-        "Christian Vazquez"
+        "Henry Ramos",
+        "Juan Cruz",
+        "Jack Lopez",
+        "Juan Centeno",
+        "Andrew Velazquez",
+        "Tsung Che Cheng"
       ],
       "SJU": [
         "Matt McDermott",
@@ -1277,13 +1277,13 @@
       ],
       "PON": [
         "Eli Serrano",
+        "John Bay",
         "Austin Murr",
         "Ezequiel Pagan",
-        "Chris Arroyo",
         "Jesmuel Valentin",
         "Romeo Sanabria",
-        "Kevin Santa",
         "William Simoneit",
+        "Kevin Santa",
         "Jose Torres"
       ]
     },
@@ -1716,7 +1716,7 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-12-08",
-    "source": "Dec 8 SAN PDF + PON lineup card"
+    "date": "2026-12-09",
+    "source": "Dec 9 SAN PDF + PON lineup card"
   }
 }
