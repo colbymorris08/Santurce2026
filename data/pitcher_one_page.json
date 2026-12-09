@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:27:01Z",
+  "updated": "2026-12-09T09:04:25Z",
   "season": "2026-27 LBPRC",
   "columns": [
     "FB",
@@ -9,7 +9,7 @@
     "CT",
     "SPL"
   ],
-  "note": "Velo bands from pregame arsenals (p25\u2013p75 when tracked). Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). Freq order: RHH, RISP RHH, LHH, RISP LHH (RISP lines green) from count_hand_mix when present. Order: pitchers with 2026-27 LBPRC appearances first, then the rest. Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name).",
+  "note": "Velo bands from pregame arsenals (p25–p75 when tracked). Pitch frequency from Synergy platoon splits when present, else overall arsenal (ALL). Freq order: RHH, RISP RHH, LHH, RISP LHH (RISP lines green) from count_hand_mix when present. Order: pitchers with 2026-27 LBPRC appearances first, then the rest. Scout notes: edit data/pitcher_one_page_notes.json (keyed by normalized name).",
   "teams": {
     "SAN": {
       "team": "SAN",
@@ -921,8 +921,8 @@
         },
         {
           "jersey": "66",
-          "name": "Juan Echevarr\u00eda",
-          "name_display": "Echevarr\u00eda, Juan",
+          "name": "Juan Echevarría",
+          "name_display": "Echevarría, Juan",
           "throws": "",
           "mlb_id": -3308755480,
           "velo": {
@@ -1801,6 +1801,29 @@
           "appeared_lbprc": true
         },
         {
+          "jersey": "43",
+          "name": "Josh Mollerus",
+          "name_display": "Mollerus, Josh",
+          "throws": "R",
+          "mlb_id": -173128057,
+          "velo": {
+            "FB": "",
+            "CB": "",
+            "SL": "",
+            "CH": "",
+            "CT": "",
+            "SPL": ""
+          },
+          "freq_r": "",
+          "freq_l": "",
+          "freq_risp_r": "",
+          "freq_risp_l": "",
+          "freq_html": "",
+          "notes": "",
+          "needs_data": true,
+          "appeared_lbprc": true
+        },
+        {
           "jersey": "62",
           "name": "Keishin Nagamizu",
           "name_display": "Nagamizu, Keishin (l)",
@@ -2169,29 +2192,6 @@
           "appeared_lbprc": false
         },
         {
-          "jersey": "43",
-          "name": "Josh Mollerus",
-          "name_display": "Mollerus, Josh",
-          "throws": "R",
-          "mlb_id": -173128057,
-          "velo": {
-            "FB": "",
-            "CB": "",
-            "SL": "",
-            "CH": "",
-            "CT": "",
-            "SPL": ""
-          },
-          "freq_r": "",
-          "freq_l": "",
-          "freq_risp_r": "",
-          "freq_risp_l": "",
-          "freq_html": "",
-          "notes": "",
-          "needs_data": true,
-          "appeared_lbprc": false
-        },
-        {
           "jersey": "47",
           "name": "Johzan Oquendo",
           "name_display": "Oquendo, Johzan",
@@ -2307,7 +2307,7 @@
           "appeared_lbprc": false
         }
       ],
-      "appeared_count": 23
+      "appeared_count": 24
     },
     "MAY": {
       "team": "MAY",
@@ -2683,8 +2683,8 @@
         },
         {
           "jersey": "51",
-          "name": "Luis Qui\u00f1ones",
-          "name_display": "Qui\u00f1ones, Luis",
+          "name": "Luis Quiñones",
+          "name_display": "Quiñones, Luis",
           "throws": "R",
           "mlb_id": 687879,
           "velo": {
@@ -3576,11 +3576,11 @@
             "CT": "83-85",
             "SPL": "83-84"
           },
-          "freq_r": "FB 41%, SL 18%, SPL 16%, CUT 13%",
-          "freq_l": "FB 44%, CUT 24%, CB 14%, SL 10%",
+          "freq_r": "SPL 42%, SL 26%, FB 16%, CUT 10%",
+          "freq_l": "SL 40%, CB 30%, CUT 20%, FB 10%",
           "freq_risp_r": "",
           "freq_risp_l": "",
-          "freq_html": "<span class=\"freq-r\">RHH: FB 41%, SL 18%, SPL 16%, CUT 13%</span><br><span class=\"freq-l\">LHH: FB 44%, CUT 24%, CB 14%, SL 10%</span><div class=\"freq-note\" style=\"font-size:10px;opacity:.75\">Synergy 234/210 \u00b7 TM Dec3 only n=29 (usage in advance trackman_usage)</div>",
+          "freq_html": "<span class=\"freq-r\">RHH: SPL 42%, SL 26%, FB 16%, CUT 10%</span><br><span class=\"freq-l\">LHH: SL 40%, CB 30%, CUT 20%, FB 10%</span>",
           "notes": "Damage away from RHH, down to LHH. Works CT CB SL and SP. Leans fb but throws all pitches",
           "needs_data": false,
           "appeared_lbprc": true
@@ -4025,7 +4025,7 @@
           "freq_risp_r": "",
           "freq_risp_l": "",
           "freq_html": "<span class=\"freq-r\">RHH: SNK 51%, SL 44%, CUT 3%, FB 1%</span><br><span class=\"freq-l\">LHH: FB 39%, CH 34%, CUT 19%, CB 7%</span>",
-          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
+          "notes": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
           "needs_data": false,
           "appeared_lbprc": true
         },
