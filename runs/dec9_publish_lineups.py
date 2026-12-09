@@ -22,15 +22,15 @@ PREGAME = ROOT / "pregame.html"
 NOW = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 SAN_LINEUP = [
-    (-365874407, "6"),   # Edwin Arroyo SS
-    (691002, "5"),       # Yohandy Morales 3B
+    (-365874407, "4"),   # Edwin Arroyo 2B
+    (691002, "DH"),      # Yohandy Morales DH
     (681023, "7"),       # Brian Rey LF
     (592656, "9"),       # Henry Ramos RF
     (-108026908, "3"),   # Juan Cruz 1B
-    (605346, "4"),       # Jack Lopez 2B
     (518542, "2"),       # Juan Centeno C
+    (605346, "5"),       # Jack Lopez 3B
     (623205, "8"),       # Andrew Velazquez CF
-    (691907, "DH"),      # Tsung Che Cheng DH
+    (691907, "6"),       # Tsung Che Cheng SS
 ]
 SAN_SP = 700842  # Eduardo Rivera
 SAN_GAME_PEN_IDS = [
