@@ -123,7 +123,7 @@
     <div class="advance-export-bar">
       <div class="advance-export-head">
         <strong>Mass PDF export</strong>
-        <label class="advance-check"><input type="checkbox" id="adv-p-select-all" onchange="toggleAdvanceExportAll(this.checked)"> Select all (filtered team)</label>
+        <label class="advance-check"><input type="checkbox" id="adv-p-select-all" onchange="toggleAdvanceExportAll(this.checked)"> Select all active (filtered team)</label>
         <button type="button" class="btn" onclick="exportAdvancePdf()">Export selected → PDF</button>
         <button type="button" class="btn" onclick="exportAdvanceZip()">Export selected → ZIP</button>
         <button type="button" class="btn btn-sm" onclick="exportAdvancePdfsIndividually()" title="Same print → Save as PDF, then split those pages into a ZIP of individual PDFs (identical page size). Optional Save next = one file per click.">Download each PDF</button>
@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san423';
+const ASSET_V = 'san424';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -3284,30 +3284,38 @@ function fillAdvanceExportList(list){
   const el = document.getElementById('adv-p-export-list');
   if(!el) return;
   const prev = new Set([...el.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value));
+  const hadList = el.querySelectorAll('input[type=checkbox]').length > 0;
   // Pre-check official active roster only (Active this week).
-  const exportIds = new Set();
-  (list || []).forEach((r) => {
-    const team = String(r.team || '').toUpperCase();
-    if(!team) return;
-    (officialActivePitcherIndex(team).ids || []).forEach((id) => exportIds.add(String(id)));
-  });
   const sorted = sortByLastName(list||[], r=>r.name);
+  const teamKey = document.getElementById('adv-p-team')?.value || 'all';
+  const sameTeam = el.dataset.teamKey === teamKey && hadList;
+  el.dataset.teamKey = teamKey;
+  let activeTotal = 0;
+  let activeChecked = 0;
   el.innerHTML = sorted.map(r=>{
     const hand = String(r.throws||'').trim().toUpperCase().startsWith('L') ? 'L'
       : (String(r.throws||'').trim().toUpperCase().startsWith('R') ? 'R' : '');
     const id = String(r.player_id);
     const exportable = pitcherAdvanceOnActiveRoster(r);
-    const checked = prev.has(id) || prev.has(r.player_id) || (exportIds.has(id) && exportable);
+    const checked = exportable && (!sameTeam || prev.has(id) || prev.has(r.player_id));
+    if(exportable){
+      activeTotal++;
+      if(checked) activeChecked++;
+    }
     const role = classifyPitcherRole(r.row || r);
     const tag = exportable ? '' : ' · inactive';
-    return `<label class="advance-check"><input type="checkbox" value="${r.player_id}" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''}${tag} · ${r.team||''}</label>`;
+    return `<label class="advance-check"><input type="checkbox" value="${r.player_id}" data-active="${exportable?'1':'0'}" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''}${tag} · ${r.team||''}</label>`;
   }).join('')
     || '<span class="note">No pitchers in filter.</span>';
   const all = document.getElementById('adv-p-select-all');
-  if(all) all.checked = false;
+  if(all) all.checked = activeTotal > 0 && activeChecked === activeTotal;
 }
 function toggleAdvanceExportAll(on){
-  document.querySelectorAll('#adv-p-export-list input[type=checkbox]').forEach(cb=>{ cb.checked = !!on; });
+  const boxes = [...document.querySelectorAll('#adv-p-export-list input[type=checkbox]')];
+  const hasActive = boxes.some(cb=>cb.dataset.active === '1');
+  boxes.forEach(cb=>{
+    cb.checked = !!on && (!hasActive || cb.dataset.active === '1');
+  });
 }
 function countMixPairs(rows){
   return mergePitchUsageRows(rows).slice(0,5).map(r=>[r.type, r.usage != null ? Number(r.usage) : null]);
