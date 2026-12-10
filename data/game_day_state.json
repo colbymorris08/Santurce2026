@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09T21:20:35Z",
-  "label": "2026-12-09 SAN @ PON",
-  "date_key": "2026-12-09",
-  "published_from": "Cangrejeros de Santurce 2026-12-09 official Schedule PDF (SP Eduardo Rivera) + Leones de Ponce 2026-12-09 official lineup card (SP Jonathan Bermudez). SAN away at Ponce.",
-  "note": "Dec 9 SAN @ PON: SAN lineup/SP Rivera from 12/9 PDF; PON lineup/SP Bermudez from official card. Strategy order syncs spray, INF/OF positioning, and hitter/pitcher advance.",
+  "updated": "2026-12-10T17:50:04Z",
+  "label": "2026-12-10 SAN @ SJU",
+  "date_key": "2026-12-10",
+  "published_from": "Cangrejeros de Santurce 2026-12-10 official Schedule PDF (SP Bryant Salgado) + SJU SP River Ryan (689981) & Dec 7 active SJU pen. SAN away at San Juan (Hiram Bithorn). SJU batting order pending.",
+  "note": "Dec 10 SAN @ SJU (first half): SAN lineup/SP Salgado from 12/10 PDF; SJU SP River Ryan + active SJU pen (SJU batting order pending).",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 700842,
+        "sp": 687560,
         "pen": [
           572363,
           688965,
@@ -16,40 +16,40 @@
           803596,
           800514,
           -286366361,
-          687560,
           572383,
           681154,
           684841,
           815048,
-          543071
+          543071,
+          681896
         ],
         "lineup": [
+          {
+            "id": 691907,
+            "pos": "6"
+          },
           {
             "id": -365874407,
             "pos": "4"
           },
           {
             "id": 691002,
-            "pos": "DH"
-          },
-          {
-            "id": 681023,
-            "pos": "7"
+            "pos": "3"
           },
           {
             "id": 592656,
             "pos": "9"
           },
           {
-            "id": -108026908,
-            "pos": "3"
-          },
-          {
-            "id": 518542,
-            "pos": "2"
+            "id": 643418,
+            "pos": "DH"
           },
           {
             "id": 605346,
+            "pos": "7"
+          },
+          {
+            "id": 829166,
             "pos": "5"
           },
           {
@@ -57,29 +57,29 @@
             "pos": "8"
           },
           {
-            "id": 691907,
-            "pos": "6"
+            "id": 543877,
+            "pos": "2"
           }
         ],
         "bench": [
+          {
+            "id": 681023,
+            "pos": ""
+          },
+          {
+            "id": -108026908,
+            "pos": ""
+          },
+          {
+            "id": 518542,
+            "pos": ""
+          },
           {
             "id": 640459,
             "pos": ""
           },
           {
-            "id": 543877,
-            "pos": ""
-          },
-          {
-            "id": 643418,
-            "pos": ""
-          },
-          {
             "id": 571685,
-            "pos": ""
-          },
-          {
-            "id": 829166,
             "pos": ""
           },
           {
@@ -176,9 +176,8 @@
         ]
       },
       "SJU": {
-        "sp": 656924,
+        "sp": 689981,
         "pen": [
-          656924,
           -579003596,
           692808,
           671045,
@@ -193,6 +192,7 @@
           -670692245,
           543803,
           681344,
+          656924,
           605167,
           621343,
           621248,
@@ -489,9 +489,9 @@
         ]
       }
     },
-    "opponent": "PON",
+    "opponent": "SJU",
     "santurceHome": false,
-    "updated": "2026-12-09T21:20:35Z",
+    "updated": "2026-12-10T17:50:04Z",
     "exhibition": false
   },
   "notes": {
@@ -709,7 +709,7 @@
     "543877": "0",
     "692585": "51",
     "543071": "41",
-    "687560": "40",
+    "687560": "68",
     "-402331610": "40",
     "692350": "72",
     "815697": "42",
@@ -719,7 +719,8 @@
     "668776": "56",
     "703804": "38",
     "691002": "81",
-    "691907": "58"
+    "691907": "58",
+    "829166": "28"
   },
   "one_page_notes": {
     "agnelmiranda": "All FB hitter ahead. Lower slot RHP. FB SL to both sides, only 12% CH to LHH.",
@@ -822,10 +823,11 @@
     "luisquinonez": "Gets extended with high slot, cuts FB, very on top. high splitter usage to both sides (drop and no run).",
     "devinrivera": "High IZ rates, 90 velo, Avg slot, damage middle of zone and in to RHH, high SL usage to RHH (short, low 80s).",
     "antoniovelez": "High slot LHP, short stride, CH to RHH and SL to LHH.",
-    "ralphgarzajr": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
-    "ralphgarza": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever \u2014 35.0 IP, 3.34 ERA in 2022.",
+    "ralphgarzajr": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
+    "ralphgarza": "2022 MLB (TB): sinker-led mix (SI ~33%, SL ~23%, CH ~19%, FF ~12%, CT ~10%). SNK upper 80s with arm-side run; SL mid/upper 70s with sweep; CH mirrors SNK run. To RHH leans SNK/SL; to LHH more CH/FF/CT. Reliever — 35.0 IP, 3.34 ERA in 2022.",
     "joseacosta": "3/4 release with some extension and long arm action. 2-plane FB movement and a 2-plane BB with some sweep. Didn't see a CH but likely has one for RHH.",
-    "anthonyhoopiituionetoa": "2026 ST (TEX, n=47) / 2024 AAA (CWS, n=184): RHP reliever; SI 93-95 (T96, 12-13\" ASR), FF 93-95 (16\" IVB), SL 81-83 (46% whiff in 2024 AAA), CH 84-86, CU 80-81. 2026 High-A Hub City: 9.0 IP, 0.00 ERA, 5 K, 2 BB. 0 LBPRC pitches yet."
+    "anthonyhoopiituionetoa": "2026 ST (TEX, n=47) / 2024 AAA (CWS, n=184): RHP reliever; SI 93-95 (T96, 12-13\" ASR), FF 93-95 (16\" IVB), SL 81-83 (46% whiff in 2024 AAA), CH 84-86, CU 80-81. 2026 High-A Hub City: 9.0 IP, 0.00 ERA, 5 K, 2 BB. 0 LBPRC pitches yet.",
+    "freddiecabrera": "Low velocity, high in zone rates. flashes both 2S and 4S in mid-upper 80s. High SL usage to RHH. Damage down and in to LHH and middle up to RHH."
   },
   "tth_overrides": {
     "446651": {
@@ -1233,15 +1235,15 @@
     },
     "lineups": {
       "SAN": [
+        "Tsung Che Cheng",
         "Edwin Arroyo",
         "Yohandy Morales",
-        "Brian Rey",
         "Henry Ramos",
-        "Juan Cruz",
+        "Shed Long",
         "Jack Lopez",
-        "Juan Centeno",
+        "Yamvier Carrero",
         "Andrew Velazquez",
-        "Tsung Che Cheng"
+        "Christian Vazquez"
       ],
       "SJU": [
         "Matt McDermott",
@@ -1717,7 +1719,7 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-12-09",
-    "source": "Dec 9 SAN PDF + PON lineup card"
+    "date": "2026-12-10",
+    "source": "Dec 10 SAN PDF + SJU SP River Ryan + Dec 7 active SJU roster"
   }
 }
