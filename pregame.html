@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san428';
+const ASSET_V = 'san429';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -2365,7 +2365,108 @@ function hitterPitchSideHtml(h, hand){
   ${hitterHeatPairHtml(h, hand)}
 </div>`;
 }
+function trackmanEvFill(ev){
+  if(ev==null || !Number.isFinite(Number(ev))) return {fill:'#e2e8f0', fg:'#64748b'};
+  const v = Number(ev);
+  if(v >= 95) return {fill:'#b91c1c', fg:'#fff'};
+  if(v >= 90) return {fill:'#ea580c', fg:'#fff'};
+  if(v >= 85) return {fill:'#f59e0b', fg:'#111'};
+  if(v >= 80) return {fill:'#93c5fd', fg:'#0f172a'};
+  return {fill:'#3b82f6', fg:'#fff'};
+}
+function hitterTrackmanEvSvg(evHm){
+  if(!evHm) return '';
+  const c = evHm.center || {};
+  const o = evHm.outerCorners || {};
+  const grid = [
+    [o.outerTopLeftCorner, null, null, null, o.outerTopRightCorner],
+    [null, c.centerTopLeftCorner, c.centerTop, c.centerTopRightCorner, null],
+    [null, c.centerLeft, c.center, c.centerRight, null],
+    [null, c.centerBottomLeftCorner, c.centerBottom, c.centerBottomRightCorner, null],
+    [o.outerBottomLeftCorner, null, null, null, o.outerBottomRightCorner],
+  ];
+  const W=168, H=196, n=5, cell=26, gap=1.5, ox=16, oy=18;
+  const rects=[], texts=[];
+  for(let r=0;r<n;r++){
+    for(let col=0;col<n;col++){
+      const v = grid[r][col];
+      const isCorner = (r===0||r===4) && (col===0||col===4);
+      const isInner = r>=1 && r<=3 && col>=1 && col<=3;
+      if(!isInner && !isCorner) continue;
+      const x=ox+col*(cell+gap), y=oy+r*(cell+gap);
+      const st = trackmanEvFill(v);
+      rects.push(`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" fill="${st.fill}" rx="2"/>`);
+      const lab = (v!=null && Number.isFinite(Number(v))) ? Number(v).toFixed(0) : '—';
+      texts.push(zoneHeatTextSvg(x+cell/2, y+cell/2+3.2, lab, st.fg, 7.5));
+    }
+  }
+  const step=cell+gap;
+  const zx=ox+step-0.6, zy=oy+step-0.6, zs=step*3+0.2;
+  const pcx=ox+n*step/2-gap/2, py=oy+n*step+6;
+  return `<svg class="zone-heat zone-heat-tm-ev" viewBox="0 0 ${W} ${H}" overflow="visible" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2026-27 LBPRC Trackman EV by zone">
+    <rect width="${W}" height="${H}" fill="#F7F9FB" rx="4"/>
+    <text x="${W/2}" y="12" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F33" font-family="system-ui,sans-serif">2026–27 TM EV (mph)</text>
+    ${rects.join('')}
+    <rect x="${zx}" y="${zy}" width="${zs}" height="${zs}" fill="none" stroke="#0B1F33" stroke-width="1.6"/>
+    <path d="M ${pcx-16} ${py} H ${pcx+16} V ${py+7} L ${pcx} ${py+16} L ${pcx-16} ${py+7} Z" fill="#fff" stroke="#0B1F33" stroke-width="1.1"/>
+    <text x="8" y="${py+8}" font-size="7" fill="#64748B" font-family="system-ui,sans-serif">3B</text>
+    <text x="${W-8}" y="${py+8}" text-anchor="end" font-size="7" fill="#64748B" font-family="system-ui,sans-serif">1B</text>
+    ${texts.join('')}
+    <text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="7.5" fill="#334155" font-family="system-ui,sans-serif">Avg EV · catcher view</text>
+  </svg>`;
+}
+function hitterTrackman2026Html(h){
+  const tm = h && h.trackman_2026;
+  if(!tm || !Array.isArray(tm.by_pitch_type) || !tm.by_pitch_type.length) return '';
+  const sm = tm.summary || {};
+  const fmtAvg = v => (v==null || v==='') ? '—' : Number(v).toFixed(3).replace(/^0/,'');
+  const fmt1 = v => (v==null || v==='') ? '—' : Number(v).toFixed(1);
+  const rowsHtml = tm.by_pitch_type.map(r=>`<tr>
+    <td class="player-name">${pitchAbbrevHtml(r.pitch_type)}</td>
+    <td class="num">${r.pitches??'—'}</td>
+    <td class="num">${r.pa??'—'}</td>
+    <td class="num">${fmtAvg(r.avg)}</td>
+    <td class="num">${fmtAvg(r.slg)}</td>
+    <td class="num">${fmt1(r.exit_speed)}</td>
+    <td class="num">${fmt1(r.launch_angle)}</td>
+    <td class="num">${fmtPct1(r.swing_pct)}</td>
+    <td class="num">${fmtPct1(r.chase_pct)}</td>
+    <td class="num">${fmtPct1(r.whiff_pct)}</td>
+    <td class="num">${fmtPct1(r.gb_pct)}</td>
+    <td class="num">${fmtPct1(r.fb_pct)}</td>
+  </tr>`).join('');
+  const totRow = `<tr class="tm-total-row" style="font-weight:700;border-top:1.5px solid #64748b">
+    <td class="player-name">Total</td>
+    <td class="num">${sm.pitches??'—'}</td>
+    <td class="num">${sm.pa??'—'}</td>
+    <td class="num">${fmtAvg(sm.avg)}</td>
+    <td class="num">${fmtAvg(sm.slg)}</td>
+    <td class="num">${fmt1(sm.exit_speed)}</td>
+    <td class="num">${fmt1(sm.launch_angle)}</td>
+    <td class="num">${fmtPct1(sm.swing_pct)}</td>
+    <td class="num">${fmtPct1(sm.chase_pct)}</td>
+    <td class="num">${fmtPct1(sm.whiff_pct)}</td>
+    <td class="num">${fmtPct1(sm.gb_pct)}</td>
+    <td class="num">${fmtPct1(sm.fb_pct)}</td>
+  </tr>`;
+  const evSvg = hitterTrackmanEvSvg(tm.ev_heatmap);
+  const sub = `${tm.window || '2026–27 LBPRC'} · ${sm.pitches??0} pitches · ${sm.pa??0} PA · ${sm.spray_n??0} BIP`;
+  return `<div class="hitter-tm-block" style="margin:6px 0 8px">
+    <div class="section-label" style="margin-bottom:3px">2026–27 LBPRC Trackman <span class="note" style="font-weight:400;margin-left:6px">${escHtml(sub)}</span></div>
+    <div class="hitter-tm-layout" style="display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start">
+      <div class="table-wrap"><table><thead><tr>
+        <th>Pitch</th><th class="num">P</th><th class="num">PA</th><th class="num">AVG</th><th class="num">SLG</th><th class="num">EV</th><th class="num">LA</th><th class="num">Sw%</th><th class="num">Ch%</th><th class="num">Wh%</th><th class="num">GB%</th><th class="num">FB%</th>
+      </tr></thead><tbody>${rowsHtml}${totRow}</tbody></table></div>
+      ${evSvg ? `<div class="hitter-tm-ev">${evSvg}</div>` : ''}
+    </div>
+  </div>`;
+}
 function hitterPitchTablesGridHtml(h){
+  const hasAnySplit = ['vs_r_by_pitch_type','vs_l_by_pitch_type','risp_vs_r_by_pitch_type','risp_vs_l_by_pitch_type','twok_vs_r_by_pitch_type','twok_vs_l_by_pitch_type']
+    .some(k => Array.isArray(h && h[k]) && h[k].length > 0);
+  if(!hasAnySplit && !hitterHeatRecord(h) && h && h.trackman_2026){
+    return `<div class="note" style="margin:4px 0 6px">L/R pitcher-hand split PBP not yet tracked for this hitter — full 2026–27 LBPRC Trackman breakdown and EV zone map shown above.</div>`;
+  }
   // Left column vs R, right column vs L. Each column stacks non-RISP, RISP, non-2K, 2K.
   return `<div class="hitter-pitch-grid">
   ${hitterPitchSideHtml(h, 'R')}
@@ -4072,6 +4173,12 @@ function portraitExportCss(kind){
       .advance-sheet-hitter .hitter-summer-bar th,
       .advance-sheet-hitter .hitter-summer-bar td{padding:1px 2px;text-align:center;white-space:nowrap;letter-spacing:0;text-transform:none;font-weight:700;line-height:1;background:#fff!important;color:#000!important;border-bottom:1px solid #ccc;position:static;cursor:default}
       .advance-sheet-hitter .hitter-summer-bar th{font-size:7px;color:#333!important}
+      .advance-sheet-hitter .hitter-tm-block{flex:0 0 auto;margin:1px 0 2px}
+      .advance-sheet-hitter .hitter-tm-block .section-label{font-size:9px;margin:0 0 1px}
+      .advance-sheet-hitter .hitter-tm-block table{font-size:7.5px;line-height:1;width:100%;background:#fff;color:#111;border-collapse:collapse}
+      .advance-sheet-hitter .hitter-tm-block th,.advance-sheet-hitter .hitter-tm-block td{padding:0 2px;line-height:1}
+      .advance-sheet-hitter .hitter-tm-block thead th{background:#121c2e!important;color:#fff!important;font-size:7px}
+      .advance-sheet-hitter .zone-heat-tm-ev{height:1.15in!important;max-height:1.15in!important}
       .advance-sheet-hitter .hitter-pitch-grid{grid-template-columns:1fr 1fr!important;width:100%;gap:2px 6px;flex:0 0 auto;margin:1px 0 2px}
       .advance-sheet-hitter .hitter-pitch-side{display:flex;flex-direction:column;gap:1px;min-width:0}
       .advance-sheet-hitter .hitter-pitch-side-title{font-size:11px;margin:0;letter-spacing:.04em}
@@ -5005,8 +5112,11 @@ function paintHitterSprayPair(prefix, spraySourceHitters, doc=document){
   if(cN && String(cN.tagName||'').toUpperCase() === 'CANVAS') drawSpray(cN, non, {dispW: 424, dispH: 300});
   const nR = doc.getElementById(prefix+'spray-risp-n');
   const nN = doc.getElementById(prefix+'spray-nonrisp-n');
+  const tmN = non.filter(p => p && p.source === 'trackman').length;
   if(nR) nR.textContent = `n=${risp.length} (recent)`;
-  if(nN) nN.textContent = `n=${non.length} (recent)`;
+  if(nN) nN.textContent = tmN
+    ? (tmN === non.length ? `n=${non.length} (2026–27 PR TM)` : `n=${non.length} (recent · ${tmN} PR 2026–27 TM)`)
+    : `n=${non.length} (recent)`;
 }
 function hitterHeadshotUrl(h){
   if(h?.headshot_url) {
@@ -5114,6 +5224,7 @@ function buildHitterAdvanceSheetHtml(h, spraySourceHitters, {printPage=false, pr
     return `<div class="advance-sheet ${pageClass}" data-hitter-id="${h.synergy_id||''}">
   ${advancePdfStripHtml(headPdf, handLabel, h.name, teamLabel)}
   ${hitterSummerBarHtml(h)}
+  ${hitterTrackman2026Html(h)}
   ${hitterPitchTablesGridHtml(h)}
   ${hitterSprayPairHtml(idPrefix, {printPage, sprayUrls})}
   ${hitterSbBlockHtml(h)}
@@ -5134,6 +5245,7 @@ function buildHitterAdvanceSheetHtml(h, spraySourceHitters, {printPage=false, pr
     </div>
   </div>
   ${hitterSummerBarHtml(h)}
+  ${hitterTrackman2026Html(h)}
   ${hitterPitchTablesGridHtml(h)}
   ${hitterSprayPairHtml(idPrefix, {printPage})}
   ${hitterSbBlockHtml(h)}
