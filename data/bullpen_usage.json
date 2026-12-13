@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:11:36Z",
+  "updated": "2026-12-13T19:17:51Z",
   "source": "https://ligapr.com/estadisticas/boxscores",
   "league_id": 18,
   "subleague_id": 18,
@@ -13,6 +13,20 @@
       "team": "CAG",
       "team_name": "Criollos de Caguas",
       "games": [
+        {
+          "game_id": 685,
+          "title": "CRI - LEO 685",
+          "date": "2026-12-12",
+          "home": true,
+          "label": "vs PON 12/12",
+          "result": "CAG 4-1",
+          "opp": "PON",
+          "score_for": 4,
+          "score_against": 1,
+          "won": true,
+          "starter": "ZACH PENROD",
+          "starter_ip": "2"
+        },
         {
           "game_id": 683,
           "title": "GIG - CRI 683",
@@ -180,28 +194,35 @@
           "won": true,
           "starter": "TYLER SANTANA",
           "starter_ip": "2.2"
-        },
-        {
-          "game_id": 685,
-          "title": "CRI - LEO 685",
-          "date": "2026-11-22",
-          "home": true,
-          "label": "vs PON 11/22",
-          "result": "CAG 4-1",
-          "opp": "PON",
-          "score_for": 4,
-          "score_against": 1,
-          "won": true,
-          "starter": "ZACH PENROD",
-          "starter_ip": "2"
         }
       ],
       "starters": [
+        {
+          "name": "ZACH PENROD",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "2 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
         {
           "name": "Jose De Leon",
           "last_app": "@ CAR 12/11",
           "last_app_game_id": 683,
           "cells": [
+            null,
             "4 IP",
             null,
             null,
@@ -213,7 +234,6 @@
             null,
             null,
             "4 IP",
-            null,
             null
           ]
         },
@@ -222,6 +242,7 @@
           "last_app": "vs MAY 12/9",
           "last_app_game_id": 681,
           "cells": [
+            null,
             null,
             "3.1 IP",
             null,
@@ -233,8 +254,7 @@
             null,
             null,
             null,
-            "2.2 IP",
-            null
+            "2.2 IP"
           ]
         },
         {
@@ -242,6 +262,7 @@
           "last_app": "vs MAY 12/8",
           "last_app_game_id": 678,
           "cells": [
+            null,
             null,
             null,
             "5 IP",
@@ -253,15 +274,15 @@
             null,
             "4 IP",
             null,
-            null,
             null
           ]
         },
         {
           "name": "HECTOR SANTIAGO",
-          "last_app": "vs PON 12/3",
+          "last_app": "vs PON 12/12",
           "last_app_game_id": 722,
           "cells": [
+            null,
             null,
             null,
             null,
@@ -271,7 +292,6 @@
             null,
             null,
             "3.1 IP",
-            null,
             null,
             null,
             null
@@ -286,8 +306,8 @@
             null,
             null,
             null,
-            "1.1 IP",
             null,
+            "1.1 IP",
             null,
             null,
             null,
@@ -296,34 +316,15 @@
             null,
             null
           ]
-        },
-        {
-          "name": "ZACH PENROD",
-          "last_app": "vs PON 11/22",
-          "last_app_game_id": 685,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "2 IP"
-          ]
         }
       ],
       "relievers": [
         {
-          "name": "Jorge Benitez",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
+          "name": "JORGE BENITEZ",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
           "cells": [
+            "0.2 IP",
             "0 IP",
             null,
             null,
@@ -335,15 +336,115 @@
             null,
             null,
             null,
-            "0.2 IP",
             "0.2 IP"
+          ]
+        },
+        {
+          "name": "ADALBERTO FLORES",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "1 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "AARON MISHOULAM",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "1 IP",
+            "0.2 IP",
+            "1.1 IP",
+            null,
+            null,
+            null,
+            "2 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "0.1 IP"
+          ]
+        },
+        {
+          "name": "SEBASTIAN RODRÍGUEZ",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "0.2 IP",
+            "1 IP",
+            "1.2 IP",
+            null,
+            null,
+            "1.2 IP",
+            null,
+            "0.1 IP",
+            null,
+            "1.2 IP",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "TYLER SANTANA",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "0.2 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "CHRISTIAN TORRES",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "1 IP",
+            "0.2 IP",
+            "0.2 IP",
+            null,
+            null,
+            null,
+            "1 IP",
+            null,
+            null,
+            "2 IP",
+            null,
+            "2 IP",
+            null
           ]
         },
         {
           "name": "Blayne Enlow",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
             "1 IP",
             null,
             null,
@@ -352,107 +453,6 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
-            "0.2 IP",
-            null
-          ]
-        },
-        {
-          "name": "Jose Espada",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
-          "cells": [
-            "1 IP",
-            null,
-            "1 IP",
-            "1 IP",
-            "1 IP",
-            null,
-            "1 IP",
-            null,
-            null,
-            null,
-            null,
-            "1 IP",
-            null
-          ]
-        },
-        {
-          "name": "John McMillon",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
-          "cells": [
-            "0.1 IP",
-            null,
-            "0.2 IP",
-            "1 IP",
-            "1 IP",
-            null,
-            "0.1 IP",
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ]
-        },
-        {
-          "name": "Aaron Mishoulam",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
-          "cells": [
-            "0.2 IP",
-            "1.1 IP",
-            null,
-            null,
-            null,
-            "2 IP",
-            null,
-            null,
-            null,
-            null,
-            null,
-            "0.1 IP",
-            "1 IP"
-          ]
-        },
-        {
-          "name": "Tyler Myrick",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
-          "cells": [
-            "0.2 IP",
-            "1 IP",
-            null,
-            "0.2 IP",
-            null,
-            "1 IP",
-            null,
-            "1 IP",
-            null,
-            "1 IP",
-            null,
-            null,
-            null
-          ]
-        },
-        {
-          "name": "Sebastian Rodriguez",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
-          "cells": [
-            "1 IP",
-            "1.2 IP",
-            null,
-            null,
-            "1.2 IP",
-            null,
-            "0.1 IP",
-            null,
-            "1.2 IP",
             null,
             null,
             null,
@@ -460,30 +460,71 @@
           ]
         },
         {
-          "name": "Christian Torres",
-          "last_app": "@ CAR 12/11",
-          "last_app_game_id": 683,
+          "name": "Jose Espada",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
           "cells": [
-            "0.2 IP",
-            "0.2 IP",
             null,
+            "1 IP",
             null,
+            "1 IP",
+            "1 IP",
+            "1 IP",
             null,
             "1 IP",
             null,
             null,
-            "2 IP",
             null,
-            "2 IP",
             null,
             "1 IP"
           ]
         },
         {
-          "name": "EDWIN SANCHEZ",
-          "last_app": "vs MAY 12/9",
-          "last_app_game_id": 681,
+          "name": "John McMillon",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
+            "0.1 IP",
+            null,
+            "0.2 IP",
+            "1 IP",
+            "1 IP",
+            null,
+            "0.1 IP",
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "Tyler Myrick",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
+          "cells": [
+            null,
+            "0.2 IP",
+            "1 IP",
+            null,
+            "0.2 IP",
+            null,
+            "1 IP",
+            null,
+            "1 IP",
+            null,
+            "1 IP",
+            null,
+            null
+          ]
+        },
+        {
+          "name": "EDWIN SANCHEZ",
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
+          "cells": [
+            null,
             null,
             "1 IP",
             null,
@@ -495,15 +536,15 @@
             null,
             null,
             null,
-            "2 IP",
-            null
+            "2 IP"
           ]
         },
         {
           "name": "BLANE ENLOW",
-          "last_app": "vs MAY 12/8",
-          "last_app_game_id": 678,
+          "last_app": "vs PON 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
             null,
             null,
             "1 IP",
@@ -514,7 +555,6 @@
             "0.2 IP",
             null,
             "1 IP",
-            null,
             null,
             null
           ]
@@ -526,6 +566,7 @@
           "cells": [
             null,
             null,
+            null,
             "1.1 IP",
             null,
             "1.1 IP",
@@ -535,8 +576,7 @@
             null,
             "1 IP",
             null,
-            "1.2 IP",
-            null
+            "1.2 IP"
           ]
         },
         {
@@ -552,10 +592,10 @@
             null,
             null,
             null,
-            "1 IP",
             null,
             "1 IP",
             null,
+            "1 IP",
             null
           ]
         },
@@ -572,55 +612,17 @@
             null,
             null,
             null,
+            null,
             "1 IP",
             null,
             "2 IP",
-            null,
             null
-          ]
-        },
-        {
-          "name": "ADALBERTO FLORES",
-          "last_app": "vs PON 11/22",
-          "last_app_game_id": 685,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "1 IP"
-          ]
-        },
-        {
-          "name": "TYLER SANTANA",
-          "last_app": "vs PON 11/22",
-          "last_app_game_id": 685,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "0.2 IP"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Game #722 started on the official date and finished 12/12. Last App uses the resume day for arms who threw after play resumed."
+      ]
     },
     "SAN": {
       "team": "SAN",
@@ -655,18 +657,18 @@
           "starter_ip": "3.1"
         },
         {
-          "game_id": 718,
-          "title": "CAN - LEO 718",
+          "game_id": 677,
+          "title": "CAN - LEO 677",
           "date": "2026-12-08",
           "home": true,
           "label": "vs PON 12/8",
-          "result": "PON 7-3",
+          "result": "PON 5-1",
           "opp": "PON",
-          "score_for": 3,
-          "score_against": 7,
+          "score_for": 1,
+          "score_against": 5,
           "won": false,
           "starter": "DARYL THOMPSON",
-          "starter_ip": "4.2"
+          "starter_ip": "2.1"
         },
         {
           "game_id": 673,
@@ -753,18 +755,18 @@
           "starter_ip": "4"
         },
         {
-          "game_id": 677,
-          "title": "CAN - LEO 677",
+          "game_id": 718,
+          "title": "CAN - LEO 718",
           "date": "2026-11-25",
           "home": true,
           "label": "vs PON 11/25",
-          "result": "PON 5-1",
+          "result": "PON 7-3",
           "opp": "PON",
-          "score_for": 1,
-          "score_against": 5,
+          "score_for": 3,
+          "score_against": 7,
           "won": false,
           "starter": "DARYL THOMPSON",
-          "starter_ip": "2.1"
+          "starter_ip": "4.2"
         },
         {
           "game_id": 652,
@@ -853,18 +855,18 @@
         {
           "name": "DARYL THOMPSON",
           "last_app": "vs PON 12/8",
-          "last_app_game_id": 718,
+          "last_app_game_id": 677,
           "cells": [
             null,
             null,
-            "4.2 IP",
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
             "2.1 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "4.2 IP",
             null,
             null,
             null
@@ -1019,14 +1021,14 @@
           "cells": [
             "1.1 IP",
             null,
-            "1.1 IP",
+            "0.2 IP",
             null,
             null,
             "1 IP",
             "1.2 IP",
             null,
             null,
-            "0.2 IP",
+            "1.1 IP",
             null,
             null,
             null
@@ -1039,14 +1041,14 @@
           "cells": [
             "0.1 IP",
             null,
-            "0 IP",
+            "0.2 IP",
             null,
             null,
             null,
             "0.1 IP",
             null,
             null,
-            "0.2 IP",
+            "0 IP",
             null,
             null,
             null
@@ -1119,14 +1121,14 @@
           "cells": [
             "1 IP",
             null,
-            null,
+            "0.2 IP",
             null,
             null,
             "1 IP",
             null,
             null,
             null,
-            "0.2 IP",
+            null,
             null,
             "2 IP",
             null
@@ -1159,57 +1161,57 @@
           "cells": [
             null,
             "1.2 IP",
-            null,
+            "1 IP",
             null,
             "1.1 IP",
             null,
             null,
             "5 IP",
             null,
-            "1 IP",
+            null,
             null,
             "2 IP",
             null
           ]
         },
         {
-          "name": "BRYAN ESCANIO",
+          "name": "LUIS CRUZ",
           "last_app": "vs PON 12/8",
-          "last_app_game_id": 718,
+          "last_app_game_id": 677,
           "cells": [
             null,
             null,
-            "1 IP",
-            "1 IP",
+            "3.2 IP",
             null,
             null,
             null,
             null,
             null,
             null,
-            null,
-            null,
-            "1 IP"
-          ]
-        },
-        {
-          "name": "JACK HARTMAN",
-          "last_app": "vs PON 12/8",
-          "last_app_game_id": 718,
-          "cells": [
-            null,
-            null,
-            "0 IP",
-            null,
-            "1 IP",
-            null,
-            null,
-            null,
-            "1 IP",
             null,
             null,
             null,
             null
+          ]
+        },
+        {
+          "name": "BRYAN ESCANIO",
+          "last_app": "@ MAY 12/7",
+          "last_app_game_id": 673,
+          "cells": [
+            null,
+            null,
+            null,
+            "1 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "1 IP",
+            null,
+            null,
+            "1 IP"
           ]
         },
         {
@@ -1248,6 +1250,26 @@
             "1 IP",
             null,
             "1 IP",
+            null,
+            null
+          ]
+        },
+        {
+          "name": "JACK HARTMAN",
+          "last_app": "@ MAY 12/3",
+          "last_app_game_id": 669,
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            "1 IP",
+            null,
+            null,
+            null,
+            "1 IP",
+            "0 IP",
+            null,
             null,
             null
           ]
@@ -1330,26 +1352,6 @@
             "0.2 IP",
             null,
             "1 IP"
-          ]
-        },
-        {
-          "name": "LUIS CRUZ",
-          "last_app": "vs PON 11/25",
-          "last_app_game_id": 677,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "3.2 IP",
-            null,
-            null,
-            null
           ]
         },
         {
@@ -3719,6 +3721,20 @@
       "team_name": "Leones de Ponce",
       "games": [
         {
+          "game_id": 685,
+          "title": "CRI - LEO 685",
+          "date": "2026-12-12",
+          "home": false,
+          "label": "@ CAG 12/12",
+          "result": "CAG 4-1",
+          "opp": "CAG",
+          "score_for": 1,
+          "score_against": 4,
+          "won": false,
+          "starter": "KYOHEI YAMASHIRO",
+          "starter_ip": "2.1"
+        },
+        {
           "game_id": 684,
           "title": "LEO - IND 684",
           "date": "2026-12-11",
@@ -3747,18 +3763,18 @@
           "starter_ip": "3.2"
         },
         {
-          "game_id": 718,
-          "title": "CAN - LEO 718",
+          "game_id": 677,
+          "title": "CAN - LEO 677",
           "date": "2026-12-08",
           "home": false,
           "label": "@ SAN 12/8",
-          "result": "PON 7-3",
+          "result": "PON 5-1",
           "opp": "SAN",
-          "score_for": 7,
-          "score_against": 3,
+          "score_for": 5,
+          "score_against": 1,
           "won": true,
-          "starter": "JONATHAN BERMUDEZ",
-          "starter_ip": "3"
+          "starter": "KAI YOKOWAGA",
+          "starter_ip": "5"
         },
         {
           "game_id": 675,
@@ -3859,18 +3875,18 @@
           "starter_ip": "4"
         },
         {
-          "game_id": 677,
-          "title": "CAN - LEO 677",
+          "game_id": 718,
+          "title": "CAN - LEO 718",
           "date": "2026-11-25",
           "home": false,
           "label": "@ SAN 11/25",
-          "result": "PON 5-1",
+          "result": "PON 7-3",
           "opp": "SAN",
-          "score_for": 5,
-          "score_against": 1,
+          "score_for": 7,
+          "score_against": 3,
           "won": true,
-          "starter": "KAI YOKOWAGA",
-          "starter_ip": "5"
+          "starter": "JONATHAN BERMUDEZ",
+          "starter_ip": "3"
         },
         {
           "game_id": 652,
@@ -3885,28 +3901,35 @@
           "won": true,
           "starter": "KYOHEI YAMASHIRO",
           "starter_ip": "4"
-        },
-        {
-          "game_id": 648,
-          "title": "LEO - GIG 648",
-          "date": "2026-11-24",
-          "home": true,
-          "label": "vs CAR 11/24",
-          "result": "CAR 8-2",
-          "opp": "CAR",
-          "score_for": 2,
-          "score_against": 8,
-          "won": false,
-          "starter": "KAI YOKOWAGA",
-          "starter_ip": "2"
         }
       ],
       "starters": [
+        {
+          "name": "KYOHEI YAMASHIRO",
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "2.1 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "5.2 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "4 IP"
+          ]
+        },
         {
           "name": "JORHAN LABOY",
           "last_app": "vs MAY 12/11",
           "last_app_game_id": 684,
           "cells": [
+            null,
             "4 IP",
             null,
             null,
@@ -3918,7 +3941,6 @@
             "5 IP",
             null,
             null,
-            null,
             null
           ]
         },
@@ -3928,12 +3950,32 @@
           "last_app_game_id": 680,
           "cells": [
             null,
+            null,
             "3.2 IP",
-            "3 IP",
+            null,
             null,
             null,
             null,
             "4.1 IP",
+            null,
+            null,
+            null,
+            "3 IP",
+            null
+          ]
+        },
+        {
+          "name": "KAI YOKOWAGA",
+          "last_app": "@ SAN 12/8",
+          "last_app_game_id": 677,
+          "cells": [
+            null,
+            null,
+            null,
+            "5 IP",
+            null,
+            null,
+            null,
             null,
             null,
             null,
@@ -3950,6 +3992,7 @@
             null,
             null,
             null,
+            null,
             "0.2 IP",
             null,
             null,
@@ -3957,7 +4000,6 @@
             null,
             null,
             "4 IP",
-            null,
             null,
             null
           ]
@@ -3971,6 +4013,7 @@
             null,
             null,
             null,
+            null,
             "1 IP",
             null,
             null,
@@ -3978,27 +4021,6 @@
             null,
             null,
             null,
-            null,
-            null
-          ]
-        },
-        {
-          "name": "KYOHEI YAMASHIRO",
-          "last_app": "vs CAR 12/1",
-          "last_app_game_id": 665,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "5.2 IP",
-            null,
-            null,
-            null,
-            null,
-            null,
-            "4 IP",
             null
           ]
         },
@@ -4014,7 +4036,29 @@
             null,
             null,
             null,
+            null,
             "1.2 IP",
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "relievers": [
+        {
+          "name": "HECTOR QUIÑONEZ",
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "1 IP",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             null,
             null,
             null,
@@ -4023,37 +4067,55 @@
           ]
         },
         {
-          "name": "KAI YOKOWAGA",
-          "last_app": "@ SAN 11/25",
-          "last_app_game_id": 677,
+          "name": "JULIO TORRES",
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 685,
           "cells": [
+            "2 IP",
             null,
             null,
             null,
+            "1.2 IP",
+            null,
+            "0.2 IP",
             null,
             null,
+            "3 IP",
             null,
             null,
-            null,
-            null,
-            null,
-            "5 IP",
-            null,
-            "2 IP"
+            null
           ]
-        }
-      ],
-      "relievers": [
+        },
+        {
+          "name": "NICK TRABACCHI",
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 685,
+          "cells": [
+            "0.2 IP",
+            "1 IP",
+            "0.1 IP",
+            null,
+            null,
+            null,
+            null,
+            "1 IP",
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
         {
           "name": "JUNIOR CERDA",
           "last_app": "vs MAY 12/11",
           "last_app_game_id": 684,
           "cells": [
+            null,
             "0.2 IP",
             "1 IP",
             null,
             "1 IP",
-            null,
             null,
             null,
             null,
@@ -4069,11 +4131,11 @@
           "last_app": "vs MAY 12/11",
           "last_app_game_id": 684,
           "cells": [
+            null,
             "0.1 IP",
             "0.1 IP",
             null,
             "1 IP",
-            null,
             null,
             null,
             null,
@@ -4089,7 +4151,6 @@
           "last_app": "vs MAY 12/11",
           "last_app_game_id": 684,
           "cells": [
-            "2 IP",
             null,
             "2 IP",
             null,
@@ -4101,6 +4162,7 @@
             null,
             null,
             null,
+            "2 IP",
             null
           ]
         },
@@ -4109,9 +4171,10 @@
           "last_app": "vs MAY 12/11",
           "last_app_game_id": 684,
           "cells": [
+            null,
             "1 IP",
             null,
-            null,
+            "1 IP",
             null,
             null,
             null,
@@ -4119,36 +4182,16 @@
             null,
             "1 IP",
             "1 IP",
-            "1 IP",
-            "1 IP",
-            null
-          ]
-        },
-        {
-          "name": "NICK TRABACCHI",
-          "last_app": "vs MAY 12/11",
-          "last_app_game_id": 684,
-          "cells": [
-            "1 IP",
-            "0.1 IP",
             null,
-            null,
-            null,
-            null,
-            "1 IP",
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
+            "1 IP"
           ]
         },
         {
           "name": "ALEX CLAUDIO",
-          "last_app": "vs SAN 12/9",
-          "last_app_game_id": 680,
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
             null,
             "0.2 IP",
             null,
@@ -4160,18 +4203,18 @@
             null,
             null,
             null,
-            null,
-            "1 IP"
+            null
           ]
         },
         {
           "name": "HAROLD CORTIJO",
-          "last_app": "vs SAN 12/9",
-          "last_app_game_id": 680,
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 722,
           "cells": [
             null,
+            null,
             "0.1 IP",
-            "1 IP",
+            null,
             null,
             "1 IP",
             null,
@@ -4179,16 +4222,16 @@
             "2.2 IP",
             null,
             null,
-            null,
-            null,
-            "1 IP"
+            "1 IP",
+            null
           ]
         },
         {
           "name": "ANDREW MARRERO",
-          "last_app": "vs SAN 12/9",
-          "last_app_game_id": 680,
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
             null,
             "1.2 IP",
             "1 IP",
@@ -4200,8 +4243,7 @@
             null,
             "1.1 IP",
             "1 IP",
-            null,
-            "1 IP"
+            null
           ]
         },
         {
@@ -4210,9 +4252,29 @@
           "last_app_game_id": 680,
           "cells": [
             null,
+            null,
             "1 IP",
             null,
             null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "KYOHEI YAMASHIRO",
+          "last_app": "@ SAN 12/8",
+          "last_app_game_id": 677,
+          "cells": [
+            null,
+            null,
+            null,
+            "2 IP",
             null,
             null,
             null,
@@ -4226,9 +4288,10 @@
         },
         {
           "name": "Eric Garcia",
-          "last_app": "@ CAR 12/7",
-          "last_app_game_id": 675,
+          "last_app": "@ CAG 12/12",
+          "last_app_game_id": 722,
           "cells": [
+            null,
             null,
             null,
             null,
@@ -4240,8 +4303,7 @@
             null,
             "1.2 IP",
             null,
-            null,
-            "1 IP"
+            null
           ]
         },
         {
@@ -4252,8 +4314,8 @@
             null,
             null,
             null,
-            "1 IP",
             null,
+            "1 IP",
             null,
             null,
             null,
@@ -4272,6 +4334,7 @@
             null,
             null,
             null,
+            null,
             "1.1 IP",
             null,
             null,
@@ -4280,41 +4343,20 @@
             null,
             null,
             null,
-            null,
-            "1 IP"
-          ]
-        },
-        {
-          "name": "Julio Torres",
-          "last_app": "@ CAR 12/7",
-          "last_app_game_id": 675,
-          "cells": [
-            null,
-            null,
-            null,
-            "1.2 IP",
-            null,
-            "0.2 IP",
-            null,
-            null,
-            "3 IP",
-            null,
-            null,
-            null,
-            "2 IP"
+            null
           ]
         },
         {
           "name": "KEITO MATSUURA",
-          "last_app": "@ CAG 12/3",
+          "last_app": "@ CAG 12/12",
           "last_app_game_id": 722,
           "cells": [
             null,
             null,
             null,
             null,
-            "2 IP",
             null,
+            "2 IP",
             null,
             null,
             null,
@@ -4334,8 +4376,8 @@
             null,
             null,
             null,
-            "1 IP",
             null,
+            "1 IP",
             null,
             null,
             null,
@@ -4354,8 +4396,8 @@
             null,
             null,
             null,
-            "0.2 IP",
             null,
+            "0.2 IP",
             null,
             null,
             null,
@@ -4374,14 +4416,14 @@
             null,
             null,
             null,
+            null,
             "1 IP",
             null,
             "0.2 IP",
             null,
             null,
             null,
-            "1.2 IP",
-            null
+            "1.2 IP"
           ]
         },
         {
@@ -4398,28 +4440,8 @@
             null,
             null,
             null,
+            null,
             "1 IP",
-            null,
-            null,
-            null
-          ]
-        },
-        {
-          "name": "KYOHEI YAMASHIRO",
-          "last_app": "@ SAN 11/25",
-          "last_app_game_id": 677,
-          "cells": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "2 IP",
             null,
             null
           ]
@@ -4440,12 +4462,14 @@
             null,
             null,
             null,
-            "0.1 IP",
-            null
+            null,
+            "0.1 IP"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Game #722 started on the official date and finished 12/12. Last App uses the resume day for arms who threw after play resumed."
+      ]
     }
   },
   "tab": "live",

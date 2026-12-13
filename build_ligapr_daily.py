@@ -96,6 +96,13 @@ LBPRC_2026_27_GAME_DATE_OVERRIDES = {
     # The opening-week SJU @ CAG game was not played. Greedy matchup matching
     # otherwise assigns the Nov 25 completion (#650) to the unused Nov 7 slot.
     650: "2026-11-25",  # SJU @ CAG
+    # Nov 25 PON @ SAN DH vs Dec 8 rematch: ligapr IDs are not chronological, so
+    # greedy matching swapped #677 (Dec 8, Yokogawa 5 IP, PON 5-1) with #718
+    # (Nov 25 G1, Bermudez 3 IP, PON 7-3). Verified vs StatsAPI 872019 / 872041.
+    677: "2026-12-08",  # PON @ SAN
+    718: "2026-11-25",  # PON @ SAN
+    # Dec 12 PON @ CAG (#685) was consumed by the unused Nov 22 postponed slot.
+    685: "2026-12-12",  # PON @ CAG
 }
 
 LBPRC_2025_26_GAME_DATE_OVERRIDES = {
@@ -792,6 +799,97 @@ def fetch_team_boxscore_games(
     return merged
 
 
+# PON @ CAG #722 started 2026-12-03 and finished 2026-12-12. Official/ligapr
+# date stays 12/3, but Last App should follow the calendar day the arm threw.
+SUSPENDED_RESUME_LAST_APP = {
+    722: {
+        "resume_date": "2026-12-12",
+        "resume_md": "12/12",
+        "starters_who_threw_on_resume": {
+            "CAG": {"HECTOR SANTIAGO"},
+        },
+        "relievers_who_threw_on_resume": {
+            "PON": {
+                "KEITO MATSUURA",
+                "HAROLD CORTIJO",
+                "ERIC GARCIA",
+                "ALEX CLAUDIO",
+                "ANDREW MARRERO",
+            },
+            "CAG": {
+                "BLAYNE ENLOW",
+                "BLANE ENLOW",
+                "EDWIN SANCHEZ",
+                "TYLER MYRICK",
+                "JOHN MCMILLON",
+                "JOSE ESPADA",
+            },
+        },
+    }
+}
+
+
+def _label_md(label: str | None) -> str:
+    m = re.search(r"(\d{1,2}/\d{1,2})\s*$", str(label or ""))
+    return m.group(1) if m else ""
+
+
+def _md_before(md: str, resume_md: str) -> bool:
+    def _key(val: str) -> tuple[int, int]:
+        try:
+            month, day = val.split("/")
+            return int(month), int(day)
+        except Exception:
+            return (0, 0)
+
+    if not md:
+        return True
+    return _key(md) < _key(resume_md)
+
+
+def apply_suspended_resume_last_app(teams_out: dict[str, Any]) -> None:
+    """Keep suspended-game columns on the official date, but Last App on resume day."""
+    for gid, meta in SUSPENDED_RESUME_LAST_APP.items():
+        resume_md = meta["resume_md"]
+        for abbr, pack in teams_out.items():
+            games = pack.get("games") or []
+            game = next((g for g in games if g.get("game_id") == gid), None)
+            if not game:
+                continue
+            resume_label = (
+                f"{'vs' if game.get('home') else '@'} {game.get('opp')} {resume_md}"
+                if game.get("opp")
+                else f"G{gid} {resume_md}"
+            )
+            starter_keys = {
+                norm_name(n) for n in (meta.get("starters_who_threw_on_resume") or {}).get(abbr, set())
+            }
+            rp_keys = {
+                norm_name(n) for n in (meta.get("relievers_who_threw_on_resume") or {}).get(abbr, set())
+            }
+            changed = False
+            for section, keys in (("starters", starter_keys), ("relievers", rp_keys)):
+                if not keys:
+                    continue
+                for row in pack.get(section) or []:
+                    if norm_name(row.get("name") or "") not in keys:
+                        continue
+                    if not _md_before(_label_md(row.get("last_app")), resume_md):
+                        continue
+                    row["last_app"] = resume_label
+                    row["last_app_game_id"] = gid
+                    changed = True
+            if changed:
+                notes = list(pack.get("notes") or [])
+                note = (
+                    f"Game #{gid} started on the official date and finished {resume_md}. "
+                    "Last App uses the resume day for arms who threw after play resumed."
+                )
+                if note not in notes:
+                    notes.append(note)
+                pack["notes"] = notes
+
+
 def build_bullpen_usage(
     league_id: int,
     sub_id: int,
@@ -829,6 +927,7 @@ def build_bullpen_usage(
             games = sorted(games, key=game_recency_key, reverse=True)
         print(f"  boxscores {abbr}: {len(games)} finished (limit {limit})")
         teams_out[abbr] = build_bullpen_for_team(abbr, games[:limit] if limit else games)
+    apply_suspended_resume_last_app(teams_out)
     return {
         "updated": now_iso(),
         "source": "https://ligapr.com/estadisticas/boxscores",
