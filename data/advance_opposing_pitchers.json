@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:19:30Z",
+  "updated": "2026-12-13T18:35:56Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -68,10 +68,137 @@
       "team": "SAN",
       "throws": "L",
       "synergy_id": null,
-      "pitches": 0,
+      "pitches": 123,
       "summer_line": null,
-      "platoon": {},
-      "count_mix": {},
+      "platoon": {
+        "vs_LHB": [
+          {
+            "type": "SL",
+            "pitches": 22,
+            "usage": 48.9
+          },
+          {
+            "type": "CU",
+            "pitches": 14,
+            "usage": 31.1
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 15.6
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.4
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SL",
+            "pitches": 38,
+            "usage": 48.7
+          },
+          {
+            "type": "CU",
+            "pitches": 20,
+            "usage": 25.6
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 15.4
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 9.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.3
+          }
+        ]
+      },
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 60,
+            "usage": 48.8
+          },
+          {
+            "type": "CU",
+            "pitches": 34,
+            "usage": 27.6
+          },
+          {
+            "type": "FC",
+            "pitches": 19,
+            "usage": 15.4
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 7.3
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.8
+          }
+        ],
+        "0-0": [
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 44.1
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 38.2
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 8.8
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.9
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 52.5
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 22.5
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.0
+          }
+        ]
+      },
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -154,14 +281,95 @@
           "pitches": 31
         }
       ],
-      "ps_source": "Prospect Savant"
+      "ps_source": "Prospect Savant",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 60,
+            "usage": 48.8
+          },
+          {
+            "type": "CU",
+            "pitches": 34,
+            "usage": 27.6
+          },
+          {
+            "type": "FC",
+            "pitches": 19,
+            "usage": 15.4
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 7.3
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.8
+          }
+        ],
+        "0-0": [
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 44.1
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 38.2
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 8.8
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.9
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 52.5
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 22.5
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.0
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (123 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (123 pitches)",
+      "note": null
     },
     {
       "synergy_id": "5deb4ed64b8b4f28d0143dac",
       "name": "Bryan Escanio",
       "team": "SAN",
       "mlb_id": 572363,
-      "throws": null,
+      "throws": "R",
       "summer_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -797,7 +1005,11 @@
             "risp": 50.9
           }
         }
-      }
+      },
+      "pitches": 101,
+      "usage_by_count": null,
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (101 pitches)",
+      "note": null
     },
     {
       "synergy_id": "5e1d054446ce1b4784ea9779",
@@ -1892,12 +2104,94 @@
     {
       "name": "Carlos Espinosa",
       "team": "SAN",
-      "throws": null,
+      "throws": "R",
       "mlb_id": 800514,
       "player_id": 800514,
       "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
+      "pitches": 175,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 87,
+            "usage": 49.7
+          },
+          {
+            "type": "SL",
+            "pitches": 56,
+            "usage": 32.0
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 6.3
+          },
+          {
+            "type": "FC",
+            "pitches": 9,
+            "usage": 5.1
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 5.1
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 1.7
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 20,
+            "usage": 46.5
+          },
+          {
+            "type": "FF",
+            "pitches": 19,
+            "usage": 44.2
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.7
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 4.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 19,
+            "usage": 35.2
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 31.5
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 14.8
+          },
+          {
+            "type": "FS",
+            "pitches": 7,
+            "usage": 13.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 5.6
+          }
+        ]
+      },
       "platoon": {
         "vs_LHB": [
           {
@@ -1960,7 +2254,7 @@
         ]
       },
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "Missing fields filled from cached 2026-27 LBPRC Trackman. Existing arsenal retained when already present.",
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -2445,7 +2739,92 @@
         },
         "prior_count_mix_overall": null,
         "prior_platoon": {}
-      }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 87,
+            "usage": 49.7
+          },
+          {
+            "type": "SL",
+            "pitches": 56,
+            "usage": 32.0
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 6.3
+          },
+          {
+            "type": "FC",
+            "pitches": 9,
+            "usage": 5.1
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 5.1
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 1.7
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 20,
+            "usage": 46.5
+          },
+          {
+            "type": "FF",
+            "pitches": 19,
+            "usage": 44.2
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.7
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 4.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 19,
+            "usage": 35.2
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 31.5
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 14.8
+          },
+          {
+            "type": "FS",
+            "pitches": 7,
+            "usage": 13.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 5.6
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (175 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (175 pitches)"
     },
     {
       "synergy_id": "61957e0fed5d3e62bc9f4890",
@@ -4005,12 +4384,104 @@
     {
       "name": "Dereck Rodriguez",
       "team": "SAN",
-      "throws": null,
+      "throws": "R",
       "mlb_id": 605446,
       "player_id": 605446,
       "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
+      "pitches": 193,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 79,
+            "usage": 40.9
+          },
+          {
+            "type": "SL",
+            "pitches": 42,
+            "usage": 21.8
+          },
+          {
+            "type": "CU",
+            "pitches": 30,
+            "usage": 15.5
+          },
+          {
+            "type": "CH",
+            "pitches": 23,
+            "usage": 11.9
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 6.2
+          },
+          {
+            "type": "SI",
+            "pitches": 7,
+            "usage": 3.6
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 28,
+            "usage": 57.1
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 18.4
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 18.4
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.1
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 17,
+            "usage": 28.8
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 25.4
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 18.6
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 18.6
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 6.8
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.7
+          }
+        ]
+      },
       "platoon": {
         "vs_LHB": [
           {
@@ -4078,7 +4549,7 @@
         ]
       },
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "Existing advance-packet arsenal retained; missing count/throws filled from cached Trackman LBPRC 2026-27.",
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -4748,7 +5219,102 @@
         },
         "prior_count_mix_overall": null,
         "prior_platoon": {}
-      }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 79,
+            "usage": 40.9
+          },
+          {
+            "type": "SL",
+            "pitches": 42,
+            "usage": 21.8
+          },
+          {
+            "type": "CU",
+            "pitches": 30,
+            "usage": 15.5
+          },
+          {
+            "type": "CH",
+            "pitches": 23,
+            "usage": 11.9
+          },
+          {
+            "type": "FC",
+            "pitches": 12,
+            "usage": 6.2
+          },
+          {
+            "type": "SI",
+            "pitches": 7,
+            "usage": 3.6
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 28,
+            "usage": 57.1
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 18.4
+          },
+          {
+            "type": "CU",
+            "pitches": 9,
+            "usage": 18.4
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.1
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 17,
+            "usage": 28.8
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 25.4
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 18.6
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 18.6
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 6.8
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 1.7
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached PBP (193 pitches); existing advance-packet arsenal retained",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (0 pitches)"
     },
     {
       "synergy_id": "5f7acca6b0dfa00001ef9abe",
@@ -5469,11 +6035,93 @@
       "mlb_id": 553968,
       "player_id": 553968,
       "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
-      "platoon": {},
+      "pitches": 20,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 11,
+            "usage": 55.0
+          },
+          {
+            "type": "SL",
+            "pitches": 7,
+            "usage": 35.0
+          },
+          {
+            "type": "FF",
+            "pitches": 2,
+            "usage": 10.0
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 25.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 25.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 83.3
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 16.7
+          }
+        ]
+      },
+      "platoon": {
+        "vs_LHB": [
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 40.0
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 40.0
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 20.0
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 60.0
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 33.3
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 6.7
+          }
+        ]
+      },
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "Missing fields filled from cached 2026-27 LBPRC Trackman. Existing arsenal retained when already present.",
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -5519,14 +6167,114 @@
         "sb_allowed": null,
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+      },
+      "arsenal": [
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 11,
+          "usage": 55.0,
+          "velo": 93.4,
+          "spin": 2205,
+          "ivb": 13.69,
+          "hb_pitcher": 17.25,
+          "hb_hitter": -17.25,
+          "whiff": 0.0,
+          "usage_l": 40.0,
+          "pitches_l": 2,
+          "usage_r": 60.0,
+          "pitches_r": 9
+        },
+        {
+          "type": "SL",
+          "name": "Slider",
+          "pitches": 7,
+          "usage": 35.0,
+          "velo": 82.7,
+          "spin": 2179,
+          "ivb": -1.9,
+          "hb_pitcher": -1.11,
+          "hb_hitter": 1.11,
+          "whiff": 71.4,
+          "usage_l": 40.0,
+          "pitches_l": 2,
+          "usage_r": 33.3,
+          "pitches_r": 5
+        },
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "pitches": 2,
+          "usage": 10.0,
+          "velo": 92.8,
+          "spin": 2278,
+          "ivb": 15.0,
+          "hb_pitcher": 15.0,
+          "hb_hitter": -15.0,
+          "whiff": 0.0,
+          "usage_l": 20.0,
+          "pitches_l": 1,
+          "usage_r": 6.7,
+          "pitches_r": 1
+        }
+      ],
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 11,
+            "usage": 55.0
+          },
+          {
+            "type": "SL",
+            "pitches": 7,
+            "usage": 35.0
+          },
+          {
+            "type": "FF",
+            "pitches": 2,
+            "usage": 10.0
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 25.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 25.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 83.3
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 16.7
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (20 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (20 pitches)"
     },
     {
       "synergy_id": "5f95fce7d5f749000139bcde",
       "name": "Francisco Mateo",
       "team": "SAN",
       "mlb_id": 688965,
-      "throws": null,
+      "throws": "R",
       "summer_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -6174,17 +6922,98 @@
             }
           ]
         }
-      }
+      },
+      "pitches": 198,
+      "usage_by_count": null,
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (198 pitches)",
+      "note": null
     },
     {
       "name": "Josh Trentadue",
       "team": "SAN",
-      "throws": null,
+      "throws": "L",
       "mlb_id": 815048,
       "player_id": 815048,
       "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
+      "pitches": 187,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 86,
+            "usage": 57.0
+          },
+          {
+            "type": "SL",
+            "pitches": 26,
+            "usage": 17.2
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 9.9
+          },
+          {
+            "type": "SI",
+            "pitches": 15,
+            "usage": 9.9
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 6.0
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 20,
+            "usage": 48.8
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 22.0
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 14.6
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 9.8
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 29,
+            "usage": 69.0
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 14.3
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 14.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.4
+          }
+        ]
+      },
       "platoon": {
         "vs_LHB": [
           {
@@ -6237,7 +7066,7 @@
         ]
       },
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "Missing fields filled from cached 2026-27 LBPRC Trackman. Existing arsenal retained when already present.",
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -6720,7 +7549,87 @@
         },
         "prior_count_mix_overall": null,
         "prior_platoon": {}
-      }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 86,
+            "usage": 57.0
+          },
+          {
+            "type": "SL",
+            "pitches": 26,
+            "usage": 17.2
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 9.9
+          },
+          {
+            "type": "SI",
+            "pitches": 15,
+            "usage": 9.9
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 6.0
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 20,
+            "usage": 48.8
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 22.0
+          },
+          {
+            "type": "SI",
+            "pitches": 6,
+            "usage": 14.6
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 9.8
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 29,
+            "usage": 69.0
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 14.3
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 14.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.4
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (187 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (187 pitches)"
     },
     {
       "name": "Keylan Killgore",
@@ -7118,7 +8027,7 @@
       "team": "SAN",
       "throws": "L",
       "synergy_id": "5deb84764b8b4f28d0144310",
-      "pitches": 0,
+      "pitches": 77,
       "summer_line": null,
       "platoon": {
         "vs_LHB": [
@@ -8059,17 +8968,71 @@
         "vs_RHH": 378
       },
       "note": "Movement plots use hitter perspective (catcher-facing HB). Overall arsenal from Prospect Savant (fallback Statcast). Hand-split usage/whiff and 0-0 / 2-strike mixes from MLB Statcast when tracked.",
-      "player_id": 543071
+      "player_id": 543071,
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (77 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (77 pitches)"
     },
     {
       "name": "Michael Martinez",
       "team": "SAN",
-      "throws": null,
+      "throws": "R",
       "mlb_id": -286366361,
       "player_id": -286366361,
       "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
+      "pitches": 206,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 93,
+            "usage": 55.4
+          },
+          {
+            "type": "SI",
+            "pitches": 60,
+            "usage": 35.7
+          },
+          {
+            "type": "FF",
+            "pitches": 15,
+            "usage": 8.9
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SI",
+            "pitches": 20,
+            "usage": 47.6
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 40.5
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 11.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 37,
+            "usage": 72.5
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 17.6
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 9.8
+          }
+        ]
+      },
       "platoon": {
         "vs_LHB": [
           {
@@ -8112,7 +9075,7 @@
         ]
       },
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "Missing fields filled from cached 2026-27 LBPRC Trackman. Existing arsenal retained when already present.",
       "lbprc_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -8256,14 +9219,69 @@
         },
         "prior_count_mix_overall": null,
         "prior_platoon": {}
-      }
+      },
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 93,
+            "usage": 55.4
+          },
+          {
+            "type": "SI",
+            "pitches": 60,
+            "usage": 35.7
+          },
+          {
+            "type": "FF",
+            "pitches": 15,
+            "usage": 8.9
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SI",
+            "pitches": 20,
+            "usage": 47.6
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 40.5
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 11.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 37,
+            "usage": 72.5
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 17.6
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 9.8
+          }
+        ]
+      },
+      "source": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (206 pitches)",
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (206 pitches)"
     },
     {
       "synergy_id": "573d7590080cc2cbe8c2cb43",
       "name": "Miguel Mejia",
       "team": "SAN",
       "mlb_id": 531565,
-      "throws": null,
+      "throws": "R",
       "summer_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -8872,14 +9890,18 @@
             "risp": 47.8
           }
         }
-      }
+      },
+      "pitches": 92,
+      "usage_by_count": null,
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (92 pitches)",
+      "note": null
     },
     {
       "synergy_id": "5fcdab7e9b2fcd2a714790de",
       "name": "Rafael Sanchez",
       "team": "SAN",
       "mlb_id": 803596,
-      "throws": null,
+      "throws": "R",
       "summer_line": {
         "team": "SAN",
         "team_name": "Cangrejeros de Santurce",
@@ -9783,7 +10805,11 @@
             }
           ]
         }
-      }
+      },
+      "pitches": 332,
+      "usage_by_count": null,
+      "window_used": "Trackman LBPRC 2026-27 cached pitcherAggregated/PBP (332 pitches)",
+      "note": null
     },
     {
       "synergy_id": "5e52ca0f7455336e875b7a5d",
@@ -44862,11 +45888,11 @@
       "mlb_id": -886598351,
       "player_id": -886598351,
       "synergy_id": null,
-      "pitches": 0,
+      "pitches": 31,
       "count_mix": {},
       "platoon": {},
       "summer_line": null,
-      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "note": "No cached 2026-27 Trackman pitcher file for Junior Cerda; live Trackman unreachable. Overall LBPRC line filled from StatsAPI. Pitch types/arsenals left blank because the StatsAPI feed has no pitch types and Savant 2026 returned 0 rows.",
       "lbprc_line": {
         "team": "PON",
         "team_name": "Leones de Ponce",
@@ -44892,27 +45918,18 @@
       },
       "winter_line": {
         "team": "PON",
-        "team_name": "Leones de Ponce",
         "season": "2026-27 LBPRC",
-        "league": "LBPRC",
-        "league_name": "Liga de Béisbol Profesional Roberto Clemente",
-        "level": "LBPRC",
         "ip": "2.2",
-        "g": null,
-        "gs": null,
+        "era": "6.75",
         "k": 3,
         "bb": 3,
-        "k9": 10.1,
-        "bb9": 10.1,
-        "era": "6.75",
-        "fip": null,
-        "whip": 2.62,
         "h": 4,
-        "hr": 0,
-        "sb_allowed": null,
-        "cs_allowed": null,
-        "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+        "whip": "2.63",
+        "g": 3,
+        "bf": 16,
+        "source": "MLB StatsAPI sportId=17 season 2026"
+      },
+      "source": "MLB StatsAPI LBPRC 2026-27"
     },
     {
       "name": "Kai Yokogawa",

@@ -2072177,6 +2072177,30 @@
       "source": "trackman_lbprc",
       "trackman_2026_n": 26,
       "trackman_window": "Trackman LBPRC 2026-27 (2026-11-16 → 2026-11-30)"
+    },
+    {
+      "name": "Yamvier Carrero",
+      "team": "SAN",
+      "mlb_id": 829166,
+      "points": [
+        {
+          "x_ft": 57.05,
+          "y_ft": 98.4,
+          "hit": "1B",
+          "event": "Single",
+          "coord": "mlb_gameday_feet",
+          "source": "statsapi_lbprc_2026",
+          "season": "LBPRC 2026-27",
+          "game_date": "2026-12-10",
+          "game_date_sort": "2026-12-10",
+          "risp": false,
+          "two_strikes": false,
+          "pitcher_hand": "R",
+          "trajectory": "ground_ball"
+        }
+      ],
+      "source": "StatsAPI LBPRC 2026-27 PBP game 872015 (2026-12-10); pitch types not in feed",
+      "updated": "2026-12-13T18:35:56Z"
     }
   ],
   "synergy_note": "Synergy spray uses landingLocationX/Y in feet (home→CF = +Y, toward RF = +X). Each of the eight charts (vs RHP and vs LHP × 2K, non-2K, RISP, non-RISP) uses the newest 50 balls in play with that pitcher hand and that split. Balls with no pitcher hand are omitted. A ball can sit on a count chart and a runner chart. Fewer than 50 means that is the whole sample, through the prior year including Puerto Rico. MLB Statcast sprays retained under .mlb when available.",
