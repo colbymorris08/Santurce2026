@@ -341,12 +341,24 @@ def names_match(a: str, b: str) -> bool:
     return False
 
 
-def first_last(name: str) -> tuple[str, str]:
+GEN_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
+
+
+def strip_gen_suffix(name: str) -> str:
     parts = [p for p in re.split(r"\s+", clean_name(name).replace(",", " ")) if p]
+    while parts and norm(parts[-1].strip(".")) in GEN_SUFFIXES:
+        parts.pop()
+    return " ".join(parts)
+
+
+def first_last(name: str) -> tuple[str, str]:
+    raw = strip_gen_suffix(name)
+    parts = [p for p in re.split(r"\s+", raw) if p]
     if not parts:
         return "", ""
     if "," in str(name or ""):
         last, first = [x.strip() for x in str(name).split(",", 1)]
+        last = strip_gen_suffix(last)
         return norm(first), norm(last)
     return norm(parts[0]), norm(parts[-1])
 

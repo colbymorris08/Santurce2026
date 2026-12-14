@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san436';
+const ASSET_V = 'san437';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -2715,12 +2715,19 @@ function pitcherCountUsageChartsHtml(p){
     ${pitcherHandUsageTable(p, 'R', 'v. RHH')}
   </div>`;
 }
+function pitcherSelectKey(row){
+  const id = Number(row && row.player_id);
+  if(Number.isFinite(id) && id !== 0) return String(id);
+  return `name:${(row && row.team) || ''}:${(row && row.name) || ''}`;
+}
 function advancePitcherIndex(){
   const byId = new Map();
   arsenalPitchers().forEach(r=>{
-    if(!r || r.player_id==null) return;
-    byId.set(Number(r.player_id), {
-      player_id: Number(r.player_id),
+    if(!r) return;
+    const id = Number(r.player_id);
+    const key = (Number.isFinite(id) && id !== 0) ? id : pitcherSelectKey({player_id: null, team: r.team, name: r.name});
+    byId.set(key, {
+      player_id: (Number.isFinite(id) && id !== 0) ? id : key,
       name: r.name,
       team: r.team || '',
       throws: r.throws || '',
@@ -2735,11 +2742,11 @@ function advancePitcherIndex(){
     if(!r) return;
     const rawId = r.player_id != null ? r.player_id : r.mlb_id;
     const id = Number(rawId);
-    if(!Number.isFinite(id)) return;
-    const prev = byId.get(id) || {};
-    byId.set(id, {
-      player_id: id,
-      name: r.name || prev.name || `Player ${id}`,
+    const key = (Number.isFinite(id) && id !== 0) ? id : pitcherSelectKey({player_id: null, team: r.team, name: r.name});
+    const prev = byId.get(key) || {};
+    byId.set(key, {
+      player_id: (Number.isFinite(id) && id !== 0) ? id : key,
+      name: r.name || prev.name || `Player ${key}`,
       team: r.team || prev.team || '',
       throws: r.throws || prev.throws || '',
       has_arsenal: !!((r.arsenal && r.arsenal.length) || prev.has_arsenal),
@@ -2808,7 +2815,7 @@ function fillAdvancePitchers(){
     const tag = r.packet==='full' ? ' · full packet' : (r.has_arsenal ? '' : ' · roster');
     const hand = String(r.throws||'').trim().toUpperCase().startsWith('L') ? 'LHP'
       : (String(r.throws||'').trim().toUpperCase().startsWith('R') ? 'RHP' : '');
-    return `<option value="${r.player_id}">${formatLastFirst(r.name)}${hand?' ('+hand+')':''} · ${r.team||''}${tag}</option>`;
+    return `<option value="${pitcherSelectKey(r)}">${formatLastFirst(r.name)}${hand?' ('+hand+')':''} · ${r.team||''}${tag}</option>`;
   }).join('') || '<option value="">—</option>';
   if([...pitcherSel.options].some(o=>o.value===prev)) pitcherSel.value = prev;
   else if([...pitcherSel.options].some(o=>o.value===String(RODRIGUEZ_MLB_ID))) pitcherSel.value = String(RODRIGUEZ_MLB_ID);
@@ -3297,16 +3304,16 @@ function fillAdvanceExportList(list){
   el.innerHTML = sorted.map(r=>{
     const hand = String(r.throws||'').trim().toUpperCase().startsWith('L') ? 'L'
       : (String(r.throws||'').trim().toUpperCase().startsWith('R') ? 'R' : '');
-    const id = String(r.player_id);
+    const id = pitcherSelectKey(r);
     const exportable = pitcherAdvanceOnActiveRoster(r);
-    const checked = exportable && (!sameTeam || prev.has(id) || prev.has(r.player_id));
+    const checked = exportable && (!sameTeam || prev.has(id) || prev.has(String(r.player_id)));
     if(exportable){
       activeTotal++;
       if(checked) activeChecked++;
     }
     const role = classifyPitcherRole(r.row || r);
     const tag = exportable ? '' : ' · inactive';
-    return `<label class="advance-check"><input type="checkbox" value="${r.player_id}" data-active="${exportable?'1':'0'}" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''}${tag} · ${r.team||''}</label>`;
+    return `<label class="advance-check"><input type="checkbox" value="${id}" data-active="${exportable?'1':'0'}" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''}${tag} · ${r.team||''}</label>`;
   }).join('')
     || '<span class="note">No pitchers in filter.</span>';
   const all = document.getElementById('adv-p-select-all');
@@ -3439,13 +3446,25 @@ function rodriguezSummerLine(full){
   };
 }
 function resolvePitcherPacket(playerId){
+  const key = String(playerId || '');
+  if(key.startsWith('name:')){
+    const parts = key.split(':');
+    const team = parts[1] || '';
+    const name = parts.slice(2).join(':');
+    const rows = arsenalPitchers();
+    const advanceRows = ((CACHE.advancePitchers && CACHE.advancePitchers.pitchers) || []);
+    const matchName = (r)=> r && String(r.name||'')===name && (!team || !r.team || r.team===team);
+    const row = rows.find(matchName) || advanceRows.find(matchName);
+    return row ? scaffoldPitcherPacket(row) : null;
+  }
   const id = Number(playerId||0);
+  if(!Number.isFinite(id) || id === 0) return null;
   const full = CACHE.advanceRodriguez;
   const rows = arsenalPitchers();
-  let row = rows.find(r=>Number(r.player_id)===id);
+  let row = rows.find(r=>r.player_id!=null && Number(r.player_id)===id);
   if(!row) row = rows.find(r=>r.mlb_id!=null && Number(r.mlb_id)===id);
   const advanceRow = ((CACHE.advancePitchers && CACHE.advancePitchers.pitchers) || [])
-    .find(p => Number(p.mlb_id)===id || Number(p.player_id)===id);
+    .find(p => (p.mlb_id!=null && Number(p.mlb_id)===id) || (p.player_id!=null && Number(p.player_id)===id));
   // Fallback: match advance packet mlb_id ↔ arsenal player_id / name.
   if(!row){
     const adv = advanceRow;
