@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san434';
+const ASSET_V = 'san435';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -789,7 +789,7 @@ function lookupPitchRow(byCode, code){
 }
 
 function cardRosterPlayers() {
-  return (CACHE.cardStats && CACHE.cardStats.players) || [];
+  return ((CACHE.cardStats && CACHE.cardStats.players) || []).filter(p => String(p.roster_status || 'Active') === 'Active');
 }
 /** Full pitcher roster: arsenals file + any card-roster arms still missing a row. */
 function arsenalPitchers() {
@@ -4798,7 +4798,20 @@ function advanceHitterList(){
     seen.add(key);
     if(mlb) mlbSeen.add(mlb);
   });
-  return dedupeHitterRows(hitters);
+  const inactiveKeys = new Set();
+  const inactiveIds = new Set();
+  ((CACHE.cardStats && CACHE.cardStats.players) || []).forEach(p=>{
+    if(String(p.roster_status || 'Active') === 'Active') return;
+    inactiveKeys.add(`${p.team||''}|${normPersonName(p.name)}`);
+    if(p.id != null && Number.isFinite(Number(p.id))) inactiveIds.add(Number(p.id));
+  });
+  return dedupeHitterRows(hitters).filter(h=>{
+    if(String(h.roster_status || 'Active') !== 'Active') return false;
+    const id = Number(h.mlb_id || h._roster_id);
+    if(Number.isFinite(id) && inactiveIds.has(id)) return false;
+    if(inactiveKeys.has(`${h.team||''}|${normPersonName(h.name)}`)) return false;
+    return true;
+  });
 }
 function fillAdvanceHitters(){
   const teamEl=document.getElementById('adv-team');

@@ -2072201,6 +2072201,26 @@
       ],
       "source": "StatsAPI LBPRC 2026-27 PBP game 872015 (2026-12-10); pitch types not in feed",
       "updated": "2026-12-13T18:35:56Z"
+    },
+    {
+      "name": "Diego Castillo",
+      "synergy_id": null,
+      "team": "CAG",
+      "mlb_id": 660636,
+      "source": "AAA 2026 Round Rock (MLB Stats API); not LBPRC",
+      "splits": [],
+      "points": [],
+      "note": "No 2026-27 LBPRC sample yet. Primary fill is 2026 AAA Round Rock: 95 G, 405 PA, .304/.374/.422. Also 2026 LVBP Lara 30 PA and 2026 LMB Laguna 40 PA. No Synergy/Trackman spray attached."
+    },
+    {
+      "name": "Nelson Molina",
+      "synergy_id": null,
+      "team": "CAG",
+      "mlb_id": 641891,
+      "source": "LBPRC 2023-24 (MLB Stats API); no 2026-27 sample",
+      "splits": [],
+      "points": [],
+      "note": "No 2026-27 LBPRC sample and no 2024-2026 StatsAPI hitting split. Latest usable line is 2023-24 LBPRC Caguas/RA12: 24 G, 62 PA, .086/.100/.086. No Synergy/Trackman spray attached."
     }
   ],
   "synergy_note": "Synergy spray uses landingLocationX/Y in feet (home→CF = +Y, toward RF = +X). Each of the eight charts (vs RHP and vs LHP × 2K, non-2K, RISP, non-RISP) uses the newest 50 balls in play with that pitcher hand and that split. Balls with no pitcher hand are omitted. A ball can sit on a count chart and a runner chart. Fewer than 50 means that is the whole sample, through the prior year including Puerto Rico. MLB Statcast sprays retained under .mlb when available.",

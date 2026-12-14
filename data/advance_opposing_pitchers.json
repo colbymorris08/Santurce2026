@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:35:56Z",
+  "updated": "2026-12-14T20:34:19Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -30713,7 +30713,8 @@
             }
           ]
         }
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "name": "Luis Rodriguez",
@@ -32623,7 +32624,8 @@
         "sb_allowed": null,
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "synergy_id": "5fd12a915fe05a0e9fc11347",
@@ -38611,7 +38613,8 @@
         "sb_allowed": null,
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "name": "Rafael Kelly",
@@ -46534,7 +46537,8 @@
       "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (yokogawa, kai / Dec 3 sample)",
       "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (yokogawa, kai / Dec 3 sample)",
       "trackman_id": "fd61c62c-4b83-4546-b7f9-2533c37282ea",
-      "trackman_sample_note": "29 LBPRC pitches (2026-12-03 only); Synergy usage/platoon remain 2024 fallback (234/210)"
+      "trackman_sample_note": "29 LBPRC pitches (2026-12-03 only); Synergy usage/platoon remain 2024 fallback (234/210)",
+      "roster_status": "Inactive"
     },
     {
       "name": "Keito Matsuura",
@@ -47095,7 +47099,8 @@
             }
           ]
         }
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "name": "Kyohei Yamashiro",
@@ -47312,7 +47317,8 @@
             "risp": null
           }
         }
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "synergy_id": "5f84b8c41cb0540001a544d9",
@@ -54573,7 +54579,8 @@
             "usage": 11.8
           }
         ]
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "name": "Ivan Houellemont",
@@ -58620,7 +58627,8 @@
           }
         ]
       },
-      "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (87 pitches)"
+      "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (87 pitches)",
+      "roster_status": "Inactive"
     },
     {
       "name": "Matthew Rivera",
@@ -64665,6 +64673,403 @@
       "statcast_source": "Prior MLB Statcast 2024+2026 reg. season (377 pitches — LBPRC debut pending, 0 LBPRC pitches)",
       "view": "pitcher",
       "note": "LBPRC debut pending (0 LBPRC pitches). Movement, usages, L/R count mixes, and heat maps populated from prior MLB Statcast context (2024 + 2026 regular season, n=377 pitches)."
+    },
+    {
+      "name": "Joan Gonzalez",
+      "team": "SJU",
+      "throws": "R",
+      "player_id": 802993,
+      "mlb_id": 802993,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team": "QUE",
+        "team_name": "Tigres de Quintana Roo",
+        "season": "Summer 2026",
+        "league": "LMB",
+        "league_name": "Mexican League",
+        "level": "IND",
+        "ip": "44.1",
+        "g": 33,
+        "gs": 0,
+        "k": 32,
+        "bb": 25,
+        "era": "4.67",
+        "whip": "1.60",
+        "h": 46,
+        "hr": 4,
+        "bf": 204,
+        "source": "MLB Stats API 2026 LMB pitching (sportId 23)"
+      },
+      "winter_line": {
+        "team_name": "Leones del Caracas",
+        "season": "Winter 2026-27",
+        "league_name": "Liga Venezolana de Beisbol Profesional",
+        "ip": "0.0",
+        "g": 1,
+        "gs": 0,
+        "k": 0,
+        "bb": 3,
+        "era": null,
+        "bf": 3,
+        "source": "MLB Stats API 2026 LVBP pitching (sportId 17); 0.0 IP, 3 BB"
+      },
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample yet. Summer line is 2026 LMB Tigres de Quintana Roo (33 G, 44.1 IP, 4.67 ERA). Winter 2026-27 LVBP Caracas: 1 G, 0.0 IP, 3 BB. No tracked pitch mix attached.",
+      "source": "LMB 2026 + LVBP 2026-27 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Fernando Abad",
+      "team": "MAY",
+      "throws": "L",
+      "player_id": 472551,
+      "mlb_id": 472551,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Mexican League",
+        "season": "Summer 2026",
+        "league": "LMB",
+        "league_name": "Mexican League",
+        "level": "IND",
+        "ip": "21.2",
+        "g": 22,
+        "gs": 0,
+        "k": 16,
+        "bb": 5,
+        "era": "5.40",
+        "whip": "1.66",
+        "h": 31,
+        "hr": 0,
+        "bf": 103,
+        "source": "MLB Stats API 2026 LMB pitching (sportId 23); Laguna + Queretaro"
+      },
+      "winter_line": {
+        "team_name": "Liga de Beisbol Dominicano",
+        "season": "Winter 2025-26",
+        "league_name": "LIDOM",
+        "ip": "14.0",
+        "g": 16,
+        "gs": 0,
+        "k": 18,
+        "bb": 3,
+        "era": "7.71",
+        "bf": 66,
+        "source": "MLB Stats API 2025 LIDOM pitching (sportId 17)"
+      },
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample yet. Summer line is 2026 LMB (22 G, 21.2 IP, 5.40 ERA). Prior winter LIDOM 2025: 16 G, 14.0 IP, 7.71 ERA. No 2025-26 MLB Statcast pitches returned. No tracked pitch mix attached.",
+      "source": "LMB 2026 + LIDOM 2025 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Keury Mella",
+      "team": "MAY",
+      "throws": "R",
+      "player_id": 622492,
+      "mlb_id": 622492,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Olmecas de Tabasco",
+        "season": "Summer 2025",
+        "league": "LMB",
+        "league_name": "Mexican League",
+        "level": "IND",
+        "ip": "15.1",
+        "g": 19,
+        "gs": 0,
+        "k": 12,
+        "bb": 9,
+        "era": "8.80",
+        "whip": "1.63",
+        "h": 16,
+        "hr": 1,
+        "bf": 71,
+        "source": "MLB Stats API 2025 LMB pitching (sportId 23); no 2026 season split returned"
+      },
+      "winter_line": {
+        "team_name": "Leones del Escogido",
+        "season": "Winter 2025-26",
+        "league_name": "LIDOM",
+        "ip": "2.2",
+        "g": 3,
+        "gs": 0,
+        "k": 1,
+        "bb": 0,
+        "era": "16.88",
+        "bf": 16,
+        "source": "MLB Stats API 2025 LIDOM pitching (sportId 17)"
+      },
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample and no 2026 StatsAPI season split. Latest usable lines: 2025 LMB Tabasco 19 G, 15.1 IP, 8.80 ERA; 2025 LIDOM Escogido 3 G, 2.2 IP. No tracked pitch mix attached.",
+      "source": "LMB 2025 + LIDOM 2025 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Juan Marcano",
+      "team": "PON",
+      "throws": "R",
+      "player_id": 807620,
+      "mlb_id": 807620,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": null,
+      "winter_line": null,
+      "lbprc_line": {
+        "team": "PON",
+        "season": "2026-27 LBPRC",
+        "ip": "11.1",
+        "g": 6,
+        "gs": 0,
+        "k": 5,
+        "bb": 5,
+        "era": "3.18",
+        "whip": "1.41",
+        "h": 11,
+        "hr": 0,
+        "bf": 48,
+        "source": "MLB Stats API 2026-27 LBPRC pitching (sportId 17) + ligapr.com PON table"
+      },
+      "note": "2026-27 LBPRC Ponce: 6 G, 11.1 IP, 3.18 ERA, 48 BF. Existing arsenal/heatmap retained.",
+      "source": "2026-27 LBPRC Ponce (MLB Stats API / ligapr)"
+    },
+    {
+      "name": "Alejandro Sanabria",
+      "team": "PON",
+      "throws": "R",
+      "player_id": null,
+      "mlb_id": null,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": null,
+      "winter_line": null,
+      "lbprc_line": null,
+      "note": "Official active roster stub — needs Synergy / PDF fill",
+      "source": null
+    },
+    {
+      "name": "Alejandro Bustamante",
+      "team": "PON",
+      "throws": "R",
+      "player_id": 834289,
+      "mlb_id": 834289,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "DSL Brewers Blue",
+        "season": "Summer 2026",
+        "league": "DSL",
+        "league_name": "Dominican Summer League",
+        "level": "ROK",
+        "ip": "13.1",
+        "g": 5,
+        "gs": 3,
+        "k": 9,
+        "bb": 15,
+        "era": "2.70",
+        "whip": "1.58",
+        "h": 6,
+        "hr": 0,
+        "bf": 59,
+        "source": "MLB Stats API 2026 DSL pitching (sportId 16)"
+      },
+      "winter_line": null,
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample yet. Only StatsAPI Alejandro Bustamante RHP is 834289 (born 2007-08-29, DSL Brewers Blue). 2026 DSL: 5 G, 13.1 IP, 2.70 ERA. No tracked pitch mix attached.",
+      "source": "DSL 2026 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Brady Tedesco",
+      "team": "PON",
+      "throws": "L",
+      "player_id": 805749,
+      "mlb_id": 805749,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Tigres de Quintana Roo",
+        "season": "Summer 2026",
+        "league": "LMB",
+        "league_name": "Mexican League",
+        "ip": "17.2",
+        "g": 7,
+        "gs": 7,
+        "k": 15,
+        "bb": 8,
+        "era": "12.74",
+        "bf": 91,
+        "source": "MLB Stats API 2026 LMB pitching (sportId 23)"
+      },
+      "winter_line": null,
+      "lbprc_line": {
+        "team": "SJU",
+        "season": "2026-27 LBPRC",
+        "ip": "20.0",
+        "g": 6,
+        "gs": 5,
+        "k": 16,
+        "bb": 12,
+        "era": "8.10",
+        "whip": "2.00",
+        "h": 28,
+        "hr": 1,
+        "bf": 99,
+        "source": "MLB Stats API 2026-27 LBPRC pitching for San Juan (sportId 17); activated for Ponce Dec 14"
+      },
+      "note": "2026-27 LBPRC San Juan line before the Ponce activation: 6 G, 20.0 IP, 8.10 ERA. Summer 2026 LMB Tigres: 7 GS, 17.2 IP, 12.74 ERA. Existing arsenal/heatmap retained; team flag moved to PON.",
+      "source": "2026-27 LBPRC SJU + LMB 2026 (MLB Stats API)"
+    },
+    {
+      "name": "Ryan Garcia",
+      "team": "CAR",
+      "throws": "R",
+      "player_id": 674114,
+      "mlb_id": 674114,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Chattanooga Lookouts",
+        "season": "Summer 2026",
+        "league": "SOU",
+        "league_name": "Southern League",
+        "level": "AA",
+        "ip": "37.2",
+        "g": 8,
+        "gs": 8,
+        "k": 35,
+        "bb": 11,
+        "era": "6.45",
+        "whip": "1.43",
+        "h": 43,
+        "hr": 10,
+        "bf": 169,
+        "source": "MLB Stats API 2026 AA pitching (sportId 12)"
+      },
+      "winter_line": null,
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample yet. 2026 AA Chattanooga: 8 GS, 37.2 IP, 6.45 ERA. Also 2026 LMB Campeche 3 GS, 11.0 IP, 10.64 ERA and 2025 AAA Round Rock 27 G, 55.1 IP, 7.64 ERA. No tracked pitch mix attached.",
+      "source": "MiLB AA 2026 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Ted Stuka",
+      "team": "CAR",
+      "throws": "R",
+      "player_id": 682247,
+      "mlb_id": 682247,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "FCL Tigers",
+        "season": "Summer 2023",
+        "league": "FCL",
+        "league_name": "Florida Complex League",
+        "level": "ROK",
+        "ip": "17.0",
+        "g": 15,
+        "gs": 0,
+        "k": 19,
+        "bb": 25,
+        "era": "7.94",
+        "whip": "2.12",
+        "h": 11,
+        "hr": 1,
+        "bf": 85,
+        "source": "MLB Stats API 2023 FCL pitching (sportId 16); no 2024-2026 season split returned"
+      },
+      "winter_line": null,
+      "lbprc_line": null,
+      "note": "No 2026-27 LBPRC sample and no 2024-2026 StatsAPI season split. Latest usable line: 2023 FCL Tigers 15 G, 17.0 IP, 7.94 ERA. No tracked pitch mix attached.",
+      "source": "FCL 2023 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Brendan O'Donnell",
+      "team": "CAG",
+      "throws": "L",
+      "player_id": 812371,
+      "mlb_id": 812371,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Houston Cougars",
+        "season": "College 2023-2024",
+        "league": "NCAA",
+        "league_name": "College Baseball",
+        "ip": "4.2",
+        "g": 4,
+        "gs": 0,
+        "k": 9,
+        "bb": 2,
+        "era": null,
+        "bf": 20,
+        "source": "MLB Stats API college pitching (sportId 22): 2023 4.0 IP / 0.00 ERA / 7 K; 2024 0.2 IP / 13.50 ERA / 2 K. No 2025-2026 split returned."
+      },
+      "winter_line": null,
+      "lbprc_line": null,
+      "note": "User spelling O'Donell mapped to StatsAPI LHP Brendan O'Donnell 812371 (born 2001-05-17). No 2026-27 LBPRC sample. Only usable StatsAPI sample is Houston college 2023-24 (4 G, 4.2 IP). No tracked pitch mix attached.",
+      "source": "NCAA Houston 2023-24 (MLB Stats API; not LBPRC)"
+    },
+    {
+      "name": "Nicholas Padilla",
+      "team": "CAG",
+      "throws": "R",
+      "player_id": 656820,
+      "mlb_id": 656820,
+      "synergy_id": null,
+      "pitches": 0,
+      "count_mix": {},
+      "platoon": {},
+      "summer_line": {
+        "team_name": "Lehigh Valley IronPigs",
+        "season": "Summer 2025",
+        "league": "INT",
+        "league_name": "International League",
+        "level": "AAA",
+        "ip": "42.1",
+        "g": 34,
+        "gs": 2,
+        "k": 41,
+        "bb": 29,
+        "era": "5.10",
+        "whip": "1.54",
+        "h": 36,
+        "hr": 4,
+        "bf": 190,
+        "source": "MLB Stats API 2025 AAA pitching (sportId 11)"
+      },
+      "winter_line": null,
+      "lbprc_line": {
+        "team": "CAG",
+        "season": "2025-26 LBPRC",
+        "ip": "1.0",
+        "g": 1,
+        "gs": 0,
+        "k": 2,
+        "bb": 0,
+        "era": "0.00",
+        "bf": 6,
+        "source": "MLB Stats API 2025 LBPRC pitching (sportId 17); no 2026-27 Caguas pitching row yet"
+      },
+      "note": "No 2026-27 LBPRC Caguas pitching row yet. Prior LBPRC 2025-26: 1.0 IP. Summer 2025 AAA Lehigh Valley: 34 G, 42.1 IP, 5.10 ERA. Existing arsenal/heatmap retained.",
+      "source": "LBPRC 2025-26 + AAA 2025 (MLB Stats API)"
     }
   ],
   "empty": [

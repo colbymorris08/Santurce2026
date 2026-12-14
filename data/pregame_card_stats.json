@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T18:35:56Z",
+  "generated": "2026-12-14T20:34:19Z",
   "teams": [
     {
       "abbrev": "SAN",
@@ -848,7 +848,9 @@
         "src": "Winter 2025-26 SAN",
         "tm_hand_split": true
       },
-      "pitcher": null
+      "pitcher": null,
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 605346,
@@ -3315,7 +3317,9 @@
         "in_synergy": true,
         "src": "Summer 2026 REA"
       },
-      "pitcher": null
+      "pitcher": null,
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 664744,
@@ -6718,7 +6722,9 @@
         "gs": 0,
         "hand_split": false,
         "src": "arsenal whiff only"
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": -3872462934,
@@ -7811,7 +7817,9 @@
         "in_synergy": true,
         "src": "Winter 2025-26 MAY"
       },
-      "pitcher": null
+      "pitcher": null,
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 703742,
@@ -9665,7 +9673,9 @@
         "in_synergy": false,
         "src": "Aggregate LIDOM+LBPRC+ST25 (MLB Stats API/Savant)"
       },
-      "pitcher": null
+      "pitcher": null,
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 680725,
@@ -9717,7 +9727,9 @@
         "gs": 0,
         "hand_split": false,
         "src": null
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 671080,
@@ -11554,7 +11566,9 @@
         "gs": 0,
         "hand_split": false,
         "src": "arsenal whiff only"
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": -172871700,
@@ -11599,7 +11613,9 @@
           "tm": true,
           "src": "Trackman LBPRC 2026-27 pitcherAggregated"
         }
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": -173172553,
@@ -11683,7 +11699,9 @@
           "wh": 21.9,
           "src": "Synergy arsenal vs RHH (2024 fallback; mix-weighted whiff)"
         }
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 806176,
@@ -12082,7 +12100,9 @@
         "in_synergy": true,
         "src": null
       },
-      "pitcher": null
+      "pitcher": null,
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 806713,
@@ -13326,7 +13346,9 @@
         "gs": 0,
         "hand_split": false,
         "src": "Summer 2026 NPB"
-      }
+      },
+      "roster_status": "Inactive",
+      "status": "Inactive"
     },
     {
       "id": 687436,
@@ -13919,7 +13941,8 @@
         "hand_split": false,
         "src": "Summer 2026 LEO"
       },
-      "status": "Active"
+      "status": "Inactive",
+      "roster_status": "Inactive"
     },
     {
       "id": 621248,
@@ -15679,7 +15702,441 @@
           "src": "MiLB 2024 AA/AAA + 2026 A+ (486p, 233 sw)"
         }
       },
-      "status": "Active"
+      "status": "Active",
+      "roster_status": "Active"
+    },
+    {
+      "name": "Joan Gonzalez",
+      "last": "GONZALEZ",
+      "team": "SJU",
+      "roster_pos": "P",
+      "jersey": "55",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "LMB 2026 + LVBP 2026-27 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team": "QUE",
+          "team_name": "Tigres de Quintana Roo",
+          "season": "Summer 2026",
+          "league": "LMB",
+          "league_name": "Mexican League",
+          "level": "IND",
+          "ip": "44.1",
+          "g": 33,
+          "gs": 0,
+          "k": 32,
+          "bb": 25,
+          "era": "4.67",
+          "whip": "1.60",
+          "h": 46,
+          "hr": 4,
+          "bf": 204,
+          "source": "MLB Stats API 2026 LMB pitching (sportId 23)"
+        }
+      },
+      "id": 802993
+    },
+    {
+      "name": "Fernando Abad",
+      "last": "ABAD",
+      "team": "MAY",
+      "roster_pos": "P",
+      "jersey": "44",
+      "role": "P",
+      "bats": "L",
+      "throws": "L",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "LMB 2026 + LIDOM 2025 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "Mexican League",
+          "season": "Summer 2026",
+          "league": "LMB",
+          "league_name": "Mexican League",
+          "level": "IND",
+          "ip": "21.2",
+          "g": 22,
+          "gs": 0,
+          "k": 16,
+          "bb": 5,
+          "era": "5.40",
+          "whip": "1.66",
+          "h": 31,
+          "hr": 0,
+          "bf": 103,
+          "source": "MLB Stats API 2026 LMB pitching (sportId 23); Laguna + Queretaro"
+        }
+      },
+      "id": 472551
+    },
+    {
+      "name": "Keury Mella",
+      "last": "MELLA",
+      "team": "MAY",
+      "roster_pos": "P",
+      "jersey": "40",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "LMB 2025 + LIDOM 2025 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "Olmecas de Tabasco",
+          "season": "Summer 2025",
+          "league": "LMB",
+          "league_name": "Mexican League",
+          "level": "IND",
+          "ip": "15.1",
+          "g": 19,
+          "gs": 0,
+          "k": 12,
+          "bb": 9,
+          "era": "8.80",
+          "whip": "1.63",
+          "h": 16,
+          "hr": 1,
+          "bf": 71,
+          "source": "MLB Stats API 2025 LMB pitching (sportId 23); no 2026 season split returned"
+        }
+      },
+      "id": 622492
+    },
+    {
+      "name": "Juan Marcano",
+      "last": "MARCANO",
+      "team": "PON",
+      "roster_pos": "P",
+      "jersey": "49",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "2026-27 LBPRC Ponce (MLB Stats API / ligapr)",
+        "lbprc_line": {
+          "team": "PON",
+          "season": "2026-27 LBPRC",
+          "ip": "11.1",
+          "g": 6,
+          "gs": 0,
+          "k": 5,
+          "bb": 5,
+          "era": "3.18",
+          "whip": "1.41",
+          "h": 11,
+          "hr": 0,
+          "bf": 48,
+          "source": "MLB Stats API 2026-27 LBPRC pitching (sportId 17) + ligapr.com PON table"
+        },
+        "summer_line": null
+      },
+      "id": 807620
+    },
+    {
+      "name": "Alejandro Sanabria",
+      "last": "SANABRIA",
+      "team": "PON",
+      "roster_pos": "P",
+      "jersey": "46",
+      "role": "P",
+      "bats": null,
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {}
+    },
+    {
+      "name": "Alejandro Bustamante",
+      "last": "BUSTAMANTE",
+      "team": "PON",
+      "roster_pos": "P",
+      "jersey": "43",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "DSL 2026 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "DSL Brewers Blue",
+          "season": "Summer 2026",
+          "league": "DSL",
+          "league_name": "Dominican Summer League",
+          "level": "ROK",
+          "ip": "13.1",
+          "g": 5,
+          "gs": 3,
+          "k": 9,
+          "bb": 15,
+          "era": "2.70",
+          "whip": "1.58",
+          "h": 6,
+          "hr": 0,
+          "bf": 59,
+          "source": "MLB Stats API 2026 DSL pitching (sportId 16)"
+        }
+      },
+      "id": 834289
+    },
+    {
+      "name": "Brady Tedesco",
+      "last": "TEDESCO",
+      "team": "PON",
+      "roster_pos": "P",
+      "jersey": "48",
+      "role": "P",
+      "bats": "S",
+      "throws": "L",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "2026-27 LBPRC SJU + LMB 2026 (MLB Stats API)",
+        "lbprc_line": {
+          "team": "SJU",
+          "season": "2026-27 LBPRC",
+          "ip": "20.0",
+          "g": 6,
+          "gs": 5,
+          "k": 16,
+          "bb": 12,
+          "era": "8.10",
+          "whip": "2.00",
+          "h": 28,
+          "hr": 1,
+          "bf": 99,
+          "source": "MLB Stats API 2026-27 LBPRC pitching for San Juan (sportId 17); activated for Ponce Dec 14"
+        },
+        "summer_line": {
+          "team_name": "Tigres de Quintana Roo",
+          "season": "Summer 2026",
+          "league": "LMB",
+          "league_name": "Mexican League",
+          "ip": "17.2",
+          "g": 7,
+          "gs": 7,
+          "k": 15,
+          "bb": 8,
+          "era": "12.74",
+          "bf": 91,
+          "source": "MLB Stats API 2026 LMB pitching (sportId 23)"
+        }
+      },
+      "id": 805749
+    },
+    {
+      "name": "Ryan Garcia",
+      "last": "GARCIA",
+      "team": "CAR",
+      "roster_pos": "P",
+      "jersey": "59",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "MiLB AA 2026 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "Chattanooga Lookouts",
+          "season": "Summer 2026",
+          "league": "SOU",
+          "league_name": "Southern League",
+          "level": "AA",
+          "ip": "37.2",
+          "g": 8,
+          "gs": 8,
+          "k": 35,
+          "bb": 11,
+          "era": "6.45",
+          "whip": "1.43",
+          "h": 43,
+          "hr": 10,
+          "bf": 169,
+          "source": "MLB Stats API 2026 AA pitching (sportId 12)"
+        }
+      },
+      "id": 674114
+    },
+    {
+      "name": "Ted Stuka",
+      "last": "STUKA",
+      "team": "CAR",
+      "roster_pos": "P",
+      "jersey": "67",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "FCL 2023 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "FCL Tigers",
+          "season": "Summer 2023",
+          "league": "FCL",
+          "league_name": "Florida Complex League",
+          "level": "ROK",
+          "ip": "17.0",
+          "g": 15,
+          "gs": 0,
+          "k": 19,
+          "bb": 25,
+          "era": "7.94",
+          "whip": "2.12",
+          "h": 11,
+          "hr": 1,
+          "bf": 85,
+          "source": "MLB Stats API 2023 FCL pitching (sportId 16); no 2024-2026 season split returned"
+        }
+      },
+      "id": 682247
+    },
+    {
+      "name": "Brendan O'Donnell",
+      "last": "O'DONNELL",
+      "team": "CAG",
+      "roster_pos": "P",
+      "jersey": "52",
+      "role": "P",
+      "bats": "L",
+      "throws": "L",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "NCAA Houston 2023-24 (MLB Stats API; not LBPRC)",
+        "lbprc_line": null,
+        "summer_line": {
+          "team_name": "Houston Cougars",
+          "season": "College 2023-2024",
+          "league": "NCAA",
+          "league_name": "College Baseball",
+          "ip": "4.2",
+          "g": 4,
+          "gs": 0,
+          "k": 9,
+          "bb": 2,
+          "era": null,
+          "bf": 20,
+          "source": "MLB Stats API college pitching (sportId 22): 2023 4.0 IP / 0.00 ERA / 7 K; 2024 0.2 IP / 13.50 ERA / 2 K. No 2025-2026 split returned."
+        }
+      },
+      "id": 812371
+    },
+    {
+      "name": "Diego Castillo",
+      "last": "CASTILLO",
+      "team": "CAG",
+      "roster_pos": "INF",
+      "jersey": "60",
+      "role": "H",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": {
+        "pa": 405,
+        "k": 10.6,
+        "avg": 0.304,
+        "ops": 0.796,
+        "sb": 7,
+        "src": "AAA 2026 Round Rock (MLB Stats API; not LBPRC)"
+      },
+      "pitcher": null,
+      "id": 660636
+    },
+    {
+      "name": "Nicholas Padilla",
+      "last": "PADILLA",
+      "team": "CAG",
+      "roster_pos": "P",
+      "jersey": "38",
+      "role": "P",
+      "bats": "R",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": null,
+      "pitcher": {
+        "src": "LBPRC 2025-26 + AAA 2025 (MLB Stats API)",
+        "lbprc_line": {
+          "team": "CAG",
+          "season": "2025-26 LBPRC",
+          "ip": "1.0",
+          "g": 1,
+          "gs": 0,
+          "k": 2,
+          "bb": 0,
+          "era": "0.00",
+          "bf": 6,
+          "source": "MLB Stats API 2025 LBPRC pitching (sportId 17); no 2026-27 Caguas pitching row yet"
+        },
+        "summer_line": {
+          "team_name": "Lehigh Valley IronPigs",
+          "season": "Summer 2025",
+          "league": "INT",
+          "league_name": "International League",
+          "level": "AAA",
+          "ip": "42.1",
+          "g": 34,
+          "gs": 2,
+          "k": 41,
+          "bb": 29,
+          "era": "5.10",
+          "whip": "1.54",
+          "h": 36,
+          "hr": 4,
+          "bf": 190,
+          "source": "MLB Stats API 2025 AAA pitching (sportId 11)"
+        }
+      },
+      "id": 656820
+    },
+    {
+      "name": "Nelson Molina",
+      "last": "MOLINA",
+      "team": "CAG",
+      "roster_pos": "INF",
+      "jersey": "37",
+      "role": "H",
+      "bats": "L",
+      "throws": "R",
+      "roster_status": "Active",
+      "status": "Active",
+      "hitter": {
+        "pa": 62,
+        "k": 17.7,
+        "avg": 0.086,
+        "ops": 0.186,
+        "sb": 1,
+        "src": "LBPRC 2023-24 (MLB Stats API; no 2026-27 sample)"
+      },
+      "pitcher": null,
+      "id": 641891
     }
   ],
   "gaps": {
