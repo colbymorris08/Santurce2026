@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:54:17Z",
+  "updated": "2026-12-14T21:45:11Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -45518,7 +45518,7 @@
         "source": "MLB Stats API 2026 LVBP pitching (sportId 17); 0.0 IP, 3 BB"
       },
       "lbprc_line": null,
-      "note": "No 2026-27 LBPRC sample yet. Summer line is 2026 LMB Tigres de Quintana Roo (33 G, 44.1 IP, 4.67 ERA). Winter 2026-27 LVBP Caracas: 1 G, 0.0 IP, 3 BB. No tracked pitch mix attached.",
+      "note": "No 2026-27 LBPRC sample yet. Summer line is 2026 LMB Tigres de Quintana Roo (33 G, 44.1 IP, 4.67 ERA). Winter 2026-27 LVBP Caracas: 1 G, 0.0 IP, 3 BB. Prospect Savant 2023-24 A+ Fort Wayne has pitch counts/rates but has_statcast_pitches=false and /stuff is empty. Baseball Savant returned 0 pitches. 2023-24 A+, 2026 LMB, and 2026 LVBP live feeds have pitch counts and some batted-ball trajectories, but no pitch type, velo, or location. Local Trackman/Synergy have no Joan Gonzalez pitcher file. Pitch mix and heat maps stay blank.",
       "source": "LMB 2026 + LVBP 2026-27 (MLB Stats API; not LBPRC)"
     },
     {
@@ -45966,7 +45966,7 @@
       "summer_line": null,
       "winter_line": null,
       "lbprc_line": null,
-      "note": "Alex Sanabria, Ponce #46. No StatsAPI, Baseball-Reference, Trackman, or repo ID matched. Romeo Sanabria 703804 is a different player and was not used. Pages left blank.",
+      "note": "Alex Sanabria, Ponce #46. Re-searched under Alex Sanabria and Alejandro Sanabria. StatsAPI people search 0 hits; LBPRC 2026 sport player list has only Romeo Sanabria 703804 (1B) and other non-matching Sanabrias. Baseball-Reference search Alex Sanabria 0 hits; Alejandro Sanabria resolved to Danyer Alejandro Sanabria, an outfielder/1B, not used. Sanabria pitcher search 0 hits. Local Trackman has Romeo Sanabria batter rows only. Pages left blank. Romeo Sanabria was not used.",
       "source": null,
       "arsenal": []
     },
@@ -45976,75 +45976,144 @@
       "throws": "R",
       "player_id": 806628,
       "mlb_id": 806628,
-      "synergy_id": null,
-      "pitches": 45,
+      "synergy_id": "806628",
+      "pitches": 990,
       "count_mix": {
         "overall": [
           {
+            "type": "SI",
+            "pitches": 267,
+            "usage": 26.9
+          },
+          {
             "type": "FF",
-            "pitches": 24,
-            "usage": 53.3
+            "pitches": 257,
+            "usage": 25.9
           },
           {
             "type": "SL",
-            "pitches": 15,
-            "usage": 33.3
+            "pitches": 247,
+            "usage": 24.8
           },
           {
             "type": "CU",
-            "pitches": 3,
-            "usage": 6.7
+            "pitches": 149,
+            "usage": 15.0
           },
           {
-            "type": "SI",
-            "pitches": 3,
-            "usage": 6.7
-          }
-        ]
-      },
-      "platoon": {
-        "vs_LHB": [
-          {
-            "type": "FF",
-            "pitches": 13,
-            "usage": 56.5
-          },
-          {
-            "type": "SL",
-            "pitches": 6,
-            "usage": 26.1
-          },
-          {
-            "type": "SI",
-            "pitches": 3,
-            "usage": 13.0
-          },
-          {
-            "type": "CU",
-            "pitches": 1,
-            "usage": 4.3
+            "type": "FC",
+            "pitches": 74,
+            "usage": 7.4
           }
         ],
-        "vs_RHB": [
+        "0-0": [
           {
-            "type": "FF",
+            "type": "SI",
             "pitches": 11,
-            "usage": 50.0
+            "usage": 44.0
           },
           {
             "type": "SL",
-            "pitches": 9,
-            "usage": 40.9
+            "pitches": 4,
+            "usage": 16.0
+          },
+          {
+            "type": "FF",
+            "pitches": 4,
+            "usage": 16.0
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 16.0
           },
           {
             "type": "CU",
             "pitches": 2,
-            "usage": 9.1
+            "usage": 8.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 122,
+            "usage": 33.2
+          },
+          {
+            "type": "FF",
+            "pitches": 91,
+            "usage": 24.7
           },
           {
             "type": "SI",
-            "pitches": 0,
-            "usage": 0.0
+            "pitches": 71,
+            "usage": 19.3
+          },
+          {
+            "type": "CU",
+            "pitches": 64,
+            "usage": 17.4
+          },
+          {
+            "type": "FC",
+            "pitches": 20,
+            "usage": 5.4
+          }
+        ]
+      },
+      "platoon": {
+        "vs_RHB": [
+          {
+            "type": "SI",
+            "pitches": 216,
+            "usage": 35.1
+          },
+          {
+            "type": "SL",
+            "pitches": 197,
+            "usage": 32.0
+          },
+          {
+            "type": "FF",
+            "pitches": 131,
+            "usage": 21.3
+          },
+          {
+            "type": "CU",
+            "pitches": 49,
+            "usage": 8.0
+          },
+          {
+            "type": "FC",
+            "pitches": 22,
+            "usage": 3.6
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 126,
+            "usage": 33.2
+          },
+          {
+            "type": "CU",
+            "pitches": 100,
+            "usage": 26.4
+          },
+          {
+            "type": "FC",
+            "pitches": 52,
+            "usage": 13.7
+          },
+          {
+            "type": "SI",
+            "pitches": 51,
+            "usage": 13.5
+          },
+          {
+            "type": "SL",
+            "pitches": 50,
+            "usage": 13.2
           }
         ]
       },
@@ -46068,79 +46137,521 @@
       },
       "winter_line": null,
       "lbprc_line": null,
-      "note": "No 2026-27 LBPRC sample. Identity: Alex Bustamante, BRef bustam001ale, StatsAPI 806628, R/R, 6-3 195, born 2000-06-22 Tucson AZ. 2026 Pioneer League Glacier: 36 G, 47.0 IP, 2.49 ERA, 4 SV.  Prior: 2025 Atlantic League York 17 G, 21.2 IP, 5.82 ERA (BRef); 2025 Mexican League Jalisco 4 G, 4.2 IP, 7.71 ERA (StatsAPI/BRef); 2025 Florida State League Tampa 6 G, 5.2 IP, 4.76 ERA (StatsAPI/BRef); 2023 Florida State League Tampa 41 G, 56.2 IP, 4.61 ERA (StatsAPI/BRef); 2022 FCL/A 5.0 IP (StatsAPI/BRef). Pitch mix/heat maps from Baseball Savant 2024 spring training Statcast (45 pitches); not LBPRC.",
-      "source": "Pioneer League 2026 (Baseball-Reference; not LBPRC)",
+      "note": "No 2026-27 LBPRC sample. Identity confirmed: BRef bustam001ale, StatsAPI 806628, R/R, 6-3 195, born 2000-06-22 Tucson AZ. BRef career high is A ball; no AA/AAA row. Slash stays 2026 Pioneer League Glacier (36 G, 47.0 IP, 2.49 ERA, 4 SV). Pitch mix/movement from Prospect Savant 2023 Florida State League Tampa (990 pitches). Usage vs hand, count mix, and heat maps from StatsAPI 2023 FSL live feeds (994 pitches). 2025 FSL Prospect Savant is only 127 pitches / 5.2 IP. 2024 MLB spring Statcast was 45 pitches and is replaced by the larger 2023 FSL sample. 2025 LMB, 2025 Atlantic, and 2026 Pioneer feeds/pages have no tracked pitch mix. Not LBPRC. DSL 834289 was not used.",
+      "source": "Pioneer League 2026 slash; Prospect Savant 2023 FSL mix (not LBPRC)",
       "arsenal": [
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "velo": 92.0,
+          "spin": 2409,
+          "ivb": 9.62,
+          "hb_pitcher": 13.75,
+          "hb_hitter": -13.75,
+          "usage": 27.0,
+          "pitches": 267,
+          "ps_stuff": 89.6,
+          "whiff": 23.0,
+          "xwoba": 0.324,
+          "usage_l": 13.5,
+          "pitches_l": 51,
+          "usage_r": 35.1,
+          "pitches_r": 216,
+          "velo_p25": 91.3,
+          "velo_p75": 92.8,
+          "velo_p90": 93.6,
+          "velo_n": 267
+        },
         {
           "type": "FF",
           "name": "4-Seam",
-          "usage": 53.3,
-          "pitches": 24,
-          "velo": 93.1,
-          "max_velo": 95.2,
-          "spin": 2280,
-          "ivb": 11.51,
-          "hb_pitcher": 0.99,
-          "hb_hitter": -0.99,
-          "whiff": 0.0,
-          "usage_l": 56.5,
-          "pitches_l": 13,
-          "usage_r": 50.0,
-          "pitches_r": 11
+          "velo": 92.4,
+          "spin": 2370,
+          "ivb": 11.82,
+          "hb_pitcher": 5.48,
+          "hb_hitter": -5.48,
+          "usage": 25.8,
+          "pitches": 255,
+          "ps_stuff": 85.7,
+          "whiff": 25.0,
+          "xwoba": 0.362,
+          "usage_l": 33.2,
+          "pitches_l": 126,
+          "usage_r": 21.3,
+          "pitches_r": 131,
+          "velo_p25": 91.5,
+          "velo_p75": 93.4,
+          "velo_p90": 94.1,
+          "velo_n": 257
         },
         {
           "type": "SL",
           "name": "Slider",
-          "usage": 33.3,
-          "pitches": 15,
-          "velo": 81.7,
-          "max_velo": 83.5,
-          "spin": 2494,
-          "ivb": 3.9,
-          "hb_pitcher": -13.43,
-          "hb_hitter": 13.43,
-          "whiff": 14.3,
-          "usage_l": 26.1,
-          "pitches_l": 6,
-          "usage_r": 40.9,
-          "pitches_r": 9
+          "velo": 81.5,
+          "spin": 2492,
+          "ivb": 3.1,
+          "hb_pitcher": -11.28,
+          "hb_hitter": 11.28,
+          "usage": 24.7,
+          "pitches": 245,
+          "ps_stuff": 97.4,
+          "whiff": 42.7,
+          "xwoba": 0.248,
+          "usage_l": 13.2,
+          "pitches_l": 50,
+          "usage_r": 32.0,
+          "pitches_r": 197,
+          "velo_p25": 80.6,
+          "velo_p75": 82.6,
+          "velo_p90": 83.2,
+          "velo_n": 247
         },
         {
           "type": "CU",
           "name": "Curveball",
-          "usage": 6.7,
-          "pitches": 3,
-          "velo": 80.6,
-          "max_velo": 80.7,
-          "spin": 2426,
-          "ivb": -8.88,
-          "hb_pitcher": -10.48,
-          "hb_hitter": 10.48,
-          "whiff": null,
-          "usage_l": 4.3,
-          "pitches_l": 1,
-          "usage_r": 9.1,
-          "pitches_r": 2
+          "velo": 80.3,
+          "spin": 2630,
+          "ivb": -8.21,
+          "hb_pitcher": -10.14,
+          "hb_hitter": 10.14,
+          "usage": 15.1,
+          "pitches": 149,
+          "ps_stuff": 79.1,
+          "whiff": 50.0,
+          "xwoba": 0.329,
+          "usage_l": 26.4,
+          "pitches_l": 100,
+          "usage_r": 8.0,
+          "pitches_r": 49,
+          "velo_p25": 79.4,
+          "velo_p75": 81.4,
+          "velo_p90": 82.0,
+          "velo_n": 149
         },
         {
-          "type": "SI",
-          "name": "Sinker",
-          "usage": 6.7,
-          "pitches": 3,
-          "velo": 92.6,
-          "max_velo": 93.9,
-          "spin": 2437,
-          "ivb": 12.32,
-          "hb_pitcher": 14.12,
-          "hb_hitter": -14.12,
-          "whiff": 0.0,
-          "usage_l": 13.0,
-          "pitches_l": 3,
-          "usage_r": 0.0,
-          "pitches_r": 0
+          "type": "FC",
+          "name": "Cutter",
+          "velo": 85.9,
+          "spin": 2407,
+          "ivb": 3.87,
+          "hb_pitcher": -1.2,
+          "hb_hitter": 1.2,
+          "usage": 7.5,
+          "pitches": 74,
+          "ps_stuff": 86.8,
+          "whiff": 39.4,
+          "xwoba": 0.323,
+          "usage_l": 13.7,
+          "pitches_l": 52,
+          "usage_r": 3.6,
+          "pitches_r": 22,
+          "velo_p25": 84.1,
+          "velo_p75": 87.7,
+          "velo_p90": 88.7,
+          "velo_n": 74
         }
       ],
-      "movement_source": "Baseball Savant 2024 spring training Statcast (45 pitches); not LBPRC"
+      "movement_source": "Prospect Savant 2023 Florida State League Tampa; heat/usage from StatsAPI 2023 FSL live feeds; not LBPRC",
+      "usage_by_count": {},
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 126,
+              "usage": 33.2
+            },
+            {
+              "type": "CU",
+              "pitches": 100,
+              "usage": 26.4
+            },
+            {
+              "type": "FC",
+              "pitches": 52,
+              "usage": 13.7
+            },
+            {
+              "type": "SI",
+              "pitches": 51,
+              "usage": 13.5
+            },
+            {
+              "type": "SL",
+              "pitches": 50,
+              "usage": 13.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 216,
+              "usage": 35.1
+            },
+            {
+              "type": "SL",
+              "pitches": 197,
+              "usage": 32.0
+            },
+            {
+              "type": "FF",
+              "pitches": 131,
+              "usage": 21.3
+            },
+            {
+              "type": "CU",
+              "pitches": 49,
+              "usage": 8.0
+            },
+            {
+              "type": "FC",
+              "pitches": 22,
+              "usage": 3.6
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 4,
+              "usage": 36.4
+            },
+            {
+              "type": "FC",
+              "pitches": 4,
+              "usage": 36.4
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 18.2
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 9.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 10,
+              "usage": 71.4
+            },
+            {
+              "type": "SL",
+              "pitches": 4,
+              "usage": 28.6
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 24,
+              "usage": 42.9
+            },
+            {
+              "type": "CU",
+              "pitches": 10,
+              "usage": 17.9
+            },
+            {
+              "type": "SI",
+              "pitches": 10,
+              "usage": 17.9
+            },
+            {
+              "type": "FC",
+              "pitches": 8,
+              "usage": 14.3
+            },
+            {
+              "type": "SL",
+              "pitches": 4,
+              "usage": 7.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 32,
+              "usage": 44.4
+            },
+            {
+              "type": "FF",
+              "pitches": 19,
+              "usage": 26.4
+            },
+            {
+              "type": "SL",
+              "pitches": 13,
+              "usage": 18.1
+            },
+            {
+              "type": "CU",
+              "pitches": 7,
+              "usage": 9.7
+            },
+            {
+              "type": "FC",
+              "pitches": 1,
+              "usage": 1.4
+            }
+          ]
+        },
+        "1k": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 46,
+              "usage": 30.7
+            },
+            {
+              "type": "CU",
+              "pitches": 33,
+              "usage": 22.0
+            },
+            {
+              "type": "SI",
+              "pitches": 28,
+              "usage": 18.7
+            },
+            {
+              "type": "FC",
+              "pitches": 26,
+              "usage": 17.3
+            },
+            {
+              "type": "SL",
+              "pitches": 17,
+              "usage": 11.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 81,
+              "usage": 34.6
+            },
+            {
+              "type": "SL",
+              "pitches": 65,
+              "usage": 27.8
+            },
+            {
+              "type": "FF",
+              "pitches": 63,
+              "usage": 26.9
+            },
+            {
+              "type": "CU",
+              "pitches": 15,
+              "usage": 6.4
+            },
+            {
+              "type": "FC",
+              "pitches": 10,
+              "usage": 4.3
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "CU",
+              "pitches": 39,
+              "usage": 31.0
+            },
+            {
+              "type": "FF",
+              "pitches": 38,
+              "usage": 30.2
+            },
+            {
+              "type": "SL",
+              "pitches": 25,
+              "usage": 19.8
+            },
+            {
+              "type": "SI",
+              "pitches": 13,
+              "usage": 10.3
+            },
+            {
+              "type": "FC",
+              "pitches": 11,
+              "usage": 8.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 97,
+              "usage": 40.1
+            },
+            {
+              "type": "SI",
+              "pitches": 58,
+              "usage": 24.0
+            },
+            {
+              "type": "FF",
+              "pitches": 53,
+              "usage": 21.9
+            },
+            {
+              "type": "CU",
+              "pitches": 25,
+              "usage": 10.3
+            },
+            {
+              "type": "FC",
+              "pitches": 9,
+              "usage": 3.7
+            }
+          ]
+        },
+        "3-2": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 42.1
+            },
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 26.3
+            },
+            {
+              "type": "CU",
+              "pitches": 3,
+              "usage": 15.8
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 10.5
+            },
+            {
+              "type": "FC",
+              "pitches": 1,
+              "usage": 5.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 13,
+              "usage": 31.0
+            },
+            {
+              "type": "FF",
+              "pitches": 13,
+              "usage": 31.0
+            },
+            {
+              "type": "SL",
+              "pitches": 11,
+              "usage": 26.2
+            },
+            {
+              "type": "CU",
+              "pitches": 3,
+              "usage": 7.1
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 4.8
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 53,
+              "usage": 36.1
+            },
+            {
+              "type": "CU",
+              "pitches": 42,
+              "usage": 28.6
+            },
+            {
+              "type": "SL",
+              "pitches": 25,
+              "usage": 17.0
+            },
+            {
+              "type": "SI",
+              "pitches": 16,
+              "usage": 10.9
+            },
+            {
+              "type": "FC",
+              "pitches": 11,
+              "usage": 7.5
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 71,
+              "usage": 35.1
+            },
+            {
+              "type": "SI",
+              "pitches": 66,
+              "usage": 32.7
+            },
+            {
+              "type": "FF",
+              "pitches": 40,
+              "usage": 19.8
+            },
+            {
+              "type": "CU",
+              "pitches": 18,
+              "usage": 8.9
+            },
+            {
+              "type": "FC",
+              "pitches": 7,
+              "usage": 3.5
+            }
+          ]
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": 28.5,
+            "0-0": 54.5,
+            "hitter_ahead": 16.1,
+            "1k": 35.3,
+            "2_strikes": 33.3,
+            "3-2": 52.6,
+            "risp": 27.2
+          },
+          "vs_RHB": {
+            "overall": 32.0,
+            "0-0": 50.0,
+            "hitter_ahead": 15.3,
+            "1k": 38.9,
+            "2_strikes": 37.6,
+            "3-2": 33.3,
+            "risp": 31.2
+          }
+        }
+      },
+      "ps_source": "Prospect Savant",
+      "ps_season": 2023,
+      "statcast_source": "StatsAPI 2023 Florida State League live feeds",
+      "level_hint": "A",
+      "view": "hitter"
     },
     {
       "name": "Brady Tedesco",
@@ -46456,10 +46967,167 @@
       "throws": "R",
       "player_id": 674114,
       "mlb_id": 674114,
-      "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
-      "platoon": {},
+      "synergy_id": "674114",
+      "pitches": 1078,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 343,
+            "usage": 31.8
+          },
+          {
+            "type": "FC",
+            "pitches": 337,
+            "usage": 31.3
+          },
+          {
+            "type": "CH",
+            "pitches": 170,
+            "usage": 15.8
+          },
+          {
+            "type": "SI",
+            "pitches": 98,
+            "usage": 9.1
+          },
+          {
+            "type": "CU",
+            "pitches": 86,
+            "usage": 8.0
+          },
+          {
+            "type": "SL",
+            "pitches": 44,
+            "usage": 4.1
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 10,
+            "usage": 55.6
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 27.8
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 5.6
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 5.6
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 5.6
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 134,
+            "usage": 30.7
+          },
+          {
+            "type": "FC",
+            "pitches": 123,
+            "usage": 28.1
+          },
+          {
+            "type": "CH",
+            "pitches": 92,
+            "usage": 21.1
+          },
+          {
+            "type": "CU",
+            "pitches": 38,
+            "usage": 8.7
+          },
+          {
+            "type": "SI",
+            "pitches": 38,
+            "usage": 8.7
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 2.7
+          }
+        ]
+      },
+      "platoon": {
+        "vs_RHB": [
+          {
+            "type": "FC",
+            "pitches": 183,
+            "usage": 35.7
+          },
+          {
+            "type": "FF",
+            "pitches": 162,
+            "usage": 31.6
+          },
+          {
+            "type": "CU",
+            "pitches": 60,
+            "usage": 11.7
+          },
+          {
+            "type": "SI",
+            "pitches": 41,
+            "usage": 8.0
+          },
+          {
+            "type": "CH",
+            "pitches": 40,
+            "usage": 7.8
+          },
+          {
+            "type": "SL",
+            "pitches": 26,
+            "usage": 5.1
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 181,
+            "usage": 32.0
+          },
+          {
+            "type": "FC",
+            "pitches": 154,
+            "usage": 27.2
+          },
+          {
+            "type": "CH",
+            "pitches": 130,
+            "usage": 23.0
+          },
+          {
+            "type": "SI",
+            "pitches": 57,
+            "usage": 10.1
+          },
+          {
+            "type": "CU",
+            "pitches": 26,
+            "usage": 4.6
+          },
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 3.2
+          }
+        ]
+      },
       "summer_line": {
         "team_name": "Chattanooga Lookouts",
         "season": "Summer 2026",
@@ -46480,8 +47148,593 @@
       },
       "winter_line": null,
       "lbprc_line": null,
-      "note": "No 2026-27 LBPRC sample yet. 2026 AA Chattanooga: 8 GS, 37.2 IP, 6.45 ERA. Also 2026 LMB Campeche 3 GS, 11.0 IP, 10.64 ERA and 2025 AAA Round Rock 27 G, 55.1 IP, 7.64 ERA. No tracked pitch mix attached.",
-      "source": "MiLB AA 2026 (MLB Stats API; not LBPRC)"
+      "note": "No 2026-27 LBPRC sample. Slash stays 2026 AA Chattanooga (8 GS, 37.2 IP, 6.45 ERA). Pitch mix/movement from Prospect Savant 2025 AAA Round Rock (1078 pitches). Usage vs hand, count mix, and heat maps from StatsAPI 2025 AAA live feeds (1078 pitches). 2026 AA and 2026 LMB live feeds have pitch counts but no type/location. Baseball Savant MLB search returned 0 pitches. Not LBPRC.",
+      "source": "MiLB AA 2026 slash; Prospect Savant 2025 AAA mix (not LBPRC)",
+      "arsenal": [
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "velo": 90.9,
+          "spin": 2212,
+          "ivb": 16.31,
+          "hb_pitcher": 9.68,
+          "hb_hitter": -9.68,
+          "usage": 31.8,
+          "pitches": 343,
+          "ps_stuff": 58.8,
+          "whiff": 23.4,
+          "xwoba": 0.454,
+          "usage_l": 32.0,
+          "pitches_l": 181,
+          "usage_r": 31.6,
+          "pitches_r": 162,
+          "velo_p25": 89.9,
+          "velo_p75": 91.9,
+          "velo_p90": 92.7,
+          "velo_n": 343
+        },
+        {
+          "type": "FC",
+          "name": "Cutter",
+          "velo": 87.4,
+          "spin": 2375,
+          "ivb": 8.7,
+          "hb_pitcher": -3.11,
+          "hb_hitter": 3.11,
+          "usage": 31.3,
+          "pitches": 337,
+          "ps_stuff": 95.2,
+          "whiff": 19.1,
+          "xwoba": 0.308,
+          "usage_l": 27.2,
+          "pitches_l": 154,
+          "usage_r": 35.7,
+          "pitches_r": 183,
+          "velo_p25": 86.5,
+          "velo_p75": 88.2,
+          "velo_p90": 88.8,
+          "velo_n": 337
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "velo": 82.5,
+          "spin": 1677,
+          "ivb": 8.66,
+          "hb_pitcher": 13.01,
+          "hb_hitter": -13.01,
+          "usage": 15.8,
+          "pitches": 170,
+          "ps_stuff": 67.3,
+          "whiff": 31.6,
+          "xwoba": 0.266,
+          "usage_l": 23.0,
+          "pitches_l": 130,
+          "usage_r": 7.8,
+          "pitches_r": 40,
+          "velo_p25": 81.8,
+          "velo_p75": 83.2,
+          "velo_p90": 83.9,
+          "velo_n": 170
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "velo": 91.2,
+          "spin": 2227,
+          "ivb": 14.87,
+          "hb_pitcher": 12.79,
+          "hb_hitter": -12.79,
+          "usage": 9.1,
+          "pitches": 98,
+          "ps_stuff": 56.2,
+          "whiff": 17.0,
+          "xwoba": 0.318,
+          "usage_l": 10.1,
+          "pitches_l": 57,
+          "usage_r": 8.0,
+          "pitches_r": 41,
+          "velo_p25": 90.4,
+          "velo_p75": 91.8,
+          "velo_p90": 92.7,
+          "velo_n": 98
+        },
+        {
+          "type": "CU",
+          "name": "Curveball",
+          "velo": 76.5,
+          "spin": 2674,
+          "ivb": -8.7,
+          "hb_pitcher": -9.47,
+          "hb_hitter": 9.47,
+          "usage": 8.0,
+          "pitches": 86,
+          "ps_stuff": 60.1,
+          "whiff": 36.1,
+          "xwoba": 0.232,
+          "usage_l": 4.6,
+          "pitches_l": 26,
+          "usage_r": 11.7,
+          "pitches_r": 60,
+          "velo_p25": 75.4,
+          "velo_p75": 77.6,
+          "velo_p90": 78.4,
+          "velo_n": 86
+        },
+        {
+          "type": "SL",
+          "name": "Slider",
+          "velo": 83.7,
+          "spin": 2382,
+          "ivb": 4.86,
+          "hb_pitcher": -4.52,
+          "hb_hitter": 4.52,
+          "usage": 4.1,
+          "pitches": 44,
+          "ps_stuff": 89.3,
+          "whiff": 55.6,
+          "xwoba": 0.504,
+          "usage_l": 3.2,
+          "pitches_l": 18,
+          "usage_r": 5.1,
+          "pitches_r": 26,
+          "velo_p25": 83.4,
+          "velo_p75": 84.8,
+          "velo_p90": 85.3,
+          "velo_n": 44
+        }
+      ],
+      "usage_by_count": {},
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 181,
+              "usage": 32.0
+            },
+            {
+              "type": "FC",
+              "pitches": 154,
+              "usage": 27.2
+            },
+            {
+              "type": "CH",
+              "pitches": 130,
+              "usage": 23.0
+            },
+            {
+              "type": "SI",
+              "pitches": 57,
+              "usage": 10.1
+            },
+            {
+              "type": "CU",
+              "pitches": 26,
+              "usage": 4.6
+            },
+            {
+              "type": "SL",
+              "pitches": 18,
+              "usage": 3.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 183,
+              "usage": 35.7
+            },
+            {
+              "type": "FF",
+              "pitches": 162,
+              "usage": 31.6
+            },
+            {
+              "type": "CU",
+              "pitches": 60,
+              "usage": 11.7
+            },
+            {
+              "type": "SI",
+              "pitches": 41,
+              "usage": 8.0
+            },
+            {
+              "type": "CH",
+              "pitches": 40,
+              "usage": 7.8
+            },
+            {
+              "type": "SL",
+              "pitches": 26,
+              "usage": 5.1
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [
+            {
+              "type": "FC",
+              "pitches": 5,
+              "usage": 50.0
+            },
+            {
+              "type": "FF",
+              "pitches": 4,
+              "usage": 40.0
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 10.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 6,
+              "usage": 75.0
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 12.5
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 12.5
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 21,
+              "usage": 36.2
+            },
+            {
+              "type": "FC",
+              "pitches": 15,
+              "usage": 25.9
+            },
+            {
+              "type": "CH",
+              "pitches": 10,
+              "usage": 17.2
+            },
+            {
+              "type": "SI",
+              "pitches": 8,
+              "usage": 13.8
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 5.2
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 1.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 23,
+              "usage": 38.3
+            },
+            {
+              "type": "FF",
+              "pitches": 21,
+              "usage": 35.0
+            },
+            {
+              "type": "SI",
+              "pitches": 9,
+              "usage": 15.0
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 5.0
+            },
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 3.3
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 3.3
+            }
+          ]
+        },
+        "1k": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 70,
+              "usage": 32.3
+            },
+            {
+              "type": "FC",
+              "pitches": 65,
+              "usage": 30.0
+            },
+            {
+              "type": "CH",
+              "pitches": 42,
+              "usage": 19.4
+            },
+            {
+              "type": "SI",
+              "pitches": 22,
+              "usage": 10.1
+            },
+            {
+              "type": "CU",
+              "pitches": 10,
+              "usage": 4.6
+            },
+            {
+              "type": "SL",
+              "pitches": 8,
+              "usage": 3.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 74,
+              "usage": 37.2
+            },
+            {
+              "type": "FF",
+              "pitches": 61,
+              "usage": 30.7
+            },
+            {
+              "type": "CU",
+              "pitches": 21,
+              "usage": 10.6
+            },
+            {
+              "type": "SL",
+              "pitches": 15,
+              "usage": 7.5
+            },
+            {
+              "type": "SI",
+              "pitches": 15,
+              "usage": 7.5
+            },
+            {
+              "type": "CH",
+              "pitches": 13,
+              "usage": 6.5
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 69,
+              "usage": 29.0
+            },
+            {
+              "type": "CH",
+              "pitches": 67,
+              "usage": 28.2
+            },
+            {
+              "type": "FC",
+              "pitches": 63,
+              "usage": 26.5
+            },
+            {
+              "type": "SI",
+              "pitches": 24,
+              "usage": 10.1
+            },
+            {
+              "type": "CU",
+              "pitches": 10,
+              "usage": 4.2
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 2.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 65,
+              "usage": 32.7
+            },
+            {
+              "type": "FC",
+              "pitches": 60,
+              "usage": 30.2
+            },
+            {
+              "type": "CU",
+              "pitches": 28,
+              "usage": 14.1
+            },
+            {
+              "type": "CH",
+              "pitches": 25,
+              "usage": 12.6
+            },
+            {
+              "type": "SI",
+              "pitches": 14,
+              "usage": 7.0
+            },
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 3.5
+            }
+          ]
+        },
+        "3-2": {
+          "vs_LHB": [
+            {
+              "type": "FC",
+              "pitches": 15,
+              "usage": 35.7
+            },
+            {
+              "type": "FF",
+              "pitches": 14,
+              "usage": 33.3
+            },
+            {
+              "type": "CH",
+              "pitches": 11,
+              "usage": 26.2
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 2.4
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 2.4
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 15,
+              "usage": 48.4
+            },
+            {
+              "type": "FC",
+              "pitches": 10,
+              "usage": 32.3
+            },
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 12.9
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 3.2
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 3.2
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FC",
+              "pitches": 26,
+              "usage": 34.2
+            },
+            {
+              "type": "CH",
+              "pitches": 21,
+              "usage": 27.6
+            },
+            {
+              "type": "FF",
+              "pitches": 20,
+              "usage": 26.3
+            },
+            {
+              "type": "SI",
+              "pitches": 7,
+              "usage": 9.2
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 1.3
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 1.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 55,
+              "usage": 38.7
+            },
+            {
+              "type": "FF",
+              "pitches": 46,
+              "usage": 32.4
+            },
+            {
+              "type": "CU",
+              "pitches": 15,
+              "usage": 10.6
+            },
+            {
+              "type": "CH",
+              "pitches": 11,
+              "usage": 7.7
+            },
+            {
+              "type": "SI",
+              "pitches": 11,
+              "usage": 7.7
+            },
+            {
+              "type": "SL",
+              "pitches": 4,
+              "usage": 2.8
+            }
+          ]
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": 34.1,
+            "0-0": 80.0,
+            "hitter_ahead": 5.2,
+            "1k": 40.1,
+            "2_strikes": 38.7,
+            "3-2": 23.8,
+            "risp": 36.8
+          },
+          "vs_RHB": {
+            "overall": 36.3,
+            "0-0": 75.0,
+            "hitter_ahead": 18.3,
+            "1k": 44.7,
+            "2_strikes": 42.7,
+            "3-2": 48.4,
+            "risp": 43.7
+          }
+        }
+      },
+      "ps_source": "Prospect Savant",
+      "ps_season": 2025,
+      "statcast_source": "StatsAPI 2025 AAA Round Rock live feeds",
+      "movement_source": "Prospect Savant 2025 AAA Round Rock; heat/usage from StatsAPI 2025 AAA live feeds; not LBPRC",
+      "level_hint": "AAA",
+      "view": "hitter"
     },
     {
       "name": "Ted Stuka",
@@ -46489,10 +47742,142 @@
       "throws": "R",
       "player_id": 682247,
       "mlb_id": 682247,
-      "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
-      "platoon": {},
+      "synergy_id": "682247",
+      "pitches": 1198,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 714,
+            "usage": 59.6
+          },
+          {
+            "type": "SI",
+            "pitches": 216,
+            "usage": 18.0
+          },
+          {
+            "type": "SL",
+            "pitches": 135,
+            "usage": 11.3
+          },
+          {
+            "type": "FC",
+            "pitches": 88,
+            "usage": 7.3
+          },
+          {
+            "type": "FS",
+            "pitches": 45,
+            "usage": 3.8
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 21,
+            "usage": 61.8
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 23.5
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 8.8
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 5.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 210,
+            "usage": 54.3
+          },
+          {
+            "type": "SI",
+            "pitches": 66,
+            "usage": 17.1
+          },
+          {
+            "type": "SL",
+            "pitches": 62,
+            "usage": 16.0
+          },
+          {
+            "type": "FC",
+            "pitches": 38,
+            "usage": 9.8
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 2.8
+          }
+        ]
+      },
+      "platoon": {
+        "vs_RHB": [
+          {
+            "type": "FF",
+            "pitches": 365,
+            "usage": 56.9
+          },
+          {
+            "type": "SI",
+            "pitches": 117,
+            "usage": 18.2
+          },
+          {
+            "type": "SL",
+            "pitches": 89,
+            "usage": 13.9
+          },
+          {
+            "type": "FC",
+            "pitches": 65,
+            "usage": 10.1
+          },
+          {
+            "type": "FS",
+            "pitches": 6,
+            "usage": 0.9
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 349,
+            "usage": 62.8
+          },
+          {
+            "type": "SI",
+            "pitches": 99,
+            "usage": 17.8
+          },
+          {
+            "type": "SL",
+            "pitches": 46,
+            "usage": 8.3
+          },
+          {
+            "type": "FS",
+            "pitches": 39,
+            "usage": 7.0
+          },
+          {
+            "type": "FC",
+            "pitches": 23,
+            "usage": 4.1
+          }
+        ]
+      },
       "summer_line": {
         "team_name": "FCL Tigers",
         "season": "Summer 2023",
@@ -46513,8 +47898,494 @@
       },
       "winter_line": null,
       "lbprc_line": null,
-      "note": "No 2026-27 LBPRC sample and no 2024-2026 StatsAPI season split. Latest usable line: 2023 FCL Tigers 15 G, 17.0 IP, 7.94 ERA. No tracked pitch mix attached.",
-      "source": "FCL 2023 (MLB Stats API; not LBPRC)"
+      "note": "No 2026-27 LBPRC sample and no 2024-2026 StatsAPI season split. Slash stays 2023 FCL Tigers (15 G, 17.0 IP, 7.94 ERA). Prospect Savant 2023 Rk has pitch counts but no Statcast movement. Pitch mix, velo, movement, usage, and heat maps from StatsAPI 2021 Low-A Lakeland live feeds (1198 tracked pitches). 2022 A+ and 2023 FCL feeds have pitch counts but no type/location. Baseball Savant returned 0 pitches. Not LBPRC.",
+      "source": "FCL 2023 slash; StatsAPI 2021 Low-A tracked mix (not LBPRC)",
+      "arsenal": [
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "usage": 59.6,
+          "pitches": 714,
+          "velo": 93.5,
+          "spin": 2256,
+          "ivb": 13.74,
+          "hb_pitcher": 12.83,
+          "hb_hitter": -12.83,
+          "whiff": 14.9,
+          "usage_l": 62.8,
+          "pitches_l": 349,
+          "usage_r": 56.9,
+          "pitches_r": 365,
+          "velo_p25": 92.5,
+          "velo_p75": 94.5,
+          "velo_p90": 95.4,
+          "velo_n": 714
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "usage": 18.0,
+          "pitches": 216,
+          "velo": 94.2,
+          "spin": 2132,
+          "ivb": 8.09,
+          "hb_pitcher": 17.1,
+          "hb_hitter": -17.1,
+          "whiff": 19.8,
+          "usage_l": 17.8,
+          "pitches_l": 99,
+          "usage_r": 18.2,
+          "pitches_r": 117,
+          "velo_p25": 93.6,
+          "velo_p75": 94.9,
+          "velo_p90": 95.6,
+          "velo_n": 216
+        },
+        {
+          "type": "SL",
+          "name": "Slider",
+          "usage": 11.3,
+          "pitches": 135,
+          "velo": 81.1,
+          "spin": 2180,
+          "ivb": -4.17,
+          "hb_pitcher": -4.21,
+          "hb_hitter": 4.21,
+          "whiff": 42.9,
+          "usage_l": 8.3,
+          "pitches_l": 46,
+          "usage_r": 13.9,
+          "pitches_r": 89,
+          "velo_p25": 79.6,
+          "velo_p75": 82.8,
+          "velo_p90": 83.6,
+          "velo_n": 135
+        },
+        {
+          "type": "FC",
+          "name": "Cutter",
+          "usage": 7.3,
+          "pitches": 88,
+          "velo": 86.0,
+          "spin": 2242,
+          "ivb": 0.1,
+          "hb_pitcher": -1.9,
+          "hb_hitter": 1.9,
+          "whiff": 48.8,
+          "usage_l": 4.1,
+          "pitches_l": 23,
+          "usage_r": 10.1,
+          "pitches_r": 65,
+          "velo_p25": 84.7,
+          "velo_p75": 87.1,
+          "velo_p90": 87.9,
+          "velo_n": 88
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "usage": 3.8,
+          "pitches": 45,
+          "velo": 88.3,
+          "spin": 1478,
+          "ivb": 5.55,
+          "hb_pitcher": 11.58,
+          "hb_hitter": -11.58,
+          "whiff": 25.0,
+          "usage_l": 7.0,
+          "pitches_l": 39,
+          "usage_r": 0.9,
+          "pitches_r": 6,
+          "velo_p25": 87.4,
+          "velo_p75": 89.5,
+          "velo_p90": 90.3,
+          "velo_n": 45
+        }
+      ],
+      "usage_by_count": {},
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 349,
+              "usage": 62.8
+            },
+            {
+              "type": "SI",
+              "pitches": 99,
+              "usage": 17.8
+            },
+            {
+              "type": "SL",
+              "pitches": 46,
+              "usage": 8.3
+            },
+            {
+              "type": "FS",
+              "pitches": 39,
+              "usage": 7.0
+            },
+            {
+              "type": "FC",
+              "pitches": 23,
+              "usage": 4.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 365,
+              "usage": 56.9
+            },
+            {
+              "type": "SI",
+              "pitches": 117,
+              "usage": 18.2
+            },
+            {
+              "type": "SL",
+              "pitches": 89,
+              "usage": 13.9
+            },
+            {
+              "type": "FC",
+              "pitches": 65,
+              "usage": 10.1
+            },
+            {
+              "type": "FS",
+              "pitches": 6,
+              "usage": 0.9
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 47.1
+            },
+            {
+              "type": "SI",
+              "pitches": 6,
+              "usage": 35.3
+            },
+            {
+              "type": "FS",
+              "pitches": 3,
+              "usage": 17.6
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 13,
+              "usage": 76.5
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 11.8
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 11.8
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 78,
+              "usage": 77.2
+            },
+            {
+              "type": "SI",
+              "pitches": 18,
+              "usage": 17.8
+            },
+            {
+              "type": "FS",
+              "pitches": 4,
+              "usage": 4.0
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 1.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 71,
+              "usage": 73.2
+            },
+            {
+              "type": "SI",
+              "pitches": 18,
+              "usage": 18.6
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 5.2
+            },
+            {
+              "type": "FC",
+              "pitches": 3,
+              "usage": 3.1
+            }
+          ]
+        },
+        "1k": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 122,
+              "usage": 63.5
+            },
+            {
+              "type": "SI",
+              "pitches": 35,
+              "usage": 18.2
+            },
+            {
+              "type": "FS",
+              "pitches": 17,
+              "usage": 8.9
+            },
+            {
+              "type": "SL",
+              "pitches": 12,
+              "usage": 6.2
+            },
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 3.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 152,
+              "usage": 61.0
+            },
+            {
+              "type": "SI",
+              "pitches": 44,
+              "usage": 17.7
+            },
+            {
+              "type": "SL",
+              "pitches": 29,
+              "usage": 11.6
+            },
+            {
+              "type": "FC",
+              "pitches": 22,
+              "usage": 8.8
+            },
+            {
+              "type": "FS",
+              "pitches": 2,
+              "usage": 0.8
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 107,
+              "usage": 61.1
+            },
+            {
+              "type": "SL",
+              "pitches": 24,
+              "usage": 13.7
+            },
+            {
+              "type": "SI",
+              "pitches": 23,
+              "usage": 13.1
+            },
+            {
+              "type": "FC",
+              "pitches": 13,
+              "usage": 7.4
+            },
+            {
+              "type": "FS",
+              "pitches": 8,
+              "usage": 4.6
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 103,
+              "usage": 48.6
+            },
+            {
+              "type": "SI",
+              "pitches": 43,
+              "usage": 20.3
+            },
+            {
+              "type": "SL",
+              "pitches": 38,
+              "usage": 17.9
+            },
+            {
+              "type": "FC",
+              "pitches": 25,
+              "usage": 11.8
+            },
+            {
+              "type": "FS",
+              "pitches": 3,
+              "usage": 1.4
+            }
+          ]
+        },
+        "3-2": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 35,
+              "usage": 76.1
+            },
+            {
+              "type": "SI",
+              "pitches": 7,
+              "usage": 15.2
+            },
+            {
+              "type": "FS",
+              "pitches": 2,
+              "usage": 4.3
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 2.2
+            },
+            {
+              "type": "FC",
+              "pitches": 1,
+              "usage": 2.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 28,
+              "usage": 60.9
+            },
+            {
+              "type": "SI",
+              "pitches": 15,
+              "usage": 32.6
+            },
+            {
+              "type": "FS",
+              "pitches": 2,
+              "usage": 4.3
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 2.2
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 128,
+              "usage": 70.3
+            },
+            {
+              "type": "SI",
+              "pitches": 25,
+              "usage": 13.7
+            },
+            {
+              "type": "SL",
+              "pitches": 14,
+              "usage": 7.7
+            },
+            {
+              "type": "FS",
+              "pitches": 9,
+              "usage": 4.9
+            },
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 3.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 124,
+              "usage": 59.0
+            },
+            {
+              "type": "SL",
+              "pitches": 34,
+              "usage": 16.2
+            },
+            {
+              "type": "SI",
+              "pitches": 29,
+              "usage": 13.8
+            },
+            {
+              "type": "FC",
+              "pitches": 21,
+              "usage": 10.0
+            },
+            {
+              "type": "FS",
+              "pitches": 2,
+              "usage": 1.0
+            }
+          ]
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": 29.5,
+            "0-0": 64.7,
+            "hitter_ahead": 12.9,
+            "1k": 38.0,
+            "2_strikes": 38.3,
+            "3-2": 34.8,
+            "risp": 29.1
+          },
+          "vs_RHB": {
+            "overall": 28.7,
+            "0-0": 64.7,
+            "hitter_ahead": 13.4,
+            "1k": 38.6,
+            "2_strikes": 31.6,
+            "3-2": 23.9,
+            "risp": 28.1
+          }
+        }
+      },
+      "statcast_source": "StatsAPI 2021 Low-A Lakeland live feeds",
+      "movement_source": "StatsAPI 2021 Low-A Southeast Lakeland live feeds; not LBPRC",
+      "level_hint": "A",
+      "view": "hitter"
     },
     {
       "name": "Brendan O'Donnell",
@@ -46522,10 +48393,107 @@
       "throws": "L",
       "player_id": 812371,
       "mlb_id": 812371,
-      "synergy_id": null,
-      "pitches": 0,
-      "count_mix": {},
-      "platoon": {},
+      "synergy_id": "812371",
+      "pitches": 69,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 36,
+            "usage": 52.2
+          },
+          {
+            "type": "CH",
+            "pitches": 16,
+            "usage": 23.2
+          },
+          {
+            "type": "SI",
+            "pitches": 13,
+            "usage": 18.8
+          },
+          {
+            "type": "FF",
+            "pitches": 4,
+            "usage": 5.8
+          }
+        ],
+        "0-0": [
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 50.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 75.0
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 12.5
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 12.5
+          }
+        ]
+      },
+      "platoon": {
+        "vs_RHB": [
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 44.1
+          },
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 26.5
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 20.6
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 8.8
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "SL",
+            "pitches": 21,
+            "usage": 60.0
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 25.7
+          },
+          {
+            "type": "SI",
+            "pitches": 4,
+            "usage": 11.4
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 2.9
+          }
+        ]
+      },
       "summer_line": {
         "team_name": "Houston Cougars",
         "season": "College 2023-2024",
@@ -46542,8 +48510,322 @@
       },
       "winter_line": null,
       "lbprc_line": null,
-      "note": "User spelling O'Donell mapped to StatsAPI LHP Brendan O'Donnell 812371 (born 2001-05-17). No 2026-27 LBPRC sample. Only usable StatsAPI sample is Houston college 2023-24 (4 G, 4.2 IP). No tracked pitch mix attached.",
-      "source": "NCAA Houston 2023-24 (MLB Stats API; not LBPRC)"
+      "note": "No 2026-27 LBPRC sample. Slash stays Houston college 2023-24 (4 G, 4.2 IP). Prospect Savant and Baseball Savant returned no player/pitch sample. Pitch mix, velo, movement, usage, and heat maps from StatsAPI NCAA Houston live feeds 2023-24 (69 tracked pitches, 4 games). Small college sample. Not LBPRC.",
+      "source": "NCAA Houston 2023-24 slash; StatsAPI college live-feed mix (not LBPRC)",
+      "arsenal": [
+        {
+          "type": "SL",
+          "name": "Slider",
+          "usage": 52.2,
+          "pitches": 36,
+          "velo": 83.1,
+          "spin": 2480,
+          "ivb": 1.37,
+          "hb_pitcher": 6.4,
+          "hb_hitter": -6.4,
+          "whiff": 66.7,
+          "usage_l": 60.0,
+          "pitches_l": 21,
+          "usage_r": 44.1,
+          "pitches_r": 15,
+          "velo_p25": 82.4,
+          "velo_p75": 84.1,
+          "velo_p90": 84.7,
+          "velo_n": 36
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "usage": 23.2,
+          "pitches": 16,
+          "velo": 89.1,
+          "spin": 2364,
+          "ivb": 12.23,
+          "hb_pitcher": -14.27,
+          "hb_hitter": 14.27,
+          "whiff": 40.0,
+          "usage_l": 25.7,
+          "pitches_l": 9,
+          "usage_r": 20.6,
+          "pitches_r": 7,
+          "velo_p25": 88.9,
+          "velo_p75": 89.4,
+          "velo_p90": 89.9,
+          "velo_n": 16
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "usage": 18.8,
+          "pitches": 13,
+          "velo": 90.8,
+          "spin": 2442,
+          "ivb": 13.78,
+          "hb_pitcher": -13.08,
+          "hb_hitter": 13.08,
+          "whiff": 20.0,
+          "usage_l": 11.4,
+          "pitches_l": 4,
+          "usage_r": 26.5,
+          "pitches_r": 9,
+          "velo_p25": 90.2,
+          "velo_p75": 91.1,
+          "velo_p90": 91.5,
+          "velo_n": 13
+        },
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "usage": 5.8,
+          "pitches": 4,
+          "velo": 90.6,
+          "spin": 2458,
+          "ivb": 14.05,
+          "hb_pitcher": -7.6,
+          "hb_hitter": 7.6,
+          "whiff": 0.0,
+          "usage_l": 2.9,
+          "pitches_l": 1,
+          "usage_r": 8.8,
+          "pitches_r": 3
+        }
+      ],
+      "usage_by_count": {},
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 21,
+              "usage": 60.0
+            },
+            {
+              "type": "CH",
+              "pitches": 9,
+              "usage": 25.7
+            },
+            {
+              "type": "SI",
+              "pitches": 4,
+              "usage": 11.4
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 2.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 15,
+              "usage": 44.1
+            },
+            {
+              "type": "SI",
+              "pitches": 9,
+              "usage": 26.5
+            },
+            {
+              "type": "CH",
+              "pitches": 7,
+              "usage": 20.6
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 8.8
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [],
+          "vs_RHB": [
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 50.0
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 50.0
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 50.0
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 50.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 50.0
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 50.0
+            }
+          ]
+        },
+        "1k": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 8,
+              "usage": 53.3
+            },
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 26.7
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 13.3
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 6.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 33.3
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 33.3
+            },
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 26.7
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 6.7
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 12,
+              "usage": 75.0
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 18.8
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 6.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 6,
+              "usage": 75.0
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 25.0
+            }
+          ]
+        },
+        "3-2": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 8,
+              "usage": 53.3
+            },
+            {
+              "type": "CH",
+              "pitches": 6,
+              "usage": 40.0
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 6.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 4,
+              "usage": 40.0
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 30.0
+            },
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 20.0
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 10.0
+            }
+          ]
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": 20.0,
+            "0-0": null,
+            "hitter_ahead": null,
+            "1k": 20.0,
+            "2_strikes": 25.0,
+            "3-2": null,
+            "risp": 20.0
+          },
+          "vs_RHB": {
+            "overall": 35.3,
+            "0-0": null,
+            "hitter_ahead": null,
+            "1k": 53.3,
+            "2_strikes": 25.0,
+            "3-2": null,
+            "risp": 50.0
+          }
+        }
+      },
+      "statcast_source": "StatsAPI NCAA Houston 2023-24 live feeds",
+      "movement_source": "StatsAPI NCAA Houston 2023-24 live feeds; not LBPRC",
+      "level_hint": "NCAA",
+      "view": "hitter"
     },
     {
       "name": "Nicholas Padilla",
