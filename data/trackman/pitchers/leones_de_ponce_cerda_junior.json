@@ -1,0 +1,773 @@
+{
+  "name": "Cerda, Junior",
+  "trackman_id": "a92984a7-dbc1-4d2c-a7a0-eb5e8557f6dc",
+  "team": "Leones de Ponce",
+  "team_id": "0c9bf405-7e97-41cb-443e-08dbdbb86bbf",
+  "throws": "R",
+  "season": "LBPRC 2026",
+  "source": "trackman_reports_pitcherAggregated",
+  "located_pitches": 97,
+  "groups": {
+    "CH_OFF": {
+      "n": 1,
+      "in_optima": 0,
+      "pct_in_optima": 0.0,
+      "avg_miss_in": 10.74,
+      "median_miss_in": 10.74,
+      "optima": "arm-side lower quadrant + 3in OZ arm-side/below",
+      "by_type": {
+        "Changeup": 1
+      }
+    },
+    "BREAK": {
+      "n": 23,
+      "in_optima": 3,
+      "pct_in_optima": 13.0,
+      "avg_miss_in": 11.8,
+      "median_miss_in": 12.56,
+      "optima": "gloveside lower quadrant + 3in OZ gloveside/below",
+      "by_type": {
+        "Curveball": 3,
+        "Slider": 20
+      }
+    },
+    "4S_FB": {
+      "n": 12,
+      "in_optima": 1,
+      "pct_in_optima": 8.3,
+      "avg_miss_in": 7.3,
+      "median_miss_in": 7.17,
+      "optima": "top-half zone (2 quadrants)",
+      "by_type": {
+        "FourSeam": 12
+      }
+    },
+    "2S_FB": {
+      "n": 61,
+      "in_optima": 14,
+      "pct_in_optima": 23.0,
+      "avg_miss_in": 5.31,
+      "median_miss_in": 3.78,
+      "optima": "bottom-half zone (2 quadrants)",
+      "by_type": {
+        "Sinker": 61
+      }
+    }
+  },
+  "headline": "4S_FB: 8.3% in optima (n=12, avg miss 7.3in); 2S_FB: 23.0% in optima (n=61, avg miss 5.31in); CH_OFF: 0.0% in optima (n=1, avg miss 10.74in); BREAK: 13.0% in optima (n=23, avg miss 11.8in)",
+  "stats_by_pitch_type": {
+    "statsByPitchType": [
+      {
+        "pitchType": "Changeup",
+        "pitches": 1,
+        "usage": 1.0,
+        "velocity": 86.9,
+        "spinRate": 1854,
+        "inducedVerticalBreak": 3.5,
+        "horizontalBreak": 16.2,
+        "tilt": "2:45",
+        "extension": 5.88,
+        "releaseHeight": 5.06,
+        "releaseSide": 2.13,
+        "inZonePercent": 100,
+        "whiffPercent": null,
+        "chasePercent": null,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "pitchType": "Curveball",
+        "pitches": 3,
+        "usage": 3.1,
+        "velocity": 81.4,
+        "spinRate": 2476,
+        "inducedVerticalBreak": -5.8,
+        "horizontalBreak": -9.1,
+        "tilt": "7:45",
+        "extension": 4.91,
+        "releaseHeight": 5.0,
+        "releaseSide": 2.11,
+        "inZonePercent": 0,
+        "whiffPercent": null,
+        "chasePercent": 0,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "pitchType": "FourSeam",
+        "pitches": 12,
+        "usage": 12.4,
+        "velocity": 94.4,
+        "spinRate": 2264,
+        "inducedVerticalBreak": 18.2,
+        "horizontalBreak": 15.0,
+        "tilt": "1:30",
+        "extension": 5.66,
+        "releaseHeight": 5.02,
+        "releaseSide": 2.06,
+        "inZonePercent": 66.7,
+        "whiffPercent": 33.3,
+        "chasePercent": 50.0,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "pitchType": "Sinker",
+        "pitches": 61,
+        "usage": 62.9,
+        "velocity": 94.7,
+        "spinRate": 2237,
+        "inducedVerticalBreak": 13.1,
+        "horizontalBreak": 17.0,
+        "tilt": "1:45",
+        "extension": 5.72,
+        "releaseHeight": 5.02,
+        "releaseSide": 2.09,
+        "inZonePercent": 54.1,
+        "whiffPercent": 25.0,
+        "chasePercent": 14.3,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "pitchType": "Slider",
+        "pitches": 20,
+        "usage": 20.6,
+        "velocity": 81.7,
+        "spinRate": 2487,
+        "inducedVerticalBreak": -2.6,
+        "horizontalBreak": -7.8,
+        "tilt": "8:00",
+        "extension": 5.39,
+        "releaseHeight": 5.02,
+        "releaseSide": 2.16,
+        "inZonePercent": 35.0,
+        "whiffPercent": 37.5,
+        "chasePercent": 15.4,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ]
+  },
+  "movement_scatter_present": true,
+  "velo_ranges": {
+    "pitchTypeRanges": [
+      {
+        "pitchType": "Sinker",
+        "minValue": 92.87,
+        "avgValue": 94.75,
+        "maxValue": 96.82
+      },
+      {
+        "pitchType": "Slider",
+        "minValue": 80.33,
+        "avgValue": 81.67,
+        "maxValue": 83.36
+      },
+      {
+        "pitchType": "Changeup",
+        "minValue": 86.93,
+        "avgValue": 86.93,
+        "maxValue": 86.93
+      },
+      {
+        "pitchType": "Curveball",
+        "minValue": 81.06,
+        "avgValue": 81.42,
+        "maxValue": 81.77
+      },
+      {
+        "pitchType": "FourSeam",
+        "minValue": 93.34,
+        "avgValue": 94.44,
+        "maxValue": 95.64
+      }
+    ]
+  },
+  "location_points": [
+    {
+      "pitch_type": "Changeup",
+      "x_in": -3.99807099408,
+      "y_in": 39.9647650584,
+      "pitch_of_game": 243
+    },
+    {
+      "pitch_type": "Curveball",
+      "x_in": 7.44586638,
+      "y_in": 1.5431102856,
+      "pitch_of_game": 178
+    },
+    {
+      "pitch_type": "Curveball",
+      "x_in": 21.05602429584,
+      "y_in": 19.63610299056,
+      "pitch_of_game": 184
+    },
+    {
+      "pitch_type": "Curveball",
+      "x_in": 24.6263787408,
+      "y_in": 28.49011902192,
+      "pitch_of_game": 215
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -3.98098437936,
+      "y_in": 28.4344497288,
+      "pitch_of_game": 122
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -0.27484252848,
+      "y_in": 25.80149688864,
+      "pitch_of_game": 167
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -7.55858291904,
+      "y_in": 20.81086680768,
+      "pitch_of_game": 172
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": 14.79736267824,
+      "y_in": 45.09956837232,
+      "pitch_of_game": 173
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": 1.29834649824,
+      "y_in": 29.72574898272,
+      "pitch_of_game": 174
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": 1.31503941216,
+      "y_in": 21.206693592,
+      "pitch_of_game": 177
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -6.39401595264,
+      "y_in": 25.07850473952,
+      "pitch_of_game": 179
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -21.89759912592,
+      "y_in": 29.60421354576,
+      "pitch_of_game": 180
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -20.8614179904,
+      "y_in": 9.93232315248,
+      "pitch_of_game": 185
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": 0.00862204752,
+      "y_in": 30.12063088512,
+      "pitch_of_game": 185
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -15.66669341472,
+      "y_in": 36.12515863632,
+      "pitch_of_game": 188
+    },
+    {
+      "pitch_type": "FourSeam",
+      "x_in": -0.09224409744,
+      "y_in": 22.48295347536,
+      "pitch_of_game": 191
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -5.53200805104,
+      "y_in": 25.22015828736,
+      "pitch_of_game": 116
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 10.6312995528,
+      "y_in": 33.9982294344,
+      "pitch_of_game": 117
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -9.43968534144,
+      "y_in": 14.33590597056,
+      "pitch_of_game": 118
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.37574817152,
+      "y_in": 33.98181211104,
+      "pitch_of_game": 119
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 14.40263825616,
+      "y_in": 37.82429254896,
+      "pitch_of_game": 120
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -8.65586641872,
+      "y_in": 17.7533470248,
+      "pitch_of_game": 121
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 11.7935043144,
+      "y_in": 19.18255966896,
+      "pitch_of_game": 124
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -4.1411418648,
+      "y_in": 16.23984303936,
+      "pitch_of_game": 125
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -12.41011850736,
+      "y_in": 26.06224492848,
+      "pitch_of_game": 126
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -4.39929147936,
+      "y_in": 19.83236283936,
+      "pitch_of_game": 128
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.59740172192,
+      "y_in": 27.84976467072,
+      "pitch_of_game": 129
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -25.12248111888,
+      "y_in": 22.73732356224,
+      "pitch_of_game": 164
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 2.09818904352,
+      "y_in": 31.87708763424,
+      "pitch_of_game": 165
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -2.69393709408,
+      "y_in": 31.93905614016,
+      "pitch_of_game": 166
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -2.80555127088,
+      "y_in": 20.61287467536,
+      "pitch_of_game": 168
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 19.597441572,
+      "y_in": 1.58748036576,
+      "pitch_of_game": 169
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -0.46350395184,
+      "y_in": 49.69531655088,
+      "pitch_of_game": 170
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 10.50267750144,
+      "y_in": 30.77000098464,
+      "pitch_of_game": 171
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -19.05425257824,
+      "y_in": -2.9771654496,
+      "pitch_of_game": 171
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 13.46381932848,
+      "y_in": 30.03527655168,
+      "pitch_of_game": 173
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -6.98913408192,
+      "y_in": 27.01905598272,
+      "pitch_of_game": 174
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -4.24720486032,
+      "y_in": 46.95389914032,
+      "pitch_of_game": 175
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 2.89464576192,
+      "y_in": 22.94712671856,
+      "pitch_of_game": 175
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -13.54263822864,
+      "y_in": 17.16153598224,
+      "pitch_of_game": 176
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 11.0013783048,
+      "y_in": 26.32515832272,
+      "pitch_of_game": 179
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 9.29870108496,
+      "y_in": 34.4740168512,
+      "pitch_of_game": 182
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.18456706304,
+      "y_in": 19.25224471056,
+      "pitch_of_game": 183
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -13.77070910208,
+      "y_in": 17.35933126416,
+      "pitch_of_game": 183
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.32472454784,
+      "y_in": 20.36759907696,
+      "pitch_of_game": 184
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 7.77566954016,
+      "y_in": 17.21854385808,
+      "pitch_of_game": 186
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -0.64677167424,
+      "y_in": 6.58161438384,
+      "pitch_of_game": 187
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -0.84838585392,
+      "y_in": 20.86019751792,
+      "pitch_of_game": 187
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.45811037888,
+      "y_in": 39.47606425536,
+      "pitch_of_game": 188
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 12.03566967648,
+      "y_in": 43.13000138016,
+      "pitch_of_game": 189
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -9.31362234528,
+      "y_in": 21.85488258912,
+      "pitch_of_game": 189
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 7.14944904768,
+      "y_in": 30.45578837616,
+      "pitch_of_game": 190
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 6.68314982016,
+      "y_in": 37.68023742624,
+      "pitch_of_game": 191
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -5.04952772064,
+      "y_in": 15.34236269568,
+      "pitch_of_game": 203
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -5.29563009072,
+      "y_in": 36.55259959488,
+      "pitch_of_game": 204
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -2.80299221568,
+      "y_in": 36.08267832,
+      "pitch_of_game": 206
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -25.24106379984,
+      "y_in": 8.26901601264,
+      "pitch_of_game": 209
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -17.80401631776,
+      "y_in": 25.911418152,
+      "pitch_of_game": 210
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 2.02566935616,
+      "y_in": 27.42318985392,
+      "pitch_of_game": 211
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 3.02366151408,
+      "y_in": 32.0799222864,
+      "pitch_of_game": 212
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -16.35271705872,
+      "y_in": 25.91511893952,
+      "pitch_of_game": 213
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -6.21271673424,
+      "y_in": 24.17326849008,
+      "pitch_of_game": 216
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 4.64846471568,
+      "y_in": 21.77232353136,
+      "pitch_of_game": 217
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -15.36689025552,
+      "y_in": 23.69748107328,
+      "pitch_of_game": 218
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -6.57464587968,
+      "y_in": 28.05586703952,
+      "pitch_of_game": 221
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -5.13594504624,
+      "y_in": 19.17941006256,
+      "pitch_of_game": 222
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -12.80484292944,
+      "y_in": 16.44204777024,
+      "pitch_of_game": 223
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 7.18173251328,
+      "y_in": 33.06570971952,
+      "pitch_of_game": 242
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -13.73177209296,
+      "y_in": 25.58354412576,
+      "pitch_of_game": 244
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -5.630905692,
+      "y_in": 35.34598538304,
+      "pitch_of_game": 246
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -7.40614196928,
+      "y_in": 33.26669397792,
+      "pitch_of_game": 247
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -10.81472475552,
+      "y_in": 20.31661482336,
+      "pitch_of_game": 248
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -4.79996078352,
+      "y_in": 41.35232415792,
+      "pitch_of_game": 249
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 7.17822857616,
+      "y_in": 32.5498041912,
+      "pitch_of_game": 250
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -13.94078784768,
+      "y_in": 32.56917427056,
+      "pitch_of_game": 251
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": -4.63527573888,
+      "y_in": 34.7663396952,
+      "pitch_of_game": 253
+    },
+    {
+      "pitch_type": "Sinker",
+      "x_in": 1.35267720864,
+      "y_in": 43.9875998328,
+      "pitch_of_game": 254
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 0.32059056144,
+      "y_in": 26.34393785088,
+      "pitch_of_game": 123
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 12.64271694,
+      "y_in": 13.96649650992,
+      "pitch_of_game": 170
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -5.65291356672,
+      "y_in": -0.466535448,
+      "pitch_of_game": 172
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 8.74421287824,
+      "y_in": 26.2202764296,
+      "pitch_of_game": 176
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -5.85803168352,
+      "y_in": 15.8125989312,
+      "pitch_of_game": 177
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -5.1937009536,
+      "y_in": 5.66814978768,
+      "pitch_of_game": 178
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 17.95803207072,
+      "y_in": 7.72456717632,
+      "pitch_of_game": 180
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 7.8958663944,
+      "y_in": 13.639764216,
+      "pitch_of_game": 181
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 11.1818901216,
+      "y_in": 35.71893815088,
+      "pitch_of_game": 181
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 7.98850419264,
+      "y_in": 27.39244182144,
+      "pitch_of_game": 182
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 15.69614223456,
+      "y_in": 16.94240211696,
+      "pitch_of_game": 186
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 14.19531541488,
+      "y_in": 42.56763915744,
+      "pitch_of_game": 190
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -4.10681115504,
+      "y_in": 25.31519766048,
+      "pitch_of_game": 205
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -0.26031496896,
+      "y_in": 16.63448872128,
+      "pitch_of_game": 207
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -2.21295282672,
+      "y_in": 30.33082774224,
+      "pitch_of_game": 208
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 26.8620087336,
+      "y_in": 36.50763896352,
+      "pitch_of_game": 214
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 16.96236274752,
+      "y_in": 30.6045285384,
+      "pitch_of_game": 219
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 5.89618129104,
+      "y_in": 33.1517727144,
+      "pitch_of_game": 220
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": 18.7537407576,
+      "y_in": 41.22193045296,
+      "pitch_of_game": 245
+    },
+    {
+      "pitch_type": "Slider",
+      "x_in": -19.27452817584,
+      "y_in": 27.9047253024,
+      "pitch_of_game": 252
+    }
+  ],
+  "note": "Live Trackman PRWL pitcherAggregated winter 2026-27: 97 pitches. StatsAPI LBPRC game log 4 G / 4.2 IP / 47 pitches (Dec 7-13). Games-window Trackman n=97.",
+  "http_status": 200
+}

@@ -25318,12 +25318,92 @@
       "name": "Junior Cerda",
       "team": "PON",
       "throws": "R",
-      "mlb_id": -886598351,
+      "mlb_id": 693702,
       "player_id": -886598351,
       "synergy_id": null,
-      "pitches": 31,
-      "count_mix": {},
-      "platoon": {},
+      "pitches": 97,
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 61,
+            "usage": 62.9
+          },
+          {
+            "type": "SL",
+            "pitches": 20,
+            "usage": 20.6
+          },
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 12.4
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 3.1
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 1.0
+          }
+        ],
+        "0-0": [],
+        "2_strikes": []
+      },
+      "platoon": {
+        "vs_LHB": [
+          {
+            "type": "SI",
+            "pitches": 30,
+            "usage": 63.8
+          },
+          {
+            "type": "FF",
+            "pitches": 7,
+            "usage": 14.9
+          },
+          {
+            "type": "SL",
+            "pitches": 7,
+            "usage": 14.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 4.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.1
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SI",
+            "pitches": 31,
+            "usage": 62.0
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 26.0
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 10.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 2.0
+          }
+        ]
+      },
       "summer_line": {
         "team": null,
         "team_name": "Hillsboro Hops",
@@ -25360,7 +25440,7 @@
         ],
         "season_year": 2024
       },
-      "note": "Last-30 innings window: 4.2 LBPRC + 28.2 other recent = 33.1 IP (2023-09-09 to 2026-12-13). Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this last-30 window.",
+      "note": "Filled mix/velo/movement/usages from live Trackman PRWL (97 pitches, trackman_id a92984a7-dbc1-4d2c-a7a0-eb5e8557f6dc). StatsAPI game log: 2026-12-07 vs Gigantes de Carolina 1.0 IP (8p), 2026-12-09 vs Cangrejeros de Santurce 1.0 IP (10p), 2026-12-11 vs Indios de Mayaguez 0.2 IP (13p), 2026-12-13 vs Cangrejeros de Santurce 2.0 IP (16p). Heatmap SLG/whiff left blank: aggregated location_points n=97 have no pitch calls.",
       "lbprc_line": {
         "team": "PON",
         "team_name": "Leones de Ponce",
@@ -25407,8 +25487,191 @@
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
-      "source": "Last 33.1 IP (4.2 LBPRC + 28.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2024 other pro Northwest League, 2024 other pro California League, 2023 other pro California League",
-      "window_used": "Last-30 innings window: 4.2 LBPRC + 28.2 other recent = 33.1 IP (2023-09-09 to 2026-12-13). Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this last-30 window."
+      "source": "Trackman LBPRC 2026-27 pitcherAggregated (97 pitches); official StatsAPI 4.2 IP / 4 G / 47 pitches (Dec 7–13). Thin-arm fill from full available LBPRC Trackman (official IP under 10).",
+      "window_used": "LBPRC Trackman winter 2026-27 (97 pitches); official IP 4.2",
+      "trackman_id": "a92984a7-dbc1-4d2c-a7a0-eb5e8557f6dc",
+      "arsenal": [
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 61,
+          "usage": 62.9,
+          "velo": 94.7,
+          "spin": 2237,
+          "ivb": 13.1,
+          "hb_pitcher": 17.0,
+          "hb_hitter": -17.0,
+          "whiff": 25.0
+        },
+        {
+          "type": "SL",
+          "name": "Slider",
+          "pitches": 20,
+          "usage": 20.6,
+          "velo": 81.7,
+          "spin": 2487,
+          "ivb": -2.6,
+          "hb_pitcher": -7.8,
+          "hb_hitter": 7.8,
+          "whiff": 37.5
+        },
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "pitches": 12,
+          "usage": 12.4,
+          "velo": 94.4,
+          "spin": 2264,
+          "ivb": 18.2,
+          "hb_pitcher": 15.0,
+          "hb_hitter": -15.0,
+          "whiff": 33.3
+        },
+        {
+          "type": "CU",
+          "name": "Curveball",
+          "pitches": 3,
+          "usage": 3.1,
+          "velo": 81.4,
+          "spin": 2476,
+          "ivb": -5.8,
+          "hb_pitcher": -9.1,
+          "hb_hitter": 9.1,
+          "whiff": null
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "pitches": 1,
+          "usage": 1.0,
+          "velo": 86.9,
+          "spin": 1854,
+          "ivb": 3.5,
+          "hb_pitcher": 16.2,
+          "hb_hitter": -16.2,
+          "whiff": null
+        }
+      ],
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 30,
+              "usage": 63.8
+            },
+            {
+              "type": "FF",
+              "pitches": 7,
+              "usage": 14.9
+            },
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 14.9
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 4.3
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 2.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 31,
+              "usage": 62.0
+            },
+            {
+              "type": "SL",
+              "pitches": 13,
+              "usage": 26.0
+            },
+            {
+              "type": "FF",
+              "pitches": 5,
+              "usage": 10.0
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 2.0
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "2_strikes": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        }
+      },
+      "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (97 pitches); official StatsAPI 4.2 IP / 4 G / 47 pitches (Dec 7–13). Thin-arm fill from full available LBPRC Trackman (official IP under 10).",
+      "statcast_source": "trackman_lbprc_2026",
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026-27 pitcherAggregated (97 pitches); official StatsAPI 4.2 IP / 4 G / 47 pitches (Dec 7–13). Thin-arm fill from full available LBPRC Trackman (official IP under 10).",
+        "updated": "2026-12-15T22:53:03Z",
+        "n": 97,
+        "ip_lbprc_2026_27": "4.2",
+        "statsapi_pitches": 47,
+        "vs_LHB": [
+          {
+            "type": "SI",
+            "pitches": 30,
+            "usage": 63.8
+          },
+          {
+            "type": "FF",
+            "pitches": 7,
+            "usage": 14.9
+          },
+          {
+            "type": "SL",
+            "pitches": 7,
+            "usage": 14.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 4.3
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.1
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SI",
+            "pitches": 31,
+            "usage": 62.0
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 26.0
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 10.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 2.0
+          }
+        ]
+      },
+      "needs_data": false
     },
     {
       "name": "Kai Yokogawa",

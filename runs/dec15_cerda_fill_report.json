@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-15T22:53:03Z",
+  "ASSET_V": {
+    "old": "san440",
+    "new": "san441"
+  },
+  "cerda": {
+    "mlb_id": 693702,
+    "official_id": -886598351,
+    "trackman_id": "a92984a7-dbc1-4d2c-a7a0-eb5e8557f6dc",
+    "statsapi_games": [
+      {
+        "date": "2026-12-07",
+        "opp": "Gigantes de Carolina",
+        "gamePk": 872024,
+        "ip": "1.0",
+        "pitches": 8,
+        "er": 0,
+        "k": 0,
+        "bb": 1,
+        "h": 1,
+        "summary": "1.0 IP, 0 ER, 0 K, BB"
+      },
+      {
+        "date": "2026-12-09",
+        "opp": "Cangrejeros de Santurce",
+        "gamePk": 872017,
+        "ip": "1.0",
+        "pitches": 10,
+        "er": 0,
+        "k": 1,
+        "bb": 1,
+        "h": 0,
+        "summary": "1.0 IP, 0 ER, K, BB"
+      },
+      {
+        "date": "2026-12-11",
+        "opp": "Indios de Mayaguez",
+        "gamePk": 872007,
+        "ip": "0.2",
+        "pitches": 13,
+        "er": 2,
+        "k": 2,
+        "bb": 1,
+        "h": 3,
+        "summary": "0.2 IP, 2 ER, 2 K, BB"
+      },
+      {
+        "date": "2026-12-13",
+        "opp": "Cangrejeros de Santurce",
+        "gamePk": 872005,
+        "ip": "2.0",
+        "pitches": 16,
+        "er": 2,
+        "k": 2,
+        "bb": 1,
+        "h": 2,
+        "summary": "2.0 IP, 2 ER, 2 K, BB"
+      }
+    ],
+    "statsapi_ip": "4.2",
+    "statsapi_pitches": 47,
+    "trackman_pitches": 97,
+    "located_pitches": 97,
+    "hand": {
+      "vs_LHH": 47,
+      "vs_RHH": 50
+    },
+    "arsenal": [
+      {
+        "type": "SI",
+        "name": "Sinker",
+        "pitches": 61,
+        "usage": 62.9,
+        "velo": 94.7,
+        "spin": 2237,
+        "ivb": 13.1,
+        "hb_pitcher": 17.0,
+        "hb_hitter": -17.0,
+        "whiff": 25.0
+      },
+      {
+        "type": "SL",
+        "name": "Slider",
+        "pitches": 20,
+        "usage": 20.6,
+        "velo": 81.7,
+        "spin": 2487,
+        "ivb": -2.6,
+        "hb_pitcher": -7.8,
+        "hb_hitter": 7.8,
+        "whiff": 37.5
+      },
+      {
+        "type": "FF",
+        "name": "4-Seam",
+        "pitches": 12,
+        "usage": 12.4,
+        "velo": 94.4,
+        "spin": 2264,
+        "ivb": 18.2,
+        "hb_pitcher": 15.0,
+        "hb_hitter": -15.0,
+        "whiff": 33.3
+      },
+      {
+        "type": "CU",
+        "name": "Curveball",
+        "pitches": 3,
+        "usage": 3.1,
+        "velo": 81.4,
+        "spin": 2476,
+        "ivb": -5.8,
+        "hb_pitcher": -9.1,
+        "hb_hitter": 9.1,
+        "whiff": null
+      },
+      {
+        "type": "CH",
+        "name": "Changeup",
+        "pitches": 1,
+        "usage": 1.0,
+        "velo": 86.9,
+        "spin": 1854,
+        "ivb": 3.5,
+        "hb_pitcher": 16.2,
+        "hb_hitter": -16.2,
+        "whiff": null
+      }
+    ],
+    "velo_onepage": {
+      "FB": "93-97",
+      "CB": "81-82",
+      "SL": "80-83",
+      "CH": "87-87",
+      "CT": "",
+      "SPL": ""
+    },
+    "freq_r": "FB 72%, SL 26%, CB 2%",
+    "freq_l": "FB 79%, SL 15%, CB 4%, CH 2%",
+    "filled": [
+      "pitcher_one_page velo/freq",
+      "advance_opposing_pitchers arsenal/platoon/movement",
+      "pregame_pitcher_arsenals",
+      "trackman pitcher+hand+raw files",
+      "INDEX"
+    ],
+    "heatmap_gap": "No SLG/whiff heatmap: location_points lack pitchCall; no PBP with outcomes for Cerda.",
+    "pitch_count_note": "Trackman aggregated 97 pitches in Dec 7-14 window vs StatsAPI 47 official pitches across same 4 games \u2014 Trackman sample used as-is (not invented)."
+  }
+}
