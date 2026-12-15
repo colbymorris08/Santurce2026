@@ -68,20 +68,8 @@
   function prepareFilters(team) {
     setSelect('adv-p-team', team);
     if (typeof fillAdvancePitchers === 'function') fillAdvancePitchers();
-    // Prefer today's card SP/pen when set, but mass export still gates to official actives.
-    const cardIds = new Set((onePageCardPitcherIndex(team).ids || []).map(String));
-    const officialIds = new Set(
-      (typeof officialActivePitcherIndex === 'function'
-        ? (officialActivePitcherIndex(team).ids || [])
-        : []
-      ).map(String)
-    );
-    checkAll('#adv-p-export-list input[type=checkbox]', (cb) => {
-      const id = String(cb.value);
-      if (officialIds.size && !officialIds.has(id)) return false;
-      if (cardIds.size) return cardIds.has(id);
-      return !officialIds.size || officialIds.has(id);
-    });
+    // Pitcher advance export list is already official-roster only.
+    checkAll('#adv-p-export-list input[type=checkbox]', (cb) => cb.dataset.active !== '0');
 
     setSelect('adv-team', team);
     if (typeof fillAdvanceHitters === 'function') fillAdvanceHitters();

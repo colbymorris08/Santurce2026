@@ -123,7 +123,7 @@
     <div class="advance-export-bar">
       <div class="advance-export-head">
         <strong>Mass PDF export</strong>
-        <label class="advance-check"><input type="checkbox" id="adv-p-select-all" onchange="toggleAdvanceExportAll(this.checked)"> Select all active (filtered team)</label>
+        <label class="advance-check"><input type="checkbox" id="adv-p-select-all" onchange="toggleAdvanceExportAll(this.checked)"> Select all official roster (filtered team)</label>
         <button type="button" class="btn" onclick="exportAdvancePdf()">Export selected → PDF</button>
         <button type="button" class="btn" onclick="exportAdvanceZip()">Export selected → ZIP</button>
         <button type="button" class="btn btn-sm" onclick="exportAdvancePdfsIndividually()" title="Same print → Save as PDF, then split those pages into a ZIP of individual PDFs (identical page size). Optional Save next = one file per click.">Download each PDF</button>
@@ -131,7 +131,7 @@
         <button type="button" class="btn" onclick="exportAllPitcherMedia()" title="Download every delivery + movement upload stored in this browser so they can be committed to GitHub">Export uploads → JSON</button>
       </div>
       <div id="adv-p-export-list" class="advance-export-list" aria-label="Pitchers for PDF export (A–Z by last name)"></div>
-      <div class="note" style="margin:6px 0 0">Vertical list sorted A–Z by last name (full staff for the filtered team). <strong>Print / PDF / ZIP export = official active roster only</strong> (<code>official_active_pitchers.json</code> — Active this week; excludes EXTRAS-INACTIVOS and card-only / released arms). PDF = browser print → Save as PDF (one page per pitcher). ZIP / Download each = that same mass PDF, split with copy-pages (same size as print, not re-laid-out) into <code>TEAM/Last_First.pdf</code> packed in one ZIP. Optional <b>Save next</b> downloads one loose PDF per click. <strong>Export uploads → JSON</strong> names every browser snap <code>lastname_firstname_delivery</code> or <code>_movement</code> from that pitcher’s page, then import with <code>python3 import_pitcher_media_export.py ~/Downloads/santurce_pitcher_media_export.json</code>.</div>
+      <div class="note" style="margin:6px 0 0">Vertical list sorted A–Z by last name. <strong>Select All, Print / PDF / ZIP export = current official active roster only</strong> (<code>official_active_pitchers.json</code> — Active this week; excludes EXTRAS-INACTIVOS, card-only, leftover, and released arms). PDF = browser print → Save as PDF (one page per pitcher). ZIP / Download each = that same mass PDF, split with copy-pages (same size as print, not re-laid-out) into <code>TEAM/Last_First.pdf</code> packed in one ZIP. Optional <b>Save next</b> downloads one loose PDF per click. <strong>Export uploads → JSON</strong> names every browser snap <code>lastname_firstname_delivery</code> or <code>_movement</code> from that pitcher’s page, then import with <code>python3 import_pitcher_media_export.py ~/Downloads/santurce_pitcher_media_export.json</code>.</div>
     </div>
     <div id="advance-pitcher"></div>
   </div>
@@ -167,13 +167,13 @@
     <div class="advance-export-bar">
       <div class="advance-export-head">
         <strong>Mass PDF export</strong>
-        <label class="advance-check"><input type="checkbox" id="adv-h-select-all" onchange="toggleHitterExportAll(this.checked)"> Select all (filtered)</label>
+        <label class="advance-check"><input type="checkbox" id="adv-h-select-all" onchange="toggleHitterExportAll(this.checked)"> Select all official roster (filtered)</label>
         <button type="button" class="btn" onclick="exportHitterAdvancePdf()">Export selected → PDF</button>
         <button type="button" class="btn" onclick="exportHitterAdvanceZip()">Export selected → ZIP</button>
         <button type="button" class="btn btn-sm" onclick="exportHitterAdvancePdfsIndividually()" title="Same print → Save as PDF as Export → PDF, then split into one file per hitter">Download each PDF</button>
       </div>
-      <div id="adv-h-export-list" class="advance-export-list" aria-label="Hitters for PDF export (strategy lineup order)"></div>
-      <div class="note" style="margin:6px 0 0">List and PDF follow the Strategy Card for the filtered team: batting order 1–9, then only bench hitters checked on the strategy card for that day (not the rest of the roster). Portrait — one page per checked hitter. ZIP / Download each = same print → Save as PDF, then split those pages (same size) into <code>TEAM/Last_First.pdf</code> in one ZIP.</div>
+      <div id="adv-h-export-list" class="advance-export-list" aria-label="Hitters for PDF export (official active roster)"></div>
+      <div class="note" style="margin:6px 0 0">List and PDF use the <strong>current official active roster</strong> for the filtered team (<code>lbprc_2025_rosters.json</code> Active hitters after the latest roster moves). Released players and leftover historical advance rows stay off Select All / export. Strategy Card order is used only to sort current-roster hitters. Portrait — one page per checked hitter. ZIP / Download each = same print → Save as PDF, then split those pages (same size) into <code>TEAM/Last_First.pdf</code> in one ZIP.</div>
     </div>
     <div id="advance-hitters"></div>
   </div>
@@ -567,11 +567,11 @@
 <script src="positioning.js?v=san420"></script>
 <script src="advance-pdf-split.js?v=san371"></script>
 <script src="persist.js?v=san420"></script>
-<script src="game-packet.js?v=san371"></script>
+<script src="game-packet.js?v=san440"></script>
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san439';
+const ASSET_V = 'san440';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -3294,8 +3294,8 @@ function fillAdvanceExportList(list){
   if(!el) return;
   const prev = new Set([...el.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value));
   const hadList = el.querySelectorAll('input[type=checkbox]').length > 0;
-  // Pre-check official active roster only (Active this week).
-  const sorted = sortByLastName(list||[], r=>r.name);
+  // Export list = current official active roster only (released / leftover arms stay hidden).
+  const sorted = sortByLastName((list||[]).filter(pitcherAdvanceOnActiveRoster), r=>r.name);
   const teamKey = document.getElementById('adv-p-team')?.value || 'all';
   const sameTeam = el.dataset.teamKey === teamKey && hadList;
   el.dataset.teamKey = teamKey;
@@ -3305,17 +3305,13 @@ function fillAdvanceExportList(list){
     const hand = String(r.throws||'').trim().toUpperCase().startsWith('L') ? 'L'
       : (String(r.throws||'').trim().toUpperCase().startsWith('R') ? 'R' : '');
     const id = pitcherSelectKey(r);
-    const exportable = pitcherAdvanceOnActiveRoster(r);
-    const checked = exportable && (!sameTeam || prev.has(id) || prev.has(String(r.player_id)));
-    if(exportable){
-      activeTotal++;
-      if(checked) activeChecked++;
-    }
+    const checked = !sameTeam || prev.has(id) || prev.has(String(r.player_id));
+    activeTotal++;
+    if(checked) activeChecked++;
     const role = classifyPitcherRole(r.row || r);
-    const tag = exportable ? '' : ' · inactive';
-    return `<label class="advance-check"><input type="checkbox" value="${id}" data-active="${exportable?'1':'0'}" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''}${tag} · ${r.team||''}</label>`;
+    return `<label class="advance-check"><input type="checkbox" value="${id}" data-active="1" ${checked?'checked':''}> ${formatLastFirst(r.name)}${hand?' ('+hand+')':''}${role?` ${role}`:''} · ${r.team||''}</label>`;
   }).join('')
-    || '<span class="note">No pitchers in filter.</span>';
+    || '<span class="note">No official active-roster pitchers in this filter.</span>';
   const all = document.getElementById('adv-p-select-all');
   if(all) all.checked = activeTotal > 0 && activeChecked === activeTotal;
 }
@@ -3445,11 +3441,28 @@ function rodriguezSummerLine(full){
     source: '2026 Chihuahua (LMB) line on the advance packet. FIP is the Stats API LMB pitching FIP.',
   };
 }
-function resolvePitcherPacket(playerId){
+function resolvePitcherPacket(playerId, preferTeam){
   const key = String(playerId || '');
+  const wantTeam = String(preferTeam || ((document.getElementById('adv-p-team')||{}).value) || '').toUpperCase();
+  const teamMatch = (r, team)=> r && (!team || team==='ALL' || !r.team || String(r.team).toUpperCase()===String(team).toUpperCase());
+  const pickById = (rows, id, team)=>{
+    const hits = (rows||[]).filter(r => r && ((r.player_id!=null && Number(r.player_id)===id) || (r.mlb_id!=null && Number(r.mlb_id)===id)));
+    if(!hits.length) return null;
+    if(team && team!=='ALL'){
+      const same = hits.find(r => String(r.team||'').toUpperCase()===team);
+      if(same) return same;
+    }
+    const official = hits.find(r => {
+      const t = String(r.team||'').toUpperCase();
+      if(!t) return false;
+      const idx = officialActivePitcherIndex(t);
+      return idx.size && officialActivePitcherRank(r, idx) != null;
+    });
+    return official || hits[0];
+  };
   if(key.startsWith('name:')){
     const parts = key.split(':');
-    const team = parts[1] || '';
+    const team = parts[1] || wantTeam || '';
     const name = parts.slice(2).join(':');
     const rows = arsenalPitchers();
     const advanceRows = ((CACHE.advancePitchers && CACHE.advancePitchers.pitchers) || []);
@@ -3461,15 +3474,20 @@ function resolvePitcherPacket(playerId){
   if(!Number.isFinite(id) || id === 0) return null;
   const full = CACHE.advanceRodriguez;
   const rows = arsenalPitchers();
-  let row = rows.find(r=>r.player_id!=null && Number(r.player_id)===id);
-  if(!row) row = rows.find(r=>r.mlb_id!=null && Number(r.mlb_id)===id);
-  const advanceRow = ((CACHE.advancePitchers && CACHE.advancePitchers.pitchers) || [])
-    .find(p => (p.mlb_id!=null && Number(p.mlb_id)===id) || (p.player_id!=null && Number(p.player_id)===id));
+  const advanceRows = ((CACHE.advancePitchers && CACHE.advancePitchers.pitchers) || []);
+  let row = pickById(rows, id, wantTeam);
+  let advanceRow = pickById(advanceRows, id, wantTeam);
   // Fallback: match advance packet mlb_id ↔ arsenal player_id / name.
   if(!row){
     const adv = advanceRow;
     if(adv){
       row = rows.find(r =>
+        teamMatch(r, adv.team || wantTeam) && (
+          (r.player_id!=null && (Number(r.player_id)===Number(adv.mlb_id)||Number(r.player_id)===Number(adv.player_id)))
+          || (r.mlb_id!=null && (Number(r.mlb_id)===Number(adv.mlb_id)||Number(r.mlb_id)===Number(adv.player_id)))
+          || (r.name && adv.name && String(r.name).toLowerCase()===String(adv.name).toLowerCase() && (!adv.team || r.team===adv.team))
+        )
+      ) || rows.find(r =>
         (r.player_id!=null && (Number(r.player_id)===Number(adv.mlb_id)||Number(r.player_id)===Number(adv.player_id)))
         || (r.mlb_id!=null && (Number(r.mlb_id)===Number(adv.mlb_id)||Number(r.mlb_id)===Number(adv.player_id)))
         || (r.name && adv.name && String(r.name).toLowerCase()===String(adv.name).toLowerCase() && (!adv.team || r.team===adv.team))
@@ -3478,6 +3496,12 @@ function resolvePitcherPacket(playerId){
         row = Object.assign({}, row, {arm_slot_image: adv.arm_slot_image, arsenal_image: row.arsenal_image || adv.arsenal_image || null});
       }
     }
+  }
+  // Prefer the current-team advance row when arsenal still has a leftover club tag.
+  if(advanceRow && (!row || (wantTeam && wantTeam!=='ALL' && String(row.team||'').toUpperCase()!==wantTeam && String(advanceRow.team||'').toUpperCase()===wantTeam))){
+    row = Object.assign({}, row || {}, advanceRow);
+  } else if(row && advanceRow && String(advanceRow.team||'') && String(row.team||'')!==String(advanceRow.team||'') && wantTeam && wantTeam!=='ALL' && String(advanceRow.team).toUpperCase()===wantTeam){
+    row = Object.assign({}, row, advanceRow, {team: advanceRow.team, name: advanceRow.name || row.name});
   }
   // The actual advance packet can render on its own (including usage/velo with
   // intentionally blank movement), even if no matching arsenal row exists.
@@ -4522,13 +4546,14 @@ function beginAdvancePrintZipExport({kindLabel, zipName, mode='zip', openPrint, 
 function selectedPitcherAdvanceSheets(){
   const checked = [...document.querySelectorAll('#adv-p-export-list input[type=checkbox]:checked')].map(i=>i.value);
   const ids = checked.length ? checked : (document.getElementById('adv-p-pitcher')?.value ? [document.getElementById('adv-p-pitcher').value] : []);
-  const sheets = ids.map(id=>resolvePitcherPacket(id)).filter(Boolean);
-  // Print/PDF/ZIP: official active-roster pitchers only (even if every box is checked).
-  const hasRosterFilter = sheets.some((p) => {
-    const team = String(p.team || '').toUpperCase();
-    return team && officialActivePitcherIndex(team).ids.length > 0;
-  });
-  if(!hasRosterFilter) return sheets;
+  const teamFilter = document.getElementById('adv-p-team')?.value || 'all';
+  const index = advancePitcherIndex();
+  const sheets = ids.map(id=>{
+    const row = index.find(r => pitcherSelectKey(r)===String(id) || String(r.player_id)===String(id));
+    const prefer = (teamFilter && teamFilter!=='all') ? teamFilter : (row && row.team);
+    return resolvePitcherPacket(id, prefer);
+  }).filter(Boolean);
+  // Print/PDF/ZIP: current official active roster only (even if a leftover row is selected on screen).
   return sheets.filter(pitcherAdvanceOnActiveRoster);
 }
 function exportAdvanceZip(){
@@ -4861,14 +4886,14 @@ function fillHitterExportList(list){
   if(!el) return;
   const prev = new Set([...el.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value));
   const team = document.getElementById('adv-team')?.value || 'all';
-  // Only strategy-card lineup (1–9) + bench selected for that day.
-  const gameDay = filterToStrategyGameDay(list||[], team);
-  const sorted = sortByStrategyLineup(gameDay, h=>h.name, team);
+  // Export list = current official active roster, not the game-day card subset.
+  const official = (list||[]).filter(hitterAdvanceOnActiveRoster);
+  const sorted = sortByStrategyLineup(official, h=>h.name, team);
   el.innerHTML = sorted.map(h=>{
     const id=hitterListId(h);
     return `<label class="advance-check"><input type="checkbox" value="${id}" ${prev.has(id)?'checked':''}> ${formatLastFirst(h.name)} · ${h.team||''}</label>`;
   }).join('')
-    || '<span class="note">Set the Strategy Card lineup (and optional bench) for this team, or no matching advance rows yet.</span>';
+    || '<span class="note">No current official-roster hitters in this filter.</span>';
   const all = document.getElementById('adv-h-select-all');
   if(all) all.checked = false;
 }
@@ -4880,12 +4905,11 @@ function selectedHitterAdvanceIds(){
     if(cur && cur!=='__all__') ids = [cur];
   }
   const team = document.getElementById('adv-team')?.value || 'all';
-  const active = new Set(strategyActiveHitterIdOrder(team));
   const packs = ids.map(id=>{
     const h = resolveAdvanceHitter(id);
     if(!h) return null;
-    // When a strategy lineup exists, refuse non-game-day roster hitters.
-    if(active.size && !active.has(playerStrategyId(h))) return null;
+    // Refuse released / leftover / game-day-only extras that are not on the official roster.
+    if(!hitterAdvanceOnActiveRoster(h)) return null;
     return {id, h};
   }).filter(Boolean);
   const ordered = sortByStrategyLineup(packs.map(p=>p.h), h=>h.name, team);
@@ -7339,36 +7363,81 @@ function exportBullpenPdf(){
 function onePageNormName(s){
   return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
+const LBPRC_ROSTER_TEAM_IDS = {SAN:'685', CAG:'686', CAR:'687', MAY:'688', PON:'689', SJU:'4087'};
+const OFFICIAL_NAME_ALIASES = {
+  navaretto: ['navarreto'],
+  navarreto: ['navaretto'],
+  johneswy: ['johnneswy'],
+  johnneswy: ['johneswy'],
+  willsimoneit: ['williamsimoneit'],
+  williamsimoneit: ['willsimoneit'],
+  heliotramos: ['helliotramos'],
+  helliotramos: ['heliotramos'],
+};
+function officialPersonNameKeys(name){
+  const nk = onePageNormName(name);
+  const keys = new Set();
+  if(nk) keys.add(nk);
+  (OFFICIAL_NAME_ALIASES[nk] || []).forEach(k => keys.add(k));
+  return keys;
+}
+function officialRosterPack(team){
+  const abbr = String(team || '').toUpperCase();
+  const tid = LBPRC_ROSTER_TEAM_IDS[abbr];
+  const root = CACHE.officialRosters || {};
+  if(tid && root[tid]) return root[tid];
+  return Object.values(root).find(pack => pack && String(pack.teamAbbrev || '').toUpperCase() === abbr) || null;
+}
+function officialRosterActiveRows(team, {pitchers=false} = {}){
+  const pack = officialRosterPack(team);
+  const rows = (pack && pack.players) || [];
+  return rows.filter(row => {
+    if(String(row && row.status || 'Active') !== 'Active') return false;
+    const pos = String(row && row.position || '').toUpperCase();
+    return pitchers ? pos === 'P' : pos !== 'P';
+  });
+}
+function officialIndexFromRows(rows){
+  const byId = new Map();
+  const byName = new Map();
+  const ids = [];
+  (rows || []).forEach((row, order) => {
+    const id = Number(row && row.id);
+    if(Number.isFinite(id) && id !== 0){
+      ids.push(id);
+      if(!byId.has(id)) byId.set(id, order);
+    }
+    officialPersonNameKeys(row && row.name).forEach(nk => {
+      if(nk && !byName.has(nk)) byName.set(nk, order);
+    });
+  });
+  return { ids, byId, byName, size: (rows || []).length };
+}
 /** Official active-roster pitchers (excludes EXTRAS-INACTIVOS) for advance PDF export. */
 function officialActivePitcherIndex(team){
   const abbr = String(team || '').toUpperCase();
   const rows = (CACHE.officialActivePitchers && CACHE.officialActivePitchers.teams && CACHE.officialActivePitchers.teams[abbr]) || [];
-  if(!rows.length) return { ids: [], byId: new Map(), byName: new Map() };
-  const byId = new Map();
-  const byName = new Map();
-  const ids = [];
-  rows.forEach((row, order) => {
-    const id = Number(row && row.id);
-    if(Number.isFinite(id)){
-      ids.push(id);
-      byId.set(id, order);
-    }
-    const nk = onePageNormName(row && row.name);
-    if(nk && !byName.has(nk)) byName.set(nk, order);
-  });
-  return { ids, byId, byName };
+  if(rows.length) return officialIndexFromRows(rows);
+  return officialIndexFromRows(officialRosterActiveRows(abbr, {pitchers:true}));
+}
+function officialActiveHitterIndex(team){
+  return officialIndexFromRows(officialRosterActiveRows(team, {pitchers:false}));
 }
 function officialActivePitcherRank(p, index){
-  if(!index || !index.ids.length) return null;
-  const ids = [p && p.mlb_id, p && p.player_id, p && p.id]
+  if(!index || !index.size) return null;
+  const ids = [p && p.mlb_id, p && p.player_id, p && p.id, p && p._roster_id]
     .map((v) => (v == null || v === '' ? NaN : Number(v)))
-    .filter((id) => Number.isFinite(id));
+    .filter((id) => Number.isFinite(id) && id !== 0);
   for(const id of ids){
     if(index.byId.has(id)) return index.byId.get(id);
   }
-  const nk = onePageNormName(p && p.name);
-  if(nk && index.byName.has(nk)) return index.byName.get(nk);
+  for(const nk of officialPersonNameKeys(p && p.name)){
+    if(index.byName.has(nk)) return index.byName.get(nk);
+  }
   return null;
+}
+function officialActiveHitterRank(h, index){
+  return officialActivePitcherRank(h, index);
 }
 /** True when exportable for mass PDF: official Active-this-week roster only. */
 function pitcherAdvanceOnActiveRoster(p){
@@ -7376,13 +7445,28 @@ function pitcherAdvanceOnActiveRoster(p){
   const team = String(p.team || '').toUpperCase();
   if(!team) return false;
   const official = officialActivePitcherIndex(team);
-  if(official.ids.length) return officialActivePitcherRank(p, official) != null;
-  // Last resort: cardStats active_roster flag when official JSON missing.
+  if(official.size) return officialActivePitcherRank(p, official) != null;
+  // Last resort: explicit card Inactive / active_roster flag when official JSON missing.
   const cards = (CACHE.cardStats && CACHE.cardStats.players) || [];
-  const ids = [p.mlb_id, p.player_id, p.id].map(Number).filter(Number.isFinite);
+  const ids = [p.mlb_id, p.player_id, p.id, p._roster_id].map(Number).filter(id => Number.isFinite(id) && id !== 0);
   const hit = cards.find((c) => c.team === team && ids.includes(Number(c.id)));
+  if(hit && String(hit.roster_status || hit.status || 'Active') !== 'Active') return false;
   if(hit && typeof hit.active_roster === 'boolean') return hit.active_roster;
-  return true;
+  return false;
+}
+/** True when a hitter is on the current official active roster (not leftover / released rows). */
+function hitterAdvanceOnActiveRoster(h){
+  if(!h) return false;
+  const team = String(h.team || '').toUpperCase();
+  if(!team) return false;
+  const official = officialActiveHitterIndex(team);
+  if(official.size) return officialActiveHitterRank(h, official) != null;
+  if(String(h.roster_status || h.status || '') === 'Inactive') return false;
+  const cards = (CACHE.cardStats && CACHE.cardStats.players) || [];
+  const ids = [h.mlb_id, h.player_id, h.id, h._roster_id].map(Number).filter(id => Number.isFinite(id) && id !== 0);
+  const hit = cards.find((c) => c.team === team && (ids.includes(Number(c.id)) || officialPersonNameKeys(c.name).has(onePageNormName(h.name))));
+  if(hit && String(hit.roster_status || hit.status || '') === 'Inactive') return false;
+  return false;
 }
 /** Lineup-card pitchers (SP + eligible pen) for one-page order / print filter. */
 function onePageCardPitcherIdsFromGameDay(team){
@@ -7726,8 +7810,9 @@ Promise.all([
   fetch('data/positioning_v2.json?v='+ASSET_V).then(r=>r.json()).catch(()=>null),
   fetch('data/game_day_state.json?v='+ASSET_V+'&t='+Date.now(), {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
   fetch('data/official_active_pitchers.json?v='+ASSET_V).then(r=>r.ok?r.json():null).catch(()=>null),
-]).then(async ([_media, lineup, matchup, hvp, br, spray, fps, arsenals, advanceRodriguez, advancePitchers, advanceHitters, advanceHeatmaps, tth, ofArms, cardStats, bullpenUsage, bullpenUsageTest, pitcherOnePage, onePageNotes, rosterAlert, positioningSeed, gameDayState, officialActivePitchers])=>{
-  CACHE={lineup, matchup, hvp, br, spray, fps, arsenals, advanceRodriguez, advancePitchers, advanceHitters, advanceHeatmaps, tth, ofArms, cardStats, bullpenUsage, bullpenUsageTest, pitcherOnePage, onePageNotes: onePageNotes || {notes:{}}, rosterAlert, positioningSeed, gameDayState, officialActivePitchers: officialActivePitchers || {teams:{}}};
+  fetch('data/lbprc_2025_rosters.json?v='+ASSET_V).then(r=>r.ok?r.json():null).catch(()=>null),
+]).then(async ([_media, lineup, matchup, hvp, br, spray, fps, arsenals, advanceRodriguez, advancePitchers, advanceHitters, advanceHeatmaps, tth, ofArms, cardStats, bullpenUsage, bullpenUsageTest, pitcherOnePage, onePageNotes, rosterAlert, positioningSeed, gameDayState, officialActivePitchers, officialRosters])=>{
+  CACHE={lineup, matchup, hvp, br, spray, fps, arsenals, advanceRodriguez, advancePitchers, advanceHitters, advanceHeatmaps, tth, ofArms, cardStats, bullpenUsage, bullpenUsageTest, pitcherOnePage, onePageNotes: onePageNotes || {notes:{}}, rosterAlert, positioningSeed, gameDayState, officialActivePitchers: officialActivePitchers || {teams:{}}, officialRosters: officialRosters || {}};
   hydrateSpraySynergyFromAdvance();
   // CardApp must boot before GameDayPersist/PosApp refresh paths touch strategy lineups
   // (those call CardApp.getLineupIds → roster → DATA.players).
