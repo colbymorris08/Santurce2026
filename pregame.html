@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san441';
+const ASSET_V = 'san442';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
@@ -2179,21 +2179,6 @@ function zoneHeatTextSvg(x, y, lab, fg, fontSize){
   const stroke = (fg==='#fff') ? 'rgba(11,31,51,0.88)' : 'rgba(255,255,255,0.92)';
   return `<text x="${x}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="${fg}" stroke="${stroke}" stroke-width="2.2" paint-order="stroke fill" font-family="IBM Plex Mono,ui-monospace,monospace">${lab}</text>`;
 }
-function poolHeatSideZones(side, metric){
-  const nums = side ? (metric==='whiff' ? side.whiffs : side.tb) : null;
-  const dens = side ? (metric==='whiff' ? side.swings : side.ab) : null;
-  const nGrid = 5;
-  return HEAT_ZONE_DEFS.map(def=>{
-    let num=0, den=0;
-    def.cells.forEach(([r,c])=>{
-      const i = r*nGrid+c;
-      den += dens ? (dens[i]||0) : 0;
-      num += nums ? (nums[i]||0) : 0;
-    });
-    const rate = den>0 ? (metric==='whiff' ? (100*num/den) : (num/den)) : null;
-    return { id:def.id, cells:def.cells, num, den, rate };
-  });
-}
 function zoneRegionRects(cells, ox, oy, cell, gap){
   const step = cell+gap, bleed = gap/2;
   return cells.map(([r,c])=>({
@@ -2242,11 +2227,18 @@ function pitcherHeatRecord(p){
  */
 function zoneHeatSvgVox(side, metric, title){
   const W=168, H=196, n=5, cell=26, gap=1.5, ox=16, oy=18;
-  const nums = side ? (metric==='whiff' ? side.whiffs : side.tb) : null;
-  const dens = side ? (metric==='whiff' ? side.swings : side.ab) : null;
+  const isDensity = metric==='density';
+  const nums = side
+    ? (isDensity ? side.pitches : (metric==='whiff' ? side.whiffs : side.tb))
+    : null;
+  const dens = side
+    ? (isDensity ? side.pitches : (metric==='whiff' ? side.swings : side.ab))
+    : null;
   let totalDen=0, totalNum=0;
   if(dens){ dens.forEach((d,i)=>{ totalDen+=d||0; totalNum+=(nums[i]||0); }); }
-  const label = metric==='whiff'
+  const label = isDensity
+    ? (totalDen ? `${totalDen} pitches · location dens` : 'no pitches')
+    : metric==='whiff'
     ? (totalDen ? `${Math.round(100*totalNum/totalDen)}% · ${totalDen} sw` : 'no swings')
     : (totalDen ? `${(totalNum/totalDen).toFixed(3).replace(/^0/,'')} · ${totalDen} AB` : 'no AB');
   const sampled=[];
@@ -2256,7 +2248,7 @@ function zoneHeatSvgVox(side, metric, title){
       const den=dens[i]||0;
       if(den>0){
         const num=nums? (nums[i]||0) : 0;
-        const rate = metric==='whiff' ? (100*num/den) : (num/den);
+        const rate = isDensity ? den : (metric==='whiff' ? (100*num/den) : (num/den));
         sampled.push({ key:i, rate });
       }
     }
@@ -2272,8 +2264,11 @@ function zoneHeatSvgVox(side, metric, title){
       let st = HEAT_MAP_EMPTY, lab='';
       if(den>0){
         st = cellStyles.get(i) || HEAT_MAP_EMPTY;
-        const rate = metric==='whiff' ? (100*num/den) : (num/den);
-        lab = metric==='whiff' ? String(Math.round(rate)) : rate.toFixed(3).replace(/^0/,'');
+        if(isDensity) lab = String(den);
+        else {
+          const rate = metric==='whiff' ? (100*num/den) : (num/den);
+          lab = metric==='whiff' ? String(Math.round(rate)) : rate.toFixed(3).replace(/^0/,'');
+        }
       }
       const fill=st.fill, fg=st.fg;
       rects.push(`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" fill="${fill}"/>`);
@@ -2299,15 +2294,40 @@ function zoneHeatSvgVox(side, metric, title){
 /**
  * Option 2: seven-zone catcher view (pooled from 5×5 bins). Inner 3×3 outline = strike zone.
  */
+function poolHeatSideZones(side, metric){
+  const isDensity = metric==='density';
+  const nums = side
+    ? (isDensity ? side.pitches : (metric==='whiff' ? side.whiffs : side.tb))
+    : null;
+  const dens = side
+    ? (isDensity ? side.pitches : (metric==='whiff' ? side.swings : side.ab))
+    : null;
+  const nGrid = 5;
+  return HEAT_ZONE_DEFS.map(def=>{
+    let num=0, den=0;
+    def.cells.forEach(([r,c])=>{
+      const i = r*nGrid+c;
+      den += dens ? (dens[i]||0) : 0;
+      num += nums ? (nums[i]||0) : 0;
+    });
+    const rate = den>0
+      ? (isDensity ? den : (metric==='whiff' ? (100*num/den) : (num/den)))
+      : null;
+    return { id:def.id, cells:def.cells, num, den, rate };
+  });
+}
 function zoneHeatSvg7(side, metric, title){
   const W=168, H=196, n=5, cell=26, gap=1.5, ox=16, oy=18;
+  const isDensity = metric==='density';
   const zones = poolHeatSideZones(side, metric);
   let totalDen=0, totalNum=0;
   zones.forEach(z=>{ totalDen+=z.den; totalNum+=z.num; });
   const zoneStyles = heatMapStylesForSampled(
     zones.filter(z=>z.den>0).map(z=>({ key:z.id, rate:z.rate }))
   );
-  const label = metric==='whiff'
+  const label = isDensity
+    ? (totalDen ? `${totalDen} pitches · location dens` : 'no pitches')
+    : metric==='whiff'
     ? (totalDen ? `${Math.round(100*totalNum/totalDen)}% · ${totalDen} sw` : 'no swings')
     : (totalDen ? `${(totalNum/totalDen).toFixed(3).replace(/^0/,'')} · ${totalDen} AB` : 'no AB');
   const rects=[], texts=[];
@@ -2318,7 +2338,9 @@ function zoneHeatSvg7(side, metric, title){
     });
     const lp = zoneLabelAt(z.cells, ox, oy, cell, gap);
     if(z.den>0 && z.rate!=null){
-      const lab = metric==='whiff' ? String(Math.round(z.rate)) : z.rate.toFixed(3).replace(/^0/,'');
+      const lab = isDensity
+        ? String(z.den)
+        : (metric==='whiff' ? String(Math.round(z.rate)) : z.rate.toFixed(3).replace(/^0/,''));
       texts.push(zoneHeatTextSvg(lp.x, lp.y, lab, st.fg, 8));
     }else{
       texts.push(zoneHeatTextSvg(lp.x, lp.y, '—', st.fg, 8));
@@ -2343,6 +2365,26 @@ function zoneHeatSvg(side, metric, title){
   return getHeatGeometryMode()==='pooled7'
     ? zoneHeatSvg7(side, metric, title)
     : zoneHeatSvgVox(side, metric, title);
+}
+/** Pitcher advance heat: SLG when AB exist; else whiff from pitchCall; else location density. Never invent outcomes. */
+function pitcherHeatMetricAndTitles(heatRec){
+  if(!heatRec) return { metric:'slg', titleR:'SLG vs R', titleL:'SLG vs L' };
+  const explicit = heatRec.metric;
+  const sides = [heatRec.vs_r, heatRec.vs_l].filter(Boolean);
+  const sumArr = (side, key)=> (side && side[key] ? side[key] : []).reduce((a,b)=>a+(b||0),0);
+  const ab = sides.reduce((s,side)=>s+sumArr(side,'ab'),0);
+  const sw = sides.reduce((s,side)=>s+sumArr(side,'swings'),0);
+  const dens = sides.reduce((s,side)=>s+sumArr(side,'pitches'),0);
+  let metric = explicit;
+  if(!metric){
+    if(ab > 0) metric = 'slg';
+    else if(sw > 0) metric = 'whiff';
+    else if(dens > 0) metric = 'density';
+    else metric = 'slg';
+  }
+  if(metric === 'whiff') return { metric, titleR:'Whiff vs R', titleL:'Whiff vs L' };
+  if(metric === 'density') return { metric, titleR:'Loc dens vs R', titleL:'Loc dens vs L' };
+  return { metric:'slg', titleR:'SLG vs R', titleL:'SLG vs L' };
 }
 function hitterHeatPairHtml(h, hand){
   const side = (function(){
@@ -3924,9 +3966,10 @@ function buildPitcherAdvanceSheetHtml(p, {printPage}={}){
   const repoDelivery = repoAssetSrc(p.arm_slot_image || (repoRow && repoRow.arm_slot_image) || '');
   const deliverySrc = repoDelivery || getPitcherMedia(playerId, 'delivery') || '';
   const heatRec = pitcherHeatRecord(p);
+  const heatMeta = pitcherHeatMetricAndTitles(heatRec);
   const heatMapsHtml = `<div class="advance-heat-pair">
-    <div class="advance-heat-cell">${zoneHeatSvg(heatRec && heatRec.vs_r, 'slg', 'SLG vs R')}</div>
-    <div class="advance-heat-cell">${zoneHeatSvg(heatRec && heatRec.vs_l, 'slg', 'SLG vs L')}</div>
+    <div class="advance-heat-cell">${zoneHeatSvg(heatRec && heatRec.vs_r, heatMeta.metric, heatMeta.titleR)}</div>
+    <div class="advance-heat-cell">${zoneHeatSvg(heatRec && heatRec.vs_l, heatMeta.metric, heatMeta.titleL)}</div>
   </div>`;
   const hasHand = p._has_hand_split || arsenal.some(a=>a.usage_l!=null||a.usage_r!=null);
   const hbView = p._hbView || 'pitcher';

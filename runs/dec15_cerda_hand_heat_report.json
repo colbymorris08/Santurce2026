@@ -1,0 +1,131 @@
+{
+  "updated": "2026-12-15T23:41:59Z",
+  "cerda": {
+    "mlb_id": 693702,
+    "official_id": -886598351,
+    "n_pbp": 97,
+    "n_with_xy": 97,
+    "pitch_calls": {
+      "BallCalled": 44,
+      "InPlay": 16,
+      "FoulBallNotFieldable": 11,
+      "StrikeCalled": 15,
+      "StrikeSwinging": 11
+    },
+    "vs_RHH": {
+      "n": 50,
+      "usage": [
+        {
+          "type": "SI",
+          "pitches": 31,
+          "usage": 62.0
+        },
+        {
+          "type": "SL",
+          "pitches": 13,
+          "usage": 26.0
+        },
+        {
+          "type": "FF",
+          "pitches": 5,
+          "usage": 10.0
+        },
+        {
+          "type": "CU",
+          "pitches": 1,
+          "usage": 2.0
+        }
+      ],
+      "freq": "SNK 62%, SL 26%, FB 10%, CB 2%"
+    },
+    "vs_LHH": {
+      "n": 47,
+      "usage": [
+        {
+          "type": "SI",
+          "pitches": 30,
+          "usage": 63.8
+        },
+        {
+          "type": "FF",
+          "pitches": 7,
+          "usage": 14.9
+        },
+        {
+          "type": "SL",
+          "pitches": 7,
+          "usage": 14.9
+        },
+        {
+          "type": "CU",
+          "pitches": 2,
+          "usage": 4.3
+        },
+        {
+          "type": "CH",
+          "pitches": 1,
+          "usage": 2.1
+        }
+      ],
+      "freq": "SNK 64%, FB 15%, SL 15%, CB 4%, CH 2%"
+    },
+    "count_mix": {
+      "0-0_n": 25,
+      "2_strikes_n": 16,
+      "0-0": [
+        {
+          "type": "SI",
+          "pitches": 19,
+          "usage": 76.0
+        },
+        {
+          "type": "FF",
+          "pitches": 3,
+          "usage": 12.0
+        },
+        {
+          "type": "SL",
+          "pitches": 2,
+          "usage": 8.0
+        },
+        {
+          "type": "CU",
+          "pitches": 1,
+          "usage": 4.0
+        }
+      ],
+      "2_strikes": [
+        {
+          "type": "SI",
+          "pitches": 9,
+          "usage": 56.2
+        },
+        {
+          "type": "FF",
+          "pitches": 4,
+          "usage": 25.0
+        },
+        {
+          "type": "SL",
+          "pitches": 3,
+          "usage": 18.8
+        }
+      ]
+    },
+    "heatmap": {
+      "metric": "whiff",
+      "located": 97,
+      "swings": 38,
+      "whiffs": 11,
+      "slg": "omitted_no_hitResult",
+      "density_pitches_stored": true
+    },
+    "filled": [
+      "pitcher_one_page freq_r/freq_l",
+      "advance_opposing_pitchers arsenal usage_l/r + platoon + count_hand_mix",
+      "pregame_pitcher_arsenals",
+      "advance_heatmaps whiff (+ density pitches[])",
+      "pbp batter_hand annotation"
+    ]
+  }
+}
