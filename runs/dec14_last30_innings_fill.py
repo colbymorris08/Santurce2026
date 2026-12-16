@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Rebuild the 57 thin official-active pitchers from last-30 innings.
+"""Rebuild official-active pitchers under the pure-Trackman IP floor.
+
+Policy (paired with dec14_lbprc_trackman_refresh):
+  - ≥30 IP of 2026-27 LBPRC/Trackman → pure Trackman (handled by refresh).
+  - Under 30 IP → blend PR/LBPRC + most recent summer (MiLB/MLB/Synergy/Savant)
+    up to 50 IP combined.
 
 Starts with 2026-27 LBPRC innings, then adds the most recent innings from the
-newest available league until 30 IP aggregate. Never invents pitches, velo, or
+newest available league until 50 IP aggregate. Never invents pitches, velo, or
 locations. Leaves spray/defense untouched.
 """
 from __future__ import annotations
@@ -32,10 +37,13 @@ RUNS = ROOT / "runs"
 CACHE = RUNS / "dec14_last30_cache"
 REPORT = RUNS / "dec14_last30_innings_fill_report.json"
 REFRESH_REPORT = RUNS / "dec14_lbprc_trackman_refresh_report.json"
-UA = {"User-Agent": "Santurce2026/last30-innings"}
-TARGET_OUTS = 90
+UA = {"User-Agent": "Santurce2026/pr-summer-blend"}
+# Under 30 LBPRC IP: blend PR + most recent summer up to 50 IP combined (150 outs).
+PURE_TRACKMAN_OUTS = 90
+TARGET_OUTS = 150
 PR_LEAGUE_ID = 133
 PR_MARKERS = ("roberto clemente", "puerto rican", "lbprc")
+WINDOW_LABEL = "PR+summer blend (≤50 IP)"
 
 CODE = {
     "FourSeam": "FF",
@@ -586,7 +594,7 @@ def slash_from_games(games: list[dict], label: str) -> dict | None:
         "bb_pct": round(100.0 * bb / bf, 1) if bf else None,
         "gb_pct": round(100.0 * go / (go + ao), 1) if (go + ao) else None,
         "source": (
-            f"Last-30 window {dates[-1] if dates else '?'} → {dates[0] if dates else '?'}; "
+            f"{WINDOW_LABEL} window {dates[-1] if dates else '?'} → {dates[0] if dates else '?'}; "
             f"{outs_ip(outs)} IP from {', '.join(leagues)}"
         ),
         "window_dates": [dates[-1], dates[0]] if dates else [],
@@ -666,6 +674,53 @@ def find_pitcher_tm(files: list[dict], team: str, name: str) -> dict | None:
     same = [f for f in hits if slug and f["slug"].startswith(slug)]
     pool = same or hits
     return max(pool, key=lambda x: (x["pitches"], x["located"]))
+
+
+def find_pitcher_hand(team: str, name: str, tm_slug: str | None = None) -> dict | None:
+    """Load Trackman pitcherAggregated L/R batter-hand mix when present on disk."""
+    if tm_slug:
+        path = TM / "pitchers_hand" / f"{tm_slug}.json"
+        if path.exists():
+            return json.loads(path.read_text())
+    last = norm(str(name).split()[-1]) if name else ""
+    first = norm(str(name).split()[0]) if name else ""
+    slug = TEAM_SLUG.get(team, "")
+    hits = []
+    for path in (TM / "pitchers_hand").glob("*.json"):
+        stem = path.stem
+        if last and last in stem and first[:3] in stem:
+            hits.append(path)
+    if not hits:
+        return None
+    same = [p for p in hits if slug and p.stem.startswith(slug)]
+    path = (same or hits)[0]
+    return json.loads(path.read_text())
+
+
+def mix_from_counter(cnt: Counter) -> list[dict]:
+    tot = sum(cnt.values())
+    if not tot:
+        return []
+    return [{"type": c, "pitches": n, "usage": round(100.0 * n / tot, 1)} for c, n in cnt.most_common()]
+
+
+def mix_from_arsenal(arsenal: list[dict]) -> list[dict]:
+    return [{"type": r["type"], "pitches": r.get("pitches"), "usage": r.get("usage")} for r in arsenal if r.get("type")]
+
+
+def platoon_from_hand_file(hand: dict | None, arsenal: list[dict]) -> dict:
+    if not hand:
+        return {"vs_LHB": mix_from_arsenal(arsenal), "vs_RHB": mix_from_arsenal(arsenal)}
+    out = {}
+    for src, dest in (("vs_LHH", "vs_LHB"), ("vs_RHH", "vs_RHB")):
+        counts = hand.get(src) or {}
+        mapped = Counter()
+        for pt, n in counts.items():
+            code = kcode(pt)
+            if code:
+                mapped[code] += int(n or 0)
+        out[dest] = mix_from_counter(mapped) or mix_from_arsenal(arsenal)
+    return out
 
 
 def merge_tm_stats(rows: list[dict]) -> list[dict]:
@@ -1364,20 +1419,33 @@ def bump_asset_v() -> str:
 
 
 def load_left_list() -> list[dict]:
+    """All refresh pitchers_left (official-active under 30 IP, or ≥30 without Trackman)."""
     doc = json.loads(REFRESH_REPORT.read_text())
     left = doc.get("pitchers_left") or []
-    by = {(r["team"], r["name"]): r for r in left}
+    if not left:
+        raise SystemExit("no pitchers_left in refresh report — run dec14_lbprc_trackman_refresh first")
+    # Dedupe by team+name; keep refresh order.
+    seen = set()
     out = []
-    for team, name in KNOWN_57:
-        rec = by.get((team, name))
-        if rec is None:
-            rec = {"team": team, "name": name, "id": None, "official_ip": None, "reason": "listed in known 57"}
-        reason = rec.get("reason") or ""
-        if "over 10 but no on-disk Trackman" in reason:
-            raise SystemExit(f"{team} {name} is an over-10 no-Trackman leftover, not in the 57")
+    for rec in left:
+        key = (rec.get("team"), rec.get("name"))
+        if key in seen or not key[0] or not key[1]:
+            continue
+        seen.add(key)
         out.append(rec)
-    if len(out) != 57:
-        raise SystemExit(f"expected 57, got {len(out)}")
+    # Ensure historically known thin arms are still covered if refresh omitted them.
+    by = {(r["team"], r["name"]): r for r in out}
+    for team, name in KNOWN_57:
+        if (team, name) not in by:
+            out.append(
+                {
+                    "team": team,
+                    "name": name,
+                    "id": None,
+                    "official_ip": None,
+                    "reason": "listed in known thin set; missing from refresh pitchers_left",
+                }
+            )
     return out
 
 
@@ -1474,7 +1542,12 @@ def main() -> None:
     }
     report = {
         "updated": now(),
-        "rule": "2026-27 LBPRC innings plus most recent remaining innings, clipped to last 30 IP aggregate",
+        "rule": (
+            "Under 30 LBPRC/Trackman IP: 2026-27 LBPRC innings plus most recent summer innings, "
+            "clipped to 50 IP combined aggregate. ≥30 LBPRC IP uses pure Trackman via refresh."
+        ),
+        "pure_trackman_ip": 30,
+        "blend_target_ip": 50,
         "players": [],
         "no_pitch_level": [],
         "ASSET_V": None,
@@ -1672,24 +1745,24 @@ def main() -> None:
             lbprc_slash["season"] = "Winter 2026-27"
         synth = [g for g in other_used if g.get("synthetic")]
         real_other = [g for g in other_used if not g.get("synthetic")]
-        other_slash = slash_from_games(real_other, "Last-30 remainder") if real_other else None
+        other_slash = slash_from_games(real_other, f"{WINDOW_LABEL} remainder") if real_other else None
         if synth:
             block = deepcopy(synth[0].get("slash") or {})
             used_ip = outs_ip(sum(g["outs"] for g in synth))
-            # Keep labeled season rates; clip reported IP to the last-30 remainder.
+            # Keep labeled season rates; clip reported IP to the blend remainder.
             if ip_outs(block.get("ip")) > sum(g["outs"] for g in synth):
                 block["ip_full_season"] = block.get("ip")
             block["ip"] = used_ip
             block["outs"] = sum(g["outs"] for g in synth)
             block["window_note"] = (
-                f"Last-30 remainder uses {used_ip} IP from labeled {block.get('season')} "
+                f"{WINDOW_LABEL} remainder uses {used_ip} IP from labeled {block.get('season')} "
                 f"{block.get('league_name') or block.get('league')} slash; game logs unavailable"
             )
             if other_slash:
                 other_slash["independent_or_untracked_block"] = block
             else:
                 other_slash = block
-        window_slash = slash_from_games(used, "Last 30 IP") if used else None
+        window_slash = slash_from_games(used, WINDOW_LABEL) if used else None
         if window_slash is None and official_row:
             window_slash = {
                 "ip": official_row.get("ip"),
@@ -1737,6 +1810,22 @@ def main() -> None:
                 arsenal = merge_tm_stats(((tm["doc"].get("stats_by_pitch_type") or {}).get("statsByPitchType")) or []) if tm else arsenal
             count_mix, count_hand = count_mixes(pitch_raw)
             platoon = platoon_from_raw(pitch_raw)
+            # Blend windows often lack batter-hand on Trackman agg / untyped feeds.
+            # Prefer on-disk Trackman L/R hand files when the window platoon is empty.
+            if not (platoon.get("vs_LHB") or platoon.get("vs_RHB")):
+                tm_hit = find_pitcher_tm(tm_files, team, name)
+                hand_doc = find_pitcher_hand(team, name, (tm_hit or {}).get("slug"))
+                if hand_doc and (hand_doc.get("vs_LHH") or hand_doc.get("vs_RHH")):
+                    platoon = platoon_from_hand_file(hand_doc, arsenal)
+                    if not (count_hand.get("overall") or {}).get("vs_LHB") and not (count_hand.get("overall") or {}).get("vs_RHB"):
+                        count_hand = {
+                            **count_hand,
+                            "overall": {
+                                "vs_LHB": platoon.get("vs_LHB") or [],
+                                "vs_RHB": platoon.get("vs_RHB") or [],
+                            },
+                        }
+                    pitch_notes.append("Trackman hand L/R file for platoon")
             bands = velo_bands_from_raw(pitch_raw)
             if bands:
                 for pitch in arsenal:
@@ -1744,12 +1833,13 @@ def main() -> None:
                     if band:
                         velo.apply_band(pitch, band)
             movement_source = (
-                f"Last-30 pitch sample: {'; '.join(pitch_notes) or 'tracked pitches'}; "
+                f"{WINDOW_LABEL} pitch sample: {'; '.join(pitch_notes) or 'tracked pitches'}; "
                 f"window {outs_ip(total_outs)} IP"
             )
             note = (
-                f"Last-30 innings window: {outs_ip(lbprc_outs)} LBPRC + {outs_ip(other_outs)} other recent = "
+                f"{WINDOW_LABEL}: {outs_ip(lbprc_outs)} LBPRC + {outs_ip(other_outs)} other recent = "
                 f"{outs_ip(total_outs)} IP ({date_lo or 'n/a'} to {date_hi or 'n/a'}). "
+                f"Under 30 LBPRC IP so PR Trackman is blended with most recent summer. "
                 f"Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window "
                 f"({len(pitch_raw)} pitches; {'; '.join(pitch_notes)})."
             )
@@ -1776,20 +1866,35 @@ def main() -> None:
                 "view": "hitter",
             }
             card = apply_pages(docs, {"name": name, "team": team, "id": pid_i, "throws": throws}, fields, src, note, True, events, lbprc_slash, other_slash)
-            changed = ["strategy/slash", "movement", "usage", "velo", "mix", "heat maps" if events else "heat maps unchanged (no locations in last-30 tracked pitches)"]
+            changed = [
+                "strategy/slash",
+                "movement",
+                "usage",
+                "velo",
+                "mix",
+                "heat maps" if events else "heat maps unchanged (no locations in blend tracked pitches)",
+            ]
             if not events:
-                changed = ["strategy/slash", "movement", "usage", "velo", "mix", "heat maps unchanged (no locations in last-30 tracked pitches)"]
+                changed = [
+                    "strategy/slash",
+                    "movement",
+                    "usage",
+                    "velo",
+                    "mix",
+                    "heat maps unchanged (no locations in blend tracked pitches)",
+                ]
         else:
             no_pitch = True
             note = (
-                f"Last-30 innings window: {outs_ip(lbprc_outs)} LBPRC + {outs_ip(other_outs)} other recent = "
+                f"{WINDOW_LABEL}: {outs_ip(lbprc_outs)} LBPRC + {outs_ip(other_outs)} other recent = "
                 f"{outs_ip(total_outs)} IP ({date_lo or 'n/a'} to {date_hi or 'n/a'}). "
+                "Under 30 LBPRC IP so PR is blended with most recent summer. "
                 "Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: "
-                "no pitch-level type/location sample exists inside this last-30 window."
+                "no pitch-level type/location sample exists inside this blend window."
             )
             fields = {}
             card = apply_pages(docs, {"name": name, "team": team, "id": pid_i, "throws": throws}, fields, src, note, False, [], lbprc_slash, other_slash)
-            changed = ["strategy/slash", "pitch sections left unchanged (no pitch-level data in last-30 window)"]
+            changed = ["strategy/slash", "pitch sections left unchanged (no pitch-level data in blend window)"]
 
         if card and window_slash:
             prev = card.get("pitcher") if isinstance(card.get("pitcher"), dict) else {}

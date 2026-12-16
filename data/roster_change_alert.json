@@ -1,11 +1,15 @@
 {
-  "updated": "2026-12-16T10:11:38Z",
+  "updated": "2026-12-16T12:57:10Z",
   "season": "2026-27 LBPRC",
   "source": "https://ligapr.com/estadisticas/equipos",
   "changed": false,
   "ligapr_stats_ready": true,
   "added": [],
   "removed": [],
-  "message": "ligapr equipo lists checked — no roster membership changes.",
-  "action_needed": []
+  "message": "Dec 14 roster moves applied. SJU: Tenuta/Haruse out, Joan Gonzalez #55 in. SAN: Shed Long out, Hoopii confirmed active. MAY: Feliciano/Disla/Manzano out, Abad #44 and Mella #40 in. PON: Matsuura/Yamashiro/Yokogawa/Jose Rivera out; Marcano #49, Alex Sanabria #46, Alex Bustamante #43, Tedesco #48 in. CAR: Uchino/Tobita out, Ryan Garcia #59 and Stuka #67 in. CAG: DeMartini out; O'Donnell #52, Castillo #60, Padilla #38, Molina #37 in. Alex Sanabria activated by name/#46; no StatsAPI, Baseball-Reference, Trackman, or repo ID matched. Alex Bustamante matched to Baseball-Reference bustam001ale and StatsAPI 806628; prior DSL 834289 was a different player.",
+  "action_needed": [
+    "Alex Sanabria activated by name/#46 only; no MLBAM/Trackman/Baseball-Reference ID matched. Do not use Romeo Sanabria 703804.",
+    "Alex Bustamante is BRef bustam001ale / StatsAPI 806628, jersey #43.",
+    "Do not invent a Dec 14 lineup. Released names were dropped from the Dec 13 strategy pool."
+  ]
 }

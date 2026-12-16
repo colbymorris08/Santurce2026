@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-16T12:43:54Z",
-  "ASSET_V": "san443",
-  "missing_before": 160,
-  "filled": 44,
-  "still_blank": 116,
-  "official_missing_before": 102,
-  "official_filled": 40,
-  "official_still_blank": 62,
-  "arsenal_rows_updated": 40,
-  "advance_rows_updated": 40,
+  "updated": "2026-12-16T13:23:24Z",
+  "ASSET_V": "san447",
+  "missing_before": 159,
+  "filled": 58,
+  "still_blank": 101,
+  "official_missing_before": 101,
+  "official_filled": 50,
+  "official_still_blank": 51,
+  "arsenal_rows_updated": 50,
+  "advance_rows_updated": 50,
   "by_source": {
-    "statsapi_feed_risp": 21,
-    "restored_synergy_risp@d899278": 19,
-    "existing_arsenal_count_hand_mix.risp": 4
+    "statsapi_feed_risp": 29,
+    "restored_synergy_risp@d899278": 18,
+    "existing_arsenal_count_hand_mix.risp": 8,
+    "savant_cache": 3
   },
   "filled_rows": [
     {
@@ -20,11 +21,11 @@
       "name": "Endrys Briceno",
       "mlb_id": 553968,
       "official": true,
-      "source": "statsapi_feed_risp n=567",
-      "risp_pitches_r": 80,
-      "risp_pitches_l": 85,
-      "freq_risp_r": "SL 44%, SNK 42%, CB 10%, FB 4%",
-      "freq_risp_l": "SNK 40%, SL 33%, CB 15%, CH 6%"
+      "source": "statsapi_feed_risp n=803",
+      "risp_pitches_r": 127,
+      "risp_pitches_l": 94,
+      "freq_risp_r": "SL 43%, SNK 42%, CB 9%, FB 4%",
+      "freq_risp_l": "SNK 44%, SL 31%, CB 15%, CH 5%"
     },
     {
       "team": "SAN",
@@ -72,6 +73,17 @@
     },
     {
       "team": "SAN",
+      "name": "Eduardo Rivera",
+      "mlb_id": 700842,
+      "official": true,
+      "source": "statsapi_feed_risp n=558",
+      "risp_pitches_r": 77,
+      "risp_pitches_l": 38,
+      "freq_risp_r": "FB 36%, SL 36%, CH 26%, SNK 1%",
+      "freq_risp_l": "FB 58%, SL 40%, CH 3%"
+    },
+    {
+      "team": "SAN",
       "name": "Rafael Sanchez",
       "mlb_id": 803596,
       "official": true,
@@ -86,7 +98,7 @@
       "name": "Anthony Hoopii-Tuionetoa",
       "mlb_id": 681896,
       "official": true,
-      "source": "statsapi_feed_risp n=281",
+      "source": "statsapi_feed_risp n=314",
       "risp_pitches_r": 35,
       "risp_pitches_l": 50,
       "freq_risp_r": "SL 43%, FB 34%, SNK 20%, CH 3%",
@@ -94,14 +106,25 @@
     },
     {
       "team": "CAG",
+      "name": "Tanner Burns",
+      "mlb_id": 669142,
+      "official": true,
+      "source": "statsapi_feed_risp n=45",
+      "risp_pitches_r": 9,
+      "risp_pitches_l": 6,
+      "freq_risp_r": "FB 56%, SL 44%",
+      "freq_risp_l": "FB 67%, CB 17%, SPL 17%"
+    },
+    {
+      "team": "CAG",
       "name": "Jose Espada",
       "mlb_id": 664744,
       "official": true,
-      "source": "statsapi_feed_risp n=34",
-      "risp_pitches_r": 5,
-      "risp_pitches_l": 6,
-      "freq_risp_r": "SL 60%, FB 40%",
-      "freq_risp_l": "SL 33%, FB 33%, SPL 17%, CB 17%"
+      "source": "statsapi_feed_risp n=153",
+      "risp_pitches_r": 17,
+      "risp_pitches_l": 29,
+      "freq_risp_r": "SL 53%, FB 29%, SPL 18%",
+      "freq_risp_l": "FB 52%, SPL 24%, SL 21%, CB 3%"
     },
     {
       "team": "CAG",
@@ -138,6 +161,17 @@
     },
     {
       "team": "CAG",
+      "name": "John McMillon",
+      "mlb_id": 669111,
+      "official": true,
+      "source": "statsapi_feed_risp n=298",
+      "risp_pitches_r": 92,
+      "risp_pitches_l": 48,
+      "freq_risp_r": "SL 64%, FB 36%",
+      "freq_risp_l": "FB 58%, SL 42%"
+    },
+    {
+      "team": "CAG",
       "name": "Tyler Myrick",
       "mlb_id": 686924,
       "official": true,
@@ -160,8 +194,52 @@
     },
     {
       "team": "CAG",
+      "name": "Tyler Santana",
+      "mlb_id": 687825,
+      "official": true,
+      "source": "statsapi_feed_risp n=76",
+      "risp_pitches_r": 0,
+      "risp_pitches_l": 27,
+      "freq_risp_r": "",
+      "freq_risp_l": "CH 37%, FB 22%, CB 22%, CUT 18%"
+    },
+    {
+      "team": "CAG",
+      "name": "Harold Cortijo",
+      "mlb_id": 676435,
+      "official": false,
+      "source": "statsapi_feed_risp n=40",
+      "risp_pitches_r": 5,
+      "risp_pitches_l": 1,
+      "freq_risp_r": "CB 40%, FB 40%, CH 20%",
+      "freq_risp_l": "CH 100%"
+    },
+    {
+      "team": "CAG",
+      "name": "Devereaux Harrison",
+      "mlb_id": 687288,
+      "official": false,
+      "source": "statsapi_feed_risp n=747",
+      "risp_pitches_r": 93,
+      "risp_pitches_l": 68,
+      "freq_risp_r": "SW 43%, FB 32%, CUT 17%, CB 8%",
+      "freq_risp_l": "FB 59%, CB 16%, SW 15%, CUT 10%"
+    },
+    {
+      "team": "CAG",
+      "name": "Andrew Marrero",
+      "mlb_id": 687817,
+      "official": false,
+      "source": "statsapi_feed_risp n=73",
+      "risp_pitches_r": 5,
+      "risp_pitches_l": 18,
+      "freq_risp_r": "SL 80%, SNK 20%",
+      "freq_risp_l": "SNK 44%, FB 22%, SL 17%, CH 17%"
+    },
+    {
+      "team": "CAG",
       "name": "Miguel Mejia",
-      "mlb_id": -36317280,
+      "mlb_id": 531565,
       "official": false,
       "source": "existing_arsenal_count_hand_mix.risp",
       "risp_pitches_r": 138,
@@ -174,27 +252,38 @@
       "name": "Nicholas Padilla",
       "mlb_id": 656820,
       "official": true,
-      "source": "statsapi_feed_risp n=631",
-      "risp_pitches_r": 78,
-      "risp_pitches_l": 72,
+      "source": "statsapi_feed_risp n=835",
+      "risp_pitches_r": 85,
+      "risp_pitches_l": 100,
       "freq_risp_r": "SW 55%, SNK 27%, CUT 18%",
-      "freq_risp_l": "CUT 50%, CB 24%, SW 14%, SNK 11%"
+      "freq_risp_l": "CUT 46%, CB 22%, SW 21%, SNK 10%"
     },
     {
       "team": "CAG",
       "name": "Luis Quiñones",
-      "mlb_id": -455315815,
+      "mlb_id": 687879,
       "official": false,
-      "source": "restored_synergy_risp@d899278",
-      "risp_pitches_r": 118,
-      "risp_pitches_l": 100,
-      "freq_risp_r": "SPL 34%, FB 33%, CUT 25%, SL 8%",
-      "freq_risp_l": "FB 46%, SPL 40%, SL 7%, CUT 6%"
+      "source": "savant_cache 687879.csv",
+      "risp_pitches_r": 33,
+      "risp_pitches_l": 25,
+      "freq_risp_r": "CUT 39%, FB 33%, SPL 21%, SL 6%",
+      "freq_risp_l": "SPL 44%, CUT 28%, FB 24%, SL 4%"
+    },
+    {
+      "team": "CAG",
+      "name": "Eduardo Rivera",
+      "mlb_id": 700842,
+      "official": false,
+      "source": "existing_arsenal_count_hand_mix.risp",
+      "risp_pitches_r": 77,
+      "risp_pitches_l": 38,
+      "freq_risp_r": "FB 36%, SL 36%, CH 26%, SNK 1%",
+      "freq_risp_l": "FB 58%, SL 40%, CH 3%"
     },
     {
       "team": "CAG",
       "name": "Giovanni Soto",
-      "mlb_id": -3397876060,
+      "mlb_id": 543803,
       "official": false,
       "source": "restored_synergy_risp@d899278",
       "risp_pitches_r": 68,
@@ -226,6 +315,17 @@
     },
     {
       "team": "CAR",
+      "name": "Osvaldo Berrios",
+      "mlb_id": 676047,
+      "official": true,
+      "source": "statsapi_feed_risp n=647",
+      "risp_pitches_r": 76,
+      "risp_pitches_l": 21,
+      "freq_risp_r": "SL 45%, FB 26%, SPL 21%, SNK 7%",
+      "freq_risp_l": "SPL 38%, FB 33%, CB 19%, SL 10%"
+    },
+    {
+      "team": "CAR",
       "name": "Gabriel Cotto",
       "mlb_id": 681813,
       "official": true,
@@ -240,11 +340,22 @@
       "name": "Devereaux Harrison",
       "mlb_id": 687288,
       "official": true,
-      "source": "statsapi_feed_risp n=324",
-      "risp_pitches_r": 40,
-      "risp_pitches_l": 35,
-      "freq_risp_r": "SW 55%, FB 22%, CUT 20%, CB 2%",
-      "freq_risp_l": "FB 51%, CB 29%, SW 11%, CUT 9%"
+      "source": "existing_arsenal_count_hand_mix.risp",
+      "risp_pitches_r": 93,
+      "risp_pitches_l": 68,
+      "freq_risp_r": "SW 43%, FB 32%, CUT 17%, CB 8%",
+      "freq_risp_l": "FB 59%, CB 16%, SW 15%, CUT 10%"
+    },
+    {
+      "team": "CAR",
+      "name": "Chris Kachmar",
+      "mlb_id": 690148,
+      "official": true,
+      "source": "statsapi_feed_risp n=50",
+      "risp_pitches_r": 7,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "FB 57%, CUT 14%, CB 14%, SL 14%",
+      "freq_risp_l": ""
     },
     {
       "team": "CAR",
@@ -291,6 +402,28 @@
       "freq_risp_l": "FB 71%, SL 21%, CB 8%"
     },
     {
+      "team": "CAR",
+      "name": "Ryan Garcia",
+      "mlb_id": 674114,
+      "official": true,
+      "source": "statsapi_feed_risp n=1078",
+      "risp_pitches_r": 142,
+      "risp_pitches_l": 76,
+      "freq_risp_r": "CUT 39%, FB 32%, CB 11%, CH 8%",
+      "freq_risp_l": "CUT 34%, CH 28%, FB 26%, SNK 9%"
+    },
+    {
+      "team": "CAR",
+      "name": "Ted Stuka",
+      "mlb_id": 682247,
+      "official": true,
+      "source": "statsapi_feed_risp n=1295",
+      "risp_pitches_r": 233,
+      "risp_pitches_l": 200,
+      "freq_risp_r": "FB 54%, SNK 17%, SL 15%, CUT 13%",
+      "freq_risp_l": "FB 64%, SNK 20%, SL 7%, SPL 4%"
+    },
+    {
       "team": "MAY",
       "name": "Miguel Ausua",
       "mlb_id": 682118,
@@ -317,11 +450,11 @@
       "name": "Michael Flynn",
       "mlb_id": 663901,
       "official": true,
-      "source": "statsapi_feed_risp n=399",
-      "risp_pitches_r": 99,
-      "risp_pitches_l": 58,
-      "freq_risp_r": "SW 43%, FB 22%, CUT 21%, SNK 13%",
-      "freq_risp_l": "CUT 31%, SW 29%, SNK 22%, FB 17%"
+      "source": "statsapi_feed_risp n=586",
+      "risp_pitches_r": 130,
+      "risp_pitches_l": 92,
+      "freq_risp_r": "SW 37%, CUT 32%, FB 18%, SNK 13%",
+      "freq_risp_l": "CUT 33%, SW 27%, FB 24%, SNK 16%"
     },
     {
       "team": "MAY",
@@ -329,48 +462,37 @@
       "mlb_id": 687879,
       "official": true,
       "source": "existing_arsenal_count_hand_mix.risp",
-      "risp_pitches_r": 118,
-      "risp_pitches_l": 100,
-      "freq_risp_r": "SPL 34%, FB 33%, CUT 25%, SL 8%",
-      "freq_risp_l": "FB 46%, SPL 40%, SL 7%, CUT 6%"
+      "risp_pitches_r": 33,
+      "risp_pitches_l": 25,
+      "freq_risp_r": "CUT 39%, FB 33%, SPL 21%, SL 6%",
+      "freq_risp_l": "SPL 44%, CUT 28%, FB 24%, SL 4%"
     },
     {
-      "team": "MAY",
-      "name": "Samuel Reyes",
-      "mlb_id": 672795,
+      "team": "PON",
+      "name": "Jonathan Bermudez",
+      "mlb_id": 642834,
       "official": true,
-      "source": "statsapi_feed_risp n=57",
+      "source": "savant_cache 642834.csv",
+      "risp_pitches_r": 14,
+      "risp_pitches_l": 25,
+      "freq_risp_r": "FB 43%, SW 36%, SL 14%, CH 7%",
+      "freq_risp_l": "FB 48%, SW 28%, SL 24%"
+    },
+    {
+      "team": "PON",
+      "name": "Harold Cortijo",
+      "mlb_id": 676435,
+      "official": true,
+      "source": "existing_arsenal_count_hand_mix.risp",
       "risp_pitches_r": 5,
-      "risp_pitches_l": 5,
-      "freq_risp_r": "SL 60%, CB 40%",
-      "freq_risp_l": "CB 60%, FB 40%"
-    },
-    {
-      "team": "MAY",
-      "name": "Fernando Abad",
-      "mlb_id": 472551,
-      "official": true,
-      "source": "statsapi_feed_risp n=122",
-      "risp_pitches_r": 10,
-      "risp_pitches_l": 2,
-      "freq_risp_r": "FB 30%, CH 30%, CB 30%, SNK 10%",
-      "freq_risp_l": "CB 50%, SNK 50%"
-    },
-    {
-      "team": "MAY",
-      "name": "Keury Mella",
-      "mlb_id": 622492,
-      "official": true,
-      "source": "statsapi_feed_risp n=153",
-      "risp_pitches_r": 32,
-      "risp_pitches_l": 31,
-      "freq_risp_r": "SL 44%, SNK 38%, FB 16%, CB 3%",
-      "freq_risp_l": "SNK 55%, FB 26%, SL 10%, CH 6%"
+      "risp_pitches_l": 1,
+      "freq_risp_r": "CB 40%, FB 40%, CH 20%",
+      "freq_risp_l": "CH 100%"
     },
     {
       "team": "PON",
       "name": "Conner Floyd",
-      "mlb_id": -560516092,
+      "mlb_id": 845266,
       "official": true,
       "source": "restored_synergy_risp@d899278",
       "risp_pitches_r": 17,
@@ -383,11 +505,11 @@
       "name": "Andrew Marrero",
       "mlb_id": 687817,
       "official": true,
-      "source": "statsapi_feed_risp n=29",
-      "risp_pitches_r": 0,
-      "risp_pitches_l": 4,
-      "freq_risp_r": "",
-      "freq_risp_l": "SNK 75%, FB 25%"
+      "source": "existing_arsenal_count_hand_mix.risp",
+      "risp_pitches_r": 5,
+      "risp_pitches_l": 18,
+      "freq_risp_r": "SL 80%, SNK 20%",
+      "freq_risp_l": "SNK 44%, FB 22%, SL 17%, CH 17%"
     },
     {
       "team": "PON",
@@ -403,13 +525,35 @@
     {
       "team": "PON",
       "name": "Hector Quinones",
-      "mlb_id": -346674215,
+      "mlb_id": 676952,
       "official": true,
       "source": "restored_synergy_risp@d899278",
       "risp_pitches_r": 79,
       "risp_pitches_l": 13,
       "freq_risp_r": "FB 49%, SL 27%, SPL 20%, CH 4%",
       "freq_risp_l": "FB 46%, CH 23%, SPL 23%, SL 8%"
+    },
+    {
+      "team": "PON",
+      "name": "Lenny Torres",
+      "mlb_id": 678013,
+      "official": true,
+      "source": "statsapi_feed_risp n=150",
+      "risp_pitches_r": 28,
+      "risp_pitches_l": 36,
+      "freq_risp_r": "SL 36%, FB 32%, SNK 32%",
+      "freq_risp_l": "FB 42%, SNK 33%, SL 25%"
+    },
+    {
+      "team": "PON",
+      "name": "Nick Trabacchi",
+      "mlb_id": 806713,
+      "official": true,
+      "source": "savant_cache 806713.csv",
+      "risp_pitches_r": 9,
+      "risp_pitches_l": 4,
+      "freq_risp_r": "SL 67%, FB 22%, CUT 11%",
+      "freq_risp_l": "FB 75%, SL 25%"
     },
     {
       "team": "PON",
@@ -479,6 +623,17 @@
     },
     {
       "team": "SJU",
+      "name": "Ryder Ryan",
+      "mlb_id": 656924,
+      "official": true,
+      "source": "statsapi_feed_risp n=128",
+      "risp_pitches_r": 1,
+      "risp_pitches_l": 9,
+      "freq_risp_r": "SNK 100%",
+      "freq_risp_l": "CH 33%, SL 33%, FB 22%, SNK 11%"
+    },
+    {
+      "team": "SJU",
       "name": "Giovanni Soto",
       "mlb_id": 543803,
       "official": true,
@@ -523,7 +678,7 @@
       "mlb_id": 543071,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (163 pitches); official IP 18.1"
+      "source": "Last 50.0 IP (18.1 LBPRC + 31.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "SAN",
@@ -531,7 +686,7 @@
       "mlb_id": 800514,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (158 pitches); official IP 14.1"
+      "source": "Last 52.0 IP (14.1 LBPRC + 37.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AA Southern Lea"
     },
     {
       "team": "SAN",
@@ -539,7 +694,7 @@
       "mlb_id": 681154,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (96 pitches); official IP 11.1"
+      "source": "Last 51.0 IP (11.1 LBPRC + 39.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Winter Liga Ven"
     },
     {
       "team": "SAN",
@@ -547,7 +702,7 @@
       "mlb_id": 673933,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (252 pitches); official IP 21.1"
+      "source": "Last 51.0 IP (21.1 LBPRC + 29.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Caribbea"
     },
     {
       "team": "SAN",
@@ -555,7 +710,7 @@
       "mlb_id": -286366361,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (192 pitches); official IP 17.0"
+      "source": "Last 17.0 IP (17.0 LBPRC + 0.0 other); LBPRC 2026-27 official table"
     },
     {
       "team": "SAN",
@@ -563,15 +718,7 @@
       "mlb_id": 688965,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (198 pitches); official IP 15.1"
-    },
-    {
-      "team": "SAN",
-      "name": "Eduardo Rivera",
-      "mlb_id": 700842,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (212 pitches); official IP 14.2"
+      "source": "Last 25.0 IP (15.1 LBPRC + 9.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de"
     },
     {
       "team": "SAN",
@@ -587,7 +734,7 @@
       "mlb_id": 687560,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (11 pitches); official IP 18.2"
+      "source": "Last 53.2 IP (18.2 LBPRC + 35.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "SAN",
@@ -595,7 +742,7 @@
       "mlb_id": 444354,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (165 pitches); official IP 24.1"
+      "source": "Last 53.2 IP (24.1 LBPRC + 29.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Caribbea"
     },
     {
       "team": "SAN",
@@ -603,7 +750,7 @@
       "mlb_id": 815048,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (83 pitches); official IP 14.2"
+      "source": "Last 51.1 IP (14.2 LBPRC + 36.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AA Texas League"
     },
     {
       "team": "SAN",
@@ -643,15 +790,7 @@
       "mlb_id": 676221,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (126 pitches); official IP 10.2"
-    },
-    {
-      "team": "CAG",
-      "name": "Tanner Burns",
-      "mlb_id": 669142,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (85 pitches); official IP 21.2"
+      "source": "Last 50.0 IP (11.1 LBPRC + 38.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Frontier Le"
     },
     {
       "team": "CAG",
@@ -667,15 +806,7 @@
       "mlb_id": 669416,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (92 pitches); official IP 15.2"
-    },
-    {
-      "team": "CAG",
-      "name": "John McMillon",
-      "mlb_id": 669111,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (92 pitches); official IP 11.0"
+      "source": "Last 51.1 IP (17.2 LBPRC + 33.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro South"
     },
     {
       "team": "CAG",
@@ -683,7 +814,7 @@
       "mlb_id": -840626507,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (109 pitches); official IP 14.0"
+      "source": "Last 16.0 IP (16.0 LBPRC + 0.0 other); LBPRC 2026-27 official table"
     },
     {
       "team": "CAG",
@@ -691,7 +822,7 @@
       "mlb_id": 683068,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (78 pitches); official IP 11.1"
+      "source": "Last 50.0 IP (11.1 LBPRC + 38.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AAA Internation"
     },
     {
       "team": "CAG",
@@ -699,23 +830,15 @@
       "mlb_id": -831444931,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (83 pitches); official IP 13.2"
+      "source": "Last 23.0 IP (0.0 LBPRC + 23.0 other); 2025 LMB Mexican League"
     },
     {
       "team": "CAG",
       "name": "Edwin Sanchez",
-      "mlb_id": -217783280,
+      "mlb_id": 835958,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (6.1 LBPRC + 23.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Frontier Lea"
-    },
-    {
-      "team": "CAG",
-      "name": "Tyler Santana",
-      "mlb_id": 687825,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (106 pitches); official IP 19.0"
+      "source": "Last 38.0 IP (6.1 LBPRC + 31.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Frontier Lea"
     },
     {
       "team": "CAG",
@@ -723,7 +846,7 @@
       "mlb_id": 502327,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (272 pitches); official IP 17.0"
+      "source": "Last 50.0 IP (18.1 LBPRC + 31.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "CAG",
@@ -731,7 +854,7 @@
       "mlb_id": 670369,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (58 pitches); official IP 11.0"
+      "source": "Last 50.0 IP (12.0 LBPRC + 38.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "CAG",
@@ -740,14 +863,6 @@
       "official": false,
       "why": "no pitch sample / no arsenal row",
       "source": ""
-    },
-    {
-      "team": "CAG",
-      "name": "Harold Cortijo",
-      "mlb_id": -649396027,
-      "official": false,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (39 pitches); official IP 12.2"
     },
     {
       "team": "CAG",
@@ -760,10 +875,10 @@
     {
       "team": "CAG",
       "name": "Carlos Francisco",
-      "mlb_id": -1494881959,
+      "mlb_id": 687956,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (60 pitches); official IP 11.0"
+      "source": "Last 50.0 IP (11.0 LBPRC + 39.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "CAG",
@@ -776,18 +891,10 @@
     {
       "team": "CAG",
       "name": "Matt Givin",
-      "mlb_id": -1960435595,
+      "mlb_id": 676769,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (117 pitches); official IP 20.0"
-    },
-    {
-      "team": "CAG",
-      "name": "Devereaux Harrison",
-      "mlb_id": -610555581,
-      "official": false,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (7.0 LBPRC + 23.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AAA Internationa"
+      "source": "Last 50.0 IP (20.0 LBPRC + 30.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "CAG",
@@ -800,18 +907,18 @@
     {
       "team": "CAG",
       "name": "Rafael Kelly",
-      "mlb_id": -2448017322,
+      "mlb_id": 670908,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 34.2 IP (9.0 LBPRC + 25.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Liga Mexi"
+      "source": "Last 52.0 IP (9.0 LBPRC + 43.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Liga Mexi"
     },
     {
       "team": "CAG",
       "name": "Jorhan LaBoy",
       "mlb_id": -1154622184,
       "official": false,
-      "why": "no pitch sample / no arsenal row",
-      "source": ""
+      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
+      "source": "Last 50.0 IP (0.0 LBPRC + 50.0 other); 2026 NCAA Southwestern Athletic Conference"
     },
     {
       "team": "CAG",
@@ -820,14 +927,6 @@
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "nov30_public_stub_no_arsenal"
-    },
-    {
-      "team": "CAG",
-      "name": "Andrew Marrero",
-      "mlb_id": -2193661329,
-      "official": false,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (123 pitches); official IP 15.0"
     },
     {
       "team": "CAG",
@@ -840,10 +939,10 @@
     {
       "team": "CAG",
       "name": "Michael Martinez",
-      "mlb_id": -2220846129,
+      "mlb_id": -286366361,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (192 pitches); official IP 17.0"
+      "source": "Last 17.0 IP (17.0 LBPRC + 0.0 other); LBPRC 2026-27 official table"
     },
     {
       "team": "CAG",
@@ -864,34 +963,26 @@
     {
       "team": "CAG",
       "name": "Angel Reyes",
-      "mlb_id": -2545890377,
+      "mlb_id": 681938,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (42 pitches); official IP 16.0"
-    },
-    {
-      "team": "CAG",
-      "name": "Eduardo Rivera",
-      "mlb_id": -571401752,
-      "official": false,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (212 pitches); official IP 14.2"
+      "source": "Last 50.1 IP (16.2 LBPRC + 33.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Atlantic Le"
     },
     {
       "team": "CAG",
       "name": "Jerryell Rivera",
-      "mlb_id": -2805099736,
+      "mlb_id": 676219,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (17 pitches); official IP 12.2"
+      "source": "Last 50.1 IP (12.2 LBPRC + 37.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "CAG",
       "name": "Leonardo Rodriguez",
-      "mlb_id": -1216701706,
+      "mlb_id": -426239217,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (74 pitches); official IP 14.1"
+      "source": "Last 43.1 IP (0.0 LBPRC + 43.1 other); 2025 Ind Frontier League"
     },
     {
       "team": "CAG",
@@ -904,18 +995,18 @@
     {
       "team": "CAG",
       "name": "Luke Stofel",
-      "mlb_id": -1705016383,
+      "mlb_id": 814477,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (9.2 LBPRC + 20.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwes"
+      "source": "Last 50.0 IP (9.2 LBPRC + 40.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwes"
     },
     {
       "team": "CAG",
       "name": "Josh Trentadue",
-      "mlb_id": -395855066,
+      "mlb_id": 815048,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (83 pitches); official IP 14.2"
+      "source": "Last 51.1 IP (14.2 LBPRC + 36.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AA Texas League"
     },
     {
       "team": "CAG",
@@ -936,18 +1027,10 @@
     {
       "team": "CAR",
       "name": "Jose Acosta",
-      "mlb_id": -574529855,
+      "mlb_id": 845182,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 30.0 IP (0.2 LBPRC + 29.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Ind Atlantic Lea"
-    },
-    {
-      "team": "CAR",
-      "name": "Osvaldo Berrios",
-      "mlb_id": 676047,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (153 pitches); official IP 14.2"
     },
     {
       "team": "CAR",
@@ -955,7 +1038,7 @@
       "mlb_id": -3872462934,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (52 pitches); official IP 12.1"
+      "source": "Last 9.2 IP (0.0 LBPRC + 9.2 other); 2025 Winter Liga de Béisbol Profesional Roberto Clemente"
     },
     {
       "team": "CAR",
@@ -963,7 +1046,7 @@
       "mlb_id": 676769,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (117 pitches); official IP 20.0"
+      "source": "Last 50.0 IP (20.0 LBPRC + 30.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "CAR",
@@ -971,7 +1054,7 @@
       "mlb_id": 689214,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (92 pitches); official IP 14.0"
+      "source": "Last 51.0 IP (15.0 LBPRC + 36.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Liga Mex"
     },
     {
       "team": "CAR",
@@ -980,14 +1063,6 @@
       "official": false,
       "why": "no pitch sample / no arsenal row",
       "source": ""
-    },
-    {
-      "team": "CAR",
-      "name": "Chris Kachmar",
-      "mlb_id": 690148,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (152 pitches); official IP 25.2"
     },
     {
       "team": "CAR",
@@ -1000,10 +1075,10 @@
     {
       "team": "CAR",
       "name": "Josh Mollerus",
-      "mlb_id": -173128057,
+      "mlb_id": 802979,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (2.0 LBPRC + 28.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 AA Texas League,"
+      "source": "Last 50.0 IP (2.0 LBPRC + 48.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 AA Texas League,"
     },
     {
       "team": "CAR",
@@ -1019,12 +1094,12 @@
       "mlb_id": 806309,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (78 pitches); official IP 13.0"
+      "source": "Last 20.2 IP (13.0 LBPRC + 7.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2022 LBPRC Liga de Be"
     },
     {
       "team": "CAR",
       "name": "Ramon Rodriguez",
-      "mlb_id": -129371721,
+      "mlb_id": 845252,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 30.0 IP (8.2 LBPRC + 21.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 NCAA Mountain Ea"
@@ -1050,8 +1125,8 @@
       "name": "Bryan Marrero",
       "mlb_id": -176877749,
       "official": true,
-      "why": "no pitch sample / no arsenal row",
-      "source": ""
+      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
+      "source": "Last 11.1 IP (11.1 LBPRC + 0.0 other); LBPRC 2026-27 official table"
     },
     {
       "team": "CAR",
@@ -1072,7 +1147,7 @@
     {
       "team": "MAY",
       "name": "Shadai Colon",
-      "mlb_id": -198603702,
+      "mlb_id": 699718,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 3.2 IP (1.0 LBPRC + 2.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2023 NCAA College Baseb"
@@ -1080,10 +1155,10 @@
     {
       "team": "MAY",
       "name": "Luis Leroy Cruz",
-      "mlb_id": -3825261661,
+      "mlb_id": 543071,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (163 pitches); official IP 18.1"
+      "source": "Last 50.0 IP (18.1 LBPRC + 31.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "MAY",
@@ -1099,7 +1174,7 @@
       "mlb_id": 687956,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (60 pitches); official IP 11.0"
+      "source": "Last 50.0 IP (11.0 LBPRC + 39.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "MAY",
@@ -1107,7 +1182,7 @@
       "mlb_id": 670908,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 34.2 IP (9.0 LBPRC + 25.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Liga Mexi"
+      "source": "Last 52.0 IP (9.0 LBPRC + 43.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 Winter Liga Mexi"
     },
     {
       "team": "MAY",
@@ -1120,7 +1195,7 @@
     {
       "team": "MAY",
       "name": "Luis Ramos",
-      "mlb_id": 624401,
+      "mlb_id": 489228,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 3.1 IP (3.1 LBPRC + 0.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente"
@@ -1131,15 +1206,15 @@
       "mlb_id": 681938,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (42 pitches); official IP 16.0"
+      "source": "Last 50.1 IP (16.2 LBPRC + 33.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Atlantic Le"
     },
     {
       "team": "MAY",
       "name": "Bryant Salgado",
-      "mlb_id": -827088231,
+      "mlb_id": 687560,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (11 pitches); official IP 18.2"
+      "source": "Last 53.2 IP (18.2 LBPRC + 35.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "MAY",
@@ -1147,15 +1222,15 @@
       "mlb_id": 814477,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (9.2 LBPRC + 20.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwes"
+      "source": "Last 50.0 IP (9.2 LBPRC + 40.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwes"
     },
     {
       "team": "MAY",
       "name": "Alexander Castro",
-      "mlb_id": 669418,
+      "mlb_id": -3872462934,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (52 pitches); official IP 12.1"
+      "source": "Last 9.2 IP (0.0 LBPRC + 9.2 other); 2025 Winter Liga de Béisbol Profesional Roberto Clemente"
     },
     {
       "team": "MAY",
@@ -1168,18 +1243,10 @@
     {
       "team": "PON",
       "name": "John Aponte",
-      "mlb_id": -539643335,
+      "mlb_id": 845179,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 1.1 IP (1.1 LBPRC + 0.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente"
-    },
-    {
-      "team": "PON",
-      "name": "Jonathan Bermudez",
-      "mlb_id": 642834,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (143 pitches); official IP 21.1"
     },
     {
       "team": "PON",
@@ -1187,7 +1254,7 @@
       "mlb_id": 693702,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (97 pitches); official StatsAPI 4.2 IP / 4 G / 47 pitches (Dec 7–13). Thin-arm "
+      "source": "Last 50.1 IP (4.2 LBPRC + 45.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2024 other pro Northw"
     },
     {
       "team": "PON",
@@ -1195,15 +1262,7 @@
       "mlb_id": 592222,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (86 pitches); official IP 14.1"
-    },
-    {
-      "team": "PON",
-      "name": "Harold Cortijo",
-      "mlb_id": 676435,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (39 pitches); official IP 12.2"
+      "source": "Last 50.1 IP (14.1 LBPRC + 36.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Mexican Lea"
     },
     {
       "team": "PON",
@@ -1211,15 +1270,15 @@
       "mlb_id": 806586,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (108 pitches); official IP 11.0"
+      "source": "Last 51.1 IP (12.0 LBPRC + 39.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "PON",
       "name": "Jorhan Laboy",
       "mlb_id": -259860308,
       "official": true,
-      "why": "no pitch sample / no arsenal row",
-      "source": ""
+      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
+      "source": "Last 50.0 IP (0.0 LBPRC + 50.0 other); 2026 NCAA Southwestern Athletic Conference"
     },
     {
       "team": "PON",
@@ -1235,23 +1294,7 @@
       "mlb_id": 692937,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (129 pitches); official IP 16.0"
-    },
-    {
-      "team": "PON",
-      "name": "Lenny Torres",
-      "mlb_id": 678013,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (607 pitches); official IP 14.2"
-    },
-    {
-      "team": "PON",
-      "name": "Nick Trabacchi",
-      "mlb_id": 806713,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (6.0 LBPRC + 24.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwes"
+      "source": "Last 50.0 IP (16.0 LBPRC + 34.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "PON",
@@ -1283,12 +1326,12 @@
       "mlb_id": 805749,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (166 pitches); official IP 20.0"
+      "source": "Last 50.0 IP (20.0 LBPRC + 30.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 LMB Mexican Lea"
     },
     {
       "team": "SJU",
       "name": "Anthony Borrero",
-      "mlb_id": -579003596,
+      "mlb_id": 845171,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
       "source": "Last 30.0 IP (2.0 LBPRC + 28.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Ind Atlantic Lea"
@@ -1307,7 +1350,7 @@
       "mlb_id": 671045,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (32 pitches); official IP 13.1"
+      "source": "Last 51.2 IP (13.2 LBPRC + 38.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "SJU",
@@ -1315,7 +1358,7 @@
       "mlb_id": 621248,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Baseball Savant / Statcast MLB 2021–2022"
+      "source": "Last 50.1 IP (11.1 LBPRC + 39.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Mexic"
     },
     {
       "team": "SJU",
@@ -1323,7 +1366,7 @@
       "mlb_id": -405746445,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (178 pitches)"
+      "source": "Last 16.2 IP (16.2 LBPRC + 0.0 other); LBPRC 2026-27 official table"
     },
     {
       "team": "SJU",
@@ -1347,7 +1390,7 @@
       "mlb_id": 703211,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (80 pitches); official IP 10.2"
+      "source": "Last 50.0 IP (10.2 LBPRC + 39.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "SJU",
@@ -1355,7 +1398,7 @@
       "mlb_id": 676219,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (17 pitches); official IP 12.2"
+      "source": "Last 50.1 IP (12.2 LBPRC + 37.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "SJU",
@@ -1363,7 +1406,7 @@
       "mlb_id": 572077,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (80 pitches); official IP 23.2"
+      "source": "Last 50.0 IP (24.0 LBPRC + 26.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga d"
     },
     {
       "team": "SJU",
@@ -1371,15 +1414,7 @@
       "mlb_id": -426239217,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (74 pitches); official IP 14.1"
-    },
-    {
-      "team": "SJU",
-      "name": "Ryder Ryan",
-      "mlb_id": 656924,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (80 pitches); official IP 25.2"
+      "source": "Last 43.1 IP (0.0 LBPRC + 43.1 other); 2025 Ind Frontier League"
     },
     {
       "team": "SJU",
@@ -1395,7 +1430,7 @@
       "mlb_id": 805749,
       "official": false,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Trackman LBPRC 2026-27 pitcherAggregated (166 pitches); official IP 20.0"
+      "source": "Last 50.0 IP (20.0 LBPRC + 30.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 LMB Mexican Lea"
     },
     {
       "team": "SJU",
@@ -1411,23 +1446,23 @@
       "mlb_id": 802993,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.0 IP (0.0 LBPRC + 30.0 other); 2026 Winter Liga Venezuela Beisbol Profesional, 2026 IND Mexican League"
-    },
-    {
-      "team": "SJU",
-      "name": "Jean Felix Ortega",
-      "mlb_id": 458960,
-      "official": true,
-      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.1 IP (0.2 LBPRC + 29.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de"
+      "source": "Last 50.2 IP (0.0 LBPRC + 50.2 other); 2026 Winter Liga Venezuela Beisbol Profesional, 2026 other pro Mexican League, 20"
     },
     {
       "team": "SJU",
       "name": "Jean Ortega",
-      "mlb_id": -2190783514,
+      "mlb_id": 458960,
       "official": true,
       "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
-      "source": "Last 30.1 IP (0.2 LBPRC + 29.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de"
+      "source": "Last 50.0 IP (0.2 LBPRC + 49.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de"
+    },
+    {
+      "team": "SJU",
+      "name": "Jean Ortega",
+      "mlb_id": 458960,
+      "official": true,
+      "why": "Trackman/LBPRC sample has pitch types but no runner occupancy; no StatsAPI/Savant RISP sample and no prior Synergy RISP bucket",
+      "source": "Last 50.0 IP (0.2 LBPRC + 49.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de"
     }
   ]
 }

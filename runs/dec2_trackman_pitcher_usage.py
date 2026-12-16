@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Dec 2: refresh pitch USAGE from LBPRC 2026 Trackman (vs LHH / vs RHH) for pitchers with >10 IP.
+"""Dec 2: refresh pitch USAGE from LBPRC 2026 Trackman (vs LHH / vs RHH) for pitchers with ≥30 IP.
 
 Rules
-  * Gate: strictly > 10.0 IP in data/lbprc_2026_27_pitching.json (outs-based, 10.1 = 10 1/3 IP).
+  * Gate: ≥ 30.0 IP in data/lbprc_2026_27_pitching.json (outs-based). Under 30 → PR+summer blend.
   * Source: data/trackman/pitchers_hand/*.json (runs/dec2_trackman_pitcher_hand_pull.py) —
     pitcherAggregated/generate with playerHandedness = Left / Right (= batter side; L + R == Both).
     Files for the same pitcher on multiple teams are pooled by pitch count.
@@ -38,7 +38,8 @@ sys.path.insert(0, str(ROOT))
 import build_ligapr_daily as ligapr  # noqa: E402
 
 DATA = ROOT / "data"
-IP_MIN = 10.0  # strictly greater
+# Pure Trackman usage gate raised to ≥30 IP (Dec 16 policy). Under 30 → PR+summer blend.
+IP_MIN = 30.0  # inclusive (≥30.0 IP)
 MIN_HAND_N = 8  # Trackman pitches vs a batter side needed to use that side
 CODE = {
     "FourSeam": "FF",
@@ -198,7 +199,7 @@ def main() -> None:
     for team, rows in (pitching.get("teams") or {}).items():
         for r in rows or []:
             v = ip_float(r.get("ip"))
-            if v is not None and v > IP_MIN:
+            if v is not None and v >= IP_MIN:
                 qualified.append((team, r["name"], r["ip"]))
 
     adv_path = DATA / "advance_opposing_pitchers.json"
@@ -307,7 +308,7 @@ def main() -> None:
 
     summary = {
         "updated": now,
-        "gate": "IP > 10.0 in 2026-27 LBPRC (lbprc_2026_27_pitching.json)",
+        "gate": "IP ≥ 30.0 in 2026-27 LBPRC (lbprc_2026_27_pitching.json); under 30 → PR+summer blend",
         "min_hand_n": MIN_HAND_N,
         "n_qualified": len(qualified),
         "n_updated": len(updated),

@@ -23,6 +23,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 TM = DATA / "trackman"
 REPORT = ROOT / "runs" / "dec14_lbprc_trackman_refresh_report.json"
+# Pure Trackman/PR switchover: ≥30.0 official LBPRC IP (90 outs). Under that → blend path.
+PURE_TRACKMAN_OUTS = 90
+BLEND_TARGET_OUTS = 150  # documented pair: blend up to 50 IP when under pure floor
 
 CODE = {
     "FourSeam": "FF",
@@ -1755,7 +1758,9 @@ def main() -> None:
             "trackman_pitches": (tm or {}).get("pitches") or 0,
             "trackman_file": str((tm or {}).get("path").relative_to(ROOT)) if tm else None,
         }
-        if outs > 30 and tm and (tm["pitches"] > 0 or tm["located"] > 0):
+        # Pure Trackman/PR only once official LBPRC IP reaches 30.0+; under that, leave for
+        # PR + most-recent-summer blend (up to 50 IP combined) in dec14_last30_innings_fill.
+        if outs >= PURE_TRACKMAN_OUTS and tm and (tm["pitches"] > 0 or tm["located"] > 0):
             arsenal = merge_tm_stats(((tm["doc"].get("stats_by_pitch_type") or {}).get("statsByPitchType")) or [])
             hand = find_pitcher_hand(team, name, tm["slug"])
             pit_rows = [r for r in pbp if names_match(r.get("pitcher") or "", name) or names_match(r.get("pitcher") or "", tm.get("name") or "")]
@@ -1855,10 +1860,13 @@ def main() -> None:
             report["pitchers_updated"].append(rec)
         else:
             rec["status"] = "old data left"
-            if outs <= 30:
-                rec["reason"] = f"official 2026-27 IP {ip} is 10 or fewer"
+            if outs < PURE_TRACKMAN_OUTS:
+                rec["reason"] = (
+                    f"official 2026-27 IP {ip} is under 30 "
+                    "(blend PR Trackman + most recent summer up to 50 IP)"
+                )
             elif not tm:
-                rec["reason"] = "official IP over 10 but no on-disk Trackman pitcher file"
+                rec["reason"] = "official IP ≥30 but no on-disk Trackman pitcher file"
             else:
                 rec["reason"] = "Trackman file has no pitch sample"
             report["pitchers_left"].append(rec)
@@ -1988,16 +1996,26 @@ def main() -> None:
     dump_json(DATA / "pregame_tth_pop.json", docs["tth"], compact=False)
 
     html = (ROOT / "pregame.html").read_text()
-    html2 = html.replace("const ASSET_V = 'san435';", "const ASSET_V = 'san436';")
-    if html2 == html:
-        raise SystemExit("ASSET_V san435 not found")
-    (ROOT / "pregame.html").write_text(html2)
+    m = re.search(r"const ASSET_V = '(san(\d+))'", html)
+    if not m:
+        raise SystemExit("ASSET_V not found")
+    old_v, num = m.group(1), int(m.group(2))
+    new_v = f"san{num + 1}"
+    (ROOT / "pregame.html").write_text(
+        html.replace(f"const ASSET_V = '{old_v}'", f"const ASSET_V = '{new_v}'", 1)
+    )
 
     report["spray_sha_after"] = file_sha(DATA / "pregame_spray_charts.json")
     report["positioning_sha_after"] = file_sha(DATA / "positioning_v2.json")
     report["spray_untouched"] = report["spray_sha_after"] == spray_hash
     report["positioning_untouched"] = report["positioning_sha_after"] == pos_hash
-    report["ASSET_V"] = "san435 -> san436"
+    report["ASSET_V"] = f"{old_v} -> {new_v}"
+    report["pitcher_ip_policy"] = {
+        "pure_trackman_ip": 30,
+        "blend_target_ip": 50,
+        "pure_trackman_outs": PURE_TRACKMAN_OUTS,
+        "blend_target_outs": BLEND_TARGET_OUTS,
+    }
     report["counts"] = {
         "hitters_updated": len(report["hitters_updated"]),
         "hitters_left": len(report["hitters_left"]),
