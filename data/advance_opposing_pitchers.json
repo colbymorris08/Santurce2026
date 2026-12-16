@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:20:34Z",
+  "updated": "2026-12-16T14:58:43Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -9211,7 +9211,70 @@
       "statcast_source": "trackman_lbprc_2026",
       "note": "PR+summer blend (≤50 IP): 16.0 LBPRC + 0.0 other recent = 16.0 IP (n/a to n/a). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (109 pitches; LBPRC Trackman aggregated 109 pitches (no dated PBP in window)).",
       "throws": "R",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 226,
+            "usage": 63.3
+          },
+          {
+            "type": "SL",
+            "pitches": 123,
+            "usage": 34.5
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 2.2
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 172,
+            "usage": 51.0
+          },
+          {
+            "type": "FF",
+            "pitches": 152,
+            "usage": 45.1
+          },
+          {
+            "type": "CH",
+            "pitches": 12,
+            "usage": 3.6
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.3
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 795,
+            "usage": 58.6
+          },
+          {
+            "type": "SL",
+            "pitches": 507,
+            "usage": 37.4
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 3.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5dd5dec14b8b4e95c8bbde6a",
@@ -9519,7 +9582,95 @@
         }
       },
       "player_id": 488880,
-      "note": "PR+summer blend (≤50 IP): 7.2 LBPRC + 44.2 other recent = 52.1 IP (2024-12-04 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (106 pitches; LBPRC Trackman aggregated 106 pitches (no dated PBP in window)). 13 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 7.2 LBPRC + 44.2 other recent = 52.1 IP (2024-12-04 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (106 pitches; LBPRC Trackman aggregated 106 pitches (no dated PBP in window)). 13 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 48,
+            "usage": 36.9
+          },
+          {
+            "type": "FF",
+            "pitches": 43,
+            "usage": 33.1
+          },
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 16.2
+          },
+          {
+            "type": "CU",
+            "pitches": 15,
+            "usage": 11.5
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 1.5
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.8
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 56,
+            "usage": 43.1
+          },
+          {
+            "type": "FF",
+            "pitches": 42,
+            "usage": 32.3
+          },
+          {
+            "type": "SL",
+            "pitches": 30,
+            "usage": 23.1
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.5
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 179,
+            "usage": 36.0
+          },
+          {
+            "type": "CH",
+            "pitches": 153,
+            "usage": 30.8
+          },
+          {
+            "type": "SL",
+            "pitches": 141,
+            "usage": 28.4
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 3.6
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 0.8
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 0.4
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5f99b13972b306000157fe99",
@@ -10058,7 +10209,115 @@
       "throws": "R",
       "player_id": 669416,
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FC",
+            "pitches": 57,
+            "usage": 37.7
+          },
+          {
+            "type": "FF",
+            "pitches": 48,
+            "usage": 31.8
+          },
+          {
+            "type": "CU",
+            "pitches": 32,
+            "usage": 21.2
+          },
+          {
+            "type": "ST",
+            "pitches": 7,
+            "usage": 4.6
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 2.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 2.0
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CU",
+            "pitches": 76,
+            "usage": 45.2
+          },
+          {
+            "type": "FC",
+            "pitches": 38,
+            "usage": 22.6
+          },
+          {
+            "type": "FF",
+            "pitches": 33,
+            "usage": 19.6
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 6.0
+          },
+          {
+            "type": "ST",
+            "pitches": 9,
+            "usage": 5.4
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 1.2
+          }
+        ],
+        "overall": [
+          {
+            "type": "FC",
+            "pitches": 208,
+            "usage": 35.4
+          },
+          {
+            "type": "FF",
+            "pitches": 161,
+            "usage": 27.4
+          },
+          {
+            "type": "CU",
+            "pitches": 153,
+            "usage": 26.0
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 4.1
+          },
+          {
+            "type": "ST",
+            "pitches": 24,
+            "usage": 4.1
+          },
+          {
+            "type": "CH",
+            "pitches": 17,
+            "usage": 2.9
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5a4cbda4c6deb2ec2b2a6f96",
@@ -10459,7 +10718,95 @@
         ]
       },
       "note": "PR+summer blend (≤50 IP): 12.0 LBPRC + 38.0 other recent = 50.0 IP (2025-07-26 to 2026-12-15). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (58 pitches; LBPRC Trackman aggregated 58 pitches (no dated PBP in window)). 33 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "player_id": 670369
+      "player_id": 670369,
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 57,
+            "usage": 57.0
+          },
+          {
+            "type": "CH",
+            "pitches": 20,
+            "usage": 20.0
+          },
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 17.0
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 5.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 52,
+            "usage": 42.3
+          },
+          {
+            "type": "FF",
+            "pitches": 42,
+            "usage": 34.1
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 19.5
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 2.4
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 1.6
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 180,
+            "usage": 45.1
+          },
+          {
+            "type": "CH",
+            "pitches": 128,
+            "usage": 32.1
+          },
+          {
+            "type": "SL",
+            "pitches": 70,
+            "usage": 17.5
+          },
+          {
+            "type": "SI",
+            "pitches": 13,
+            "usage": 3.3
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 1.5
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 0.5
+          }
+        ]
+      }
     },
     {
       "synergy_id": null,
@@ -12240,7 +12587,105 @@
       },
       "window_used": "PR+summer blend (≤50 IP): 12.2 LBPRC + 37.2 other recent = 50.1 IP (2026-05-13 to 2026-12-15). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (116 pitches; LBPRC Trackman aggregated 116 pitches (no dated PBP in window)). 33 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 80,
+            "usage": 33.6
+          },
+          {
+            "type": "CH",
+            "pitches": 58,
+            "usage": 24.4
+          },
+          {
+            "type": "FC",
+            "pitches": 49,
+            "usage": 20.6
+          },
+          {
+            "type": "SL",
+            "pitches": 41,
+            "usage": 17.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 3.4
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.8
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 102,
+            "usage": 40.5
+          },
+          {
+            "type": "FF",
+            "pitches": 89,
+            "usage": 35.3
+          },
+          {
+            "type": "SL",
+            "pitches": 41,
+            "usage": 16.3
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 6.0
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 2.0
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 348,
+            "usage": 39.1
+          },
+          {
+            "type": "CH",
+            "pitches": 275,
+            "usage": 30.9
+          },
+          {
+            "type": "SL",
+            "pitches": 123,
+            "usage": 13.8
+          },
+          {
+            "type": "FC",
+            "pitches": 107,
+            "usage": 12.0
+          },
+          {
+            "type": "SI",
+            "pitches": 32,
+            "usage": 3.6
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 0.3
+          },
+          {
+            "type": "PO",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "name": "John McMillon",
@@ -12961,7 +13406,90 @@
       "note": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2026-08-31 to 2026-12-14). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (126 pitches; LBPRC Trackman aggregated 126 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 676221,
       "window_used": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2026-08-31 to 2026-12-14). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (126 pitches; LBPRC Trackman aggregated 126 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "view": "hitter"
+      "view": "hitter",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 119,
+            "usage": 64.3
+          },
+          {
+            "type": "SL",
+            "pitches": 31,
+            "usage": 16.8
+          },
+          {
+            "type": "CH",
+            "pitches": 30,
+            "usage": 16.2
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.6
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 1.1
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 76,
+            "usage": 43.7
+          },
+          {
+            "type": "SL",
+            "pitches": 54,
+            "usage": 31.0
+          },
+          {
+            "type": "CH",
+            "pitches": 36,
+            "usage": 20.7
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 2.9
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 380,
+            "usage": 51.0
+          },
+          {
+            "type": "SL",
+            "pitches": 176,
+            "usage": 23.6
+          },
+          {
+            "type": "CH",
+            "pitches": 164,
+            "usage": 22.0
+          },
+          {
+            "type": "SI",
+            "pitches": 18,
+            "usage": 2.4
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 0.9
+          }
+        ]
+      }
     },
     {
       "synergy_id": "57ceee025762021398ca545a",
@@ -13473,7 +14001,151 @@
       "player_id": 592254,
       "window_used": "PR+summer blend (≤50 IP): 27.1 LBPRC + 25.2 other recent = 53.0 IP (2025-11-21 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (234 pitches; LBPRC Trackman aggregated 234 pitches (no dated PBP in window)). 6 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 108,
+            "usage": 46.0
+          },
+          {
+            "type": "FC",
+            "pitches": 53,
+            "usage": 22.6
+          },
+          {
+            "type": "SL",
+            "pitches": 52,
+            "usage": 22.1
+          },
+          {
+            "type": "CH",
+            "pitches": 17,
+            "usage": 7.2
+          },
+          {
+            "type": "SV",
+            "pitches": 5,
+            "usage": 2.1
+          }
+        ],
+        "0-2": [
+          {
+            "type": "SV",
+            "pitches": 6,
+            "usage": 60.0
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 30.0
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "1-2": [
+          {
+            "type": "SV",
+            "pitches": 5,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 30.0
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 10.0
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "2-2": [
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 50.0
+          },
+          {
+            "type": "SV",
+            "pitches": 3,
+            "usage": 30.0
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 10.0
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 121,
+            "usage": 46.0
+          },
+          {
+            "type": "CH",
+            "pitches": 60,
+            "usage": 22.8
+          },
+          {
+            "type": "SL",
+            "pitches": 55,
+            "usage": 20.9
+          },
+          {
+            "type": "FC",
+            "pitches": 14,
+            "usage": 5.3
+          },
+          {
+            "type": "SV",
+            "pitches": 13,
+            "usage": 4.9
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 401,
+            "usage": 44.8
+          },
+          {
+            "type": "SL",
+            "pitches": 183,
+            "usage": 20.4
+          },
+          {
+            "type": "CH",
+            "pitches": 147,
+            "usage": 16.4
+          },
+          {
+            "type": "FC",
+            "pitches": 140,
+            "usage": 15.6
+          },
+          {
+            "type": "SV",
+            "pitches": 25,
+            "usage": 2.8
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5834aaa835be47a9276386f9",
@@ -14957,7 +15629,70 @@
         }
       },
       "player_id": 656479,
-      "note": "PR+summer blend (≤50 IP): 7.2 LBPRC + 44.2 other recent = 52.1 IP (2023-11-30 to 2026-11-27). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (69 pitches; LBPRC Trackman aggregated 69 pitches (no dated PBP in window)). 35 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 7.2 LBPRC + 44.2 other recent = 52.1 IP (2023-11-30 to 2026-11-27). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (69 pitches; LBPRC Trackman aggregated 69 pitches (no dated PBP in window)). 35 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 31,
+            "usage": 64.6
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 31.2
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 4.2
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 21,
+            "usage": 44.7
+          },
+          {
+            "type": "SL",
+            "pitches": 16,
+            "usage": 34.0
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 19.1
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 2.1
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 102,
+            "usage": 57.0
+          },
+          {
+            "type": "SL",
+            "pitches": 53,
+            "usage": 29.6
+          },
+          {
+            "type": "CH",
+            "pitches": 23,
+            "usage": 12.8
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.6
+          }
+        ]
+      }
     },
     {
       "synergy_id": "6058f92e7e2bdddc3d2bf33a",
@@ -15437,7 +16172,130 @@
       },
       "statcast_source": "trackman_lbprc_2026",
       "note": "PR+summer blend (≤50 IP): 0.0 LBPRC + 23.0 other recent = 23.0 IP (2025-08-31 to 2025-08-31). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (83 pitches; LBPRC Trackman aggregated 83 pitches (no dated PBP in window)).",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 50,
+            "usage": 49.0
+          },
+          {
+            "type": "SL",
+            "pitches": 28,
+            "usage": 27.5
+          },
+          {
+            "type": "FC",
+            "pitches": 14,
+            "usage": 13.7
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 3.9
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 2.0
+          },
+          {
+            "type": "SI",
+            "pitches": 2,
+            "usage": 2.0
+          },
+          {
+            "type": "PO",
+            "pitches": 1,
+            "usage": 1.0
+          },
+          {
+            "type": "IB",
+            "pitches": 1,
+            "usage": 1.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 49,
+            "usage": 42.6
+          },
+          {
+            "type": "FF",
+            "pitches": 44,
+            "usage": 38.3
+          },
+          {
+            "type": "FC",
+            "pitches": 10,
+            "usage": 8.7
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 6.1
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 2.6
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 185,
+            "usage": 43.9
+          },
+          {
+            "type": "SL",
+            "pitches": 132,
+            "usage": 31.4
+          },
+          {
+            "type": "FC",
+            "pitches": 57,
+            "usage": 13.5
+          },
+          {
+            "type": "FS",
+            "pitches": 15,
+            "usage": 3.6
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 3.3
+          },
+          {
+            "type": "SI",
+            "pitches": 7,
+            "usage": 1.7
+          },
+          {
+            "type": "PO",
+            "pitches": 4,
+            "usage": 1.0
+          },
+          {
+            "type": "IB",
+            "pitches": 4,
+            "usage": 1.0
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 0.7
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5a81ae14da5c2a4c98ae5f41",
@@ -15855,7 +16713,85 @@
       "throws": "R",
       "player_id": 669142,
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 58,
+            "usage": 40.8
+          },
+          {
+            "type": "SL",
+            "pitches": 56,
+            "usage": 39.4
+          },
+          {
+            "type": "CU",
+            "pitches": 23,
+            "usage": 16.2
+          },
+          {
+            "type": "FS",
+            "pitches": 5,
+            "usage": 3.5
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 100,
+            "usage": 59.5
+          },
+          {
+            "type": "SL",
+            "pitches": 35,
+            "usage": 20.8
+          },
+          {
+            "type": "FS",
+            "pitches": 24,
+            "usage": 14.3
+          },
+          {
+            "type": "CU",
+            "pitches": 7,
+            "usage": 4.2
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 1.2
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 291,
+            "usage": 50.6
+          },
+          {
+            "type": "SL",
+            "pitches": 187,
+            "usage": 32.5
+          },
+          {
+            "type": "FS",
+            "pitches": 52,
+            "usage": 9.0
+          },
+          {
+            "type": "CU",
+            "pitches": 40,
+            "usage": 7.0
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 0.9
+          }
+        ]
+      }
     },
     {
       "synergy_id": "58e997e44b8b534848f38de0",
@@ -17457,7 +18393,85 @@
       },
       "note": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2026-08-31 to 2026-12-15). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (78 pitches; LBPRC Trackman aggregated 78 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 683068,
-      "view": "hitter"
+      "view": "hitter",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "SL",
+            "pitches": 102,
+            "usage": 46.6
+          },
+          {
+            "type": "FF",
+            "pitches": 99,
+            "usage": 45.2
+          },
+          {
+            "type": "CH",
+            "pitches": 12,
+            "usage": 5.5
+          },
+          {
+            "type": "FC",
+            "pitches": 6,
+            "usage": 2.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 92,
+            "usage": 40.2
+          },
+          {
+            "type": "CH",
+            "pitches": 68,
+            "usage": 29.7
+          },
+          {
+            "type": "SL",
+            "pitches": 66,
+            "usage": 28.8
+          },
+          {
+            "type": "FC",
+            "pitches": 2,
+            "usage": 0.9
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 345,
+            "usage": 41.8
+          },
+          {
+            "type": "SL",
+            "pitches": 318,
+            "usage": 38.5
+          },
+          {
+            "type": "CH",
+            "pitches": 147,
+            "usage": 17.8
+          },
+          {
+            "type": "FC",
+            "pitches": 14,
+            "usage": 1.7
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "name": "Albert Oliva",
@@ -17844,7 +18858,100 @@
           }
         ]
       },
-      "note": "PR+summer blend (≤50 IP): 13.0 LBPRC + 7.2 other recent = 20.2 IP (2022-08-16 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (78 pitches; LBPRC Trackman aggregated 78 pitches (no dated PBP in window)). 9 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 13.0 LBPRC + 7.2 other recent = 20.2 IP (2022-08-16 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (78 pitches; LBPRC Trackman aggregated 78 pitches (no dated PBP in window)). 9 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 322,
+            "usage": 59.5
+          },
+          {
+            "type": "CU",
+            "pitches": 102,
+            "usage": 18.9
+          },
+          {
+            "type": "SL",
+            "pitches": 72,
+            "usage": 13.3
+          },
+          {
+            "type": "CH",
+            "pitches": 39,
+            "usage": 7.2
+          },
+          {
+            "type": "FS",
+            "pitches": 5,
+            "usage": 0.9
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.2
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 89,
+            "usage": 63.1
+          },
+          {
+            "type": "CU",
+            "pitches": 27,
+            "usage": 19.1
+          },
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 12.8
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 3.5
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.7
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 78,
+            "usage": 57.4
+          },
+          {
+            "type": "CU",
+            "pitches": 23,
+            "usage": 16.9
+          },
+          {
+            "type": "SL",
+            "pitches": 18,
+            "usage": 13.2
+          },
+          {
+            "type": "CH",
+            "pitches": 15,
+            "usage": 11.0
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 1.5
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5a78a1fdda5c2a72b4c2eda4",
@@ -18183,7 +19290,65 @@
         ]
       },
       "note": "PR+summer blend (≤50 IP): 0.0 LBPRC + 9.2 other recent = 9.2 IP (2025-08-31 to 2025-08-31). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (52 pitches; LBPRC Trackman aggregated 52 pitches (no dated PBP in window)).",
-      "player_id": -3872462934
+      "player_id": -3872462934,
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 23,
+            "usage": 57.5
+          },
+          {
+            "type": "SL",
+            "pitches": 16,
+            "usage": 40.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.5
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 39,
+            "usage": 61.9
+          },
+          {
+            "type": "FF",
+            "pitches": 21,
+            "usage": 33.3
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 4.8
+          }
+        ],
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 91,
+            "usage": 50.8
+          },
+          {
+            "type": "FF",
+            "pitches": 73,
+            "usage": 40.8
+          },
+          {
+            "type": "CH",
+            "pitches": 10,
+            "usage": 5.6
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 2.8
+          }
+        ]
+      }
     },
     {
       "name": "Bryan Marrero",
@@ -19452,7 +20617,70 @@
         }
       },
       "player_id": 664371,
-      "note": "PR+summer blend (≤50 IP): 4.1 LBPRC + 45.2 other recent = 50.0 IP (2023-11-16 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (97 pitches; LBPRC Trackman aggregated 97 pitches (no dated PBP in window)). 60 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 4.1 LBPRC + 45.2 other recent = 50.0 IP (2023-11-16 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (97 pitches; LBPRC Trackman aggregated 97 pitches (no dated PBP in window)). 60 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 20,
+            "usage": 43.5
+          },
+          {
+            "type": "SL",
+            "pitches": 19,
+            "usage": 41.3
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 15.2
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 27,
+            "usage": 47.4
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 26.3
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 24.6
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 1.8
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 94,
+            "usage": 48.0
+          },
+          {
+            "type": "SL",
+            "pitches": 65,
+            "usage": 33.2
+          },
+          {
+            "type": "CH",
+            "pitches": 33,
+            "usage": 16.8
+          },
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 2.0
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5fd12a915fe05a0e9fc11267",
@@ -19730,6 +20958,59 @@
           "other pro"
         ],
         "season_year": 2025
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 75.0
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 12.5
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 12.5
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 8,
+            "usage": 80.0
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 10.0
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 52,
+            "usage": 83.9
+          },
+          {
+            "type": "CH",
+            "pitches": 6,
+            "usage": 9.7
+          },
+          {
+            "type": "SL",
+            "pitches": 4,
+            "usage": 6.5
+          }
+        ]
       }
     },
     {
@@ -20111,7 +21392,85 @@
       },
       "statcast_source": "trackman_lbprc_2026",
       "note": "PR+summer blend (≤50 IP): 15.0 LBPRC + 36.0 other recent = 51.0 IP (2024-05-08 to 2026-12-15). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (92 pitches; LBPRC Trackman aggregated 92 pitches (no dated PBP in window)). 32 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 459,
+            "usage": 58.0
+          },
+          {
+            "type": "SL",
+            "pitches": 173,
+            "usage": 21.8
+          },
+          {
+            "type": "CH",
+            "pitches": 151,
+            "usage": 19.1
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 0.9
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 0.3
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 153,
+            "usage": 75.0
+          },
+          {
+            "type": "CH",
+            "pitches": 26,
+            "usage": 12.7
+          },
+          {
+            "type": "SL",
+            "pitches": 20,
+            "usage": 9.8
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 1.5
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 87,
+            "usage": 37.8
+          },
+          {
+            "type": "SL",
+            "pitches": 76,
+            "usage": 33.0
+          },
+          {
+            "type": "CH",
+            "pitches": 66,
+            "usage": 28.7
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ]
+      }
     },
     {
       "synergy_id": "6266f2ccf340c2395a244fec",
@@ -20410,7 +21769,95 @@
       "player_id": 805678,
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 65 pitches (no dated PBP in window); window 50.0 IP",
       "note": "PR+summer blend (≤50 IP): 5.0 LBPRC + 45.0 other recent = 50.0 IP (2024-05-21 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (65 pitches; LBPRC Trackman aggregated 65 pitches (no dated PBP in window)). 44 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "view": "hitter"
+      "view": "hitter",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 36,
+            "usage": 52.9
+          },
+          {
+            "type": "CH",
+            "pitches": 16,
+            "usage": 23.5
+          },
+          {
+            "type": "CU",
+            "pitches": 5,
+            "usage": 7.4
+          },
+          {
+            "type": "SI",
+            "pitches": 5,
+            "usage": 7.4
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 4.4
+          },
+          {
+            "type": "FC",
+            "pitches": 3,
+            "usage": 4.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 45,
+            "usage": 62.5
+          },
+          {
+            "type": "CH",
+            "pitches": 16,
+            "usage": 22.2
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 11.1
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 4.2
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 129,
+            "usage": 50.4
+          },
+          {
+            "type": "CH",
+            "pitches": 77,
+            "usage": 30.1
+          },
+          {
+            "type": "SI",
+            "pitches": 24,
+            "usage": 9.4
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 4.7
+          },
+          {
+            "type": "CU",
+            "pitches": 8,
+            "usage": 3.1
+          },
+          {
+            "type": "FC",
+            "pitches": 6,
+            "usage": 2.3
+          }
+        ]
+      }
     },
     {
       "name": "Jose Acosta",
@@ -21761,7 +23208,70 @@
         2026
       ],
       "statcast_pitches": 241,
-      "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 43 pitches (no dated PBP in window); StatsAPI tracked feeds 2 games; window 24.1 IP"
+      "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 43 pitches (no dated PBP in window); StatsAPI tracked feeds 2 games; window 24.1 IP",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 100,
+            "usage": 83.3
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 8.3
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 6.7
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.7
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 23,
+            "usage": 85.2
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 11.1
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 3.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 26,
+            "usage": 78.8
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 12.1
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 6.1
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 3.0
+          }
+        ]
+      }
     },
     {
       "synergy_id": "60b8f2dce22410a01cd50436",
@@ -22152,7 +23662,90 @@
       "note": "PR+summer blend (≤50 IP): 20.0 LBPRC + 30.0 other recent = 50.0 IP (2026-08-31 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (117 pitches; LBPRC Trackman aggregated 117 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 676769,
       "window_used": "PR+summer blend (≤50 IP): 20.0 LBPRC + 30.0 other recent = 50.0 IP (2026-08-31 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (117 pitches; LBPRC Trackman aggregated 117 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "view": "hitter"
+      "view": "hitter",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 56,
+            "usage": 33.9
+          },
+          {
+            "type": "FC",
+            "pitches": 48,
+            "usage": 29.1
+          },
+          {
+            "type": "SL",
+            "pitches": 42,
+            "usage": 25.5
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 6.7
+          },
+          {
+            "type": "CU",
+            "pitches": 8,
+            "usage": 4.8
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 84,
+            "usage": 45.2
+          },
+          {
+            "type": "FF",
+            "pitches": 46,
+            "usage": 24.7
+          },
+          {
+            "type": "FC",
+            "pitches": 24,
+            "usage": 12.9
+          },
+          {
+            "type": "CH",
+            "pitches": 21,
+            "usage": 11.3
+          },
+          {
+            "type": "CU",
+            "pitches": 11,
+            "usage": 5.9
+          }
+        ],
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 202,
+            "usage": 32.7
+          },
+          {
+            "type": "FF",
+            "pitches": 188,
+            "usage": 30.5
+          },
+          {
+            "type": "FC",
+            "pitches": 128,
+            "usage": 20.7
+          },
+          {
+            "type": "CH",
+            "pitches": 69,
+            "usage": 11.2
+          },
+          {
+            "type": "CU",
+            "pitches": 30,
+            "usage": 4.9
+          }
+        ]
+      }
     },
     {
       "name": "Osvaldo Berrios",
@@ -23093,7 +24686,70 @@
         }
       },
       "player_id": 545814,
-      "note": "PR+summer blend (≤50 IP): 8.1 LBPRC + 42.0 other recent = 50.1 IP (2023-01-03 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (66 pitches; LBPRC Trackman aggregated 66 pitches (no dated PBP in window)). 52 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 8.1 LBPRC + 42.0 other recent = 50.1 IP (2023-01-03 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (66 pitches; LBPRC Trackman aggregated 66 pitches (no dated PBP in window)). 52 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 35,
+            "usage": 70.0
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 16.0
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 10.0
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 4.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 42.9
+          },
+          {
+            "type": "SL",
+            "pitches": 9,
+            "usage": 32.1
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 25.0
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 97,
+            "usage": 61.4
+          },
+          {
+            "type": "SL",
+            "pitches": 30,
+            "usage": 19.0
+          },
+          {
+            "type": "CH",
+            "pitches": 28,
+            "usage": 17.7
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 1.9
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5c8ca0e1f52909811e2ff72f",
@@ -23281,7 +24937,74 @@
       "player_id": -758984765,
       "synergy_id": null,
       "pitches": 0,
-      "count_mix": {},
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 24,
+            "usage": 61.5
+          },
+          {
+            "type": "CH",
+            "pitches": 10,
+            "usage": 25.6
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 7.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 2.6
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 2.6
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 50.0
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 40.0
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 50.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 16.7
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 16.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 16.7
+          }
+        ]
+      },
       "platoon": {},
       "summer_line": null,
       "note": "Official active roster stub — needs Synergy / PDF fill",
@@ -23331,7 +25054,75 @@
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
-      "roster_status": "Inactive"
+      "roster_status": "Inactive",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 24,
+            "usage": 61.5
+          },
+          {
+            "type": "CH",
+            "pitches": 10,
+            "usage": 25.6
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 7.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 2.6
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 2.6
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 50.0
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 40.0
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 50.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 16.7
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 16.7
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 16.7
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5fd12a915fe05a0e9fc11347",
@@ -24363,7 +26154,7 @@
           }
         ]
       },
-      "source": "Last 50.0 IP (11.2 LBPRC + 38.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 Winter Liga de Beisbol Dominicano, 2026 IND Mexican League",
+      "source": "Synergy App PDF splits 2026-Goddard_Jackson.pdf, 2026-Goddard_Jackson_L_ALL.pdf, 2026-Goddard_Jackson_L_RISP.pdf, 2026-Goddard_Jackson_R_ALL.pdf, 2026-Goddard_Jackson_R_RISP.pdf (year 2026)",
       "summer_line": {
         "team": null,
         "team_name": "Gigantes del Cibao",
@@ -24647,7 +26438,7 @@
         "2026-Goddard_Jackson_R_ALL.pdf",
         "2026-Goddard_Jackson_R_RISP.pdf"
       ],
-      "window_used": "PR+summer blend (≤50 IP): 11.2 LBPRC + 38.1 other recent = 50.0 IP (2026-08-31 to 2026-12-13). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
+      "window_used": "synergy_app_pdf_2026",
       "note": "PR+summer blend (≤50 IP): 11.2 LBPRC + 38.1 other recent = 50.0 IP (2026-08-31 to 2026-12-13). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "needs_data": false,
       "lbprc_line": {
@@ -29334,7 +31125,60 @@
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 33 pitches (no dated PBP in window); window 3.2 IP",
       "source": "Last 3.2 IP (1.0 LBPRC + 2.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2023 NCAA College Baseball",
       "window_used": "PR+summer blend (≤50 IP): 1.0 LBPRC + 2.2 other recent = 3.2 IP (2023-02-24 to 2026-11-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (33 pitches; LBPRC Trackman aggregated 33 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "view": "hitter"
+      "view": "hitter",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 70,
+            "usage": 66.7
+          },
+          {
+            "type": "CH",
+            "pitches": 29,
+            "usage": 27.6
+          },
+          {
+            "type": "SL",
+            "pitches": 6,
+            "usage": 5.7
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 19,
+            "usage": 65.5
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 27.6
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 6.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "CH",
+            "pitches": 12,
+            "usage": 60.0
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 25.0
+          },
+          {
+            "type": "SL",
+            "pitches": 3,
+            "usage": 15.0
+          }
+        ]
+      }
     },
     {
       "synergy_id": "573d7065080cc2cbe8bf3063",
@@ -29755,7 +31599,105 @@
       "player_id": 592222,
       "window_used": "PR+summer blend (≤50 IP): 14.1 LBPRC + 36.0 other recent = 50.1 IP (2026-07-08 to 2026-12-09). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (86 pitches; LBPRC Trackman aggregated 86 pitches (no dated PBP in window)). 13 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 106,
+            "usage": 42.7
+          },
+          {
+            "type": "SL",
+            "pitches": 83,
+            "usage": 33.5
+          },
+          {
+            "type": "CH",
+            "pitches": 45,
+            "usage": 18.1
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 3.2
+          },
+          {
+            "type": "IB",
+            "pitches": 4,
+            "usage": 1.6
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.4
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 78,
+            "usage": 34.2
+          },
+          {
+            "type": "CH",
+            "pitches": 77,
+            "usage": 33.8
+          },
+          {
+            "type": "FF",
+            "pitches": 65,
+            "usage": 28.5
+          },
+          {
+            "type": "SI",
+            "pitches": 8,
+            "usage": 3.5
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 335,
+            "usage": 38.7
+          },
+          {
+            "type": "SL",
+            "pitches": 265,
+            "usage": 30.6
+          },
+          {
+            "type": "CH",
+            "pitches": 210,
+            "usage": 24.3
+          },
+          {
+            "type": "SI",
+            "pitches": 33,
+            "usage": 3.8
+          },
+          {
+            "type": "IB",
+            "pitches": 16,
+            "usage": 1.8
+          },
+          {
+            "type": "FC",
+            "pitches": 5,
+            "usage": 0.6
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 0.1
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5e48606406c7bff564766247",
@@ -30302,37 +32244,32 @@
       "player_id": 845266,
       "synergy_id": null,
       "platoon": {
-        "vs_LHB": [
-          {
-            "type": "FF",
-            "pitches": 3,
-            "usage": 60.0
-          },
-          {
-            "type": "SL",
-            "pitches": 2,
-            "usage": 40.0
-          }
-        ],
         "vs_RHB": [
           {
             "type": "FF",
-            "pitches": 15,
-            "usage": 68.2
+            "pitches": 32,
+            "usage": 73.0
           },
           {
             "type": "SL",
-            "pitches": 6,
-            "usage": 27.3
+            "pitches": 12,
+            "usage": 27.0
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 8,
+            "usage": 73.0
           },
           {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 4.5
+            "type": "SL",
+            "pitches": 3,
+            "usage": 27.0
           }
         ]
       },
-      "source": "Last 9.1 IP (1.2 LBPRC + 7.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 IND Frontier League",
+      "source": "Synergy App PDF splits 2026-Floyd_Conner_L_ALL.pdf, 2026-Floyd_Conner_L_RISP.pdf, 2026-Floyd_Conner_R_ALL.pdf, 2026-Floyd_Conner_R_RISP.pdf (year 2026)",
       "summer_line": {
         "team": "QUE",
         "team_name": "Québec Capitales",
@@ -30367,78 +32304,47 @@
       "arsenal": [
         {
           "type": "FF",
-          "name": "4-Seam",
-          "pitches": 18,
-          "usage": 66.7,
-          "velo": 92.3,
+          "name": "FF",
+          "pitches": 40,
+          "usage": 72.7,
+          "velo": null,
+          "whiff": 31.4,
           "spin": 2370,
           "ivb": 21.1,
           "hb_pitcher": 12.2,
           "hb_hitter": -12.2,
-          "whiff": 0.0,
-          "velo_p25": 92.3,
-          "velo_p75": 92.3,
-          "velo_p90": 92.3,
-          "velo_n": 18
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
           "type": "SL",
-          "name": "Slider",
-          "pitches": 8,
-          "usage": 29.6,
-          "velo": 83.5,
+          "name": "SL",
+          "pitches": 15,
+          "usage": 27.3,
+          "velo": null,
+          "whiff": 13.6,
           "spin": 2132,
           "ivb": 4.0,
           "hb_pitcher": -2.7,
           "hb_hitter": 2.7,
-          "whiff": 0.0
-        },
-        {
-          "type": "FC",
-          "name": "Cutter",
-          "pitches": 1,
-          "usage": 3.7,
-          "velo": 87.0,
-          "spin": 2145,
-          "ivb": 6.9,
-          "hb_pitcher": 4.2,
-          "hb_hitter": -4.2,
-          "whiff": null
+          "ps_stuff": null,
+          "xwoba": null
         }
       ],
-      "pitches": 27,
+      "pitches": 55,
       "count_hand_mix": {
-        "overall": {
-          "vs_LHB": [
-            {
-              "type": "FF",
-              "pitches": 3,
-              "usage": 60.0
-            },
-            {
-              "type": "SL",
-              "pitches": 2,
-              "usage": 40.0
-            }
-          ],
-          "vs_RHB": [
-            {
-              "type": "FF",
-              "pitches": 15,
-              "usage": 68.2
-            },
-            {
-              "type": "SL",
-              "pitches": 6,
-              "usage": 27.3
-            },
-            {
-              "type": "FC",
-              "pitches": 1,
-              "usage": 4.5
-            }
-          ]
-        },
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 40,
+            "usage": 72.7
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 27.3
+          }
+        ],
         "0-0": {
           "vs_LHB": [],
           "vs_RHB": []
@@ -30482,7 +32388,7 @@
         "2026-Floyd_Conner_R_ALL.pdf",
         "2026-Floyd_Conner_R_RISP.pdf"
       ],
-      "window_used": "PR+summer blend (≤50 IP): 1.2 LBPRC + 7.2 other recent = 9.1 IP (2025-08-31 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (27 pitches; LBPRC Trackman aggregated 27 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "window_used": "synergy_app_pdf_2026",
       "note": "PR+summer blend (≤50 IP): 1.2 LBPRC + 7.2 other recent = 9.1 IP (2025-08-31 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (27 pitches; LBPRC Trackman aggregated 27 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "needs_data": false,
       "lbprc_line": {
@@ -31028,7 +32934,95 @@
       "note": "PR+summer blend (≤50 IP): 12.0 LBPRC + 39.1 other recent = 51.1 IP (2023-06-13 to 2026-12-14). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (108 pitches; LBPRC Trackman aggregated 108 pitches (no dated PBP in window)). 28 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 806586,
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 40,
+            "usage": 74.1
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 20.4
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 5.6
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 25,
+            "usage": 56.8
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 27.3
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 6.8
+          },
+          {
+            "type": "FS",
+            "pitches": 2,
+            "usage": 4.5
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 2.3
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 2.3
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 147,
+            "usage": 72.8
+          },
+          {
+            "type": "SL",
+            "pitches": 37,
+            "usage": 18.3
+          },
+          {
+            "type": "FS",
+            "pitches": 8,
+            "usage": 4.0
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 3.0
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 1.0
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.5
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.5
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5fd12a915fe05a0e9fc11318",
@@ -31442,7 +33436,75 @@
       "note": "PR+summer blend (≤50 IP): 12.2 LBPRC + 37.1 other recent = 50.0 IP (2026-08-31 to 2026-12-09). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (39 pitches; LBPRC Trackman aggregated 39 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 676435,
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 41,
+            "usage": 51.2
+          },
+          {
+            "type": "SL",
+            "pitches": 25,
+            "usage": 31.2
+          },
+          {
+            "type": "CH",
+            "pitches": 10,
+            "usage": 12.5
+          },
+          {
+            "type": "CU",
+            "pitches": 4,
+            "usage": 5.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 32,
+            "usage": 51.6
+          },
+          {
+            "type": "SL",
+            "pitches": 20,
+            "usage": 32.3
+          },
+          {
+            "type": "CH",
+            "pitches": 9,
+            "usage": 14.5
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 1.6
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 140,
+            "usage": 49.5
+          },
+          {
+            "type": "SL",
+            "pitches": 86,
+            "usage": 30.4
+          },
+          {
+            "type": "CH",
+            "pitches": 45,
+            "usage": 15.9
+          },
+          {
+            "type": "CU",
+            "pitches": 12,
+            "usage": 4.2
+          }
+        ]
+      }
     },
     {
       "synergy_id": "638e3074774478a128320d48",
@@ -31878,7 +33940,70 @@
       },
       "note": "PR+summer blend (≤50 IP): 10.0 LBPRC + 43.1 other recent = 53.1 IP (2017-07-06 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (83 pitches; LBPRC Trackman aggregated 83 pitches (no dated PBP in window)). 24 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "window_used": "PR+summer blend (≤50 IP): 10.0 LBPRC + 43.1 other recent = 53.1 IP (2017-07-06 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (83 pitches; LBPRC Trackman aggregated 83 pitches (no dated PBP in window)). 24 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 44,
+            "usage": 52.4
+          },
+          {
+            "type": "SL",
+            "pitches": 29,
+            "usage": 34.5
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 13.1
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 20,
+            "usage": 40.8
+          },
+          {
+            "type": "FS",
+            "pitches": 13,
+            "usage": 26.5
+          },
+          {
+            "type": "SL",
+            "pitches": 13,
+            "usage": 26.5
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 6.1
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 134,
+            "usage": 54.3
+          },
+          {
+            "type": "SL",
+            "pitches": 65,
+            "usage": 26.3
+          },
+          {
+            "type": "FS",
+            "pitches": 40,
+            "usage": 16.2
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 3.2
+          }
+        ]
+      }
     },
     {
       "name": "John Aponte",
@@ -32055,7 +34180,80 @@
           "vs_RHB": []
         }
       },
-      "note": "PR+summer blend (≤50 IP): 1.1 LBPRC + 0.0 other recent = 1.1 IP (2026-11-06 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (25 pitches; LBPRC Trackman aggregated 25 pitches (no dated PBP in window))."
+      "note": "PR+summer blend (≤50 IP): 1.1 LBPRC + 0.0 other recent = 1.1 IP (2026-11-06 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (25 pitches; LBPRC Trackman aggregated 25 pitches (no dated PBP in window)).",
+      "usage_by_count": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 33.3
+          },
+          {
+            "type": "FS",
+            "pitches": 11,
+            "usage": 30.6
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 22.2
+          },
+          {
+            "type": "CU",
+            "pitches": 3,
+            "usage": 8.3
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.6
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 4,
+            "usage": 40.0
+          },
+          {
+            "type": "FS",
+            "pitches": 3,
+            "usage": 30.0
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 20.0
+          },
+          {
+            "type": "CU",
+            "pitches": 1,
+            "usage": 10.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FS",
+            "pitches": 4,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 2,
+            "usage": 25.0
+          },
+          {
+            "type": "CH",
+            "pitches": 1,
+            "usage": 12.5
+          },
+          {
+            "type": "SL",
+            "pitches": 1,
+            "usage": 12.5
+          }
+        ]
+      }
     },
     {
       "synergy_id": "5cad08898df5e60d6c924061",
@@ -32562,7 +34760,100 @@
       "note": "PR+summer blend (≤50 IP): 25.1 LBPRC + 24.2 other recent = 50.0 IP (2026-08-31 to 2026-12-14). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (143 pitches; LBPRC Trackman aggregated 143 pitches (no dated PBP in window)). 5 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "window_used": "PR+summer blend (≤50 IP): 25.1 LBPRC + 24.2 other recent = 50.0 IP (2026-08-31 to 2026-12-14). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (143 pitches; LBPRC Trackman aggregated 143 pitches (no dated PBP in window)). 5 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 120,
+            "usage": 51.9
+          },
+          {
+            "type": "CH",
+            "pitches": 46,
+            "usage": 19.9
+          },
+          {
+            "type": "SL",
+            "pitches": 33,
+            "usage": 14.3
+          },
+          {
+            "type": "CU",
+            "pitches": 16,
+            "usage": 6.9
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 6.5
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.4
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 133,
+            "usage": 42.2
+          },
+          {
+            "type": "CH",
+            "pitches": 82,
+            "usage": 26.0
+          },
+          {
+            "type": "SL",
+            "pitches": 71,
+            "usage": 22.5
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 4.8
+          },
+          {
+            "type": "CU",
+            "pitches": 14,
+            "usage": 4.4
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 447,
+            "usage": 45.8
+          },
+          {
+            "type": "CH",
+            "pitches": 259,
+            "usage": 26.6
+          },
+          {
+            "type": "SL",
+            "pitches": 166,
+            "usage": 17.0
+          },
+          {
+            "type": "FC",
+            "pitches": 61,
+            "usage": 6.3
+          },
+          {
+            "type": "CU",
+            "pitches": 39,
+            "usage": 4.0
+          },
+          {
+            "type": "SI",
+            "pitches": 3,
+            "usage": 0.3
+          }
+        ]
+      }
     },
     {
       "synergy_id": "6115b53de911423818fc3fc1",
@@ -33338,7 +35629,75 @@
       "statcast_source": "trackman_lbprc_2026",
       "note": "PR+summer blend (≤50 IP): 16.0 LBPRC + 34.0 other recent = 50.0 IP (2024-12-19 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (129 pitches; LBPRC Trackman aggregated 129 pitches (no dated PBP in window)). 23 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "player_id": 692937,
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 28,
+            "usage": 50.0
+          },
+          {
+            "type": "CH",
+            "pitches": 17,
+            "usage": 30.4
+          },
+          {
+            "type": "FC",
+            "pitches": 6,
+            "usage": 10.7
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 8.9
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 23,
+            "usage": 52.3
+          },
+          {
+            "type": "SL",
+            "pitches": 12,
+            "usage": 27.3
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 18.2
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 2.3
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 103,
+            "usage": 52.3
+          },
+          {
+            "type": "CH",
+            "pitches": 53,
+            "usage": 26.9
+          },
+          {
+            "type": "SL",
+            "pitches": 24,
+            "usage": 12.2
+          },
+          {
+            "type": "FC",
+            "pitches": 17,
+            "usage": 8.6
+          }
+        ]
+      }
     },
     {
       "name": "Junior Cerda",
@@ -33761,7 +36120,20 @@
       "needs_data": false,
       "_has_hand_split": true,
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": {
+          "SI": 76.0,
+          "FF": 12.0,
+          "SL": 8.0,
+          "CU": 4.0
+        },
+        "2_strikes": {
+          "SI": 56.2,
+          "FF": 25.0,
+          "SL": 18.8
+        }
+      }
     },
     {
       "name": "Kai Yokogawa",
@@ -36542,7 +38914,80 @@
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 19 pitches (no dated PBP in window); window 44.2 IP",
       "note": "PR+summer blend (≤50 IP): 8.2 LBPRC + 36.0 other recent = 44.2 IP (2023-02-24 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (19 pitches; LBPRC Trackman aggregated 19 pitches (no dated PBP in window)). 13 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 24,
+            "usage": 43.6
+          },
+          {
+            "type": "CU",
+            "pitches": 18,
+            "usage": 32.7
+          },
+          {
+            "type": "CH",
+            "pitches": 8,
+            "usage": 14.5
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 9.1
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 29,
+            "usage": 61.7
+          },
+          {
+            "type": "CH",
+            "pitches": 11,
+            "usage": 23.4
+          },
+          {
+            "type": "SL",
+            "pitches": 5,
+            "usage": 10.6
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 4.3
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 128,
+            "usage": 60.1
+          },
+          {
+            "type": "CH",
+            "pitches": 41,
+            "usage": 19.2
+          },
+          {
+            "type": "CU",
+            "pitches": 28,
+            "usage": 13.1
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 7.0
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.5
+          }
+        ]
+      }
     },
     {
       "name": "Sydney Duprey",
@@ -36552,7 +38997,7 @@
       "player_id": 656389,
       "synergy_id": null,
       "platoon": {},
-      "source": "Last 51.1 IP (5.2 LBPRC + 45.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2024 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2023 LBPRC Liga de Beisbol Profesional Roberto Clemente",
+      "source": "Synergy App PDF splits 2026-Duprey_Sidney_L_RISP.pdf, 2026-Duprey_Sidney_R_RISP.pdf (year 2026)",
       "summer_line": {
         "team": null,
         "team_name": "Senadores de San Juan",
@@ -36949,7 +39394,7 @@
         "2026-Duprey_Sidney_L_RISP.pdf",
         "2026-Duprey_Sidney_R_RISP.pdf"
       ],
-      "window_used": "PR+summer blend (≤50 IP): 5.2 LBPRC + 45.2 other recent = 51.1 IP (2023-12-14 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
+      "window_used": "synergy_app_pdf_2026",
       "note": "PR+summer blend (≤50 IP): 5.2 LBPRC + 45.2 other recent = 51.1 IP (2023-12-14 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "needs_data": false,
       "arsenal": [
@@ -38731,10 +41176,37 @@
       "player_id": 687107,
       "synergy_id": null,
       "platoon": {
-        "vs_LHB": [],
-        "vs_RHB": []
+        "vs_RHB": [
+          {
+            "type": "FF",
+            "pitches": 66,
+            "usage": 64.0
+          },
+          {
+            "type": "SL",
+            "pitches": 33,
+            "usage": 32.0
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 16,
+            "usage": 46.0
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 31.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 9.0
+          }
+        ]
       },
-      "source": "Last 50.2 IP (5.0 LBPRC + 45.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Frontier League, 2023 other pro Northwest League, 2023 other pro Arizona Complex League, 2022 other pro Arizona Complex League, 2021 other pro Low-A West",
+      "source": "Synergy App PDF splits 2024-Peters_Andrew_L_ALL.pdf, 2024-Peters_Andrew_L_RISP.pdf, 2024-Peters_Andrew_R_ALL.pdf, 2024-Peters_Andrew_R_RISP.pdf (year 2024)",
       "summer_line": {
         "team": null,
         "team_name": "Tri-City Dust Devils",
@@ -38805,79 +41277,66 @@
       "arsenal": [
         {
           "type": "FF",
-          "name": "4-Seam",
-          "usage": 52.4,
-          "pitches": 22,
-          "velo": 93.4,
+          "name": "FF",
+          "pitches": 82,
+          "usage": 63.6,
+          "velo": null,
+          "whiff": 23.4,
           "spin": 2245,
           "ivb": 15.36,
           "hb_pitcher": 9.45,
           "hb_hitter": -9.45,
-          "whiff": 9.1,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null,
-          "velo_p25": 92.8,
-          "velo_p75": 93.8,
-          "velo_p90": 94.5,
-          "velo_n": 22
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
           "type": "SL",
-          "name": "Slider",
-          "usage": 21.4,
-          "pitches": 9,
-          "velo": 84.1,
+          "name": "SL",
+          "pitches": 44,
+          "usage": 34.1,
+          "velo": null,
+          "whiff": 27.5,
           "spin": 2461,
           "ivb": -0.81,
           "hb_pitcher": -2.22,
           "hb_hitter": 2.22,
-          "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
-          "type": "CU",
-          "name": "Curveball",
-          "usage": 16.7,
-          "pitches": 7,
-          "velo": 80.5,
-          "spin": 2394,
-          "ivb": -6.02,
-          "hb_pitcher": -1.79,
-          "hb_hitter": 1.79,
+          "type": "CH",
+          "name": "CH",
+          "pitches": 3,
+          "usage": 2.3,
+          "velo": null,
           "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
-        },
-        {
-          "type": "SI",
-          "name": "Sinker",
-          "usage": 9.5,
-          "pitches": 4,
-          "velo": 93.6,
-          "spin": 2185,
-          "ivb": 10.01,
-          "hb_pitcher": 10.85,
-          "hb_hitter": -10.85,
-          "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "xwoba": null
         }
       ],
-      "pitches": 42,
+      "pitches": 129,
       "count_hand_mix": {
-        "overall": {
-          "vs_LHB": [],
-          "vs_RHB": []
-        },
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 82,
+            "usage": 63.6
+          },
+          {
+            "type": "SL",
+            "pitches": 44,
+            "usage": 34.1
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 2.3
+          }
+        ],
         "0-0": {
           "vs_LHB": [],
           "vs_RHB": []
@@ -38926,7 +41385,7 @@
         "2024-Peters_Andrew_R_ALL.pdf",
         "2024-Peters_Andrew_R_RISP.pdf"
       ],
-      "window_used": "PR+summer blend (≤50 IP): 5.0 LBPRC + 45.2 other recent = 50.2 IP (2021-09-14 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (42 pitches; LBPRC Trackman PBP 42 pitches). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "window_used": "synergy_app_pdf_2024",
       "note": "PR+summer blend (≤50 IP): 5.0 LBPRC + 45.2 other recent = 50.2 IP (2021-09-14 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (42 pitches; LBPRC Trackman PBP 42 pitches). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "needs_data": false,
       "lbprc_line": {
@@ -40102,7 +42561,7 @@
         "vs_LHB": [],
         "vs_RHB": []
       },
-      "source": "Last 51.0 IP (8.0 LBPRC + 43.0 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2024 LBPRC Liga de Beisbol Profesional Roberto Clemente",
+      "source": "Synergy App PDF splits 2026-Cabrera_Freddie_L_RISP.pdf, 2026-Cabrera_Freddie_R_RISP.pdf (year 2026)",
       "summer_line": {
         "team": null,
         "team_name": "Leones de Ponce",
@@ -40205,7 +42664,7 @@
         "2026-Cabrera_Freddie_L_RISP.pdf",
         "2026-Cabrera_Freddie_R_RISP.pdf"
       ],
-      "window_used": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.0 other recent = 51.0 IP (2024-12-29 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (52 pitches; LBPRC Trackman PBP 52 pitches). 14 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "window_used": "synergy_app_pdf_2026",
       "note": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.0 other recent = 51.0 IP (2024-12-29 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (52 pitches; LBPRC Trackman PBP 52 pitches). 14 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "needs_data": false,
       "arsenal": [
@@ -50640,7 +53099,69 @@
       "mlb_id": 807620,
       "synergy_id": null,
       "pitches": 0,
-      "count_mix": {},
+      "count_mix": {
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 73,
+            "usage": 53.7
+          },
+          {
+            "type": "SL",
+            "pitches": 49,
+            "usage": 36.0
+          },
+          {
+            "type": "CH",
+            "pitches": 13,
+            "usage": 9.6
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.7
+          }
+        ],
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 23,
+            "usage": 62.2
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 29.7
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.4
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 35.3
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 14.7
+          }
+        ]
+      },
       "platoon": {},
       "summer_line": {
         "team": null,
@@ -50752,7 +53273,404 @@
       },
       "note": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2022-11-16 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "source": "Last 50.0 IP (11.1 LBPRC + 38.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2024 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2023 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2022 LBPRC Liga de Beisbol Profesional Roberto Clemente",
-      "window_used": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2022-11-16 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window."
+      "window_used": "PR+summer blend (≤50 IP): 11.1 LBPRC + 38.2 other recent = 50.0 IP (2022-11-16 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 23,
+            "usage": 62.2
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 29.7
+          },
+          {
+            "type": "CH",
+            "pitches": 2,
+            "usage": 5.4
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 2.7
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SL",
+            "pitches": 17,
+            "usage": 50.0
+          },
+          {
+            "type": "FF",
+            "pitches": 12,
+            "usage": 35.3
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 14.7
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 73,
+            "usage": 53.7
+          },
+          {
+            "type": "SL",
+            "pitches": 49,
+            "usage": 36.0
+          },
+          {
+            "type": "CH",
+            "pitches": 13,
+            "usage": 9.6
+          },
+          {
+            "type": "SI",
+            "pitches": 1,
+            "usage": 0.7
+          }
+        ]
+      },
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 114,
+              "usage": 61.3
+            },
+            {
+              "type": "CH",
+              "pitches": 39,
+              "usage": 21.0
+            },
+            {
+              "type": "SL",
+              "pitches": 22,
+              "usage": 11.8
+            },
+            {
+              "type": "CU",
+              "pitches": 10,
+              "usage": 5.4
+            },
+            {
+              "type": "PO",
+              "pitches": 1,
+              "usage": 0.5
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 217,
+              "usage": 56.8
+            },
+            {
+              "type": "SL",
+              "pitches": 120,
+              "usage": 31.4
+            },
+            {
+              "type": "CU",
+              "pitches": 38,
+              "usage": 9.9
+            },
+            {
+              "type": "CH",
+              "pitches": 6,
+              "usage": 1.6
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 0.3
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 39,
+              "usage": 75.0
+            },
+            {
+              "type": "CH",
+              "pitches": 7,
+              "usage": 13.5
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 9.6
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 1.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 63,
+              "usage": 61.8
+            },
+            {
+              "type": "SL",
+              "pitches": 25,
+              "usage": 24.5
+            },
+            {
+              "type": "CU",
+              "pitches": 12,
+              "usage": 11.8
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 1.0
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 1.0
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 16,
+              "usage": 88.9
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 11.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 40,
+              "usage": 93.0
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 7.0
+            }
+          ]
+        },
+        "1k": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 29,
+              "usage": 55.8
+            },
+            {
+              "type": "CH",
+              "pitches": 12,
+              "usage": 23.1
+            },
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 13.5
+            },
+            {
+              "type": "CU",
+              "pitches": 3,
+              "usage": 5.8
+            },
+            {
+              "type": "PO",
+              "pitches": 1,
+              "usage": 1.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 66,
+              "usage": 54.5
+            },
+            {
+              "type": "SL",
+              "pitches": 42,
+              "usage": 34.7
+            },
+            {
+              "type": "CU",
+              "pitches": 12,
+              "usage": 9.9
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 0.8
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 17,
+              "usage": 34.7
+            },
+            {
+              "type": "CH",
+              "pitches": 17,
+              "usage": 34.7
+            },
+            {
+              "type": "SL",
+              "pitches": 10,
+              "usage": 20.4
+            },
+            {
+              "type": "CU",
+              "pitches": 5,
+              "usage": 10.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 43,
+              "usage": 50.6
+            },
+            {
+              "type": "FF",
+              "pitches": 27,
+              "usage": 31.8
+            },
+            {
+              "type": "CU",
+              "pitches": 11,
+              "usage": 12.9
+            },
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 4.7
+            }
+          ]
+        },
+        "3-2": {
+          "vs_LHB": [
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 44.4
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 33.3
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 22.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 10,
+              "usage": 50.0
+            },
+            {
+              "type": "SL",
+              "pitches": 9,
+              "usage": 45.0
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 5.0
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 36,
+              "usage": 62.1
+            },
+            {
+              "type": "SL",
+              "pitches": 10,
+              "usage": 17.2
+            },
+            {
+              "type": "CH",
+              "pitches": 9,
+              "usage": 15.5
+            },
+            {
+              "type": "CU",
+              "pitches": 3,
+              "usage": 5.2
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 51,
+              "usage": 44.3
+            },
+            {
+              "type": "SL",
+              "pitches": 49,
+              "usage": 42.6
+            },
+            {
+              "type": "CU",
+              "pitches": 12,
+              "usage": 10.4
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 2.6
+            }
+          ]
+        },
+        "iz": {
+          "vs_LHB": {
+            "overall": 43.5,
+            "0-0": 40.4,
+            "hitter_ahead": 50.0,
+            "1k": 48.1,
+            "2_strikes": 40.8,
+            "3-2": 33.3,
+            "risp": 43.1
+          },
+          "vs_RHB": {
+            "overall": 45.5,
+            "0-0": 50.0,
+            "hitter_ahead": 41.9,
+            "1k": 43.0,
+            "2_strikes": 49.4,
+            "3-2": 65.0,
+            "risp": 44.3
+          }
+        }
+      }
     },
     {
       "name": "Alex Sanabria",
@@ -51772,7 +54690,105 @@
       },
       "window_used": "PR+summer blend (≤50 IP): 20.0 LBPRC + 30.0 other recent = 50.0 IP (2026-05-03 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (166 pitches; LBPRC Trackman aggregated 166 pitches (no dated PBP in window)). 6 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "FF",
+            "pitches": 190,
+            "usage": 60.3
+          },
+          {
+            "type": "CH",
+            "pitches": 52,
+            "usage": 16.5
+          },
+          {
+            "type": "SL",
+            "pitches": 52,
+            "usage": 16.5
+          },
+          {
+            "type": "SI",
+            "pitches": 14,
+            "usage": 4.4
+          },
+          {
+            "type": "CU",
+            "pitches": 6,
+            "usage": 1.9
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.3
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "FF",
+            "pitches": 144,
+            "usage": 45.0
+          },
+          {
+            "type": "CH",
+            "pitches": 87,
+            "usage": 27.2
+          },
+          {
+            "type": "SL",
+            "pitches": 57,
+            "usage": 17.8
+          },
+          {
+            "type": "CU",
+            "pitches": 24,
+            "usage": 7.5
+          },
+          {
+            "type": "SI",
+            "pitches": 7,
+            "usage": 2.2
+          },
+          {
+            "type": "FC",
+            "pitches": 1,
+            "usage": 0.3
+          }
+        ],
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 624,
+            "usage": 52.2
+          },
+          {
+            "type": "CH",
+            "pitches": 263,
+            "usage": 22.0
+          },
+          {
+            "type": "SL",
+            "pitches": 214,
+            "usage": 17.9
+          },
+          {
+            "type": "CU",
+            "pitches": 50,
+            "usage": 4.2
+          },
+          {
+            "type": "SI",
+            "pitches": 40,
+            "usage": 3.3
+          },
+          {
+            "type": "FC",
+            "pitches": 4,
+            "usage": 0.3
+          }
+        ]
+      }
     },
     {
       "name": "Ryan Garcia",

@@ -101314,7 +101314,6 @@
         "2026-Goddard_Jackson_R_RISP.pdf"
       ],
       "synergy_app_pdf_note": "Synergy App Pitch Type report(s) — usage/velo/whiff; L/R ALL + RISP splits when exported; no IVB/HB/spin in PDF",
-      "note": "PR+summer blend (≤50 IP): 11.2 LBPRC + 38.1 other recent = 50.0 IP (2026-08-31 to 2026-12-13). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "window_used": "PR+summer blend (≤50 IP): 11.2 LBPRC + 38.1 other recent = 50.0 IP (2026-08-31 to 2026-12-13). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "lbprc_line": {
         "team": null,
@@ -101431,73 +101430,56 @@
       "arsenal": [
         {
           "type": "FF",
-          "name": "4-Seam",
-          "pitches": 18,
-          "usage": 66.7,
-          "velo": 92.3,
+          "name": "FF",
+          "pitches": 40,
+          "usage": 72.7,
+          "velo": null,
+          "whiff": 31.4,
           "spin": 2370,
           "ivb": 21.1,
           "hb_pitcher": 12.2,
           "hb_hitter": -12.2,
-          "whiff": 0.0,
-          "velo_p25": 92.3,
-          "velo_p75": 92.3,
-          "velo_p90": 92.3,
-          "velo_n": 18
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
           "type": "SL",
-          "name": "Slider",
-          "pitches": 8,
-          "usage": 29.6,
-          "velo": 83.5,
+          "name": "SL",
+          "pitches": 15,
+          "usage": 27.3,
+          "velo": null,
+          "whiff": 13.6,
           "spin": 2132,
           "ivb": 4.0,
           "hb_pitcher": -2.7,
           "hb_hitter": 2.7,
-          "whiff": 0.0
-        },
-        {
-          "type": "FC",
-          "name": "Cutter",
-          "pitches": 1,
-          "usage": 3.7,
-          "velo": 87.0,
-          "spin": 2145,
-          "ivb": 6.9,
-          "hb_pitcher": 4.2,
-          "hb_hitter": -4.2,
-          "whiff": null
+          "ps_stuff": null,
+          "xwoba": null
         }
       ],
       "platoon": {
-        "vs_LHB": [
-          {
-            "type": "FF",
-            "pitches": 3,
-            "usage": 60.0
-          },
-          {
-            "type": "SL",
-            "pitches": 2,
-            "usage": 40.0
-          }
-        ],
         "vs_RHB": [
           {
             "type": "FF",
-            "pitches": 15,
-            "usage": 68.2
+            "pitches": 32,
+            "usage": 73.0
           },
           {
             "type": "SL",
-            "pitches": 6,
-            "usage": 27.3
+            "pitches": 12,
+            "usage": 27.0
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 8,
+            "usage": 73.0
           },
           {
-            "type": "FC",
-            "pitches": 1,
-            "usage": 4.5
+            "type": "SL",
+            "pitches": 3,
+            "usage": 27.0
           }
         ]
       },
@@ -101524,39 +101506,20 @@
       },
       "source": "Last 9.1 IP (1.2 LBPRC + 7.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025 IND Frontier League",
       "needs_data": false,
-      "pitches": 27,
+      "pitches": 55,
       "count_hand_mix": {
-        "overall": {
-          "vs_LHB": [
-            {
-              "type": "FF",
-              "pitches": 3,
-              "usage": 60.0
-            },
-            {
-              "type": "SL",
-              "pitches": 2,
-              "usage": 40.0
-            }
-          ],
-          "vs_RHB": [
-            {
-              "type": "FF",
-              "pitches": 15,
-              "usage": 68.2
-            },
-            {
-              "type": "SL",
-              "pitches": 6,
-              "usage": 27.3
-            },
-            {
-              "type": "FC",
-              "pitches": 1,
-              "usage": 4.5
-            }
-          ]
-        },
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 40,
+            "usage": 72.7
+          },
+          {
+            "type": "SL",
+            "pitches": 15,
+            "usage": 27.3
+          }
+        ],
         "0-0": {
           "vs_LHB": [],
           "vs_RHB": []
@@ -101627,7 +101590,6 @@
         "2_strikes": []
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 27 pitches (no dated PBP in window); window 9.1 IP",
-      "note": "PR+summer blend (≤50 IP): 1.2 LBPRC + 7.2 other recent = 9.1 IP (2025-08-31 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (27 pitches; LBPRC Trackman aggregated 27 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "window_used": "PR+summer blend (≤50 IP): 1.2 LBPRC + 7.2 other recent = 9.1 IP (2025-08-31 to 2026-12-11). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (27 pitches; LBPRC Trackman aggregated 27 pitches (no dated PBP in window)). 1 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
       "lbprc_line": {
@@ -102261,7 +102223,6 @@
       "synergy_app_pdf_note": "Synergy App Pitch Type report(s) — usage/velo/whiff; L/R ALL + RISP splits when exported; no IVB/HB/spin in PDF",
       "trackman_lbprc_source": "Trackman LBPRC 2026 sessionReviewReport aggregated (64 located pitches)",
       "trackman_lbprc_stem": "senadores_de_san_juan_duprey_sidney",
-      "note": "PR+summer blend (≤50 IP): 5.2 LBPRC + 45.2 other recent = 51.1 IP (2023-12-14 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "window_used": "PR+summer blend (≤50 IP): 5.2 LBPRC + 45.2 other recent = 51.1 IP (2023-12-14 to 2026-12-01). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
       "lbprc_line": {
         "team": null,
@@ -102346,76 +102307,77 @@
       "arsenal": [
         {
           "type": "FF",
-          "name": "4-Seam",
-          "usage": 52.4,
-          "pitches": 22,
-          "velo": 93.4,
+          "name": "FF",
+          "pitches": 82,
+          "usage": 63.6,
+          "velo": null,
+          "whiff": 23.4,
           "spin": 2245,
           "ivb": 15.36,
           "hb_pitcher": 9.45,
           "hb_hitter": -9.45,
-          "whiff": 9.1,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null,
-          "velo_p25": 92.8,
-          "velo_p75": 93.8,
-          "velo_p90": 94.5,
-          "velo_n": 22
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
           "type": "SL",
-          "name": "Slider",
-          "usage": 21.4,
-          "pitches": 9,
-          "velo": 84.1,
+          "name": "SL",
+          "pitches": 44,
+          "usage": 34.1,
+          "velo": null,
+          "whiff": 27.5,
           "spin": 2461,
           "ivb": -0.81,
           "hb_pitcher": -2.22,
           "hb_hitter": 2.22,
-          "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
+          "ps_stuff": null,
+          "xwoba": null
         },
         {
-          "type": "CU",
-          "name": "Curveball",
-          "usage": 16.7,
-          "pitches": 7,
-          "velo": 80.5,
-          "spin": 2394,
-          "ivb": -6.02,
-          "hb_pitcher": -1.79,
-          "hb_hitter": 1.79,
+          "type": "CH",
+          "name": "CH",
+          "pitches": 3,
+          "usage": 2.3,
+          "velo": null,
           "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
-        },
-        {
-          "type": "SI",
-          "name": "Sinker",
-          "usage": 9.5,
-          "pitches": 4,
-          "velo": 93.6,
-          "spin": 2185,
-          "ivb": 10.01,
-          "hb_pitcher": 10.85,
-          "hb_hitter": -10.85,
-          "whiff": 0.0,
-          "usage_l": null,
-          "pitches_l": null,
-          "usage_r": null,
-          "pitches_r": null
+          "spin": null,
+          "ivb": null,
+          "hb_pitcher": null,
+          "hb_hitter": null,
+          "ps_stuff": null,
+          "xwoba": null
         }
       ],
       "platoon": {
-        "vs_LHB": [],
-        "vs_RHB": []
+        "vs_RHB": [
+          {
+            "type": "FF",
+            "pitches": 66,
+            "usage": 64.0
+          },
+          {
+            "type": "SL",
+            "pitches": 33,
+            "usage": 32.0
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "FF",
+            "pitches": 16,
+            "usage": 46.0
+          },
+          {
+            "type": "SL",
+            "pitches": 11,
+            "usage": 31.0
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 9.0
+          }
+        ]
       },
       "summer_line": {
         "team": null,
@@ -102477,12 +102439,25 @@
       },
       "source": "Last 50.2 IP (5.0 LBPRC + 45.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 IND Frontier League, 2023 other pro Northwest League, 2023 other pro Arizona Complex League, 2022 other pro Arizona Complex League, 2021 other pro Low-A West",
       "needs_data": false,
-      "pitches": 42,
+      "pitches": 129,
       "count_hand_mix": {
-        "overall": {
-          "vs_LHB": [],
-          "vs_RHB": []
-        },
+        "overall": [
+          {
+            "type": "FF",
+            "pitches": 82,
+            "usage": 63.6
+          },
+          {
+            "type": "SL",
+            "pitches": 44,
+            "usage": 34.1
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 2.3
+          }
+        ],
         "0-0": {
           "vs_LHB": [],
           "vs_RHB": []
@@ -102745,7 +102720,6 @@
           }
         ]
       },
-      "note": "PR+summer blend (≤50 IP): 5.0 LBPRC + 45.2 other recent = 50.2 IP (2021-09-14 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (42 pitches; LBPRC Trackman PBP 42 pitches). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "window_used": "PR+summer blend (≤50 IP): 5.0 LBPRC + 45.2 other recent = 50.2 IP (2021-09-14 to 2026-12-12). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (42 pitches; LBPRC Trackman PBP 42 pitches). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "view": "hitter",
       "lbprc_line": {
@@ -103132,7 +103106,6 @@
           }
         ]
       },
-      "note": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.0 other recent = 51.0 IP (2024-12-29 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (52 pitches; LBPRC Trackman PBP 52 pitches). 14 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "window_used": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.0 other recent = 51.0 IP (2024-12-29 to 2026-12-01). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (52 pitches; LBPRC Trackman PBP 52 pitches). 14 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "lbprc_line": {
         "team": null,
@@ -106404,7 +106377,8 @@
         ],
         "season_year": 2025
       },
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "synergy_id": "5deb84764b8b4f28d0144310"
     },
     {
       "name": "Junior Cerda",
@@ -109485,9 +109459,140 @@
         ],
         "season_year": 2025
       }
+    },
+    {
+      "name": "Freddy Cabrera",
+      "player_id": null,
+      "team": "SJU",
+      "throws": null,
+      "arsenal": [
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "usage": 73.1,
+          "pitches": 38,
+          "velo": 81.6,
+          "spin": 1739,
+          "ivb": 8.54,
+          "hb_pitcher": 13.71,
+          "hb_hitter": -13.71,
+          "whiff": 20.0,
+          "usage_l": null,
+          "pitches_l": null,
+          "usage_r": null,
+          "pitches_r": null,
+          "velo_p25": 78.3,
+          "velo_p75": 84.5,
+          "velo_p90": 85.0,
+          "velo_n": 38
+        },
+        {
+          "type": "SL",
+          "name": "Slider",
+          "usage": 25.0,
+          "pitches": 13,
+          "velo": 81.4,
+          "spin": 1858,
+          "ivb": 7.72,
+          "hb_pitcher": -0.83,
+          "hb_hitter": 0.83,
+          "whiff": 33.3,
+          "usage_l": null,
+          "pitches_l": null,
+          "usage_r": null,
+          "pitches_r": null,
+          "velo_p25": 80.6,
+          "velo_p75": 82.2,
+          "velo_p90": 82.3,
+          "velo_n": 13
+        },
+        {
+          "type": "CU",
+          "name": "Curveball",
+          "usage": 1.9,
+          "pitches": 1,
+          "velo": 70.8,
+          "spin": 2083,
+          "ivb": 0.43,
+          "hb_pitcher": -8.97,
+          "hb_hitter": 8.97,
+          "whiff": null,
+          "usage_l": null,
+          "pitches_l": null,
+          "usage_r": null,
+          "pitches_r": null
+        }
+      ],
+      "view": "hitter",
+      "platoon": {
+        "vs_LHB": [],
+        "vs_RHB": []
+      },
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "0-0": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "2_strikes": {
+          "vs_LHB": [],
+          "vs_RHB": []
+        },
+        "risp": {
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 6,
+              "usage": 40.0
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 33.0
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 20.0
+            }
+          ],
+          "vs_LHB": [
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 33.0
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 33.0
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 33.0
+            }
+          ]
+        }
+      },
+      "pitches": 52,
+      "synergy_usage_source": "Synergy App PDF splits 2026-Cabrera_Freddie_L_RISP.pdf, 2026-Cabrera_Freddie_R_RISP.pdf (year 2026)",
+      "synergy_app_pdf": "2026-Cabrera_Freddie_L_RISP.pdf",
+      "synergy_app_pdf_year": 2026,
+      "synergy_app_pdf_files": [
+        "2026-Cabrera_Freddie_L_RISP.pdf",
+        "2026-Cabrera_Freddie_R_RISP.pdf"
+      ],
+      "synergy_app_pdf_note": "Synergy App Pitch Type report(s) — usage/velo/whiff; L/R ALL + RISP splits when exported; no IVB/HB/spin in PDF",
+      "synergy_app_pdf_team_context": "Senadores de San Juan",
+      "synergy_app_pdf_events": 15,
+      "synergy_app_pdf_path": "data/synergy_app_exports/2026-Cabrera_Freddie_L_RISP.pdf"
     }
   ],
-  "updated": "2026-12-16T14:20:34Z",
+  "updated": "2026-12-16T14:58:43Z",
   "view": "hitter",
   "count_buckets": [
     "0-0",
