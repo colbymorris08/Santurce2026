@@ -1502,10 +1502,13 @@ def apply_pages(docs, target, fields, slash_src, window_note, rebuild_pitch, hea
             if pl.get("name") == name or (pid not in (None, "") and pl.get("mlb_id") == pid):
                 jersey = pl.get("jersey")
                 name_display = pl.get("name_display")
+                # Never write generated sample-talk / window_note into scout notes.
+                # User originals live in data/pitcher_one_page_notes.json (UI publishes there).
+                keep_notes = pl.get("notes")
                 if rebuild_pitch:
-                    pl.update(one_page_patch(fields, throws, window_note))
-                else:
-                    pl["notes"] = window_note
+                    patch = one_page_patch(fields, throws, "")
+                    patch["notes"] = keep_notes if keep_notes is not None else ""
+                    pl.update(patch)
                 pl["mlb_id"] = pid if pid not in (None, "") else pl.get("mlb_id")
                 pl["name"] = name
                 if jersey is not None:

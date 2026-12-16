@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:24:14Z",
+  "updated": "2026-12-16T13:45:22Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -545,7 +545,6 @@
           "vs_RHB": []
         },
         "risp": {
-          "vs_LHB": [],
           "vs_RHB": [
             {
               "type": "SL",
@@ -556,6 +555,23 @@
               "type": "CU",
               "pitches": 5,
               "usage": 33.3
+            }
+          ],
+          "vs_LHB": [
+            {
+              "type": "ST",
+              "pitches": 11,
+              "usage": 73.3
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 20.0
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 6.7
             }
           ]
         }
@@ -1760,6 +1776,22 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 2,
+              "usage": 100.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 100.0
+            }
+          ]
         }
       },
       "arsenal": [
@@ -3135,6 +3167,47 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 15,
+              "usage": 53.6
+            },
+            {
+              "type": "CH",
+              "pitches": 8,
+              "usage": 28.6
+            },
+            {
+              "type": "CU",
+              "pitches": 5,
+              "usage": 17.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 18,
+              "usage": 35.3
+            },
+            {
+              "type": "CU",
+              "pitches": 16,
+              "usage": 31.4
+            },
+            {
+              "type": "FF",
+              "pitches": 15,
+              "usage": 29.4
+            },
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 3.9
+            }
+          ]
         }
       },
       "arsenal": [
@@ -6050,6 +6123,52 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 8,
+              "usage": 44.4
+            },
+            {
+              "type": "FF",
+              "pitches": 5,
+              "usage": 27.8
+            },
+            {
+              "type": "SL",
+              "pitches": 4,
+              "usage": 22.2
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 5.6
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "CH",
+              "pitches": 12,
+              "usage": 35.3
+            },
+            {
+              "type": "SI",
+              "pitches": 11,
+              "usage": 32.4
+            },
+            {
+              "type": "SL",
+              "pitches": 6,
+              "usage": 17.6
+            },
+            {
+              "type": "FF",
+              "pitches": 5,
+              "usage": 14.7
+            }
+          ]
         }
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman PBP 218 pitches; window 51.0 IP",
@@ -6483,6 +6602,47 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 28,
+              "usage": 47.5
+            },
+            {
+              "type": "FF",
+              "pitches": 24,
+              "usage": 40.7
+            },
+            {
+              "type": "CU",
+              "pitches": 7,
+              "usage": 11.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "CH",
+              "pitches": 36,
+              "usage": 43.4
+            },
+            {
+              "type": "FF",
+              "pitches": 23,
+              "usage": 27.7
+            },
+            {
+              "type": "SL",
+              "pitches": 14,
+              "usage": 16.9
+            },
+            {
+              "type": "CU",
+              "pitches": 10,
+              "usage": 12.0
+            }
+          ]
         }
       },
       "trackman_usage": {
@@ -9356,6 +9516,52 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FC",
+              "pitches": 18,
+              "usage": 38.3
+            },
+            {
+              "type": "CU",
+              "pitches": 15,
+              "usage": 31.9
+            },
+            {
+              "type": "FF",
+              "pitches": 7,
+              "usage": 14.9
+            },
+            {
+              "type": "CH",
+              "pitches": 7,
+              "usage": 14.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 10,
+              "usage": 37.0
+            },
+            {
+              "type": "CU",
+              "pitches": 9,
+              "usage": 33.3
+            },
+            {
+              "type": "ST",
+              "pitches": 6,
+              "usage": 22.2
+            },
+            {
+              "type": "FF",
+              "pitches": 2,
+              "usage": 7.4
+            }
+          ]
         }
       },
       "arsenal": [
@@ -11066,6 +11272,82 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 243,
+              "usage": 38.4
+            },
+            {
+              "type": "FF",
+              "pitches": 192,
+              "usage": 30.4
+            },
+            {
+              "type": "SL",
+              "pitches": 78,
+              "usage": 12.3
+            },
+            {
+              "type": "FC",
+              "pitches": 39,
+              "usage": 6.2
+            },
+            {
+              "type": "CH",
+              "pitches": 37,
+              "usage": 5.9
+            },
+            {
+              "type": "CU",
+              "pitches": 36,
+              "usage": 5.7
+            },
+            {
+              "type": "SC",
+              "pitches": 7,
+              "usage": 1.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 670,
+              "usage": 38.8
+            },
+            {
+              "type": "CH",
+              "pitches": 433,
+              "usage": 25.1
+            },
+            {
+              "type": "FF",
+              "pitches": 381,
+              "usage": 22.1
+            },
+            {
+              "type": "SL",
+              "pitches": 74,
+              "usage": 4.3
+            },
+            {
+              "type": "FC",
+              "pitches": 70,
+              "usage": 4.1
+            },
+            {
+              "type": "CU",
+              "pitches": 67,
+              "usage": 3.9
+            },
+            {
+              "type": "SC",
+              "pitches": 31,
+              "usage": 1.8
+            }
+          ]
         }
       },
       "source": "Last 50.0 IP (18.1 LBPRC + 31.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2025-26 LBPRC Liga de Beisbol Profesional Roberto Clemente",
@@ -12124,6 +12406,21 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [],
+          "vs_RHB": [
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 60.0
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 40.0
+            }
+          ]
         }
       },
       "arsenal": [
@@ -16141,6 +16438,18 @@
           ]
         },
         "risp": {
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 50.0
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 50.0
+            }
+          ],
           "vs_LHB": [
             {
               "type": "CH",
@@ -16162,8 +16471,7 @@
               "pitches": 5,
               "usage": 18.5
             }
-          ],
-          "vs_RHB": []
+          ]
         }
       },
       "arsenal": [
@@ -16562,6 +16870,42 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 17,
+              "usage": 38.6
+            },
+            {
+              "type": "SL",
+              "pitches": 17,
+              "usage": 38.6
+            },
+            {
+              "type": "CH",
+              "pitches": 10,
+              "usage": 22.7
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 21,
+              "usage": 51.2
+            },
+            {
+              "type": "CH",
+              "pitches": 13,
+              "usage": 31.7
+            },
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 17.1
+            }
+          ]
         }
       },
       "arsenal": [
@@ -17581,7 +17925,6 @@
           "vs_RHB": []
         },
         "risp": {
-          "vs_LHB": [],
           "vs_RHB": [
             {
               "type": "FF",
@@ -17602,6 +17945,33 @@
               "type": "SL",
               "pitches": 1,
               "usage": 14.3
+            }
+          ],
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 35,
+              "usage": 47.3
+            },
+            {
+              "type": "CU",
+              "pitches": 17,
+              "usage": 23.0
+            },
+            {
+              "type": "CH",
+              "pitches": 10,
+              "usage": 13.5
+            },
+            {
+              "type": "FC",
+              "pitches": 9,
+              "usage": 12.2
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 4.1
             }
           ]
         }
@@ -22631,6 +23001,27 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 50.0
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 50.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 4,
+              "usage": 100.0
+            }
+          ]
         }
       },
       "arsenal": [
@@ -23026,6 +23417,37 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 72.7
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 27.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 16,
+              "usage": 53.3
+            },
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 23.3
+            },
+            {
+              "type": "CH",
+              "pitches": 7,
+              "usage": 23.3
+            }
+          ]
         }
       },
       "arsenal": [
@@ -25794,6 +26216,26 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 4,
+              "usage": 57.1
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 28.6
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 14.3
+            }
+          ]
         }
       },
       "source": "Last 50.0 IP (9.2 LBPRC + 40.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 other pro Midwest League",
@@ -28533,6 +28975,62 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 345,
+              "usage": 50.7
+            },
+            {
+              "type": "SL",
+              "pitches": 152,
+              "usage": 22.3
+            },
+            {
+              "type": "CH",
+              "pitches": 127,
+              "usage": 18.6
+            },
+            {
+              "type": "CU",
+              "pitches": 51,
+              "usage": 7.5
+            },
+            {
+              "type": "FF",
+              "pitches": 6,
+              "usage": 0.9
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "CH",
+              "pitches": 466,
+              "usage": 49.6
+            },
+            {
+              "type": "SI",
+              "pitches": 373,
+              "usage": 39.7
+            },
+            {
+              "type": "SL",
+              "pitches": 55,
+              "usage": 5.9
+            },
+            {
+              "type": "FF",
+              "pitches": 23,
+              "usage": 2.4
+            },
+            {
+              "type": "CU",
+              "pitches": 23,
+              "usage": 2.4
+            }
+          ]
         }
       },
       "arsenal": [
@@ -42855,6 +43353,26 @@
               "usage": 6.2
             }
           ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 72.7
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 18.2
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 9.1
+            }
+          ],
+          "vs_RHB": []
         }
       },
       "usage_by_count": {
@@ -44191,6 +44709,52 @@
               "type": "CH",
               "pitches": 1,
               "usage": 0.6
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "CH",
+              "pitches": 34,
+              "usage": 58.6
+            },
+            {
+              "type": "FF",
+              "pitches": 17,
+              "usage": 29.3
+            },
+            {
+              "type": "FC",
+              "pitches": 5,
+              "usage": 8.6
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 3.4
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 41,
+              "usage": 50.0
+            },
+            {
+              "type": "SI",
+              "pitches": 39,
+              "usage": 47.6
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 1.2
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 1.2
             }
           ]
         }

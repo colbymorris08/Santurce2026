@@ -1365,7 +1365,7 @@ def fill_bustamante(docs: dict, savant: list[dict]) -> dict:
                         f"<span class=\"freq-l\">LHH: {pl['freq_l']}</span>"
                     )
                     pl["needs_data"] = False
-                    pl["notes"] = "2024 ST Statcast mix; 2026 Pioneer League line. 0 LBPRC pitches."
+                    # Do not write generated sample-talk into scout notes.
     return {"savant_pitches": len(savant), "arsenal_n": len(arsenal), "summer": summer}
 
 
@@ -1401,7 +1401,7 @@ def fill_sanabria_blank(docs: dict) -> None:
             if pl.get("name") == "Alex Sanabria":
                 pl["mlb_id"] = None
                 pl["needs_data"] = True
-                pl["notes"] = "ID unmatched; no league sample attached."
+                # Do not write generated sample-talk into scout notes.
 
 
 def statsapi_hitter_latest(pid: int) -> dict | None:

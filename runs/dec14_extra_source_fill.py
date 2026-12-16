@@ -536,7 +536,11 @@ def apply_pitcher_fill(docs, target: dict, arsenal: list[dict], events: list[dic
             if pl.get("name") == name or pl.get("mlb_id") == pid:
                 jersey = pl.get("jersey")
                 name_display = pl.get("name_display")
-                pl.update(one_page_patch(fields, throws, note))
+                # Preserve scout notes; never overwrite with generated sample-talk.
+                keep_notes = pl.get("notes")
+                patch = one_page_patch(fields, throws, "")
+                patch["notes"] = keep_notes if keep_notes is not None else ""
+                pl.update(patch)
                 pl["mlb_id"] = pid
                 pl["name"] = name
                 if jersey is not None:
