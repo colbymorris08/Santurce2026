@@ -1,34 +1,24 @@
 {
   "coverage": {
-    "overall_with_risp": 192,
+    "overall_with_risp": 209,
     "overall_total": 240,
-    "overall_blank": 48,
-    "official_with_risp": 94,
+    "overall_blank": 31,
+    "official_with_risp": 106,
     "official_total": 111,
-    "official_blank": 17
+    "official_blank": 5
   },
   "source_mix": {
-    "trackman_derived": 19,
-    "trackman_statsapi_join": 7,
-    "summer_or_restored_synergy": 166,
-    "still_blank": 48,
+    "trackman_derived": 21,
+    "trackman_statsapi_join": 21,
+    "summer_or_restored_synergy": 167,
+    "still_blank": 31,
     "by_source_detail": {
-      "trackman_derived_base_state": 19,
-      "kept_existing": 142,
-      "trackman_pbp+statsapi_runners.movement.start": 7,
-      "restored_synergy_risp@eeee66f": 16,
-      "existing_count_hand_mix.risp": 8
+      "trackman_derived_base_state": 21,
+      "kept_existing": 167,
+      "trackman_pbp+statsapi_runners.movement.start": 21
     }
   },
   "official_blanks": [
-    {
-      "team": "CAG",
-      "name": "Edwin Sanchez",
-      "mlb_id": 835958,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
     {
       "team": "CAR",
       "name": "Jose Acosta",
@@ -42,101 +32,13 @@
       "name": "Josh Mollerus",
       "mlb_id": 802979,
       "official": true,
-      "has_mix": false,
-      "why": "no usable pitch mix on one-pager"
-    },
-    {
-      "team": "CAR",
-      "name": "Ramon Rodriguez",
-      "mlb_id": 845252,
-      "official": true,
       "has_mix": true,
       "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "CAR",
-      "name": "Bryan Marrero",
-      "mlb_id": -176877749,
-      "official": true,
-      "has_mix": false,
-      "why": "no usable pitch mix on one-pager"
-    },
-    {
-      "team": "MAY",
-      "name": "Shadai Colon",
-      "mlb_id": 699718,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "MAY",
-      "name": "Rafael Kelly",
-      "mlb_id": 670908,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "MAY",
-      "name": "Luis Ramos",
-      "mlb_id": 489228,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "PON",
-      "name": "John Aponte",
-      "mlb_id": 845179,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "PON",
-      "name": "Jorhan Laboy",
-      "mlb_id": -259860308,
-      "official": true,
-      "has_mix": true,
-      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
     },
     {
       "team": "PON",
       "name": "Alex Sanabria",
       "mlb_id": null,
-      "official": true,
-      "has_mix": false,
-      "why": "no usable pitch mix on one-pager"
-    },
-    {
-      "team": "SJU",
-      "name": "Anthony Borrero",
-      "mlb_id": 845171,
-      "official": true,
-      "has_mix": true,
-      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "SJU",
-      "name": "Victor Lopez",
-      "mlb_id": -405746445,
-      "official": true,
-      "has_mix": true,
-      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "SJU",
-      "name": "Leonardo Rodriguez",
-      "mlb_id": -426239217,
-      "official": true,
-      "has_mix": true,
-      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
-    },
-    {
-      "team": "SJU",
-      "name": "Joan Gonzalez",
-      "mlb_id": 802993,
       "official": true,
       "has_mix": false,
       "why": "no usable pitch mix on one-pager"
@@ -158,8 +60,8 @@
       "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
     }
   ],
-  "ASSET_V": "san455",
-  "updated": "2026-12-16T14:20:35Z",
+  "ASSET_V": "san460",
+  "updated": "2026-12-16T16:36:41Z",
   "trackman_fields": {
     "pitch_types": "pitcherSingleSessionPitchByPitchStats / pitchType",
     "runner_occupancy_native": "NOT in Reports PBP visibleStats",
