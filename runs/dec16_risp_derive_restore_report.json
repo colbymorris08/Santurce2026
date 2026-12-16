@@ -1,0 +1,2126 @@
+{
+  "updated": "2026-12-16T14:20:35Z",
+  "ASSET_V": "san455",
+  "policy": "Trackman: derive base state from prior PA results (pitchCall + batter hitResult); validate/fill via StatsAPI runners[].movement.start join. Non-Trackman: restore Synergy RISP from git pre-wipe, else Savant/StatsAPI summer. Never invent. Notes untouched.",
+  "trackman_fields": {
+    "pitch_types": "pitcherSingleSessionPitchByPitchStats / pitchType",
+    "runner_occupancy_native": "NOT in Reports PBP visibleStats",
+    "derivation": "Join batterSingleSession/stadium hitResult onto pitcher pitches by sessionId+pitchOfGame; walk session by pitchOfGame; on PA end (BB/HBP/K/InPlay+hitResult) advance bases; flag RISP if 2B/3B occupied at PA start for subsequent pitches",
+    "statsapi_join": "game_date + pitcher last + inning + paOfInning/batter last → runners[].movement.start",
+    "hitResult_index_size": 614
+  },
+  "derive_stats": {
+    "pitches": 3433,
+    "known_pa": 622,
+    "out_pa": 393,
+    "risp_pitches": 849,
+    "unknown_pa": 110,
+    "risp_no_hand": 54
+  },
+  "join_stats": {
+    "tm_pitches": 3433,
+    "unmatched_pa": 321,
+    "matched_pa": 3112,
+    "matched_non_risp": 2600,
+    "matched_risp": 512
+  },
+  "pr_games": 128,
+  "tm_pbp_rows": 3433,
+  "synergy_restore_rev": "eeee66f4db6b2bc9115325641d3ea8fd4a93c112",
+  "filled_rows": 192,
+  "still_blank": 48,
+  "still_blank_official": 17,
+  "coverage_after": {
+    "overall_with_risp": 192,
+    "overall_total": 240,
+    "overall_blank": 48,
+    "official_with_risp": 94,
+    "official_total": 111,
+    "official_blank": 17
+  },
+  "source_mix": {
+    "trackman_derived": 19,
+    "trackman_statsapi_join": 7,
+    "summer_or_restored_synergy": 166,
+    "still_blank": 48,
+    "by_source_detail": {
+      "trackman_derived_base_state": 19,
+      "kept_existing": 142,
+      "trackman_pbp+statsapi_runners.movement.start": 7,
+      "restored_synergy_risp@eeee66f": 16,
+      "existing_count_hand_mix.risp": 8
+    }
+  },
+  "arsenal_rows_updated": 49,
+  "advance_rows_updated": 45,
+  "filled": [
+    {
+      "team": "SAN",
+      "name": "Andrew Baker",
+      "mlb_id": 687900,
+      "official": false,
+      "source": "trackman_derived_base_state n=4",
+      "risp_pitches_r": 3,
+      "risp_pitches_l": 1,
+      "freq_risp_r": "FB 67%, SL 33%",
+      "freq_risp_l": "FB 100%"
+    },
+    {
+      "team": "SAN",
+      "name": "Trey Braithwaite",
+      "mlb_id": -911774269,
+      "official": false,
+      "source": "trackman_derived_base_state n=21",
+      "risp_pitches_r": 18,
+      "risp_pitches_l": 3,
+      "freq_risp_r": "SL 44%, FB 44%, CUT 11%",
+      "freq_risp_l": "FB 100%"
+    },
+    {
+      "team": "SAN",
+      "name": "Endrys Briceno",
+      "mlb_id": 553968,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Emmanuel Chapman",
+      "mlb_id": 820888,
+      "official": false,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=5",
+      "risp_pitches_r": 0,
+      "risp_pitches_l": 5,
+      "freq_risp_r": "",
+      "freq_risp_l": "SPL 60%, FB 40%"
+    },
+    {
+      "team": "SAN",
+      "name": "Luis Leroy Cruz",
+      "mlb_id": 543071,
+      "official": true,
+      "source": "trackman_derived_base_state n=58",
+      "risp_pitches_r": 47,
+      "risp_pitches_l": 11,
+      "freq_risp_r": "CH 43%, FB 36%, SNK 11%, SL 6%",
+      "freq_risp_l": "CB 36%, SL 27%, SNK 18%, FB 18%"
+    },
+    {
+      "team": "SAN",
+      "name": "Bryan Escanio",
+      "mlb_id": 572363,
+      "official": true,
+      "source": "trackman_derived_base_state n=65",
+      "risp_pitches_r": 40,
+      "risp_pitches_l": 25,
+      "freq_risp_r": "FB 50%, CH 35%, CB 15%",
+      "freq_risp_l": "CH 60%, FB 24%, CB 8%, SNK 8%"
+    },
+    {
+      "team": "SAN",
+      "name": "Carlos Espinosa",
+      "mlb_id": 800514,
+      "official": true,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=65",
+      "risp_pitches_r": 28,
+      "risp_pitches_l": 37,
+      "freq_risp_r": "FB 86%, SPL 7%, SL 7%",
+      "freq_risp_l": "FB 84%, CUT 8%, CH 3%, SL 3%"
+    },
+    {
+      "team": "SAN",
+      "name": "Jack Hartman",
+      "mlb_id": 689713,
+      "official": false,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=14",
+      "risp_pitches_r": 6,
+      "risp_pitches_l": 8,
+      "freq_risp_r": "SL 83%, CUT 17%",
+      "freq_risp_l": "SL 62%, FB 25%, CB 12%"
+    },
+    {
+      "team": "SAN",
+      "name": "Keylan Killgore",
+      "mlb_id": 681154,
+      "official": true,
+      "source": "trackman_derived_base_state n=63",
+      "risp_pitches_r": 23,
+      "risp_pitches_l": 40,
+      "freq_risp_r": "SL 65%, SNK 26%, FB 9%",
+      "freq_risp_l": "SL 52%, SNK 45%, CB 2%"
+    },
+    {
+      "team": "SAN",
+      "name": "David Lebron",
+      "mlb_id": 673933,
+      "official": true,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=31",
+      "risp_pitches_r": 17,
+      "risp_pitches_l": 14,
+      "freq_risp_r": "FB 47%, SL 35%, CH 18%",
+      "freq_risp_l": "CH 50%, FB 50%"
+    },
+    {
+      "team": "SAN",
+      "name": "Michael Martinez",
+      "mlb_id": -286366361,
+      "official": true,
+      "source": "trackman_derived_base_state n=39",
+      "risp_pitches_r": 32,
+      "risp_pitches_l": 7,
+      "freq_risp_r": "SL 69%, SNK 28%, FB 3%",
+      "freq_risp_l": "SNK 43%, SL 43%, FB 14%"
+    },
+    {
+      "team": "SAN",
+      "name": "Francisco Mateo",
+      "mlb_id": 688965,
+      "official": true,
+      "source": "trackman_derived_base_state n=85",
+      "risp_pitches_r": 56,
+      "risp_pitches_l": 29,
+      "freq_risp_r": "FB 36%, SL 23%, SNK 18%, CH 16%",
+      "freq_risp_l": "CH 62%, FB 21%, SNK 14%, SL 3%"
+    },
+    {
+      "team": "SAN",
+      "name": "Miguel Mejia",
+      "mlb_id": 531565,
+      "official": true,
+      "source": "trackman_derived_base_state n=30",
+      "risp_pitches_r": 30,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "SL 67%, FB 13%, SNK 13%, CB 7%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "SAN",
+      "name": "Brian Moran",
+      "mlb_id": 572383,
+      "official": true,
+      "source": "trackman_derived_base_state n=33",
+      "risp_pitches_r": 26,
+      "risp_pitches_l": 7,
+      "freq_risp_r": "CB 35%, SL 35%, CUT 23%, SNK 4%",
+      "freq_risp_l": "CB 43%, SL 43%, CUT 14%"
+    },
+    {
+      "team": "SAN",
+      "name": "Ryan Munoz",
+      "mlb_id": 684841,
+      "official": true,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=12",
+      "risp_pitches_r": 12,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "CH 50%, CB 33%, SL 17%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "SAN",
+      "name": "Eduardo Rivera",
+      "mlb_id": 700842,
+      "official": true,
+      "source": "trackman_derived_base_state n=10",
+      "risp_pitches_r": 10,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "FB 60%, SL 40%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "SAN",
+      "name": "Dereck Rodriguez",
+      "mlb_id": 605446,
+      "official": true,
+      "source": "trackman_derived_base_state n=31",
+      "risp_pitches_r": 19,
+      "risp_pitches_l": 12,
+      "freq_risp_r": "SL 37%, SNK 16%, CB 16%, CH 10%",
+      "freq_risp_l": "CB 42%, CH 25%, FB 17%, CUT 8%"
+    },
+    {
+      "team": "SAN",
+      "name": "Jose Rodriguez",
+      "mlb_id": 692064,
+      "official": false,
+      "source": "trackman_derived_base_state n=5",
+      "risp_pitches_r": 5,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "SL 40%, SNK 40%, FB 20%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "SAN",
+      "name": "Bryant Salgado",
+      "mlb_id": 687560,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=128",
+      "risp_pitches_r": 62,
+      "risp_pitches_l": 66,
+      "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
+      "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%"
+    },
+    {
+      "team": "SAN",
+      "name": "Rafael Sanchez",
+      "mlb_id": 803596,
+      "official": true,
+      "source": "trackman_derived_base_state n=205",
+      "risp_pitches_r": 131,
+      "risp_pitches_l": 74,
+      "freq_risp_r": "FB 33%, CH 32%, CB 17%, SL 9%",
+      "freq_risp_l": "CH 38%, FB 35%, CB 20%, SNK 3%"
+    },
+    {
+      "team": "SAN",
+      "name": "Daryl Thompson",
+      "mlb_id": 444354,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=115",
+      "risp_pitches_r": 65,
+      "risp_pitches_l": 50,
+      "freq_risp_r": "FB 43%, CB 26%, CUT 17%, SL 14%",
+      "freq_risp_l": "CH 44%, FB 28%, CB 18%, SL 8%"
+    },
+    {
+      "team": "SAN",
+      "name": "Josh Trentadue",
+      "mlb_id": 815048,
+      "official": true,
+      "source": "trackman_derived_base_state n=45",
+      "risp_pitches_r": 38,
+      "risp_pitches_l": 7,
+      "freq_risp_r": "FB 76%, SL 18%, SNK 5%",
+      "freq_risp_l": "SL 57%, SNK 29%, FB 14%"
+    },
+    {
+      "team": "SAN",
+      "name": "Fernando Cruz",
+      "mlb_id": 518585,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Alexis Diaz",
+      "mlb_id": 664747,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Jason Garcia",
+      "mlb_id": 592329,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Dominic Hamel",
+      "mlb_id": -682585200,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Anthony Hoopii-Tuionetoa",
+      "mlb_id": 681896,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Angel Lopez",
+      "mlb_id": 810862,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Joseph Montalvo",
+      "mlb_id": -145641423,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Jordan Morales",
+      "mlb_id": 803409,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Jose Pena",
+      "mlb_id": 700247,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Nick Travieso",
+      "mlb_id": -477757957,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SAN",
+      "name": "Austin Warner",
+      "mlb_id": 677369,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Jorge Benitez",
+      "mlb_id": 676221,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Tanner Burns",
+      "mlb_id": 669142,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Blayne Enlow",
+      "mlb_id": 669416,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Jose Espada",
+      "mlb_id": 664744,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Adalberto Flores",
+      "mlb_id": 488880,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Marvin Gorgas",
+      "mlb_id": 656479,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Jose De Leon",
+      "mlb_id": 592254,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "John McMillon",
+      "mlb_id": 669111,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Aaron Mishoulam",
+      "mlb_id": -840626507,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=236",
+      "risp_pitches_r": 123,
+      "risp_pitches_l": 113,
+      "freq_risp_r": "FB 67%, SL 32%, CH 1%",
+      "freq_risp_l": "FB 77%, CH 14%, SL 8%, SNK 1%"
+    },
+    {
+      "team": "CAG",
+      "name": "Tyler Myrick",
+      "mlb_id": 686924,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Brendan O'Donnell",
+      "mlb_id": 812371,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Zach Penrod",
+      "mlb_id": 683068,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Yacksel Rios",
+      "mlb_id": 605441,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Sebastian Rodriguez",
+      "mlb_id": -831444931,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=160",
+      "risp_pitches_r": 82,
+      "risp_pitches_l": 78,
+      "freq_risp_r": "SL 51%, FB 44%, CH 5%",
+      "freq_risp_l": "FB 50%, CH 27%, SL 17%, SPL 4%"
+    },
+    {
+      "team": "CAG",
+      "name": "Tyler Santana",
+      "mlb_id": 687825,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Hector Santiago",
+      "mlb_id": 502327,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Christian Torres",
+      "mlb_id": 670369,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=217",
+      "risp_pitches_r": 139,
+      "risp_pitches_l": 78,
+      "freq_risp_r": "FB 42%, CH 39%, SL 13%, SNK 4%",
+      "freq_risp_l": "FB 41%, SL 40%, CH 13%, CUT 6%"
+    },
+    {
+      "team": "CAG",
+      "name": "Zach Veen",
+      "mlb_id": 805731,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Harold Cortijo",
+      "mlb_id": 676435,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Magdiel Cotto",
+      "mlb_id": 694365,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "José Cruz",
+      "mlb_id": -1535342738,
+      "official": false,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 187,
+      "risp_pitches_l": 112,
+      "freq_risp_r": "FB 54%, SL 42%, CH 4%",
+      "freq_risp_l": "FB 62%, CH 21%, SL 16%"
+    },
+    {
+      "team": "CAG",
+      "name": "Juan Javier Echavarria",
+      "mlb_id": 663499,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Steven Echavarria",
+      "mlb_id": 806064,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Carlos Francisco",
+      "mlb_id": 687956,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Eric García",
+      "mlb_id": -786514087,
+      "official": false,
+      "source": "restored_synergy_risp@eeee66f n=46",
+      "risp_pitches_r": 34,
+      "risp_pitches_l": 12,
+      "freq_risp_r": "FB 82%, SL 18%",
+      "freq_risp_l": "FB 67%, SL 17%, SPL 17%"
+    },
+    {
+      "team": "CAG",
+      "name": "Matt Givin",
+      "mlb_id": 676769,
+      "official": false,
+      "source": "restored_synergy_risp@eeee66f n=212",
+      "risp_pitches_r": 105,
+      "risp_pitches_l": 107,
+      "freq_risp_r": "SL 56%, FB 22%, CUT 15%, CB 7%",
+      "freq_risp_l": "FB 39%, CH 28%, SL 21%, CUT 10%"
+    },
+    {
+      "team": "CAG",
+      "name": "Jackson Goddard",
+      "mlb_id": 680725,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Devereaux Harrison",
+      "mlb_id": 687288,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Héctor Hernández",
+      "mlb_id": -3666312945,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Joe Jiménez",
+      "mlb_id": -2251201887,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Duane Underwood Jr.",
+      "mlb_id": 621249,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Jorge López",
+      "mlb_id": -2171918537,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Anthony Maldonado",
+      "mlb_id": 687424,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Juan Marcano",
+      "mlb_id": 807620,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Andrew Marrero",
+      "mlb_id": 687817,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Michael Martinez",
+      "mlb_id": -286366361,
+      "official": false,
+      "source": "trackman_derived_base_state n=39",
+      "risp_pitches_r": 32,
+      "risp_pitches_l": 7,
+      "freq_risp_r": "SL 69%, SNK 28%, FB 3%",
+      "freq_risp_l": "SNK 43%, SL 43%, FB 14%"
+    },
+    {
+      "team": "CAG",
+      "name": "Miguel Mejia",
+      "mlb_id": 531565,
+      "official": false,
+      "source": "trackman_derived_base_state n=30",
+      "risp_pitches_r": 30,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "SL 67%, FB 13%, SNK 13%, CB 7%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "CAG",
+      "name": "Ryan Murphy",
+      "mlb_id": -4025272646,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Ryan Muñoz",
+      "mlb_id": -3238869621,
+      "official": false,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=12",
+      "risp_pitches_r": 12,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "CH 50%, CB 33%, SL 17%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "CAG",
+      "name": "Nicholas Padilla",
+      "mlb_id": 656820,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Luis Quiñones",
+      "mlb_id": 687879,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Angel Reyes",
+      "mlb_id": 681938,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Eduardo Rivera",
+      "mlb_id": 700842,
+      "official": false,
+      "source": "trackman_derived_base_state n=10",
+      "risp_pitches_r": 10,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "FB 60%, SL 40%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "CAG",
+      "name": "Jerryell Rivera",
+      "mlb_id": 676219,
+      "official": false,
+      "source": "restored_synergy_risp@eeee66f n=233",
+      "risp_pitches_r": 111,
+      "risp_pitches_l": 122,
+      "freq_risp_r": "FB 59%, SL 40%, CH 1%",
+      "freq_risp_l": "FB 71%, SL 25%, CB 2%, CH 1%"
+    },
+    {
+      "team": "CAG",
+      "name": "Yariel Rodríguez",
+      "mlb_id": -1945596942,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Giovanni Soto",
+      "mlb_id": 543803,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Luke Stofel",
+      "mlb_id": 814477,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Carlos Torres",
+      "mlb_id": 688876,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Josh Trentadue",
+      "mlb_id": 815048,
+      "official": false,
+      "source": "trackman_derived_base_state n=45",
+      "risp_pitches_r": 38,
+      "risp_pitches_l": 7,
+      "freq_risp_r": "FB 76%, SL 18%, SNK 5%",
+      "freq_risp_l": "SL 57%, SNK 29%, FB 14%"
+    },
+    {
+      "team": "CAG",
+      "name": "Ryan Velázquez",
+      "mlb_id": -68191237,
+      "official": false,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 93,
+      "risp_pitches_l": 71,
+      "freq_risp_r": "FB 61%, SL 32%, SPL 4%, CH 2%",
+      "freq_risp_l": "FB 70%, CH 16%, SPL 8%, SL 6%"
+    },
+    {
+      "team": "CAG",
+      "name": "Ricardo Vélez",
+      "mlb_id": -381638353,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAG",
+      "name": "Jarrett Whorff",
+      "mlb_id": 806337,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Miguel Ausua",
+      "mlb_id": 682118,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Osvaldo Berrios",
+      "mlb_id": 676047,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Alexander Castro",
+      "mlb_id": -3872462934,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=198",
+      "risp_pitches_r": 137,
+      "risp_pitches_l": 61,
+      "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
+      "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%"
+    },
+    {
+      "team": "CAR",
+      "name": "Gabriel Cotto",
+      "mlb_id": 681813,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Matt Givin",
+      "mlb_id": 676769,
+      "official": true,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 105,
+      "risp_pitches_l": 107,
+      "freq_risp_r": "SL 56%, FB 22%, CUT 15%, CB 7%",
+      "freq_risp_l": "FB 39%, CH 28%, SL 21%, CUT 10%"
+    },
+    {
+      "team": "CAR",
+      "name": "Riley Gowens",
+      "mlb_id": 803035,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Jake Gozzo",
+      "mlb_id": 689214,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=211",
+      "risp_pitches_r": 123,
+      "risp_pitches_l": 88,
+      "freq_risp_r": "FB 53%, SL 45%, CH 2%",
+      "freq_risp_l": "FB 53%, CH 41%, SL 6%"
+    },
+    {
+      "team": "CAR",
+      "name": "Devereaux Harrison",
+      "mlb_id": 687288,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Joe Jimenez",
+      "mlb_id": 641729,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Chris Kachmar",
+      "mlb_id": 690148,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Albert Oliva",
+      "mlb_id": 806309,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=41",
+      "risp_pitches_r": 30,
+      "risp_pitches_l": 11,
+      "freq_risp_r": "FB 63%, SL 23%, CB 10%, SPL 3%",
+      "freq_risp_l": "FB 73%, CB 18%, SL 9%"
+    },
+    {
+      "team": "CAR",
+      "name": "Eddy Reynoso",
+      "mlb_id": 664371,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Joe Riley",
+      "mlb_id": 805678,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Luis Rodriguez",
+      "mlb_id": 693543,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Ramesis Rosa",
+      "mlb_id": 545814,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Ricardo Velez",
+      "mlb_id": 703106,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Cody Bolton",
+      "mlb_id": 675989,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Jarrette Bonet",
+      "mlb_id": -359955779,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Raymond Burgos",
+      "mlb_id": 670103,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Ryan Garcia",
+      "mlb_id": 674114,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Saul Gonzalez",
+      "mlb_id": -779812433,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Adiel Melendez",
+      "mlb_id": -158179355,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Johzan Oquendo",
+      "mlb_id": -268179393,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "JeanPierre Ortiz",
+      "mlb_id": -863509874,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Elmer Rodriguez",
+      "mlb_id": 695684,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Pitterson Rosa",
+      "mlb_id": 800278,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "CAR",
+      "name": "Ted Stuka",
+      "mlb_id": 682247,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Miguel Ausua",
+      "mlb_id": 682118,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Sean Barnett",
+      "mlb_id": 826141,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Sebastian Bentz",
+      "mlb_id": 694547,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Luis Leroy Cruz",
+      "mlb_id": 543071,
+      "official": false,
+      "source": "trackman_derived_base_state n=58",
+      "risp_pitches_r": 47,
+      "risp_pitches_l": 11,
+      "freq_risp_r": "CH 43%, FB 36%, SNK 11%, SL 6%",
+      "freq_risp_l": "CB 36%, SL 27%, SNK 18%, FB 18%"
+    },
+    {
+      "team": "MAY",
+      "name": "Michael Flynn",
+      "mlb_id": 663901,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Carlos Francisco",
+      "mlb_id": 687956,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Nelvin Fuentes",
+      "mlb_id": -346943911,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Jackson Goddard",
+      "mlb_id": 680725,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Ashton Goudeau",
+      "mlb_id": 623485,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Jonathan Haab",
+      "mlb_id": 805248,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Hector Hernandez",
+      "mlb_id": 571772,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Jorge Lopez",
+      "mlb_id": 605347,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Miguel Martinez",
+      "mlb_id": 446651,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Luis Quiñones",
+      "mlb_id": 687879,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Angel Reyes",
+      "mlb_id": 681938,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Samuel Reyes",
+      "mlb_id": 672795,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Yariel Rodriguez",
+      "mlb_id": 684320,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Bryant Salgado",
+      "mlb_id": 687560,
+      "official": false,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 62,
+      "risp_pitches_l": 66,
+      "freq_risp_r": "FB 56%, SL 32%, CUT 6%, CB 5%",
+      "freq_risp_l": "FB 67%, SL 17%, CH 6%, CUT 4%"
+    },
+    {
+      "team": "MAY",
+      "name": "Luke Stofel",
+      "mlb_id": 814477,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Kazuto Taguchi",
+      "mlb_id": 683803,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Lucas Vega",
+      "mlb_id": 837223,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Fernando Abad",
+      "mlb_id": 472551,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Alexander Castro",
+      "mlb_id": -3872462934,
+      "official": false,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 137,
+      "risp_pitches_l": 61,
+      "freq_risp_r": "FB 62%, SL 34%, CB 2%, CUT 2%",
+      "freq_risp_l": "FB 51%, CH 25%, SL 21%, CUT 2%"
+    },
+    {
+      "team": "MAY",
+      "name": "Eddie Demurias",
+      "mlb_id": 681493,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Davian Garcia",
+      "mlb_id": 807485,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Keury Mella",
+      "mlb_id": 622492,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Devin Rivera",
+      "mlb_id": -465760315,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Antonio Velez",
+      "mlb_id": -165648089,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "MAY",
+      "name": "Derek West",
+      "mlb_id": 663723,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Jonathan Bermudez",
+      "mlb_id": 642834,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Junior Cerda",
+      "mlb_id": 693702,
+      "official": true,
+      "source": "trackman_pbp+statsapi_runners.movement.start n=12",
+      "risp_pitches_r": 12,
+      "risp_pitches_l": 0,
+      "freq_risp_r": "SNK 42%, SL 42%, CB 8%, FB 8%",
+      "freq_risp_l": ""
+    },
+    {
+      "team": "PON",
+      "name": "Alex Claudio",
+      "mlb_id": 592222,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Harold Cortijo",
+      "mlb_id": 676435,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Sidney Duprey",
+      "mlb_id": -2350194618,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Conner Floyd",
+      "mlb_id": 845266,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Eric Garcia",
+      "mlb_id": 806586,
+      "official": true,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 34,
+      "risp_pitches_l": 12,
+      "freq_risp_r": "FB 82%, SL 18%",
+      "freq_risp_l": "FB 67%, SL 17%, SPL 17%"
+    },
+    {
+      "team": "PON",
+      "name": "Juan Marcano",
+      "mlb_id": 807620,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Andrew Marrero",
+      "mlb_id": 687817,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Omar Melendez",
+      "mlb_id": 801018,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Ryan Murphy",
+      "mlb_id": 694885,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Hector Quinones",
+      "mlb_id": 676952,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Gabriel Rodriguez",
+      "mlb_id": 676082,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Julio Torres",
+      "mlb_id": 692937,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=286",
+      "risp_pitches_r": 190,
+      "risp_pitches_l": 96,
+      "freq_risp_r": "FB 43%, CH 42%, CUT 13%, SL 3%",
+      "freq_risp_l": "FB 43%, CUT 31%, SL 23%, CH 3%"
+    },
+    {
+      "team": "PON",
+      "name": "Lenny Torres",
+      "mlb_id": 678013,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Nick Trabacchi",
+      "mlb_id": 806713,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Alex Bustamante",
+      "mlb_id": 806628,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Ricky Castro",
+      "mlb_id": 690462,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Sydney Duprey",
+      "mlb_id": 656389,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Tyler Gough",
+      "mlb_id": -368999174,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Josh James",
+      "mlb_id": 657624,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Michael Morales",
+      "mlb_id": 691786,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Orlando Ortiz-Mayr",
+      "mlb_id": 689508,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Noel Pinto",
+      "mlb_id": 676984,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Erik Rivera",
+      "mlb_id": 682992,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Alex Santos",
+      "mlb_id": 691012,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Charlee Soto",
+      "mlb_id": -458228708,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Brady Tedesco",
+      "mlb_id": 805749,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=148",
+      "risp_pitches_r": 72,
+      "risp_pitches_l": 76,
+      "freq_risp_r": "FB 42%, CH 39%, SL 10%, CB 7%",
+      "freq_risp_l": "FB 41%, SL 36%, CB 13%, CH 7%"
+    },
+    {
+      "team": "PON",
+      "name": "Eric Torres",
+      "mlb_id": 701539,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "PON",
+      "name": "Mario Zabala",
+      "mlb_id": -174792236,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Freddie Cabrera",
+      "mlb_id": 605167,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Miguel Cirino",
+      "mlb_id": 690616,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Jose Cruz",
+      "mlb_id": 692808,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Sidney Duprey",
+      "mlb_id": -2222463738,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Cameron Gann",
+      "mlb_id": 665105,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Ivan Houellemont",
+      "mlb_id": 671045,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=286",
+      "risp_pitches_r": 163,
+      "risp_pitches_l": 123,
+      "freq_risp_r": "SL 39%, FB 38%, CB 14%, CH 7%",
+      "freq_risp_l": "FB 55%, SL 20%, CH 12%, CB 6%"
+    },
+    {
+      "team": "SJU",
+      "name": "Ralph Garza Jr.",
+      "mlb_id": 621248,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Agnel Miranda",
+      "mlb_id": 695064,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Andrew Peters",
+      "mlb_id": 687107,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Ruben Ramirez",
+      "mlb_id": 703211,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=196",
+      "risp_pitches_r": 109,
+      "risp_pitches_l": 87,
+      "freq_risp_r": "FB 49%, SL 43%, CH 8%",
+      "freq_risp_l": "FB 53%, CH 38%, SL 9%"
+    },
+    {
+      "team": "SJU",
+      "name": "Jerryell Rivera",
+      "mlb_id": 676219,
+      "official": true,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 111,
+      "risp_pitches_l": 122,
+      "freq_risp_r": "FB 59%, SL 40%, CH 1%",
+      "freq_risp_l": "FB 71%, SL 25%, CB 2%, CH 1%"
+    },
+    {
+      "team": "SJU",
+      "name": "Matthew Rivera",
+      "mlb_id": 681344,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Raul Rivera",
+      "mlb_id": 572077,
+      "official": true,
+      "source": "restored_synergy_risp@eeee66f n=201",
+      "risp_pitches_r": 133,
+      "risp_pitches_l": 68,
+      "freq_risp_r": "FB 47%, SL 27%, CB 20%, CUT 3%",
+      "freq_risp_l": "FB 48%, CB 18%, CH 16%, SL 13%"
+    },
+    {
+      "team": "SJU",
+      "name": "Ryder Ryan",
+      "mlb_id": 656924,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Giovanni Soto",
+      "mlb_id": 543803,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Brady Tedesco",
+      "mlb_id": 805749,
+      "official": false,
+      "source": "existing_count_hand_mix.risp",
+      "risp_pitches_r": 72,
+      "risp_pitches_l": 76,
+      "freq_risp_r": "FB 42%, CH 39%, SL 10%, CB 7%",
+      "freq_risp_l": "FB 41%, SL 36%, CB 13%, CH 7%"
+    },
+    {
+      "team": "SJU",
+      "name": "Matt Tenuta",
+      "mlb_id": 621343,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Alexuan Vega",
+      "mlb_id": 681583,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Ryan Velazquez",
+      "mlb_id": 693546,
+      "official": true,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Julio Cesar Ortiz",
+      "mlb_id": 683650,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    },
+    {
+      "team": "SJU",
+      "name": "Randy Ramnarace",
+      "mlb_id": -842689811,
+      "official": false,
+      "source": "kept_existing_page_risp"
+    }
+  ],
+  "still_blank_rows": [
+    {
+      "team": "SAN",
+      "name": "Edwin Alicea",
+      "mlb_id": -509515430,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SAN",
+      "name": "Luis Calderon",
+      "mlb_id": -283863159,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SAN",
+      "name": "Edgar Colon",
+      "mlb_id": -301498672,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SAN",
+      "name": "Joshua Torres",
+      "mlb_id": -114075284,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAG",
+      "name": "Juan Echevarría",
+      "mlb_id": -3308755480,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAG",
+      "name": "Edwin Sanchez",
+      "mlb_id": 835958,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Jarret Whorff",
+      "mlb_id": -1333196724,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAG",
+      "name": "Lenny Torres Jr.",
+      "mlb_id": -3056861952,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Rafael Kelly",
+      "mlb_id": 670908,
+      "official": false,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Jorhan LaBoy",
+      "mlb_id": -1154622184,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Mikell Manzano",
+      "mlb_id": -3471725309,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAG",
+      "name": "Bryan Marrrero",
+      "mlb_id": -597171477,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAG",
+      "name": "Keishin Nagamizu",
+      "mlb_id": -2098291105,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Leonardo Rodriguez",
+      "mlb_id": -426239217,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Ramón Rodriguez",
+      "mlb_id": -1924255621,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAG",
+      "name": "Kai Yokogawa",
+      "mlb_id": -3466513303,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Jose Acosta",
+      "mlb_id": 845182,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Kenen Irizarry",
+      "mlb_id": 681515,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAR",
+      "name": "Bryan Marrrero",
+      "mlb_id": -1618473172,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAR",
+      "name": "Josh Mollerus",
+      "mlb_id": 802979,
+      "official": true,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAR",
+      "name": "Keishin Nagamizu",
+      "mlb_id": -742329386,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Ramon Rodriguez",
+      "mlb_id": 845252,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Yusei Tobita",
+      "mlb_id": -758984765,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Kaito Uchino",
+      "mlb_id": -522170762,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "CAR",
+      "name": "Bryan Marrero",
+      "mlb_id": -176877749,
+      "official": true,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "CAR",
+      "name": "Nathan Torres",
+      "mlb_id": -894470771,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "MAY",
+      "name": "Shadai Colon",
+      "mlb_id": 699718,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "MAY",
+      "name": "Eddy Demurias",
+      "mlb_id": -583294609,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "MAY",
+      "name": "Rafael Kelly",
+      "mlb_id": 670908,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "MAY",
+      "name": "Mikell Manzano",
+      "mlb_id": 692350,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "MAY",
+      "name": "Luis Ramos",
+      "mlb_id": 489228,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "MAY",
+      "name": "Luis Quinonez",
+      "mlb_id": -362011314,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "PON",
+      "name": "John Aponte",
+      "mlb_id": 845179,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "PON",
+      "name": "Jorhan Laboy",
+      "mlb_id": -259860308,
+      "official": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "PON",
+      "name": "Keito Matsuura",
+      "mlb_id": -799554792,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "PON",
+      "name": "Kyohei Yamashiro",
+      "mlb_id": -172871700,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "PON",
+      "name": "Kai Yokogawa",
+      "mlb_id": -173172553,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "PON",
+      "name": "Alex Sanabria",
+      "mlb_id": null,
+      "official": true,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SJU",
+      "name": "Anthony Borrero",
+      "mlb_id": 845171,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Narita Haruse",
+      "mlb_id": -3814123481,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SJU",
+      "name": "Victor Lopez",
+      "mlb_id": -405746445,
+      "official": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Jean F Ortega",
+      "mlb_id": -407118376,
+      "official": false,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SJU",
+      "name": "Julio Ortiz",
+      "mlb_id": -429393160,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Leonardo Rodriguez",
+      "mlb_id": -426239217,
+      "official": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Keishin Saito",
+      "mlb_id": -322791781,
+      "official": false,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Joan Gonzalez",
+      "mlb_id": 802993,
+      "official": true,
+      "why": "no usable pitch mix on one-pager",
+      "has_mix": false
+    },
+    {
+      "team": "SJU",
+      "name": "Jean Ortega",
+      "mlb_id": 458960,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    },
+    {
+      "team": "SJU",
+      "name": "Jean Ortega",
+      "mlb_id": 458960,
+      "official": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP",
+      "has_mix": true
+    }
+  ],
+  "official_blanks": [
+    {
+      "team": "CAG",
+      "name": "Edwin Sanchez",
+      "mlb_id": 835958,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "CAR",
+      "name": "Jose Acosta",
+      "mlb_id": 845182,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "CAR",
+      "name": "Josh Mollerus",
+      "mlb_id": 802979,
+      "official": true,
+      "has_mix": false,
+      "why": "no usable pitch mix on one-pager"
+    },
+    {
+      "team": "CAR",
+      "name": "Ramon Rodriguez",
+      "mlb_id": 845252,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "CAR",
+      "name": "Bryan Marrero",
+      "mlb_id": -176877749,
+      "official": true,
+      "has_mix": false,
+      "why": "no usable pitch mix on one-pager"
+    },
+    {
+      "team": "MAY",
+      "name": "Shadai Colon",
+      "mlb_id": 699718,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "MAY",
+      "name": "Rafael Kelly",
+      "mlb_id": 670908,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "MAY",
+      "name": "Luis Ramos",
+      "mlb_id": 489228,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "PON",
+      "name": "John Aponte",
+      "mlb_id": 845179,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "PON",
+      "name": "Jorhan Laboy",
+      "mlb_id": -259860308,
+      "official": true,
+      "has_mix": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "PON",
+      "name": "Alex Sanabria",
+      "mlb_id": null,
+      "official": true,
+      "has_mix": false,
+      "why": "no usable pitch mix on one-pager"
+    },
+    {
+      "team": "SJU",
+      "name": "Anthony Borrero",
+      "mlb_id": 845171,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "SJU",
+      "name": "Victor Lopez",
+      "mlb_id": -405746445,
+      "official": true,
+      "has_mix": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "SJU",
+      "name": "Leonardo Rodriguez",
+      "mlb_id": -426239217,
+      "official": true,
+      "has_mix": true,
+      "why": "no MLB id; no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "SJU",
+      "name": "Joan Gonzalez",
+      "mlb_id": 802993,
+      "official": true,
+      "has_mix": false,
+      "why": "no usable pitch mix on one-pager"
+    },
+    {
+      "team": "SJU",
+      "name": "Jean Ortega",
+      "mlb_id": 458960,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    },
+    {
+      "team": "SJU",
+      "name": "Jean Ortega",
+      "mlb_id": 458960,
+      "official": true,
+      "has_mix": true,
+      "why": "no reconstructable Trackman RISP and no summer/Synergy RISP"
+    }
+  ]
+}
