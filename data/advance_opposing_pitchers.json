@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:45:22Z",
+  "updated": "2026-12-16T14:05:36Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -545,33 +545,48 @@
           "vs_RHB": []
         },
         "risp": {
+          "vs_LHB": [
+            {
+              "type": "CU",
+              "pitches": 5,
+              "usage": 41.7
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 41.7
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 16.7
+            }
+          ],
           "vs_RHB": [
             {
               "type": "SL",
-              "pitches": 10,
-              "usage": 66.7
+              "pitches": 7,
+              "usage": 38.9
             },
             {
               "type": "CU",
               "pitches": 5,
-              "usage": 33.3
-            }
-          ],
-          "vs_LHB": [
-            {
-              "type": "ST",
-              "pitches": 11,
-              "usage": 73.3
+              "usage": 27.8
             },
             {
-              "type": "FF",
-              "pitches": 3,
-              "usage": 20.0
+              "type": "FC",
+              "pitches": 4,
+              "usage": 22.2
             },
             {
               "type": "SI",
               "pitches": 1,
-              "usage": 6.7
+              "usage": 5.6
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 5.6
             }
           ]
         }
@@ -978,36 +993,46 @@
         "risp": {
           "vs_LHB": [
             {
-              "type": "FF",
-              "pitches": 31,
-              "usage": 51.7
+              "type": "CH",
+              "pitches": 14,
+              "usage": 63.6
             },
             {
-              "type": "CH",
-              "pitches": 16,
-              "usage": 26.7
+              "type": "FF",
+              "pitches": 3,
+              "usage": 13.6
             },
             {
               "type": "CU",
-              "pitches": 13,
-              "usage": 21.7
+              "pitches": 3,
+              "usage": 13.6
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 4.5
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 4.5
             }
           ],
           "vs_RHB": [
             {
               "type": "FF",
-              "pitches": 79,
-              "usage": 68.1
+              "pitches": 8,
+              "usage": 44.4
             },
             {
               "type": "CU",
-              "pitches": 33,
-              "usage": 28.4
+              "pitches": 6,
+              "usage": 33.3
             },
             {
-              "type": "SL",
+              "type": "CH",
               "pitches": 4,
-              "usage": 3.4
+              "usage": 22.2
             }
           ]
         }
@@ -1781,15 +1806,45 @@
           "vs_LHB": [
             {
               "type": "FF",
-              "pitches": 2,
-              "usage": 100.0
+              "pitches": 31,
+              "usage": 83.8
+            },
+            {
+              "type": "FC",
+              "pitches": 3,
+              "usage": 8.1
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 2.7
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 2.7
+            },
+            {
+              "type": "FS",
+              "pitches": 1,
+              "usage": 2.7
             }
           ],
           "vs_RHB": [
             {
+              "type": "FF",
+              "pitches": 24,
+              "usage": 85.7
+            },
+            {
+              "type": "FS",
+              "pitches": 2,
+              "usage": 7.1
+            },
+            {
               "type": "SL",
               "pitches": 2,
-              "usage": 100.0
+              "usage": 7.1
             }
           ]
         }
@@ -2886,6 +2941,37 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "CH",
+              "pitches": 7,
+              "usage": 50.0
+            },
+            {
+              "type": "FF",
+              "pitches": 7,
+              "usage": 50.0
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 47.1
+            },
+            {
+              "type": "SL",
+              "pitches": 6,
+              "usage": 35.3
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 17.6
+            }
+          ]
         }
       },
       "trackman_usage": {
@@ -3171,41 +3257,21 @@
         "risp": {
           "vs_LHB": [
             {
-              "type": "FF",
-              "pitches": 15,
-              "usage": 53.6
-            },
-            {
-              "type": "CH",
-              "pitches": 8,
-              "usage": 28.6
-            },
-            {
               "type": "CU",
-              "pitches": 5,
-              "usage": 17.9
+              "pitches": 2,
+              "usage": 66.7
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 33.3
             }
           ],
           "vs_RHB": [
             {
-              "type": "FC",
-              "pitches": 18,
-              "usage": 35.3
-            },
-            {
-              "type": "CU",
-              "pitches": 16,
-              "usage": 31.4
-            },
-            {
-              "type": "FF",
-              "pitches": 15,
-              "usage": 29.4
-            },
-            {
-              "type": "CH",
+              "type": "SL",
               "pitches": 2,
-              "usage": 3.9
+              "usage": 100.0
             }
           ]
         }
@@ -3792,43 +3858,17 @@
           ]
         },
         "risp": {
-          "vs_LHB": [
-            {
-              "type": "FF",
-              "pitches": 22,
-              "usage": 57.9
-            },
-            {
-              "type": "SL",
-              "pitches": 15,
-              "usage": 39.5
-            },
-            {
-              "type": "CH",
-              "pitches": 1,
-              "usage": 2.6
-            }
-          ],
+          "vs_LHB": [],
           "vs_RHB": [
             {
               "type": "FF",
-              "pitches": 28,
-              "usage": 36.4
+              "pitches": 6,
+              "usage": 60.0
             },
             {
               "type": "SL",
-              "pitches": 28,
-              "usage": 36.4
-            },
-            {
-              "type": "CH",
-              "pitches": 20,
-              "usage": 26.0
-            },
-            {
-              "type": "SI",
-              "pitches": 1,
-              "usage": 1.3
+              "pitches": 4,
+              "usage": 40.0
             }
           ]
         }
@@ -5071,6 +5111,42 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "FF",
+              "pitches": 4,
+              "usage": 66.7
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 33.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 15,
+              "usage": 57.7
+            },
+            {
+              "type": "SL",
+              "pitches": 6,
+              "usage": 23.1
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 11.5
+            },
+            {
+              "type": "SI",
+              "pitches": 2,
+              "usage": 7.7
+            }
+          ]
         }
       },
       "trackman_usage": {
@@ -5446,6 +5522,37 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 6,
+              "usage": 66.7
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 33.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FF",
+              "pitches": 8,
+              "usage": 57.1
+            },
+            {
+              "type": "SI",
+              "pitches": 3,
+              "usage": 21.4
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 21.4
+            }
+          ]
         }
       },
       "arsenal": [
@@ -6127,46 +6234,31 @@
         "risp": {
           "vs_LHB": [
             {
-              "type": "SI",
-              "pitches": 8,
-              "usage": 44.4
-            },
-            {
-              "type": "FF",
-              "pitches": 5,
-              "usage": 27.8
-            },
-            {
               "type": "SL",
-              "pitches": 4,
-              "usage": 22.2
+              "pitches": 18,
+              "usage": 78.3
             },
             {
-              "type": "CH",
-              "pitches": 1,
-              "usage": 5.6
+              "type": "SI",
+              "pitches": 5,
+              "usage": 21.7
             }
           ],
           "vs_RHB": [
             {
-              "type": "CH",
-              "pitches": 12,
-              "usage": 35.3
+              "type": "SL",
+              "pitches": 4,
+              "usage": 57.1
             },
             {
               "type": "SI",
-              "pitches": 11,
-              "usage": 32.4
+              "pitches": 2,
+              "usage": 28.6
             },
             {
-              "type": "SL",
-              "pitches": 6,
-              "usage": 17.6
-            },
-            {
-              "type": "FF",
-              "pitches": 5,
-              "usage": 14.7
+              "type": "CH",
+              "pitches": 1,
+              "usage": 14.3
             }
           ]
         }
@@ -6606,41 +6698,51 @@
         "risp": {
           "vs_LHB": [
             {
+              "type": "SI",
+              "pitches": 3,
+              "usage": 42.9
+            },
+            {
               "type": "SL",
-              "pitches": 28,
-              "usage": 47.5
+              "pitches": 2,
+              "usage": 28.6
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 14.3
             },
             {
               "type": "FF",
-              "pitches": 24,
-              "usage": 40.7
-            },
-            {
-              "type": "CU",
-              "pitches": 7,
-              "usage": 11.9
+              "pitches": 1,
+              "usage": 14.3
             }
           ],
           "vs_RHB": [
             {
               "type": "CH",
-              "pitches": 36,
-              "usage": 43.4
+              "pitches": 10,
+              "usage": 52.6
             },
             {
               "type": "FF",
-              "pitches": 23,
-              "usage": 27.7
-            },
-            {
-              "type": "SL",
-              "pitches": 14,
-              "usage": 16.9
+              "pitches": 6,
+              "usage": 31.6
             },
             {
               "type": "CU",
-              "pitches": 10,
-              "usage": 12.0
+              "pitches": 1,
+              "usage": 5.3
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 5.3
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 5.3
             }
           ]
         }
@@ -7162,6 +7264,42 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 7,
+              "usage": 53.8
+            },
+            {
+              "type": "SI",
+              "pitches": 3,
+              "usage": 23.1
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 23.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 14,
+              "usage": 70.0
+            },
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 25.0
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 5.0
+            }
+          ]
         }
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman PBP 207 pitches; window 17.0 IP",
@@ -7968,36 +8106,61 @@
         "risp": {
           "vs_LHB": [
             {
-              "type": "FF",
-              "pitches": 4,
-              "usage": 80.0
+              "type": "CH",
+              "pitches": 22,
+              "usage": 55.0
             },
             {
-              "type": "FC",
-              "pitches": 1,
-              "usage": 20.0
+              "type": "CU",
+              "pitches": 6,
+              "usage": 15.0
+            },
+            {
+              "type": "SI",
+              "pitches": 4,
+              "usage": 10.0
+            },
+            {
+              "type": "FF",
+              "pitches": 4,
+              "usage": 10.0
+            },
+            {
+              "type": "FS",
+              "pitches": 4,
+              "usage": 10.0
             }
           ],
           "vs_RHB": [
             {
-              "type": "SL",
-              "pitches": 10,
-              "usage": 55.6
+              "type": "FF",
+              "pitches": 27,
+              "usage": 37.0
+            },
+            {
+              "type": "CU",
+              "pitches": 14,
+              "usage": 19.2
             },
             {
               "type": "CH",
-              "pitches": 4,
-              "usage": 22.2
+              "pitches": 14,
+              "usage": 19.2
             },
             {
-              "type": "FF",
-              "pitches": 3,
-              "usage": 16.7
+              "type": "SL",
+              "pitches": 10,
+              "usage": 13.7
+            },
+            {
+              "type": "SI",
+              "pitches": 6,
+              "usage": 8.2
             },
             {
               "type": "FC",
-              "pitches": 1,
-              "usage": 5.6
+              "pitches": 2,
+              "usage": 2.7
             }
           ]
         }
@@ -8496,48 +8659,22 @@
           "vs_RHB": []
         },
         "risp": {
-          "vs_LHB": [
-            {
-              "type": "SL",
-              "pitches": 68,
-              "usage": 57.1
-            },
-            {
-              "type": "FF",
-              "pitches": 34,
-              "usage": 28.6
-            },
-            {
-              "type": "CU",
-              "pitches": 11,
-              "usage": 9.2
-            },
+          "vs_LHB": [],
+          "vs_RHB": [
             {
               "type": "CH",
               "pitches": 6,
-              "usage": 5.0
-            }
-          ],
-          "vs_RHB": [
-            {
-              "type": "FF",
-              "pitches": 27,
-              "usage": 29.7
-            },
-            {
-              "type": "SL",
-              "pitches": 27,
-              "usage": 29.7
-            },
-            {
-              "type": "CH",
-              "pitches": 25,
-              "usage": 27.5
+              "usage": 50.0
             },
             {
               "type": "CU",
-              "pitches": 12,
-              "usage": 13.2
+              "pitches": 4,
+              "usage": 33.3
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 16.7
             }
           ]
         }
@@ -32973,6 +33110,31 @@
         "2_strikes": {
           "vs_LHB": [],
           "vs_RHB": []
+        },
+        "risp": {
+          "vs_LHB": [],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 41.7
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 41.7
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 8.3
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 8.3
+            }
+          ]
         }
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 97 pitches (no dated PBP in window); window 50.1 IP",
