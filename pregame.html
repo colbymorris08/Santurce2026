@@ -326,7 +326,7 @@
 </style>
   <div id="panel-bullpen" class="panel">
     <div class="section-label" data-i18n="bullpenLabel">Recent Bullpen Usage</div>
-    <div class="note" data-i18n-html="bullpenNote">Daily from <a href="https://ligapr.com/estadisticas/boxscores" target="_blank" rel="noopener">ligapr boxscores</a> (5 AM ET). Column headers show <strong>game date (DOW M/D)</strong> on top, then matchup — dates refresh automatically with each daily rebuild. Cells are IP from the pitching line — pitch counts are not published on ligapr. Starters and relievers each have their own section. Default tab is live 2026-27; Test is last week of Dec 2025.</div>
+    <div class="note" data-i18n-html="bullpenNote">Daily from <a href="https://ligapr.com/estadisticas/boxscores" target="_blank" rel="noopener">ligapr boxscores</a> (5 AM ET). Column headers show <strong>game date (DOW M/D)</strong> on top, then matchup — dates refresh automatically with each daily rebuild. Cells are IP from the pitching line; <strong>PON</strong> also shows StatsAPI pitch counts as <code>IP / N</code> when matched. Starters and relievers each have their own section. Default tab is live 2026-27; Test is last week of Dec 2025.</div>
     <div class="subtab-bar" id="bullpen-subtabs" role="tablist">
       <button type="button" class="subtab active" data-bp-tab="live" onclick="setBullpenTab('live')" data-i18n="bullpenTabLive">2026-27 Live</button>
       <button type="button" class="subtab" data-bp-tab="test" onclick="setBullpenTab('test')" data-i18n="bullpenTabTest">Test · Dec 2025</button>
@@ -571,7 +571,7 @@
 <script>
 let CACHE = {}, FPS = {}, sortState = {}, FPS_AVG = { fps: 0.28, fpsRisp: 0.28 };
 const pct = v => v == null ? '—' : (v*100).toFixed(1)+'%';
-const ASSET_V = 'san464';
+const ASSET_V = 'san465';
 // 90° fair wedge BB: width = R√2, height = R → native chart aspect (no stretch)
 const SPRAY_ASPECT = Math.SQRT2;
 const RODRIGUEZ_MLB_ID = 605446;
