@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:48:44Z",
+  "updated": "2026-12-17T22:23:51Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -51318,6 +51318,545 @@
       }
     },
     {
+      "name": "Bryan Marrero",
+      "mlb_id": -176877749,
+      "team": "CAR",
+      "throws": "R",
+      "synergy_id": null,
+      "pitches": 169,
+      "summer_line": null,
+      "platoon": {
+        "vs_LHB": [
+          {
+            "type": "SL",
+            "pitches": 43,
+            "usage": 58.9
+          },
+          {
+            "type": "CU",
+            "pitches": 13,
+            "usage": 17.8
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 9.6
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 6.8
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 5.5
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 1.4
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SL",
+            "pitches": 45,
+            "usage": 46.9
+          },
+          {
+            "type": "CU",
+            "pitches": 16,
+            "usage": 16.7
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 15.6
+          },
+          {
+            "type": "FF",
+            "pitches": 10,
+            "usage": 10.4
+          },
+          {
+            "type": "SI",
+            "pitches": 10,
+            "usage": 10.4
+          }
+        ]
+      },
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 88,
+            "usage": 52.1
+          },
+          {
+            "type": "CU",
+            "pitches": 29,
+            "usage": 17.2
+          },
+          {
+            "type": "FC",
+            "pitches": 22,
+            "usage": 13.0
+          },
+          {
+            "type": "FF",
+            "pitches": 15,
+            "usage": 8.9
+          },
+          {
+            "type": "SI",
+            "pitches": 10,
+            "usage": 5.9
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 2.4
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.6
+          }
+        ]
+      },
+      "player_id": -176877749,
+      "lbprc_line": {
+        "team": "CAR",
+        "team_name": "Gigantes de Carolina",
+        "season": "2026-27 LBPRC",
+        "league": "LBPRC",
+        "league_name": "Liga de Béisbol Profesional Roberto Clemente",
+        "level": "LBPRC",
+        "ip": "11.1",
+        "g": null,
+        "gs": null,
+        "k": 11,
+        "bb": 2,
+        "k9": 8.7,
+        "bb9": 1.6,
+        "era": "3.97",
+        "fip": null,
+        "whip": 0.97,
+        "h": 9,
+        "hr": 1,
+        "sb_allowed": null,
+        "cs_allowed": null,
+        "source": "ligapr.com estadisticas/equipos lanzadores"
+      },
+      "winter_line": {
+        "team": "CAR",
+        "team_name": "Gigantes de Carolina",
+        "season": "2026-27 LBPRC",
+        "league": "LBPRC",
+        "league_name": "Liga de Béisbol Profesional Roberto Clemente",
+        "level": "LBPRC",
+        "ip": "11.1",
+        "g": null,
+        "gs": null,
+        "k": 11,
+        "bb": 2,
+        "k9": 8.7,
+        "bb9": 1.6,
+        "era": "3.97",
+        "fip": null,
+        "whip": 0.97,
+        "h": 9,
+        "hr": 1,
+        "sb_allowed": null,
+        "cs_allowed": null,
+        "source": "ligapr.com estadisticas/equipos lanzadores"
+      },
+      "source": "Last 11.1 IP (11.1 LBPRC + 0.0 other); LBPRC 2026-27 official table",
+      "note": "PR+summer blend (≤50 IP): 11.1 LBPRC + 0.0 other recent = 11.1 IP (n/a to n/a). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
+      "window_used": "PR+summer blend (≤50 IP): 11.1 LBPRC + 0.0 other recent = 11.1 IP (n/a to n/a). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
+      "arsenal": [
+        {
+          "type": "SL",
+          "name": "Slider",
+          "pitches": 88,
+          "usage": 52.1,
+          "velo": 85.6,
+          "spin": 2827,
+          "ivb": -0.9,
+          "hb_pitcher": -9.0,
+          "hb_hitter": 9.0,
+          "whiff": 30.6,
+          "raw_types": [
+            "Slider"
+          ],
+          "velo_p25": 80.1,
+          "velo_p75": 89.6,
+          "usage_l": 58.9,
+          "pitches_l": 43,
+          "usage_r": 46.9,
+          "pitches_r": 45
+        },
+        {
+          "type": "CU",
+          "name": "Curveball",
+          "pitches": 29,
+          "usage": 17.2,
+          "velo": 82.3,
+          "spin": 2890,
+          "ivb": -6.5,
+          "hb_pitcher": -12.5,
+          "hb_hitter": 12.5,
+          "whiff": 38.5,
+          "raw_types": [
+            "Curveball"
+          ],
+          "velo_p25": 79.6,
+          "velo_p75": 87.4,
+          "usage_l": 17.8,
+          "pitches_l": 13,
+          "usage_r": 16.7,
+          "pitches_r": 16
+        },
+        {
+          "type": "FC",
+          "name": "Cutter",
+          "pitches": 22,
+          "usage": 13.0,
+          "velo": 90.0,
+          "spin": 2663,
+          "ivb": 9.4,
+          "hb_pitcher": 2.2,
+          "hb_hitter": -2.2,
+          "whiff": 41.7,
+          "raw_types": [
+            "Cutter"
+          ],
+          "velo_p25": 87.3,
+          "velo_p75": 92.2,
+          "usage_l": 9.6,
+          "pitches_l": 7,
+          "usage_r": 15.6,
+          "pitches_r": 15
+        },
+        {
+          "type": "FF",
+          "name": "4-Seam",
+          "pitches": 15,
+          "usage": 8.9,
+          "velo": 90.7,
+          "spin": 2606,
+          "ivb": 11.0,
+          "hb_pitcher": 6.1,
+          "hb_hitter": -6.1,
+          "whiff": 12.5,
+          "raw_types": [
+            "FourSeam"
+          ],
+          "velo_p25": 88.8,
+          "velo_p75": 92.7,
+          "usage_l": 6.8,
+          "pitches_l": 5,
+          "usage_r": 10.4,
+          "pitches_r": 10
+        },
+        {
+          "type": "SI",
+          "name": "Sinker",
+          "pitches": 10,
+          "usage": 5.9,
+          "velo": 91.0,
+          "spin": 2476,
+          "ivb": 7.6,
+          "hb_pitcher": 12.5,
+          "hb_hitter": -12.5,
+          "whiff": 0.0,
+          "raw_types": [
+            "Sinker"
+          ],
+          "velo_p25": 89.8,
+          "velo_p75": 93.4,
+          "usage_l": 0.0,
+          "pitches_l": 0,
+          "usage_r": 10.4,
+          "pitches_r": 10
+        },
+        {
+          "type": "CH",
+          "name": "Changeup",
+          "pitches": 4,
+          "usage": 2.4,
+          "velo": 89.0,
+          "spin": 1704,
+          "ivb": 3.0,
+          "hb_pitcher": 10.6,
+          "hb_hitter": -10.6,
+          "whiff": 100.0,
+          "raw_types": [
+            "Changeup"
+          ],
+          "velo_p25": 88.2,
+          "velo_p75": 90.3,
+          "usage_l": 5.5,
+          "pitches_l": 4,
+          "usage_r": 0.0,
+          "pitches_r": 0
+        },
+        {
+          "type": "FS",
+          "name": "Splitter",
+          "pitches": 1,
+          "usage": 0.6,
+          "velo": 86.5,
+          "spin": 1504,
+          "ivb": 2.4,
+          "hb_pitcher": 9.8,
+          "hb_hitter": -9.8,
+          "whiff": null,
+          "raw_types": [
+            "Splitter"
+          ],
+          "velo_p25": 86.5,
+          "velo_p75": 86.5,
+          "usage_l": 1.4,
+          "pitches_l": 1,
+          "usage_r": 0.0,
+          "pitches_r": 0
+        }
+      ],
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 43,
+              "usage": 58.9
+            },
+            {
+              "type": "CU",
+              "pitches": 13,
+              "usage": 17.8
+            },
+            {
+              "type": "FC",
+              "pitches": 7,
+              "usage": 9.6
+            },
+            {
+              "type": "FF",
+              "pitches": 5,
+              "usage": 6.8
+            },
+            {
+              "type": "CH",
+              "pitches": 4,
+              "usage": 5.5
+            },
+            {
+              "type": "FS",
+              "pitches": 1,
+              "usage": 1.4
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SL",
+              "pitches": 45,
+              "usage": 46.9
+            },
+            {
+              "type": "CU",
+              "pitches": 16,
+              "usage": 16.7
+            },
+            {
+              "type": "FC",
+              "pitches": 15,
+              "usage": 15.6
+            },
+            {
+              "type": "FF",
+              "pitches": 10,
+              "usage": 10.4
+            },
+            {
+              "type": "SI",
+              "pitches": 10,
+              "usage": 10.4
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SL",
+              "pitches": 8,
+              "usage": 72.7
+            },
+            {
+              "type": "FC",
+              "pitches": 1,
+              "usage": 9.1
+            },
+            {
+              "type": "CU",
+              "pitches": 1,
+              "usage": 9.1
+            },
+            {
+              "type": "CH",
+              "pitches": 1,
+              "usage": 9.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 33.3
+            },
+            {
+              "type": "SL",
+              "pitches": 5,
+              "usage": 27.8
+            },
+            {
+              "type": "CU",
+              "pitches": 3,
+              "usage": 16.7
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 16.7
+            },
+            {
+              "type": "SI",
+              "pitches": 1,
+              "usage": 5.6
+            }
+          ]
+        }
+      },
+      "trackman_usage": {
+        "source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
+        "pitches": 169,
+        "vs_LHH": 73,
+        "vs_RHH": 96,
+        "n_vs_LHH": 73,
+        "n_vs_RHH": 96,
+        "overall": [
+          {
+            "type": "SL",
+            "pitches": 88,
+            "usage": 52.1
+          },
+          {
+            "type": "CU",
+            "pitches": 29,
+            "usage": 17.2
+          },
+          {
+            "type": "FC",
+            "pitches": 22,
+            "usage": 13.0
+          },
+          {
+            "type": "FF",
+            "pitches": 15,
+            "usage": 8.9
+          },
+          {
+            "type": "SI",
+            "pitches": 10,
+            "usage": 5.9
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 2.4
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 0.6
+          }
+        ],
+        "vs_LHB": [
+          {
+            "type": "SL",
+            "pitches": 43,
+            "usage": 58.9
+          },
+          {
+            "type": "CU",
+            "pitches": 13,
+            "usage": 17.8
+          },
+          {
+            "type": "FC",
+            "pitches": 7,
+            "usage": 9.6
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 6.8
+          },
+          {
+            "type": "CH",
+            "pitches": 4,
+            "usage": 5.5
+          },
+          {
+            "type": "FS",
+            "pitches": 1,
+            "usage": 1.4
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SL",
+            "pitches": 45,
+            "usage": 46.9
+          },
+          {
+            "type": "CU",
+            "pitches": 16,
+            "usage": 16.7
+          },
+          {
+            "type": "FC",
+            "pitches": 15,
+            "usage": 15.6
+          },
+          {
+            "type": "FF",
+            "pitches": 10,
+            "usage": 10.4
+          },
+          {
+            "type": "SI",
+            "pitches": 10,
+            "usage": 10.4
+          }
+        ],
+        "hand_used": {
+          "vs_LHB": true,
+          "vs_RHB": true
+        },
+        "prior_platoon": {}
+      },
+      "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
+      "synergy_hand_n": {
+        "vs_LHH": 73,
+        "vs_RHH": 96
+      },
+      "synergy_hand_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
+      "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
+      "statcast_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)"
+    },
+    {
       "name": "Josh Mollerus",
       "team": "CAR",
       "throws": "R",
@@ -52637,545 +53176,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "Bryan Marrero",
-      "mlb_id": -176877749,
-      "team": "CAR",
-      "throws": "R",
-      "synergy_id": null,
-      "pitches": 169,
-      "summer_line": null,
-      "platoon": {
-        "vs_LHB": [
-          {
-            "type": "SL",
-            "pitches": 43,
-            "usage": 58.9
-          },
-          {
-            "type": "CU",
-            "pitches": 13,
-            "usage": 17.8
-          },
-          {
-            "type": "FC",
-            "pitches": 7,
-            "usage": 9.6
-          },
-          {
-            "type": "FF",
-            "pitches": 5,
-            "usage": 6.8
-          },
-          {
-            "type": "CH",
-            "pitches": 4,
-            "usage": 5.5
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 1.4
-          }
-        ],
-        "vs_RHB": [
-          {
-            "type": "SL",
-            "pitches": 45,
-            "usage": 46.9
-          },
-          {
-            "type": "CU",
-            "pitches": 16,
-            "usage": 16.7
-          },
-          {
-            "type": "FC",
-            "pitches": 15,
-            "usage": 15.6
-          },
-          {
-            "type": "FF",
-            "pitches": 10,
-            "usage": 10.4
-          },
-          {
-            "type": "SI",
-            "pitches": 10,
-            "usage": 10.4
-          }
-        ]
-      },
-      "count_mix": {
-        "overall": [
-          {
-            "type": "SL",
-            "pitches": 88,
-            "usage": 52.1
-          },
-          {
-            "type": "CU",
-            "pitches": 29,
-            "usage": 17.2
-          },
-          {
-            "type": "FC",
-            "pitches": 22,
-            "usage": 13.0
-          },
-          {
-            "type": "FF",
-            "pitches": 15,
-            "usage": 8.9
-          },
-          {
-            "type": "SI",
-            "pitches": 10,
-            "usage": 5.9
-          },
-          {
-            "type": "CH",
-            "pitches": 4,
-            "usage": 2.4
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 0.6
-          }
-        ]
-      },
-      "player_id": -176877749,
-      "lbprc_line": {
-        "team": "CAR",
-        "team_name": "Gigantes de Carolina",
-        "season": "2026-27 LBPRC",
-        "league": "LBPRC",
-        "league_name": "Liga de Béisbol Profesional Roberto Clemente",
-        "level": "LBPRC",
-        "ip": "11.1",
-        "g": null,
-        "gs": null,
-        "k": 11,
-        "bb": 2,
-        "k9": 8.7,
-        "bb9": 1.6,
-        "era": "3.97",
-        "fip": null,
-        "whip": 0.97,
-        "h": 9,
-        "hr": 1,
-        "sb_allowed": null,
-        "cs_allowed": null,
-        "source": "ligapr.com estadisticas/equipos lanzadores"
-      },
-      "winter_line": {
-        "team": "CAR",
-        "team_name": "Gigantes de Carolina",
-        "season": "2026-27 LBPRC",
-        "league": "LBPRC",
-        "league_name": "Liga de Béisbol Profesional Roberto Clemente",
-        "level": "LBPRC",
-        "ip": "11.1",
-        "g": null,
-        "gs": null,
-        "k": 11,
-        "bb": 2,
-        "k9": 8.7,
-        "bb9": 1.6,
-        "era": "3.97",
-        "fip": null,
-        "whip": 0.97,
-        "h": 9,
-        "hr": 1,
-        "sb_allowed": null,
-        "cs_allowed": null,
-        "source": "ligapr.com estadisticas/equipos lanzadores"
-      },
-      "source": "Last 11.1 IP (11.1 LBPRC + 0.0 other); LBPRC 2026-27 official table",
-      "note": "PR+summer blend (≤50 IP): 11.1 LBPRC + 0.0 other recent = 11.1 IP (n/a to n/a). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
-      "window_used": "PR+summer blend (≤50 IP): 11.1 LBPRC + 0.0 other recent = 11.1 IP (n/a to n/a). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
-      "arsenal": [
-        {
-          "type": "SL",
-          "name": "Slider",
-          "pitches": 88,
-          "usage": 52.1,
-          "velo": 85.6,
-          "spin": 2827,
-          "ivb": -0.9,
-          "hb_pitcher": -9.0,
-          "hb_hitter": 9.0,
-          "whiff": 30.6,
-          "raw_types": [
-            "Slider"
-          ],
-          "velo_p25": 80.1,
-          "velo_p75": 89.6,
-          "usage_l": 58.9,
-          "pitches_l": 43,
-          "usage_r": 46.9,
-          "pitches_r": 45
-        },
-        {
-          "type": "CU",
-          "name": "Curveball",
-          "pitches": 29,
-          "usage": 17.2,
-          "velo": 82.3,
-          "spin": 2890,
-          "ivb": -6.5,
-          "hb_pitcher": -12.5,
-          "hb_hitter": 12.5,
-          "whiff": 38.5,
-          "raw_types": [
-            "Curveball"
-          ],
-          "velo_p25": 79.6,
-          "velo_p75": 87.4,
-          "usage_l": 17.8,
-          "pitches_l": 13,
-          "usage_r": 16.7,
-          "pitches_r": 16
-        },
-        {
-          "type": "FC",
-          "name": "Cutter",
-          "pitches": 22,
-          "usage": 13.0,
-          "velo": 90.0,
-          "spin": 2663,
-          "ivb": 9.4,
-          "hb_pitcher": 2.2,
-          "hb_hitter": -2.2,
-          "whiff": 41.7,
-          "raw_types": [
-            "Cutter"
-          ],
-          "velo_p25": 87.3,
-          "velo_p75": 92.2,
-          "usage_l": 9.6,
-          "pitches_l": 7,
-          "usage_r": 15.6,
-          "pitches_r": 15
-        },
-        {
-          "type": "FF",
-          "name": "4-Seam",
-          "pitches": 15,
-          "usage": 8.9,
-          "velo": 90.7,
-          "spin": 2606,
-          "ivb": 11.0,
-          "hb_pitcher": 6.1,
-          "hb_hitter": -6.1,
-          "whiff": 12.5,
-          "raw_types": [
-            "FourSeam"
-          ],
-          "velo_p25": 88.8,
-          "velo_p75": 92.7,
-          "usage_l": 6.8,
-          "pitches_l": 5,
-          "usage_r": 10.4,
-          "pitches_r": 10
-        },
-        {
-          "type": "SI",
-          "name": "Sinker",
-          "pitches": 10,
-          "usage": 5.9,
-          "velo": 91.0,
-          "spin": 2476,
-          "ivb": 7.6,
-          "hb_pitcher": 12.5,
-          "hb_hitter": -12.5,
-          "whiff": 0.0,
-          "raw_types": [
-            "Sinker"
-          ],
-          "velo_p25": 89.8,
-          "velo_p75": 93.4,
-          "usage_l": 0.0,
-          "pitches_l": 0,
-          "usage_r": 10.4,
-          "pitches_r": 10
-        },
-        {
-          "type": "CH",
-          "name": "Changeup",
-          "pitches": 4,
-          "usage": 2.4,
-          "velo": 89.0,
-          "spin": 1704,
-          "ivb": 3.0,
-          "hb_pitcher": 10.6,
-          "hb_hitter": -10.6,
-          "whiff": 100.0,
-          "raw_types": [
-            "Changeup"
-          ],
-          "velo_p25": 88.2,
-          "velo_p75": 90.3,
-          "usage_l": 5.5,
-          "pitches_l": 4,
-          "usage_r": 0.0,
-          "pitches_r": 0
-        },
-        {
-          "type": "FS",
-          "name": "Splitter",
-          "pitches": 1,
-          "usage": 0.6,
-          "velo": 86.5,
-          "spin": 1504,
-          "ivb": 2.4,
-          "hb_pitcher": 9.8,
-          "hb_hitter": -9.8,
-          "whiff": null,
-          "raw_types": [
-            "Splitter"
-          ],
-          "velo_p25": 86.5,
-          "velo_p75": 86.5,
-          "usage_l": 1.4,
-          "pitches_l": 1,
-          "usage_r": 0.0,
-          "pitches_r": 0
-        }
-      ],
-      "count_hand_mix": {
-        "overall": {
-          "vs_LHB": [
-            {
-              "type": "SL",
-              "pitches": 43,
-              "usage": 58.9
-            },
-            {
-              "type": "CU",
-              "pitches": 13,
-              "usage": 17.8
-            },
-            {
-              "type": "FC",
-              "pitches": 7,
-              "usage": 9.6
-            },
-            {
-              "type": "FF",
-              "pitches": 5,
-              "usage": 6.8
-            },
-            {
-              "type": "CH",
-              "pitches": 4,
-              "usage": 5.5
-            },
-            {
-              "type": "FS",
-              "pitches": 1,
-              "usage": 1.4
-            }
-          ],
-          "vs_RHB": [
-            {
-              "type": "SL",
-              "pitches": 45,
-              "usage": 46.9
-            },
-            {
-              "type": "CU",
-              "pitches": 16,
-              "usage": 16.7
-            },
-            {
-              "type": "FC",
-              "pitches": 15,
-              "usage": 15.6
-            },
-            {
-              "type": "FF",
-              "pitches": 10,
-              "usage": 10.4
-            },
-            {
-              "type": "SI",
-              "pitches": 10,
-              "usage": 10.4
-            }
-          ]
-        },
-        "risp": {
-          "vs_LHB": [
-            {
-              "type": "SL",
-              "pitches": 8,
-              "usage": 72.7
-            },
-            {
-              "type": "FC",
-              "pitches": 1,
-              "usage": 9.1
-            },
-            {
-              "type": "CU",
-              "pitches": 1,
-              "usage": 9.1
-            },
-            {
-              "type": "CH",
-              "pitches": 1,
-              "usage": 9.1
-            }
-          ],
-          "vs_RHB": [
-            {
-              "type": "FC",
-              "pitches": 6,
-              "usage": 33.3
-            },
-            {
-              "type": "SL",
-              "pitches": 5,
-              "usage": 27.8
-            },
-            {
-              "type": "CU",
-              "pitches": 3,
-              "usage": 16.7
-            },
-            {
-              "type": "FF",
-              "pitches": 3,
-              "usage": 16.7
-            },
-            {
-              "type": "SI",
-              "pitches": 1,
-              "usage": 5.6
-            }
-          ]
-        }
-      },
-      "trackman_usage": {
-        "source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
-        "pitches": 169,
-        "vs_LHH": 73,
-        "vs_RHH": 96,
-        "n_vs_LHH": 73,
-        "n_vs_RHH": 96,
-        "overall": [
-          {
-            "type": "SL",
-            "pitches": 88,
-            "usage": 52.1
-          },
-          {
-            "type": "CU",
-            "pitches": 29,
-            "usage": 17.2
-          },
-          {
-            "type": "FC",
-            "pitches": 22,
-            "usage": 13.0
-          },
-          {
-            "type": "FF",
-            "pitches": 15,
-            "usage": 8.9
-          },
-          {
-            "type": "SI",
-            "pitches": 10,
-            "usage": 5.9
-          },
-          {
-            "type": "CH",
-            "pitches": 4,
-            "usage": 2.4
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 0.6
-          }
-        ],
-        "vs_LHB": [
-          {
-            "type": "SL",
-            "pitches": 43,
-            "usage": 58.9
-          },
-          {
-            "type": "CU",
-            "pitches": 13,
-            "usage": 17.8
-          },
-          {
-            "type": "FC",
-            "pitches": 7,
-            "usage": 9.6
-          },
-          {
-            "type": "FF",
-            "pitches": 5,
-            "usage": 6.8
-          },
-          {
-            "type": "CH",
-            "pitches": 4,
-            "usage": 5.5
-          },
-          {
-            "type": "FS",
-            "pitches": 1,
-            "usage": 1.4
-          }
-        ],
-        "vs_RHB": [
-          {
-            "type": "SL",
-            "pitches": 45,
-            "usage": 46.9
-          },
-          {
-            "type": "CU",
-            "pitches": 16,
-            "usage": 16.7
-          },
-          {
-            "type": "FC",
-            "pitches": 15,
-            "usage": 15.6
-          },
-          {
-            "type": "FF",
-            "pitches": 10,
-            "usage": 10.4
-          },
-          {
-            "type": "SI",
-            "pitches": 10,
-            "usage": 10.4
-          }
-        ],
-        "hand_used": {
-          "vs_LHB": true,
-          "vs_RHB": true
-        },
-        "prior_platoon": {}
-      },
-      "movement_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
-      "synergy_hand_n": {
-        "vs_LHH": 73,
-        "vs_RHH": 96
-      },
-      "synergy_hand_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
-      "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)",
-      "statcast_source": "Trackman LBPRC 2026-27 pitcherAggregated (169 pitches; gigantes_de_carolina_marrero_bryan)"
     },
     {
       "synergy_id": "582b8a1d35be47a9274e12a8",
