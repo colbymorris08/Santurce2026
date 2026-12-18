@@ -1,0 +1,80 @@
+{
+ "updated": "2026-12-18T18:34:58Z",
+ "method": "31 SAN LBPRC 2026-27 StatsAPI feeds + each sparse hitter's 2026 MiLB/LMB/winter game-log feeds; pX/pZ where present, else Gameday x/y -> pX/pZ via linear fit on 5232 FCL Hawk-Eye pitches (pX=[-0.02593, 0.00025, 2.98488], pZ=[0.00049, -0.03512, 8.43101]).",
+ "filled": [
+  {
+   "name": "Juan Cruz",
+   "key": "mlb:809397",
+   "located_before": 0,
+   "located_after": 1292,
+   "vs_r": 1031,
+   "vs_l": 261,
+   "sources": {
+    "LBPRC 2026-27 (Gameday x/y)": 55,
+    "A 2026 (Gameday x/y)": 1237
+   }
+  },
+  {
+   "name": "Diosbel Arias",
+   "key": "mlb:677690",
+   "located_before": 0,
+   "located_after": 1505,
+   "vs_r": 1128,
+   "vs_l": 377,
+   "sources": {
+    "LBPRC 2026-27 (Gameday x/y)": 57,
+    "LMB 2026 (Gameday x/y)": 1036,
+    "WIN 2026 (Gameday x/y)": 412
+   }
+  },
+  {
+   "name": "Jorhan Castro",
+   "key": "mlb:835729",
+   "located_before": 0,
+   "located_after": 2,
+   "vs_r": 2,
+   "vs_l": 0,
+   "sources": {
+    "LBPRC 2026-27 (Gameday x/y)": 2
+   }
+  }
+ ],
+ "augmented": [
+  {
+   "name": "Yamvier Carrero",
+   "key": "mlb:829166",
+   "located_before": 264,
+   "located_after": 712,
+   "added": {
+    "LBPRC 2026-27 (Gameday x/y)": 25,
+    "A 2026 (Gameday x/y)": 423
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Jatniel McCLOUD",
+   "why": "no located 2026 StatsAPI pitches (statsapi id 844087)"
+  },
+  {
+   "name": "Jonathan Matos",
+   "why": "no located 2026 StatsAPI pitches (statsapi id 829227)"
+  },
+  {
+   "name": "Sebastian Rolon",
+   "why": "no located 2026 StatsAPI pitches (statsapi id None)"
+  }
+ ],
+ "ids_added": [
+  {
+   "name": "Juan Cruz",
+   "mlb_id": 809397,
+   "statsapi_name": "Juan Cruz"
+  },
+  {
+   "name": "Jorhan Castro",
+   "mlb_id": 835729,
+   "statsapi_name": "Jorhan Castro"
+  }
+ ]
+}
