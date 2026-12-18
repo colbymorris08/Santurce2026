@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-18T14:16:15Z",
+ "filled": [
+  {
+   "name": "Edwin Arroyo",
+   "key": "mlb:695490",
+   "located_before": 0,
+   "located_after": 1771,
+   "vs_r": 1330,
+   "vs_l": 441,
+   "sources": {
+    "MLB 2026": 574,
+    "MILB 2026": 1197
+   },
+   "probe": {}
+  },
+  {
+   "name": "Yamvier Carrero",
+   "key": "mlb:829166",
+   "located_before": 0,
+   "located_after": 264,
+   "vs_r": 217,
+   "vs_l": 47,
+   "sources": {
+    "FCL 2026": 264
+   },
+   "probe": {
+    "FCL 2026": {
+     "games": 26,
+     "games_with_xy": 18
+    },
+    "A 2026": {
+     "games": 31,
+     "games_with_xy": 0
+    },
+    "A+ 2026": {
+     "games": 0,
+     "games_with_xy": 0
+    }
+   }
+  }
+ ],
+ "skipped": [],
+ "not_fillable": [
+  {
+   "name": "Juan Cruz",
+   "why": "No MLB/Synergy id and no MiLB pitch data; only LBPRC Trackman (79 pitches 2026-27) \u2014 plate locations need a fresh Puerto Rico Trackman token (current saved token 401; browser session is on the Bravos de Leon org)."
+  },
+  {
+   "name": "Jorhan Castro",
+   "why": "No MLB/Synergy id and no MiLB pitch data; only LBPRC Trackman \u2014 same Trackman token blocker."
+  },
+  {
+   "name": "Jonathan Matos",
+   "why": "No 2026 MiLB pitch-level data on Savant/StatsAPI; keeps existing 155-pitch Synergy pool."
+  },
+  {
+   "name": "Jatniel McCloud",
+   "why": "No 2026 MiLB pitch-level data on Savant/StatsAPI; keeps existing 345-pitch Synergy pool."
+  },
+  {
+   "name": "Sebastian Rolon",
+   "why": "No MLB id; keeps existing 213-pitch Synergy pool."
+  }
+ ]
+}
