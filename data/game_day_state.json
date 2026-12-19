@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T19:02:49Z",
-  "label": "2026-12-18 SAN @ MAY",
-  "date_key": "2026-12-18",
-  "published_from": "Cangrejeros de Santurce 2026-12-18 official Schedule PDF (SP Dereck Rodriguez) + Indios de Mayagüez 2026-12-18 lineup card (SP Ashton Goudeau R #47). SAN away at Mayagüez.",
-  "note": "Dec 18 SAN @ MAY: SAN Cheng–Fargas (Navarreto C, Palacios DH, Lopez 3B), SP Dereck Rodriguez from 12/18 PDF; MAY Lugo–Mora (Ross C, Rios DH, Devin Ortiz 2B), SP Ashton Goudeau from Indios card. SAN bench = prior pool minus starters (no BP groups on PDF); pen = prior pool with Rivera back / Rodriguez out. MAY bench (10-17) and pen (2-13) from card; card jersey numbers applied. Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
+  "updated": "2026-12-19T19:16:20Z",
+  "label": "2026-12-19 SAN vs CAR",
+  "date_key": "2026-12-19",
+  "published_from": "Cangrejeros de Santurce 2026-12-19 official Schedule PDF (SP Daryl Thompson) + Gigantes de Carolina 2026-12-19 official batting order card (away 'A', SP Bryan Marrero R #59). SAN home vs Carolina.",
+  "note": "Dec 19 SAN vs CAR: SAN Cheng–Fargas (Hel. Ramos DH, Navarreto C, Lopez 3B, Fargas CF), SP Daryl Thompson from 12/19 PDF; CAR Lisbel Diaz–Allende (Ortiz 1B, Edwin Diaz 3B, Vaz DH, Bush C, Ondina SS), SP Bryan Marrero from official card. SAN bench = prior pool minus starters (no BP groups on PDF); pen = prior pool with Dereck Rodriguez back / Thompson out. CAR bench/pen from card ALSO ELIGIBLE; card jerseys applied (Marrero #59, Espinal #9, Mollerus #62). Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 605446,
+        "sp": 444354,
         "pen": [
           543071,
           572363,
@@ -22,7 +22,8 @@
           684841,
           815048,
           700842,
-          681896
+          681896,
+          605446
         ],
         "lineup": [
           {
@@ -30,8 +31,12 @@
             "pos": "6"
           },
           {
-            "id": 641943,
+            "id": 671218,
             "pos": "DH"
+          },
+          {
+            "id": 641943,
+            "pos": "7"
           },
           {
             "id": 640459,
@@ -50,16 +55,12 @@
             "pos": "3"
           },
           {
-            "id": 623205,
-            "pos": "8"
-          },
-          {
             "id": 605346,
             "pos": "5"
           },
           {
             "id": 641561,
-            "pos": "7"
+            "pos": "8"
           }
         ],
         "bench": [
@@ -80,7 +81,7 @@
             "pos": ""
           },
           {
-            "id": 671218,
+            "id": 623205,
             "pos": ""
           },
           {
@@ -344,13 +345,13 @@
         ]
       },
       "CAR": {
-        "sp": 676769,
+        "sp": -176877749,
         "pen": [
-          -176877749,
           -574529855,
           676047,
           -3872462934,
           681813,
+          689214,
           -173128057,
           806309,
           664371,
@@ -375,18 +376,10 @@
           },
           {
             "id": 641521,
-            "pos": "6"
-          },
-          {
-            "id": 805834,
-            "pos": "7"
-          },
-          {
-            "id": 694754,
             "pos": "5"
           },
           {
-            "id": -601861522,
+            "id": 805834,
             "pos": "DH"
           },
           {
@@ -394,17 +387,25 @@
             "pos": "4"
           },
           {
-            "id": 682196,
+            "id": 813844,
             "pos": "2"
+          },
+          {
+            "id": 691724,
+            "pos": "6"
+          },
+          {
+            "id": 805125,
+            "pos": "7"
           }
         ],
         "bench": [
           {
-            "id": 805125,
+            "id": 694754,
             "pos": ""
           },
           {
-            "id": 813844,
+            "id": -601861522,
             "pos": ""
           },
           {
@@ -412,7 +413,7 @@
             "pos": ""
           },
           {
-            "id": 691724,
+            "id": 682196,
             "pos": ""
           },
           {
@@ -516,9 +517,9 @@
         ]
       }
     },
-    "opponent": "MAY",
-    "santurceHome": false,
-    "updated": "2026-12-18T19:02:49Z",
+    "opponent": "CAR",
+    "santurceHome": true,
+    "updated": "2026-12-19T19:16:20Z",
     "exhibition": false
   },
   "notes": {
@@ -760,12 +761,12 @@
     "553968": "51",
     "806628": "43",
     "671218": "24",
-    "-601861522": "18",
+    "-601861522": "9",
     "815268": "31",
     "813939": "43",
     "-173128057": "62",
     "682247": "67",
-    "-176877749": "6"
+    "-176877749": "59"
   },
   "one_page_notes": {
     "agnelmiranda": "All FB hitter ahead. Lower slot RHP. FB SL to both sides, only 12% CH to LHH.",
@@ -1744,7 +1745,7 @@
       "CAR|edian espinal|CF|PRE|R": "STRAIGHT",
       "CAR|edian espinal|RF|PRE|R": "STRAIGHT",
       "CAR|edian espinal|LF|2K|R": "STRAIGHT",
-      "CAR|edian espinal|CF|2K|R": "O-10",
+      "CAR|edian espinal|CF|2K|R": "P-10",
       "CAR|edian espinal|RF|2K|R": "G-10",
       "CAR|christian olivo|LF|PRE|L": "STRAIGHT",
       "CAR|christian olivo|CF|PRE|L": "P-10",
@@ -3804,24 +3805,28 @@
       "MAY|jeremy arocho": "S",
       "MAY|yadiel rivera": "R",
       "MAY|alan marrero": "R",
-      "MAY|jamal george": "R"
+      "MAY|jamal george": "R",
+      "CAR|christian olivo": "R",
+      "CAR|edian espinal": "S",
+      "CAR|patrick lee": "R",
+      "CAR|jan luis reyes": "L"
     },
     "lineups": {
       "SAN": [
         "Tsung Che Cheng",
+        "Heliot Ramos",
         "Joshua Palacios",
         "Brian Navarreto",
         "Henry Ramos",
         "Edwin Arroyo",
         "Yohandy Morales",
-        "Andrew Velazquez",
         "Jack Lopez",
         "Johneswy Fargas",
         "Juan Centeno",
         "Anthony Garcia",
         "Yamvier Carrero",
         "Christian Vazquez",
-        "Heliot Ramos",
+        "Andrew Velazquez",
         "Derick Andiarena"
       ],
       "SJU": [
@@ -3863,14 +3868,14 @@
         "Abimelec Ortiz",
         "Edwin Diaz",
         "Javier Vaz",
+        "Christian Olivo",
+        "Will Bush",
+        "Steven Ondina",
+        "Giullianno Allende",
         "Sabin Ceballos",
         "Edian Espinal",
-        "Christian Olivo",
-        "Miguel Pabon",
-        "Giullianno Allende",
-        "Will Bush",
         "Patrick Lee",
-        "Steven Ondina",
+        "Miguel Pabon",
         "Jan Luis Reyes",
         "Adrian Rodriguez"
       ],
@@ -4323,7 +4328,7 @@
   "roster_sync": {
     "updated": "2026-12-14T20:34:19Z",
     "note": "Dec 14 roster transactions applied. Released players dropped from the published Dec 13 strategy pool. No replacement lineup or bullpen names were invented.",
-    "date": "2026-12-18",
-    "source": "Dec 18 SAN PDF + Indios de Mayagüez lineup card"
+    "date": "2026-12-19",
+    "source": "Dec 19 SAN PDF + official CAR batting order card"
   }
 }
