@@ -6,8 +6,8 @@ SAN: Cangrejeros 2026-12-20 Schedule PDF (Schedule vs Carolina 12-20-26), first 
      BP groups: bench = prior bench/lineup pool minus today's starters. Pen = prior
      pool minus Cruz, plus Daryl Thompson (back from start) and David Lebron
      (pitched 12/19 per ligapr boxscore).
-CAR: Official Gigantes lineup card "Lineup 12.20.2026" (home "H"; card header still
-     prints December 19, 2026). SP Ramon Rodriguez L #41. Bench/pen from ALSO ELIGIBLE.
+CAR: Official Gigantes lineup card "Lineup 12.20.2026" (home "H", December 20, 2026).
+     SP Ramon Rodriguez L #41. Bench/pen from ALSO ELIGIBLE.
 
 Does not invent pitch types or spray. Preserves golden positioning cells.
 """
@@ -419,8 +419,8 @@ def publish_state(pos_copy: dict) -> None:
     d["date_key"] = "2026-12-20"
     d["published_from"] = (
         "Cangrejeros de Santurce 2026-12-20 official Schedule PDF (SP Luis Leroy Cruz, first pitch 5:21 PM at Carolina) + "
-        "Gigantes de Carolina 'Lineup 12.20.2026' official batting order card (home 'H', SP Ramon Rodriguez L #41; "
-        "card header still prints December 19). SAN away at Carolina."
+        "Gigantes de Carolina 'Lineup 12.20.2026' official batting order card (home 'H', December 20, 2026, SP Ramon Rodriguez L #41). "
+        "SAN away at Carolina."
     )
     d["note"] = (
         "Dec 20 SAN @ CAR: SAN Cheng 2B–Fargas CF (Hel. Ramos DH, Arroyo SS, Centeno C, A. Garcia 1B, Lopez 3B), "
