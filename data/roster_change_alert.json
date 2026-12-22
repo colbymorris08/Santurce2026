@@ -1,11 +1,103 @@
 {
-  "updated": "2026-12-21T10:11:27Z",
+  "updated": "2026-12-22T00:52:03Z",
   "season": "2026-27 LBPRC",
-  "source": "https://ligapr.com/estadisticas/equipos",
-  "changed": false,
+  "source": "Dec 21 2026 roster transactions + official 12.21.26 roster docs (all six teams)",
+  "changed": true,
   "ligapr_stats_ready": true,
-  "added": [],
-  "removed": [],
-  "message": "ligapr equipo lists checked — no roster membership changes.",
-  "action_needed": []
+  "added": [
+    {
+      "team": "SAN",
+      "name": "Junior Guerra",
+      "id": 448855,
+      "jersey": ""
+    },
+    {
+      "team": "CAR",
+      "name": "Yoan López",
+      "id": 661255,
+      "jersey": "23"
+    },
+    {
+      "team": "CAG",
+      "name": "Shawon Dunston Jr.",
+      "id": 595937,
+      "jersey": "47"
+    },
+    {
+      "team": "SJU",
+      "name": "Alexuan Vega",
+      "id": -846506108,
+      "jersey": "29"
+    },
+    {
+      "team": "MAY",
+      "name": "Ryota Imai",
+      "id": -846608140,
+      "jersey": ""
+    },
+    {
+      "team": "PON",
+      "name": "Gabriel Rosado",
+      "id": -173185958,
+      "jersey": "72"
+    }
+  ],
+  "removed": [
+    {
+      "team": "SAN",
+      "name": "Jorhan Castro",
+      "id": -574284888,
+      "action": "inactivate"
+    },
+    {
+      "team": "CAR",
+      "name": "Ted Stuka",
+      "id": 682247,
+      "action": "release"
+    },
+    {
+      "team": "CAG",
+      "name": "Yanquiel Fernandez",
+      "id": 692585,
+      "action": "release"
+    },
+    {
+      "team": "SJU",
+      "name": "Leonardo Rodriguez",
+      "id": -426239217,
+      "action": "inactivate"
+    },
+    {
+      "team": "MAY",
+      "name": "Samuel Reyes",
+      "id": 672795,
+      "action": "release"
+    },
+    {
+      "team": "PON",
+      "name": "Nolan Arenado",
+      "id": 571448,
+      "action": "inactivate"
+    }
+  ],
+  "message": "Dec 21 roster moves applied. SAN: Junior Guerra (RHP) signed/active; Jorhan Castro (C) inactive. CAR: Ted Stuka released; Yoan López #23 (RHP) signed/active. CAG: Yanquiel Fernández released; Shawon Dunston Jr. #47 (OF) signed/active. SJU: Alexuan Vega #29 (LHP) active; Leonardo Rodríguez inactive. MAY: Samuel Reyes released; Ryota Imai (RHP) signed/active. PON: Nolan Arenado inactive; Gabriel Rosado #72 (C) active.",
+  "other_doc_diffs": [
+    "SAN Josh Trentadue inactive (not on 12.21.26 doc)",
+    "CAG Jaime Ferrer inactive (not on 12.21.26 doc)",
+    "CAG Gustavo Melendez inactive (not on 12.21.26 doc)",
+    "CAG Jarrett Whorff inactive (not on 12.21.26 doc)",
+    "CAG Bryan González reactivated (on 12.21.26 doc)",
+    "CAR Jorel Ortega inactive (not on 12.21.26 doc)",
+    "CAR Adrian Rodriguez inactive (not on 12.21.26 doc)",
+    "MAY Yahil Melendez reactivated (on 12.21.26 doc)",
+    "SJU Shed Long Jr. added #33 (on 12.21.26 doc)",
+    "SJU Victor Torres reactivated (on 12.21.26 doc)",
+    "SJU Manny Garcia reactivated (on 12.21.26 doc)"
+  ],
+  "action_needed": [
+    "Ryota Imai (MAY): no StatsAPI / Savant / Trackman / Synergy record — one-page and advance are stubs.",
+    "Junior Guerra (SAN) and Ryota Imai (MAY) have no jersey number on the 12.21.26 docs.",
+    "Yoan López pitch mix is 2022 MLB (latest tracked pitch types); heat map is LMB 2025 + LMP 2026 locations.",
+    "Shawon Dunston Jr. profile is 2023 Atlantic League (latest pro sample)."
+  ]
 }
