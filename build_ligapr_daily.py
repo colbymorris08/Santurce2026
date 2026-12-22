@@ -656,6 +656,29 @@ def parse_pitching_detail(detail_html: str) -> list[list[dict[str, Any]]]:
     return teams
 
 
+# ligapr/StatsAPI spell some arms more than one way; merge them into one bullpen row.
+BULLPEN_NAME_ALIASES = {
+    norm_name(variant): canonical
+    for canonical, variants in {
+        "Blayne Enlow": ("BLANE ENLOW",),
+        "Luis Leroy Cruz": ("LUIS CRUZ",),
+        "Daryl Thompson": ("Darryl Thompson",),
+        "Dereck Rodriguez": ("DEREK RODRIGUEZ",),
+        "Jack Hartman": ("Jach Hartman",),
+        "Jerryell Rivera": ("JERRYEL RIVERA",),
+        "Bryan Marrero": ("BRYANT MARRERO",),
+        "Eddy Reynoso": ("Eddie Reynoso",),
+        "Kazuto Taguchi": ("KASUTU TAGUCHI",),
+        "Mikell Manzano": ("MIKEL MANZANO",),
+    }.items()
+    for variant in (canonical, *variants)
+}
+
+
+def bullpen_display_name(name: str) -> str:
+    return BULLPEN_NAME_ALIASES.get(norm_name(name), name)
+
+
 def build_bullpen_for_team(abbr: str, games: list[dict[str, Any]]) -> dict[str, Any]:
     """Shape Ponce-PDF style bullpen usage for one team (most recent N games)."""
     recent = sorted(games, key=game_recency_key, reverse=True)[:BULLPEN_GAME_LIMIT]
@@ -690,7 +713,7 @@ def build_bullpen_for_team(abbr: str, games: list[dict[str, Any]]) -> dict[str, 
                 "score_for": focus_score,
                 "score_against": opp_score,
                 "won": won,
-                "starter": starter_name,
+                "starter": bullpen_display_name(starter_name) if starter_name else starter_name,
                 "starter_ip": starter_ip,
             }
         )
@@ -710,19 +733,20 @@ def build_bullpen_for_team(abbr: str, games: list[dict[str, Any]]) -> dict[str, 
                     continue
                 if not only_starters and is_starter:
                     continue
-                key = norm_name(p["name"])
+                display = bullpen_display_name(p["name"])
+                key = norm_name(display)
                 slot = usage.setdefault(
                     key,
                     {
-                        "name": p["name"],
+                        "name": display,
                         "last_app": None,
                         "last_app_game_id": None,
                         "cells": [None] * len(recent),
                     },
                 )
                 # Prefer the longer / more complete display name when variants appear
-                if len(p["name"] or "") > len(slot["name"] or ""):
-                    slot["name"] = p["name"]
+                if key not in BULLPEN_NAME_ALIASES and len(display or "") > len(slot["name"] or ""):
+                    slot["name"] = display
                 slot["cells"][gi] = _ip_cell(p)
                 if slot["last_app"] is None:
                     slot["last_app"] = columns[gi]["label"] if gi < len(columns) else None
@@ -890,6 +914,83 @@ def apply_suspended_resume_last_app(teams_out: dict[str, Any]) -> None:
                 pack["notes"] = notes
 
 
+STATSAPI_WINTER_SPORT_ID = 17
+_STATSAPI_SCHEDULE_CACHE: dict[str, list[dict[str, Any]]] = {}
+_STATSAPI_BOX_CACHE: dict[int, dict[str, list[dict[str, Any]]]] = {}
+
+
+def _statsapi_pitching_by_abbr(game: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    """Pitching lines from MLB StatsAPI for a finished LBPRC game (date + teams)."""
+    date = game.get("date")
+    want = {game.get("left_abbr"), game.get("right_abbr")}
+    if not date or None in want:
+        return {}
+    if date not in _STATSAPI_SCHEDULE_CACHE:
+        data = http_json_safe(
+            f"https://statsapi.mlb.com/api/v1/schedule?sportId={STATSAPI_WINTER_SPORT_ID}&date={date}"
+        ) or {}
+        _STATSAPI_SCHEDULE_CACHE[date] = [g for d in data.get("dates") or [] for g in d.get("games") or []]
+    for sg in _STATSAPI_SCHEDULE_CACHE[date]:
+        away = team_abbr_from_name(((sg.get("teams") or {}).get("away") or {}).get("team", {}).get("name"))
+        home = team_abbr_from_name(((sg.get("teams") or {}).get("home") or {}).get("team", {}).get("name"))
+        if {away, home} != want or "Final" not in ((sg.get("status") or {}).get("detailedState") or ""):
+            continue
+        pk = int(sg["gamePk"])
+        if pk not in _STATSAPI_BOX_CACHE:
+            box = http_json_safe(f"https://statsapi.mlb.com/api/v1/game/{pk}/boxscore") or {}
+            out: dict[str, list[dict[str, Any]]] = {}
+            for side, abbr in (("away", away), ("home", home)):
+                t = (box.get("teams") or {}).get(side) or {}
+                plist = []
+                for pid in t.get("pitchers") or []:
+                    pl = (t.get("players") or {}).get(f"ID{pid}") or {}
+                    ip = ((pl.get("stats") or {}).get("pitching") or {}).get("inningsPitched")
+                    nm = (pl.get("person") or {}).get("fullName")
+                    if nm and ip is not None:
+                        plist.append({"name": nm, "ip": format_ip(ip), "pitches": None, "role": None, "starter": False})
+                if plist:
+                    plist[0]["starter"] = True
+                    out[abbr] = plist
+            _STATSAPI_BOX_CACHE[pk] = out
+        return _STATSAPI_BOX_CACHE[pk]
+    return {}
+
+
+def _align_to_known_names(plist: list[dict[str, Any]], known: list[str]) -> None:
+    """Reuse ligapr spellings (e.g. 'LUIS CRUZ') so StatsAPI names don't split bullpen rows."""
+    def toks(n: str) -> list[str]:
+        return [t for t in re.split(r"\s+", re.sub(r"[^a-z\s-]", "", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower())) if t and t not in {"jr", "sr", "ii", "iii"}]
+
+    for p in plist:
+        pt = toks(p["name"])
+        if not pt:
+            continue
+        hits = []
+        for k in known:
+            kt = toks(k)
+            if kt and kt[-1] == pt[-1] and kt[0][:1] == pt[0][:1]:
+                hits.append(k)
+        if len({norm_name(h) for h in hits}) == 1:
+            p["name"] = max(hits, key=len)
+
+
+def fill_missing_pitching_from_statsapi(games: list[dict[str, Any]], abbr: str) -> int:
+    known = [p["name"] for g in games for p in (g.get("pitchers") or {}).get(abbr, [])]
+    filled = 0
+    for g in games:
+        if (g.get("pitchers") or {}).get(abbr):
+            continue
+        sa = _statsapi_pitching_by_abbr(g)
+        if not sa.get(abbr):
+            continue
+        plist = [dict(p) for p in sa[abbr]]
+        _align_to_known_names(plist, known)
+        g.setdefault("pitchers", {})[abbr] = plist
+        g["pitching_source"] = "statsapi"
+        filled += 1
+    return filled
+
+
 def build_bullpen_usage(
     league_id: int,
     sub_id: int,
@@ -925,6 +1026,9 @@ def build_bullpen_usage(
             # Chronological within the test window (oldest → newest left-to-right feels wrong
             # for the sheet which is newest-first — keep newest first).
             games = sorted(games, key=game_recency_key, reverse=True)
+        n_sa = fill_missing_pitching_from_statsapi(games[:limit] if limit else games, abbr)
+        if n_sa:
+            print(f"  {abbr}: {n_sa} game(s) pitching lines from StatsAPI (ligapr tables empty)")
         print(f"  boxscores {abbr}: {len(games)} finished (limit {limit})")
         teams_out[abbr] = build_bullpen_for_team(abbr, games[:limit] if limit else games)
     apply_suspended_resume_last_app(teams_out)
@@ -1415,25 +1519,22 @@ def attach_winter_lines(equipo: dict[str, dict[str, list[dict[str, Any]]]]) -> N
             p_by[(abbr, norm_name(row["name"]))] = row
             p_by[norm_name(row["name"])] = row
 
-    # Standalone season files
-    write_json(
-        "lbprc_2026_27_hitting.json",
-        {
-            "updated": now_iso(),
-            "season": SEASON_LABEL,
-            "source": "https://ligapr.com/estadisticas/equipos",
-            "teams": {a: b["hitters"] for a, b in equipo.items()},
-        },
-    )
-    write_json(
-        "lbprc_2026_27_pitching.json",
-        {
-            "updated": now_iso(),
-            "season": SEASON_LABEL,
-            "source": "https://ligapr.com/estadisticas/equipos",
-            "teams": {a: b["pitchers"] for a, b in equipo.items()},
-        },
-    )
+    # Standalone season files (an empty ligapr fetch must not blank good files)
+    for fname, bucket in (("lbprc_2026_27_hitting.json", "hitters"), ("lbprc_2026_27_pitching.json", "pitchers")):
+        teams = {a: b[bucket] for a, b in equipo.items()}
+        prev = load_json(fname, {}) or {}
+        if not any(teams.values()) and any((prev.get("teams") or {}).values()):
+            print(f"  warn: ligapr equipo {bucket} empty — keeping existing {fname}")
+            continue
+        write_json(
+            fname,
+            {
+                "updated": now_iso(),
+                "season": SEASON_LABEL,
+                "source": "https://ligapr.com/estadisticas/equipos",
+                "teams": teams,
+            },
+        )
 
     hitters_doc = load_json("advance_opposing_hitters.json")
     if isinstance(hitters_doc, dict) and hitters_doc.get("hitters"):
@@ -1520,6 +1621,10 @@ def attach_winter_lines(equipo: dict[str, dict[str, list[dict[str, Any]]]]) -> N
         print(f"  attached winter lines to {n} pitchers")
 
 
+def _bullpen_game_count(doc: dict[str, Any]) -> int:
+    return sum(len(v.get("games") or []) for v in (doc.get("teams") or {}).values())
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--league", type=int, default=CURRENT_LEAGUE_ID)
@@ -1550,7 +1655,12 @@ def main() -> int:
     )
     bullpen["tab"] = "live"
     bullpen["season_display"] = "2026-27 LBPRC (live)"
-    write_json("bullpen_usage.json", bullpen)
+    prev_bullpen = load_json("bullpen_usage.json", {}) or {}
+    if _bullpen_game_count(bullpen) == 0 and _bullpen_game_count(prev_bullpen) > 0:
+        print("  warn: ligapr returned 0 finished games — keeping existing bullpen_usage.json")
+        bullpen = prev_bullpen
+    else:
+        write_json("bullpen_usage.json", bullpen)
 
     print("building test bullpen usage (Dec 2025 week)…")
     prior = resolve_league(FALLBACK_LEAGUE_ID)
@@ -1573,7 +1683,12 @@ def main() -> int:
         "(last week of December 2025; finished cards have no dates, window anchored to "
         "confirmed Dec 26 results #567–#568)."
     )
-    write_json("bullpen_usage_test.json", bullpen_test)
+    prev_test = load_json("bullpen_usage_test.json", {}) or {}
+    if _bullpen_game_count(bullpen_test) == 0 and _bullpen_game_count(prev_test) > 0:
+        print("  warn: ligapr returned 0 test-window games — keeping existing bullpen_usage_test.json")
+        bullpen_test = prev_test
+    else:
+        write_json("bullpen_usage_test.json", bullpen_test)
 
     if args.demo_prior_season:
         print("note: --demo-prior-season is obsolete; use bullpen_usage_test.json / Test tab")
