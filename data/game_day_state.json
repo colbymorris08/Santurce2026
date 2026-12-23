@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T17:40:03Z",
-  "label": "2026-12-22 SAN @ CAG",
-  "date_key": "2026-12-22",
+  "updated": "2026-12-23T22:51:43Z",
+  "label": "2026-12-22 SAN vs CAG",
+  "date_key": "2026-12-23",
   "published_from": "Cangrejeros de Santurce 2026-12-22 official Schedule PDF (SP David Lebron, first pitch 7:21 PM at Caguas) + Criollos de Caguas 'Official Batting Order' card (December 22, 2026, SP Adalberto Flores R #34). SAN away at Caguas.",
-  "note": "Dec 22 SAN @ CAG: SAN Cheng SS–Fargas CF (Hel. Ramos DH, Palacios LF, Navarreto C, Arroyo 2B, Hen. Ramos RF, Y. Morales 1B, Lopez 3B), SP David Lebron (R #10) from 12/22 PDF; CAG Dunston LF–Espinal C (Castillo 2B, Miranda DH, Machin 3B, Cancel RF, Vega 1B, Vazquez SS, J. Hernandez CF), SP Adalberto Flores (R #34) from official card. SAN bench = Dec 20 pool minus starters (no BP groups on PDF); pen = 12.21.26 active pitchers minus Lebron (Cruz back after 12/20 start, B. Salgado, J. Guerra). CAG pen/bench = card extras (14 P, 6 UTL); De Leon, Santiago, Santana, Burns not on card. Miranda/Castillo spray from StatsAPI (LBPRC + AAA 2026). Bullpen usage re-scraped from ligapr after the 10:00 UTC auto-refresh blanked it; Dec 20 lines from MLB StatsAPI (ligapr pitching tables empty). Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
+  "note": "Dec 23 SAN vs CAG: SAN Cheng SS–Fargas CF (Hel. Ramos DH, Palacios LF, Navarreto C, Arroyo 2B, Hen. Ramos RF, Y. Morales 1B, Lopez 3B), SP David Lebron (R #10) from 12/22 PDF; CAG Dunston LF–Espinal C (Castillo 2B, Miranda DH, Machin 3B, Cancel RF, Vega 1B, Vazquez SS, J. Hernandez CF), SP Adalberto Flores (R #34) from official card. SAN bench = Dec 20 pool minus starters (no BP groups on PDF); pen = 12.21.26 active pitchers minus Lebron (Cruz back after 12/20 start, B. Salgado, J. Guerra). CAG pen/bench = card extras (14 P, 6 UTL); De Leon, Santiago, Santana, Burns not on card. Miranda/Castillo spray from StatsAPI (LBPRC + AAA 2026). Bullpen usage re-scraped from ligapr after the 10:00 UTC auto-refresh blanked it; Dec 20 lines from MLB StatsAPI (ligapr pitching tables empty). Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 673933,
+        "sp": 605446,
         "pen": [
           572363,
           688965,
@@ -21,7 +21,7 @@
           684841,
           700842,
           681896,
-          605446,
+          673933,
           444354,
           543071,
           687560,
@@ -37,24 +37,24 @@
             "pos": "DH"
           },
           {
-            "id": 641943,
-            "pos": "7"
-          },
-          {
             "id": 640459,
             "pos": "2"
-          },
-          {
-            "id": -365874407,
-            "pos": "4"
           },
           {
             "id": 592656,
             "pos": "9"
           },
           {
+            "id": -365874407,
+            "pos": "4"
+          },
+          {
             "id": 691002,
             "pos": "3"
+          },
+          {
+            "id": 623205,
+            "pos": "8"
           },
           {
             "id": 605346,
@@ -62,10 +62,14 @@
           },
           {
             "id": 641561,
-            "pos": "8"
+            "pos": "7"
           }
         ],
         "bench": [
+          {
+            "id": 641943,
+            "pos": ""
+          },
           {
             "id": 518542,
             "pos": ""
@@ -83,10 +87,6 @@
             "pos": ""
           },
           {
-            "id": 623205,
-            "pos": ""
-          },
-          {
             "id": -533438595,
             "pos": ""
           },
@@ -97,7 +97,7 @@
         ]
       },
       "CAG": {
-        "sp": 488880,
+        "sp": 592254,
         "pen": [
           670369,
           676221,
@@ -121,23 +121,27 @@
           },
           {
             "id": 660636,
-            "pos": "4"
+            "pos": "5"
+          },
+          {
+            "id": 605353,
+            "pos": "3"
           },
           {
             "id": 811368,
             "pos": "DH"
           },
           {
-            "id": 605353,
-            "pos": "5"
+            "id": 663708,
+            "pos": "4"
           },
           {
-            "id": 663708,
+            "id": 543611,
             "pos": "9"
           },
           {
             "id": 681974,
-            "pos": "3"
+            "pos": "2"
           },
           {
             "id": 676679,
@@ -146,10 +150,6 @@
           {
             "id": 641685,
             "pos": "8"
-          },
-          {
-            "id": 694541,
-            "pos": "2"
           }
         ],
         "bench": [
@@ -174,7 +174,7 @@
             "pos": ""
           },
           {
-            "id": 543611,
+            "id": 694541,
             "pos": ""
           }
         ]
@@ -509,8 +509,8 @@
       }
     },
     "opponent": "CAG",
-    "santurceHome": false,
-    "updated": "2026-12-22T17:40:03Z",
+    "santurceHome": true,
+    "updated": "2026-12-23T22:51:43Z",
     "exhibition": false
   },
   "notes": {
@@ -4369,18 +4369,18 @@
       "SAN": [
         "Tsung Che Cheng",
         "Heliot Ramos",
-        "Joshua Palacios",
         "Brian Navarreto",
-        "Edwin Arroyo",
         "Henry Ramos",
+        "Edwin Arroyo",
         "Yohandy Morales",
+        "Andrew Velazquez",
         "Jack Lopez",
         "Johneswy Fargas",
+        "Joshua Palacios",
         "Juan Centeno",
         "Anthony Garcia",
         "Yamvier Carrero",
         "Christian Vazquez",
-        "Andrew Velazquez",
         "Derick Andiarena"
       ],
       "SJU": [
@@ -4453,19 +4453,19 @@
       "CAG": [
         "Shawon Dunston Jr.",
         "Diego Castillo",
-        "Jose Miranda",
         "Vimael Machin",
+        "Jose Miranda",
         "Gabriel Cancel",
+        "Danny Ortiz",
         "Onix Vega",
         "Luis Vazquez",
         "Jan Hernandez",
-        "Alan Espinal",
         "Jonathan Morales",
         "Bryan Torres",
         "Emanuel Hernandez",
         "Bryan Gonzalez Garcia",
         "Ismael Salgado",
-        "Danny Ortiz"
+        "Alan Espinal"
       ]
     },
     "_posSeedVer": null
@@ -4897,9 +4897,9 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "updated": "2026-12-22T00:52:03Z",
-    "source": "Dec 22 SAN PDF + official CAG batting order card (on top of 12.21.26 official rosters)",
+    "source": "Dec 23 SAN PDF + official CAG batting order card (on top of 12.21.26 official rosters)",
     "note": "Inactive / released ids dropped from strategy pools. No replacement lineup or bullpen names invented."
   }
 }
