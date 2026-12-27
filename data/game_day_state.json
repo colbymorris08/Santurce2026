@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-26T20:43:59Z",
-  "label": "2026-12-26 SAN vs SJU",
-  "date_key": "2026-12-26",
-  "published_from": "Cangrejeros de Santurce Schedule vs San Juan 12-26-26.pdf (SAN home, first pitch 7:21 PM, SP Junior Guerra) + SJU lineup from the game-day message (SP Victor Lopez). Perez listed as 5; published at SS.",
-  "note": "Dec 26 SAN vs SJU: SAN Cheng SS, Hel. Ramos CF, Navarreto C, Hen. Ramos RF, Arroyo 2B, Morales 1B, Garcia DH, Lopez 3B, Fargas LF, SP Junior Guerra. SJU McDermott 2B, Enriquez CF, M. Garcia LF, Puig DH, Long 3B, R. Rodriguez C, Sanchez RF, L. Hernandez 1B, Perez SS, SP Victor Lopez (R #91). SAN bench from PDF BP groups. SJU bench inferred from the prior 14 minus today's starters. Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
+  "updated": "2026-12-27T20:23:10Z",
+  "label": "2026-12-27 SAN vs SJU",
+  "date_key": "2026-12-27",
+  "published_from": "Cangrejeros de Santurce Schedule vs San Juan 12-27-26 (SAN away at San Juan, first pitch 4:21 PM, SP L. Cruz) + Official Batting Order card (Senadores, SP Ruben Ramirez).",
+  "note": "Dec 27 SAN vs SJU: SAN Arroyo SS, Hel. Ramos CF, Palacios LF, Navarreto C, Morales 1B, Garcia DH, Lopez 3B, Carrero 2B, Fargas RF, SP L. Cruz. SJU McDermott DH, Enriquez CF, Puig LF, M. Garcia 1B, Long 3B, R. Rodriguez C, Sanchez RF, Rosso 2B, Perez SS, SP Ruben Ramirez (#52). SAN bench = prior group minus today's starters + Cheng and Hen. Ramos. SJU bench = prior group minus Rosso + L. Hernandez. Strategy order syncs Hitter Advance, Pitcher Advance, INF/OF, and spray.",
   "strategy": {
     "teams": {
       "SAN": {
-        "sp": 448855,
+        "sp": 543071,
         "pen": [
           572363,
           688965,
@@ -23,13 +23,13 @@
           681896,
           673933,
           444354,
-          543071,
           687560,
-          605446
+          605446,
+          448855
         ],
         "lineup": [
           {
-            "id": 691907,
+            "id": -365874407,
             "pos": "6"
           },
           {
@@ -37,16 +37,12 @@
             "pos": "8"
           },
           {
+            "id": 641943,
+            "pos": "7"
+          },
+          {
             "id": 640459,
             "pos": "2"
-          },
-          {
-            "id": 592656,
-            "pos": "9"
-          },
-          {
-            "id": -365874407,
-            "pos": "4"
           },
           {
             "id": 691002,
@@ -61,13 +57,21 @@
             "pos": "5"
           },
           {
+            "id": 829166,
+            "pos": "4"
+          },
+          {
             "id": 641561,
-            "pos": "7"
+            "pos": "9"
           }
         ],
         "bench": [
           {
-            "id": 641943,
+            "id": 691907,
+            "pos": ""
+          },
+          {
+            "id": 592656,
             "pos": ""
           },
           {
@@ -76,10 +80,6 @@
           },
           {
             "id": 623205,
-            "pos": ""
-          },
-          {
-            "id": 829166,
             "pos": ""
           },
           {
@@ -180,7 +180,7 @@
         ]
       },
       "SJU": {
-        "sp": -405746445,
+        "sp": 703211,
         "pen": [
           543803,
           621248,
@@ -188,30 +188,30 @@
           572077,
           671045,
           692808,
-          703211,
           695064,
           693546,
           -579003596,
           681344,
           676219,
-          656924
+          656924,
+          -405746445
         ],
         "lineup": [
           {
             "id": 694942,
-            "pos": "4"
+            "pos": "DH"
           },
           {
             "id": 690702,
             "pos": "8"
           },
           {
-            "id": -413913713,
+            "id": 624577,
             "pos": "7"
           },
           {
-            "id": 624577,
-            "pos": "DH"
+            "id": -413913713,
+            "pos": "3"
           },
           {
             "id": 643418,
@@ -226,8 +226,8 @@
             "pos": "9"
           },
           {
-            "id": 801346,
-            "pos": "3"
+            "id": -376631912,
+            "pos": "4"
           },
           {
             "id": 666206,
@@ -244,10 +244,6 @@
             "pos": ""
           },
           {
-            "id": -376631912,
-            "pos": ""
-          },
-          {
             "id": 571681,
             "pos": ""
           },
@@ -257,6 +253,10 @@
           },
           {
             "id": 695538,
+            "pos": ""
+          },
+          {
+            "id": 801346,
             "pos": ""
           }
         ]
@@ -515,8 +515,8 @@
       }
     },
     "opponent": "SJU",
-    "santurceHome": true,
-    "updated": "2026-12-26T20:43:59Z",
+    "santurceHome": false,
+    "updated": "2026-12-27T20:23:10Z",
     "exhibition": false
   },
   "notes": {
@@ -4965,38 +4965,38 @@
     },
     "lineups": {
       "SAN": [
-        "Tsung Che Cheng",
-        "Heliot Ramos",
-        "Brian Navarreto",
-        "Henry Ramos",
         "Edwin Arroyo",
+        "Heliot Ramos",
+        "Joshua Palacios",
+        "Brian Navarreto",
         "Yohandy Morales",
         "Anthony Garcia",
         "Jack Lopez",
+        "Yamvier Carrero",
         "Johneswy Fargas",
-        "Joshua Palacios",
+        "Tsung Che Cheng",
+        "Henry Ramos",
         "Juan Centeno",
         "Andrew Velazquez",
-        "Yamvier Carrero",
         "Christian Vazquez",
         "Derick Andiarena"
       ],
       "SJU": [
         "Matt McDermott",
         "Roberto Enriquez",
-        "Manny Garcia",
         "Yasiel Puig",
+        "Manny Garcia",
         "Shed Long",
         "Ramon Rodriguez",
         "Jadiel Sanchez",
-        "Luis Hernandez",
+        "Santino Rosso",
         "Delvin Perez",
         "Antonio Jimenez",
         "Roberto Pena",
-        "Santino Rosso",
         "Reymond Fuentes",
         "Yariel Gonzalez",
-        "Randal Diaz"
+        "Randal Diaz",
+        "Luis Hernandez"
       ],
       "MAY": [
         "Matthew Lugo",
@@ -5496,9 +5496,9 @@
     }
   ],
   "roster_sync": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "updated": "2026-12-22T00:52:03Z",
-    "source": "Dec 26 SAN schedule PDF + SJU lineup from game-day message",
+    "source": "Dec 27 SAN schedule + SJU official batting order card",
     "note": "Inactive / released ids dropped from strategy pools. No replacement lineup or bullpen names invented."
   }
 }
