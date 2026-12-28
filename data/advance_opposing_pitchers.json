@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:23:10Z",
+  "updated": "2026-12-28T17:37:31Z",
   "source": "Synergy events/filter pitcherId · PR roster + missing-count fill · LBPRC + MLB/MiLB/LMB 2024–2026 · Roster gate: Nov 23 2026 official active pitchers only",
   "season_meta": {
     "target_years": [
@@ -11218,7 +11218,8 @@
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
       "source": "2026-27 LBPRC 29.2 IP (ligapr) + arsenal/usage from pregame_pitcher_arsenals",
-      "window_used": "LBPRC 2026-27 29.2 IP (ERA 3.34, 20 K / 15 BB). Pitch mix/movement/usage mirrored from the pregame arsenal row (Trackman LBPRC hand usage + prior Statcast/Synergy movement)."
+      "window_used": "LBPRC 2026-27 29.2 IP (ERA 3.34, 20 K / 15 BB). Pitch mix/movement/usage mirrored from the pregame arsenal row (Trackman LBPRC hand usage + prior Statcast/Synergy movement).",
+      "roster_status": "Inactive"
     },
     {
       "name": "Miguel Ausua",
@@ -11679,7 +11680,9 @@
         "vs_LHH": 61,
         "vs_RHH": 69
       },
-      "note": "PR+summer blend (≤50 IP): 6.1 LBPRC + 45.1 other recent = 51.2 IP (2022-12-07 to 2026-12-08). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (102 pitches; LBPRC Trackman aggregated 102 pitches (no dated PBP in window)). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "note": "PR+summer blend (≤50 IP): 6.1 LBPRC + 45.1 other recent = 51.2 IP (2022-12-07 to 2026-12-08). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (102 pitches; LBPRC Trackman aggregated 102 pitches (no dated PBP in window)). 19 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "roster_status": "Active",
+      "jersey": "61"
     },
     {
       "name": "Luis Ramos",
@@ -12058,7 +12061,9 @@
           "vs_RHB": true
         }
       },
-      "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (24 pitches)"
+      "trackman_lbprc_source": "Trackman LBPRC 2026-27 pitcherAggregated (24 pitches)",
+      "roster_status": "Active",
+      "jersey": "39"
     },
     {
       "name": "Fernando Abad",
@@ -12494,7 +12499,9 @@
         }
       },
       "window_used": "PR+summer blend (≤50 IP): 0.0 LBPRC + 50.2 other recent = 50.2 IP (2025-06-25 to 2026-07-28). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
-      "view": "hitter"
+      "view": "hitter",
+      "roster_status": "Active",
+      "jersey": "44"
     },
     {
       "name": "Kazuto Taguchi",
@@ -13423,7 +13430,8 @@
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
       "source": "2026-27 LBPRC 32.0 IP (ligapr) + arsenal/usage from pregame_pitcher_arsenals",
-      "window_used": "LBPRC 2026-27 32.0 IP (ERA 3.09, 29 K / 10 BB). Pitch mix/movement/usage mirrored from the pregame arsenal row (Trackman LBPRC hand usage + prior Statcast/Synergy movement)."
+      "window_used": "LBPRC 2026-27 32.0 IP (ERA 3.09, 29 K / 10 BB). Pitch mix/movement/usage mirrored from the pregame arsenal row (Trackman LBPRC hand usage + prior Statcast/Synergy movement).",
+      "roster_status": "Inactive"
     },
     {
       "name": "Luke Stofel",
@@ -14206,7 +14214,8 @@
         "source": "ligapr.com estadisticas/equipos lanzadores"
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 12 pitches (no dated PBP in window); window 50.0 IP",
-      "window_used": "PR+summer blend (≤50 IP): 9.2 LBPRC + 40.1 other recent = 50.0 IP (2026-04-26 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (12 pitches; LBPRC Trackman aggregated 12 pitches (no dated PBP in window)). 27 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "window_used": "PR+summer blend (≤50 IP): 9.2 LBPRC + 40.1 other recent = 50.0 IP (2026-04-26 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (12 pitches; LBPRC Trackman aggregated 12 pitches (no dated PBP in window)). 27 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "roster_status": "Inactive"
     },
     {
       "synergy_id": "5fd12a915fe05a0e9fc11347",
@@ -14685,7 +14694,9 @@
       "player_id": 681938,
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 42 pitches (no dated PBP in window); window 50.1 IP",
       "statcast_source": "trackman_lbprc_2026",
-      "hand_split_source": "Trackman LBPRC pitchers_hand L/R"
+      "hand_split_source": "Trackman LBPRC pitchers_hand L/R",
+      "roster_status": "Active",
+      "jersey": "34"
     },
     {
       "name": "Samuel Reyes",
@@ -15478,7 +15489,9 @@
             }
           ]
         }
-      }
+      },
+      "roster_status": "Active",
+      "jersey": "52"
     },
     {
       "name": "Keury Mella",
@@ -15882,7 +15895,9 @@
         }
       },
       "window_used": "PR+summer blend (≤50 IP): 0.0 LBPRC + 50.1 other recent = 50.1 IP (2024-04-20 to 2025-11-10). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
-      "view": "hitter"
+      "view": "hitter",
+      "roster_status": "Active",
+      "jersey": "40"
     },
     {
       "name": "Luis Quiñones",
@@ -16498,7 +16513,9 @@
       "view": "hitter",
       "note": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.1 other recent = 51.1 IP (2025-11-26 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (98 pitches; LBPRC Trackman aggregated 40 pitches (no dated PBP in window); MLB Savant 39 pitches; StatsAPI tracked feeds 1 games). 29 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 40 pitches (no dated PBP in window); MLB Savant 39 pitches; StatsAPI tracked feeds 1 games; window 51.1 IP",
-      "window_used": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.1 other recent = 51.1 IP (2025-11-26 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (98 pitches; LBPRC Trackman aggregated 40 pitches (no dated PBP in window); MLB Savant 39 pitches; StatsAPI tracked feeds 1 games). 29 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "window_used": "PR+summer blend (≤50 IP): 8.0 LBPRC + 43.1 other recent = 51.1 IP (2025-11-26 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (98 pitches; LBPRC Trackman aggregated 40 pitches (no dated PBP in window); MLB Savant 39 pitches; StatsAPI tracked feeds 1 games). 29 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "roster_status": "Active",
+      "jersey": "51"
     },
     {
       "synergy_id": "607e90c12a20973e219e92ad",
@@ -17136,7 +17153,9 @@
       },
       "view": "hitter",
       "note": "PR+summer blend (≤50 IP): 6.0 LBPRC + 37.1 other recent = 43.1 IP (2025-11-08 to 2026-12-11). Under 30 LBPRC IP so PR is blended with most recent summer. Slash/strategy updated from that window. Pitch mix, movement, velo, usage, and heat maps left as they were: no pitch-level type/location sample exists inside this blend window.",
-      "player_id": 837223
+      "player_id": 837223,
+      "roster_status": "Active",
+      "jersey": "54"
     },
     {
       "name": "Michael Flynn",
@@ -17614,7 +17633,9 @@
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: MLB Savant 12 pitches; StatsAPI tracked feeds 31 games; window 51.2 IP",
       "source": "Last 51.2 IP (3.0 LBPRC + 48.2 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 AAA Pacific Coast League, 2026 AA Texas League, 2026 MLB National League, 2025 AAA International League, 2025 other pro Florida Complex League",
       "note": "PR+summer blend (≤50 IP): 3.0 LBPRC + 48.2 other recent = 51.2 IP (2025-07-12 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (598 pitches; MLB Savant 12 pitches; StatsAPI tracked feeds 31 games). 15 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
-      "window_used": "PR+summer blend (≤50 IP): 3.0 LBPRC + 48.2 other recent = 51.2 IP (2025-07-12 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (598 pitches; MLB Savant 12 pitches; StatsAPI tracked feeds 31 games). 15 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "window_used": "PR+summer blend (≤50 IP): 3.0 LBPRC + 48.2 other recent = 51.2 IP (2025-07-12 to 2026-12-13). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (598 pitches; MLB Savant 12 pitches; StatsAPI tracked feeds 31 games). 15 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "roster_status": "Active",
+      "jersey": "45"
     },
     {
       "synergy_id": "60b888f42b2ec8ce41c5168e",
@@ -18139,7 +18160,9 @@
             "usage": 1.7
           }
         ]
-      }
+      },
+      "roster_status": "Active",
+      "jersey": "66"
     },
     {
       "name": "Jackson Goddard",
@@ -18551,7 +18574,8 @@
         "sb_allowed": null,
         "cs_allowed": null,
         "source": "ligapr.com estadisticas/equipos lanzadores"
-      }
+      },
+      "roster_status": "Inactive"
     },
     {
       "name": "Mikell Manzano",
@@ -19139,7 +19163,9 @@
       },
       "movement_source": "PR+summer blend (≤50 IP) pitch sample: LBPRC Trackman aggregated 44 pitches (no dated PBP in window); StatsAPI tracked feeds 8 games; window 24.0 IP",
       "source": "Last 24.0 IP (3.2 LBPRC + 20.1 other); 2026-27 LBPRC Liga de Beisbol Profesional Roberto Clemente, 2026 NCAA MLB Draft League, 2023 NCAA Appalachian League",
-      "window_used": "PR+summer blend (≤50 IP): 3.2 LBPRC + 20.1 other recent = 24.0 IP (2023-06-07 to 2026-11-18). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (246 pitches; LBPRC Trackman aggregated 44 pitches (no dated PBP in window); StatsAPI tracked feeds 8 games). 9 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only."
+      "window_used": "PR+summer blend (≤50 IP): 3.2 LBPRC + 20.1 other recent = 24.0 IP (2023-06-07 to 2026-11-18). Under 30 LBPRC IP so PR Trackman is blended with most recent summer. Slash/strategy from that window. Pitch mix/movement/usage/heat from tracked pitches in the window (246 pitches; LBPRC Trackman aggregated 44 pitches (no dated PBP in window); StatsAPI tracked feeds 8 games). 9 window games have innings/slash only and no pitch type, velo, or location; those innings are in the slash line only.",
+      "roster_status": "Active",
+      "jersey": "46"
     },
     {
       "name": "Shadai Colon",
@@ -19503,7 +19529,9 @@
             "usage": 15.0
           }
         ]
-      }
+      },
+      "roster_status": "Active",
+      "jersey": "69"
     },
     {
       "synergy_id": "5c8ca0e1f52909811e2ff72f",
@@ -29252,7 +29280,7 @@
       "winter_line": null,
       "lbprc_line": null,
       "view": "hitter",
-      "roster_status": "Active",
+      "roster_status": "Inactive",
       "source": "no data",
       "note": "Signed by Mayagüez Dec 21 (doc: 'Imai Ryota', RHP, JAP, DOB 8/4/2002). No MLB StatsAPI, Savant, Trackman or Synergy record found. No pitch mix, line or heat map attached."
     },
@@ -63503,6 +63531,706 @@
       "statcast_source": "Prior MLB Statcast 2024+2026 reg. season (377 pitches — LBPRC debut pending, 0 LBPRC pitches)",
       "view": "pitcher",
       "note": "LBPRC debut pending (0 LBPRC pitches). Movement, usages, L/R count mixes, and heat maps populated from prior MLB Statcast context (2024 + 2026 regular season, n=377 pitches)."
+    },
+    {
+      "name": "Conner Greene",
+      "team": "MAY",
+      "throws": "R",
+      "player_id": 641632,
+      "mlb_id": 641632,
+      "synergy_id": null,
+      "pitches": 141,
+      "arsenal": [
+        {
+          "type": "SI",
+          "name": "SI",
+          "usage": 46.1,
+          "pitches": 65,
+          "velo": 93.7,
+          "velo_p25": 92.8,
+          "velo_p75": 94.5,
+          "velo_p90": 95.5,
+          "velo_n": 65,
+          "max_velo": 97.2,
+          "spin": 2603,
+          "ivb": 17.4,
+          "hb_pitcher": 9.3,
+          "hb_hitter": -9.3,
+          "extension": 5.5,
+          "whiff": 0.0,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 52.8,
+          "pitches_l": 28,
+          "usage_r": 42.0,
+          "pitches_r": 37,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        },
+        {
+          "type": "FC",
+          "name": "FC",
+          "usage": 22.0,
+          "pitches": 31,
+          "velo": 86.9,
+          "velo_p25": 86.1,
+          "velo_p75": 87.5,
+          "velo_p90": 88.5,
+          "velo_n": 31,
+          "max_velo": 89.5,
+          "spin": 2474,
+          "ivb": 9.0,
+          "hb_pitcher": 0.4,
+          "hb_hitter": -0.4,
+          "extension": 5.5,
+          "whiff": 10.0,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 17.0,
+          "pitches_l": 9,
+          "usage_r": 25.0,
+          "pitches_r": 22,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        },
+        {
+          "type": "CH",
+          "name": "CH",
+          "usage": 18.4,
+          "pitches": 26,
+          "velo": 82.1,
+          "velo_p25": 81.8,
+          "velo_p75": 82.7,
+          "velo_p90": 83.0,
+          "velo_n": 26,
+          "max_velo": 83.4,
+          "spin": 1891,
+          "ivb": 8.9,
+          "hb_pitcher": 9.0,
+          "hb_hitter": -9.0,
+          "extension": 5.3,
+          "whiff": 60.0,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 22.6,
+          "pitches_l": 12,
+          "usage_r": 15.9,
+          "pitches_r": 14,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        },
+        {
+          "type": "SL",
+          "name": "SL",
+          "usage": 7.1,
+          "pitches": 10,
+          "velo": 84.3,
+          "velo_p25": 84.0,
+          "velo_p75": 85.0,
+          "velo_p90": 85.2,
+          "velo_n": 10,
+          "max_velo": 85.2,
+          "spin": 2467,
+          "ivb": 7.1,
+          "hb_pitcher": -0.9,
+          "hb_hitter": 0.9,
+          "extension": 5.4,
+          "whiff": 50.0,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 3.8,
+          "pitches_l": 2,
+          "usage_r": 9.1,
+          "pitches_r": 8,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        },
+        {
+          "type": "FF",
+          "name": "FF",
+          "usage": 5.0,
+          "pitches": 7,
+          "velo": 93.0,
+          "velo_p25": 92.5,
+          "velo_p75": 93.5,
+          "velo_p90": 94.3,
+          "velo_n": 7,
+          "max_velo": 95.0,
+          "spin": 2563,
+          "ivb": 19.2,
+          "hb_pitcher": 6.2,
+          "hb_hitter": -6.2,
+          "extension": 5.6,
+          "whiff": 0.0,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 3.8,
+          "pitches_l": 2,
+          "usage_r": 5.7,
+          "pitches_r": 5,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        },
+        {
+          "type": "CU",
+          "name": "CU",
+          "usage": 1.4,
+          "pitches": 2,
+          "velo": 77.8,
+          "velo_p25": 77.7,
+          "velo_p75": 78.0,
+          "velo_p90": 78.1,
+          "velo_n": 2,
+          "max_velo": 78.2,
+          "spin": 2736,
+          "ivb": -4.8,
+          "hb_pitcher": -2.5,
+          "hb_hitter": 2.5,
+          "extension": 4.9,
+          "whiff": null,
+          "ps_stuff": null,
+          "xwoba": null,
+          "usage_l": 0.0,
+          "pitches_l": 0,
+          "usage_r": 2.3,
+          "pitches_r": 2,
+          "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido"
+        }
+      ],
+      "platoon": {
+        "vs_LHB": [
+          {
+            "type": "SI",
+            "pitches": 28,
+            "usage": 52.8
+          },
+          {
+            "type": "CH",
+            "pitches": 12,
+            "usage": 22.6
+          },
+          {
+            "type": "FC",
+            "pitches": 9,
+            "usage": 17.0
+          },
+          {
+            "type": "FF",
+            "pitches": 2,
+            "usage": 3.8
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 3.8
+          }
+        ],
+        "vs_RHB": [
+          {
+            "type": "SI",
+            "pitches": 37,
+            "usage": 42.0
+          },
+          {
+            "type": "FC",
+            "pitches": 22,
+            "usage": 25.0
+          },
+          {
+            "type": "CH",
+            "pitches": 14,
+            "usage": 15.9
+          },
+          {
+            "type": "SL",
+            "pitches": 8,
+            "usage": 9.1
+          },
+          {
+            "type": "FF",
+            "pitches": 5,
+            "usage": 5.7
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 2.3
+          }
+        ]
+      },
+      "count_mix": {
+        "overall": [
+          {
+            "type": "SI",
+            "pitches": 65,
+            "usage": 46.1
+          },
+          {
+            "type": "FC",
+            "pitches": 31,
+            "usage": 22.0
+          },
+          {
+            "type": "CH",
+            "pitches": 26,
+            "usage": 18.4
+          },
+          {
+            "type": "SL",
+            "pitches": 10,
+            "usage": 7.1
+          },
+          {
+            "type": "FF",
+            "pitches": 7,
+            "usage": 5.0
+          },
+          {
+            "type": "CU",
+            "pitches": 2,
+            "usage": 1.4
+          }
+        ],
+        "0-0": [
+          {
+            "type": "SI",
+            "pitches": 22,
+            "usage": 55.0
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 12.5
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 7.5
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 5.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 31.0
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 27.6
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 24.1
+          },
+          {
+            "type": "SL",
+            "pitches": 4,
+            "usage": 13.8
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 3.4
+          }
+        ]
+      },
+      "usage_by_count": {
+        "0-0": [
+          {
+            "type": "SI",
+            "pitches": 22,
+            "usage": 55.0
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 20.0
+          },
+          {
+            "type": "CH",
+            "pitches": 5,
+            "usage": 12.5
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 7.5
+          },
+          {
+            "type": "SL",
+            "pitches": 2,
+            "usage": 5.0
+          }
+        ],
+        "2_strikes": [
+          {
+            "type": "SI",
+            "pitches": 9,
+            "usage": 31.0
+          },
+          {
+            "type": "FC",
+            "pitches": 8,
+            "usage": 27.6
+          },
+          {
+            "type": "CH",
+            "pitches": 7,
+            "usage": 24.1
+          },
+          {
+            "type": "SL",
+            "pitches": 4,
+            "usage": 13.8
+          },
+          {
+            "type": "FF",
+            "pitches": 1,
+            "usage": 3.4
+          }
+        ],
+        "hitter_ahead": [
+          {
+            "type": "SI",
+            "pitches": 23,
+            "usage": 50.0
+          },
+          {
+            "type": "FC",
+            "pitches": 13,
+            "usage": 28.3
+          },
+          {
+            "type": "SL",
+            "pitches": 4,
+            "usage": 8.7
+          },
+          {
+            "type": "FF",
+            "pitches": 3,
+            "usage": 6.5
+          },
+          {
+            "type": "CH",
+            "pitches": 3,
+            "usage": 6.5
+          }
+        ]
+      },
+      "count_hand_mix": {
+        "overall": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 28,
+              "usage": 52.8
+            },
+            {
+              "type": "CH",
+              "pitches": 12,
+              "usage": 22.6
+            },
+            {
+              "type": "FC",
+              "pitches": 9,
+              "usage": 17.0
+            },
+            {
+              "type": "FF",
+              "pitches": 2,
+              "usage": 3.8
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 3.8
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 37,
+              "usage": 42.0
+            },
+            {
+              "type": "FC",
+              "pitches": 22,
+              "usage": 25.0
+            },
+            {
+              "type": "CH",
+              "pitches": 14,
+              "usage": 15.9
+            },
+            {
+              "type": "SL",
+              "pitches": 8,
+              "usage": 9.1
+            },
+            {
+              "type": "FF",
+              "pitches": 5,
+              "usage": 5.7
+            },
+            {
+              "type": "CU",
+              "pitches": 2,
+              "usage": 2.3
+            }
+          ]
+        },
+        "0-0": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 11,
+              "usage": 73.3
+            },
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 13.3
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 13.3
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 11,
+              "usage": 44.0
+            },
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 24.0
+            },
+            {
+              "type": "FF",
+              "pitches": 3,
+              "usage": 12.0
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 12.0
+            },
+            {
+              "type": "SL",
+              "pitches": 2,
+              "usage": 8.0
+            }
+          ]
+        },
+        "hitter_ahead": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 9,
+              "usage": 50.0
+            },
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 33.3
+            },
+            {
+              "type": "FF",
+              "pitches": 2,
+              "usage": 11.1
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 5.6
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 14,
+              "usage": 50.0
+            },
+            {
+              "type": "FC",
+              "pitches": 7,
+              "usage": 25.0
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 10.7
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 10.7
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 3.6
+            }
+          ]
+        },
+        "2_strikes": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 4,
+              "usage": 44.4
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 22.2
+            },
+            {
+              "type": "CH",
+              "pitches": 2,
+              "usage": 22.2
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 11.1
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "FC",
+              "pitches": 6,
+              "usage": 30.0
+            },
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 25.0
+            },
+            {
+              "type": "CH",
+              "pitches": 5,
+              "usage": 25.0
+            },
+            {
+              "type": "SL",
+              "pitches": 3,
+              "usage": 15.0
+            },
+            {
+              "type": "FF",
+              "pitches": 1,
+              "usage": 5.0
+            }
+          ]
+        },
+        "risp": {
+          "vs_LHB": [
+            {
+              "type": "SI",
+              "pitches": 5,
+              "usage": 55.6
+            },
+            {
+              "type": "FC",
+              "pitches": 4,
+              "usage": 44.4
+            }
+          ],
+          "vs_RHB": [
+            {
+              "type": "SI",
+              "pitches": 10,
+              "usage": 62.5
+            },
+            {
+              "type": "CH",
+              "pitches": 3,
+              "usage": 18.8
+            },
+            {
+              "type": "FC",
+              "pitches": 2,
+              "usage": 12.5
+            },
+            {
+              "type": "SL",
+              "pitches": 1,
+              "usage": 6.2
+            }
+          ]
+        }
+      },
+      "hand_n": {
+        "vs_LHH": 53,
+        "vs_RHH": 88
+      },
+      "summer_line": {
+        "team": "Guerreros de Oaxaca",
+        "team_name": "Guerreros de Oaxaca",
+        "season": "2026",
+        "league": "LMB",
+        "league_name": "Mexican League",
+        "level": "LMB",
+        "ip": "46.2",
+        "outs": 140,
+        "g": 13,
+        "gs": 7,
+        "w": 1,
+        "l": 3,
+        "sv": 0,
+        "k": 29,
+        "bb": 22,
+        "k9": "5.59",
+        "bb9": "4.24",
+        "era": "5.40",
+        "whip": "1.65",
+        "h": 55,
+        "hr": 9,
+        "er": 28,
+        "source": "MLB StatsAPI Mexican League 2026 season"
+      },
+      "winter_line": {
+        "team": "Leones del Escogido",
+        "team_name": "Leones del Escogido",
+        "season": "2026",
+        "league": "LIDOM",
+        "league_name": "Liga de Beisbol Dominicano",
+        "level": "LIDOM",
+        "ip": "8.2",
+        "outs": 26,
+        "g": 5,
+        "gs": 2,
+        "w": 0,
+        "l": 2,
+        "sv": 0,
+        "k": 6,
+        "bb": 5,
+        "k9": "6.23",
+        "bb9": "5.19",
+        "era": "11.42",
+        "whip": "2.08",
+        "h": 13,
+        "hr": 1,
+        "er": 11,
+        "source": "MLB StatsAPI LIDOM 2026 season"
+      },
+      "lbprc_line": null,
+      "view": "hitter",
+      "roster_status": "Active",
+      "jersey": "",
+      "source": "MLB StatsAPI pitch tracking, LIDOM 2026 Leones del Escogido",
+      "note": "Signed by Mayaguez Dec 26 from Leones del Escogido. Arsenal and heat map are LIDOM 2026 pitch tracking. Mexican League 2026 feeds have locations only, no pitch type or velocity. No LBPRC line yet. Card lists him first with no jersey."
     }
   ],
   "empty": [
