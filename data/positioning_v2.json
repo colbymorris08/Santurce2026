@@ -2135,7 +2135,19 @@
     "SJU|shed long|RF|PRE|R": "L-10",
     "SJU|shed long|LF|2K|R": "G-10",
     "SJU|shed long|CF|2K|R": "STRAIGHT",
-    "SJU|shed long|RF|2K|R": "L-10"
+    "SJU|shed long|RF|2K|R": "L-10",
+    "CAG|nelson molina|LF|PRE|L": "STRAIGHT",
+    "CAG|nelson molina|CF|PRE|L": "STRAIGHT",
+    "CAG|nelson molina|RF|PRE|L": "STRAIGHT",
+    "CAG|nelson molina|LF|2K|L": "STRAIGHT",
+    "CAG|nelson molina|CF|2K|L": "STRAIGHT",
+    "CAG|nelson molina|RF|2K|L": "STRAIGHT",
+    "CAG|nelson molina|LF|PRE|R": "G-10",
+    "CAG|nelson molina|CF|PRE|R": "STRAIGHT",
+    "CAG|nelson molina|RF|PRE|R": "L-10",
+    "CAG|nelson molina|LF|2K|R": "G-10",
+    "CAG|nelson molina|CF|2K|R": "STRAIGHT",
+    "CAG|nelson molina|RF|2K|R": "L-10"
   },
   "inf": {
     "CAG|alan espinal|1B|EMPTY|L": "ER-6",
@@ -6409,7 +6421,31 @@
     "SJU|shed long|SS|DP|R": "N",
     "SJU|shed long|3B|EMPTY|R": "L-3",
     "SJU|shed long|3B|RISP|R": "N",
-    "SJU|shed long|3B|DP|R": "H"
+    "SJU|shed long|3B|DP|R": "H",
+    "CAG|nelson molina|1B|EMPTY|L": "N",
+    "CAG|nelson molina|1B|RISP|L": "N",
+    "CAG|nelson molina|1B|DP|L": "BAG",
+    "CAG|nelson molina|2B|EMPTY|L": "N",
+    "CAG|nelson molina|2B|RISP|L": "N",
+    "CAG|nelson molina|2B|DP|L": "N",
+    "CAG|nelson molina|SS|EMPTY|L": "N",
+    "CAG|nelson molina|SS|RISP|L": "N",
+    "CAG|nelson molina|SS|DP|L": "N",
+    "CAG|nelson molina|3B|EMPTY|L": "N",
+    "CAG|nelson molina|3B|RISP|L": "N",
+    "CAG|nelson molina|3B|DP|L": "H",
+    "CAG|nelson molina|1B|EMPTY|R": "L-3",
+    "CAG|nelson molina|1B|RISP|R": "L-3",
+    "CAG|nelson molina|1B|DP|R": "BAG",
+    "CAG|nelson molina|2B|EMPTY|R": "ER-6",
+    "CAG|nelson molina|2B|RISP|R": "ER-6",
+    "CAG|nelson molina|2B|DP|R": "ER-6",
+    "CAG|nelson molina|SS|EMPTY|R": "N",
+    "CAG|nelson molina|SS|RISP|R": "N",
+    "CAG|nelson molina|SS|DP|R": "N",
+    "CAG|nelson molina|3B|EMPTY|R": "N",
+    "CAG|nelson molina|3B|RISP|R": "N",
+    "CAG|nelson molina|3B|DP|R": "H"
   },
   "hands": {
     "CAG|alan espinal": "R",
@@ -6572,25 +6608,26 @@
     "CAG|diego castillo": "R",
     "CAG|ismael salgado": "R",
     "CAG|danny ortiz": "L",
-    "SJU|shed long": "L"
+    "SJU|shed long": "L",
+    "CAG|nelson molina": "L"
   },
   "lineups": {
     "CAG": [
-      "Shawon Dunston Jr.",
+      "Bryan Torres",
       "Diego Castillo",
       "Vimael Machin",
       "Jose Miranda",
-      "Gabriel Cancel",
-      "Danny Ortiz",
       "Onix Vega",
       "Luis Vazquez",
+      "Danny Ortiz",
       "Jan Hernandez",
-      "Jonathan Morales",
-      "Bryan Torres",
-      "Emanuel Hernandez",
+      "Alan Espinal",
+      "Nelson Molina",
       "Bryan Gonzalez Garcia",
+      "Gabriel Cancel",
       "Ismael Salgado",
-      "Alan Espinal"
+      "Emanuel Hernandez",
+      ""
     ],
     "CAR": [
       "Lisbel Diaz",
@@ -6642,19 +6679,19 @@
       "Jankel Ortiz"
     ],
     "SAN": [
-      "Edwin Arroyo",
-      "Heliot Ramos",
+      "Andrew Velazquez",
       "Joshua Palacios",
-      "Brian Navarreto",
+      "Heliot Ramos",
+      "Edwin Arroyo",
       "Yohandy Morales",
       "Anthony Garcia",
-      "Jack Lopez",
-      "Yamvier Carrero",
+      "Juan Centeno",
       "Johneswy Fargas",
+      "Yamvier Carrero",
+      "Brian Navarreto",
+      "Jack Lopez",
       "Tsung Che Cheng",
       "Henry Ramos",
-      "Juan Centeno",
-      "Andrew Velazquez",
       "Christian Vazquez",
       "Derick Andiarena"
     ],
@@ -7637,7 +7674,44 @@
         "Randal Diaz",
         "Luis Hernandez"
       ]
+    },
+    "dec29_publish": {
+      "updated": "2026-12-29T18:16:19Z",
+      "note": "Dec 29 SAN vs CAG lineups; spray-derived INF/OF. Santurce home.",
+      "san_order": [
+        "Andrew Velazquez",
+        "Joshua Palacios",
+        "Heliot Ramos",
+        "Edwin Arroyo",
+        "Yohandy Morales",
+        "Anthony Garcia",
+        "Juan Centeno",
+        "Johneswy Fargas",
+        "Yamvier Carrero",
+        "Brian Navarreto",
+        "Jack Lopez",
+        "Tsung Che Cheng",
+        "Henry Ramos",
+        "Christian Vazquez",
+        "Derick Andiarena"
+      ],
+      "cag_order": [
+        "Bryan Torres",
+        "Diego Castillo",
+        "Vimael Machin",
+        "Jose Miranda",
+        "Onix Vega",
+        "Luis Vazquez",
+        "Danny Ortiz",
+        "Jan Hernandez",
+        "Alan Espinal",
+        "Nelson Molina",
+        "Bryan Gonzalez Garcia",
+        "Gabriel Cancel",
+        "Ismael Salgado",
+        "Emanuel Hernandez"
+      ]
     }
   },
-  "updated": "2026-12-27T20:23:10Z"
+  "updated": "2026-12-29T18:16:19Z"
 }
